@@ -1,0 +1,348 @@
+Oh no.
+
+That venture capitalists are, on the whole, smart visionaries who know exactly what’s going to happen in the world.
+I think the way you become really great at venture capital is to accept that the only way to figure out the future of the world is to identify incredibly talented, smart, creative, original thinkers and back those people. You have to trust that that will work out over time. You can’t just be the smartest person all the time.
+
+I do have strong views about where the world is going to go and what’s important to support. I think it is important to have strong views about the world, and it’s a shame that most people don’t.
+I have — at least at the stage of venture capital we operate at — I have become so convinced that the only thing I have to do, that my firm has to do, is find the smartest, most talented people in the world, discover those people, and enable them. Make bets on them as people and trust that they will figure out, over time, they will drift towards the right ideas and the right kind of businesses.
+
+I think our greatest differentiator is not how we identify talent, although I will answer that question, but the fact that we treat our own business — we run Y Combinator in the way that we tell our startups to run as a successful startup, which almost no venture capital firm does.
+Almost every venture capital firm gives advice they never follow themselves. They don’t build differentiated products. They are not network-affected businesses. They don’t try to build a brand and a community. And they don’t try to make something that gets better the bigger it gets and have the scale effects that anyone would tell you they want in a business.
+We at Y Combinator always say we want to get a lot bigger because this is a network effect, this is a network that matters. Most venture capital firms will say out of one side of their mouth, “Oh no, smaller is better,” because they don’t want to work more. Then they’ll tell all their businesses, “The network effect is the only thing that matters.”
+Many people are as smart as we are, think about the world in similar ways. But I think we have internalized that we run our firm the same way we tell our startups to operate, and we view the most important thing that we do is to build a network and a network effect. I will answer —
+
+I think we have scaled to an incredible degree already, and we will, over time, figure out how to get another 10x and then another 10x after that. Someday we will fund all the companies in the world, all the good ones at least. But it’s unclear where the scaling limits are.
+I come from a software background, and one of the things that I learned is, you can always scale systems more than you think, and you can never predict ahead of time where the choke points are going to be. You profile the code and figure out where you need to optimize, and you optimize that. That’s the continual evolution of Y Combinator.
+
+I didn’t name it that. My predecessor, Paul Graham, named it that, but I think it’s a very brilliant name because really what that is is a function that starts other functions. We are a company that starts other companies. The thing that is the coolest about Y Combinator and that is different about us spiritually than most venture firms — or at least some venture firms — is we like to start companies that, if we didn’t fund them, wouldn’t happen.
+Most venture capital firms — and me, in my own personal investing when I’m not doing Y Combinator — are looking for . . . you want to be a really great stock picker. You want to find a company that will be successful, whether or not you do anything, and get them to take your money. The thing that I think is so much fun about Y Combinator is, we make companies happen that otherwise wouldn’t. That’s the name.
+
+I might not.
+
+I will talk you out of that one, happily. The most expensive investing mistake in the world to make is to be a pessimist, and it’s a common one. I think that’s actually the most common mistake to make in life. It is true that we are in a lull right now, but it is absolutely, categorically false that — unless the world gets destroyed in a very short term — that we will not have a bigger technological wave then we’ve ever had before.
+
+It does rely on that, and that’s why the industry came about, really, truly, at a time when software happened. Software is very unlike any other good because the marginal cost is zero and networks are so powerful.
+It’s always tempting to say that the big companies in any industry — you’re never going to compete with them. They will be the big ones forever. It is also possible that the next set of companies, the next set of $100 billion startups are all going to be synthetic bio companies, or nuclear fusion companies, or whatever.
+But the big companies in any moment always look like behemoths that you will never be able to compete with, and 10 years later, it always looks so obvious about how they got beaten — or 20 years later or whatever it is.
+It does even feel to me, myself, this current generation of tech hyper caps, I’m almost willing to say this time it’s different, but I know in my heart that there will be technological change that will happen at a rate that the companies can’t do or require a level of risk they can’t take. It has been a bad bet to bet against new companies for centuries, and I think that will keep happening.
+
+When I studied the Industrial Revolution as a kid, it was all about technology and that you had this great idea, you invent this great thing, and now you can make this new thing. The way I would have explained the Industrial Revolution as a kid was there was this handful of inventions, and they were really important, and the world changed in a short period of time.
+When I went back and studied it again as an adult, with the benefit of hindsight in my career, it was very clear to me that the most important invention of the entire Industrial Revolution was the joint stock corporation.
+You had governments say, “You know what? We have a second-order mini sovereignty, and although the world has historically been limited to family businesses and small groups of businesses and small groups of trust, now we’re going to allow big groups of people to coordinate. We’re going to figure out how to align their incentives for capital providers and risk takers and labor and everything else. We’re going to let these big groups of people work towards a common goal and a common vision with all the elements you need to make that work, and we, the government, are going to enforce that and protect that and let that happen.”
+That, I think, was the fundamental root.
+
+Cancer?
+[laughter]
+I mean, clearly, yes. I don’t mean that so flippantly. There is —
+
+I didn’t see that, but I do — having talked to many biologists working in the field, I will say there is a surprising amount of optimism that we are within a decade or two of that being true.
+It’s not an area where I feel anywhere near expert enough to comment on the validity of that statement, and I think it’s always dangerous to just trust what other smart people say, especially when they have an incentive to hawk their own book, but it does seem like a lot of people believe that.
+Growth is bad in plenty of times, but it does mask a lot of problems. A statement that I wouldn’t make is that growth is always an inherent good, although I do think — I think you’ve said something like this, too — that sustainable economic growth is almost always a moral good.
+Something that I think a lot of the current problems in the country can be traced to is the decline in that. And part of what motivates me to work on Y Combinator and OpenAI is getting back to that, getting back to sustainable economic growth, getting back to a world where most people’s lives get better every year and that we feel the shared spirit of success is really important.
+And growth feels good. It does mask a lot of problems, but there definitely are individual instances where you’d be better off with slower growth for whatever reason.
+
+That is a great question. I have thought a lot about this because the correlation is clear, that one of the most fun things about YC is that, I think, we have more data points on what successful founders and bad founders look like than any other organization has had in the history of the world. We have that all in our heads, and that’s great. So I can say, with a high degree of confidence, that this correlation is true.
+Being a fast mover and being decisive — it is very hard to be successful and not have those traits as a founder. Why that is, I’m not perfectly clear on, but I think it is something . . . about the only advantage that startups have or the biggest advantage that startups have over large companies is agility, speed, willing to make nonconsensus, concentrated bets, incredible focus. That’s really how you get to beat a big company.
+
+You know, years ago I wrote a little program to look at this, like how quickly our best founders — the founders that run billion-plus companies — answer my emails versus our bad founders. I don’t remember the exact data, but it was mind-blowingly different. It was a difference of minutes versus days on average response times.
+
+They’re very stable, though.
+
+I think that’s how I’d characterize myself: upper middle class, pretty smart, not a super genius by any means. It turns out I’ve met many people smarter than me, but I would say I’ve only ever met a handful of people that are obviously more curious than me.
+I don’t think raw IQ is my biggest strength — pretty good, to be clear, but the chances of me winning a Nobel Prize in physics are low. I think physics is a bad field at this point, unfortunately. What we spot — you do have to be pretty smart to be a successful founder, but that is not where I look for people to be true outliers.
+
+There’s a statement here that’s just bad about the world, but I think if you look at most successful founders, they are pretty smart, upper-middle-class people. They are very rarely the children of super successful people. They are very rarely born in real poverty. They are very rarely the absolute smartest people who otherwise would win a Fields Medal. They are never dumb, but upper-middle-class, pretty smart people that have grit and drive and creativity and vision and edge and a different way of thinking about the world. That is what I think I’m good at spotting, and that is what I think are good founders. There’s a whole bunch of reasons why that’s a sad statement about the world, but there it is.
+
+Again, I don’t want to go for false modesty here. I think I’m a smart person. The founders we fund are smart people. I would have maybe said 10 years ago that raw IQ is the thing that matters most for founders. I’ve updated my view on that.
+
+I’ve heard the five factors. I could pick them out of a list, but I can’t sit here and name them.
+Paul Graham, who started my company, used to talk about people being relentlessly resourceful. It became this mantra of ours, and it’s one of the most important traits in a founder. I think a vision that someone feels compelled to make happen in the world is probably the most important of a super successful founder. Then this idea of relentless resourcefulness: “That thing is so important to me that I’m going to figure out how to get it done, whatever it takes. Whatever I need to learn. Whoever I need to convince.” That’s really important.
+You need to be a great communicator, which I think is a very underappreciated skill, because you have to convince so many people to join you on this quest. Your job as a founder ends up as sort of a chief evangelist for the company, and most people aren’t good at that. It’s not something that we teach in school. We don’t teach vision either. Actually, none of these skills we teach, but those are the kind of things we look for.
+
+I’ve done both. I think of myself more as a founder type. The way that I would say it is, most people who run organizations at a certain scale are either good managers or good leaders. I would put myself squarely in the good-leader, weaker-manager category. That, I think, correlates more often with founders.
+
+Not so much. That’s something that I’ve learned to look for.
+
+A surprising number of YC’s best founders are also into some sort of extreme physical something.
+
+Something about focus and determination and drive to win and perform at your highest level. I think one thing that is a really important thing to strive for is being internally driven, being driven to compete with yourself, not with other people. If you compete with other people, you end up in this mimetic trap, and you sort of play this tournament, and if you win, you lose.
+But if you’re competing with yourself, and all you’re trying to do is — for the own self-satisfaction and for also the impact you have on the world and the duty you feel to do that — be the best possible version you can, there is no limit to how far that can drive someone to perform.
+And I think that is something you see — even though it looks like athletes are competing with each other — when you talk to a really great, absolute top-of-the-field athlete, it’s their own time they’re going against.
+
+I am unlikely to know these, but we can try it.
+
+I watched one Spider-Man movie, but all I can think of is him going like that [web slinging] through the buildings.
+
+I might be. I’d have to . . . Let’s keep going to someone else I might know more about.
+[laughter]
+
+Oh, Luke Skywalker I’d be impressed by.
+
+No, he turns away without . . . when he leaves Yoda and says, “I’m going to go do this thing,” which his guru is telling him, “You need more training.” And he goes off and does the right thing on instinct and then comes back. And Yoda says, “No further training, you’ve got it.” That’s the sign of a great founder. You go off before the world thinks you’re ready, and you do it anyway.
+
+I think building the Nuclear Navy is among the most impressive operational engineering accomplishments of human history, so we would definitely fund him.
+
+Paul Graham used to say that the prototype for a good founder was James Bond. There’s lots of reasons the analogy doesn’t work, but this idea that a lot of things go wrong, you are unflappable, you never lose your cool, you know how to react. Bad things are happening to you left and right, and you are a survivor, and you always figure it out with whatever resource is in front of you. That part is the spirit of a great founder.
+
+Yes, with a good cofounder.
+[laughter]
+
+I don’t think so.
+[laughter]
+
+Hmm, that was not one I was expecting. Yes. We would fund Harry Potter.
+
+Yes, on the spirit of this idea that grit and determination is the most important quality in a founder. I think being a single teen mother and coming through to the other side of that successfully is probably one of the hardest things that anyone can do in the world.
+
+This gets to the question . . . the most common question I get about Y Combinator is how can you make a decision in a 10-minute interview about who to fund? Where we might miss her is the upper filters of our application process.
+We have far more qualified people that want to do YC each year than we can fund, but by the time we get someone in the room, by the time we can sit across the table and spend 10 minutes with somebody, as far as I know, we have never made a big mistake at that stage of the process. We’ve looked at tens of thousands — well, in person we’ve maybe looked at 10,000 companies.
+These personality traits of determination and communication and the ability to articulate a vision for the world and explain how you’re going to get that done — I used to think that that was so hard to assess in 10 minutes, it was maybe impossible to try, and YC interviews used to be like an hour. I now think that most of the time, we could get it right in five minutes.
+When you have enough data points, when you meet enough people and get to watch what they go on to do — because the one thing that’s hard in a 10-minute interview and the most important thing about evaluating someone is their rate of improvement. It’s a little bit hard when you only get a single sample. But when you do this enough times, and you get to learn what to look for, it is incredible how good you can get at that.
+We will make some mistakes, but on the whole, I think one way that I’d like to see Y Combinator scale is . . . right now, we have maybe, let’s say 25,000 companies per year apply. We only get to meet, say, 2,000 in person. I’m sure we’re making a lot of mistakes there. One thing I’d love to do is to figure out how to meet all 25,000 in person for 10 minutes. I believe our error rate would go down, incredibly low.
+
+How young? Like 18-year-old Napoleon or 5-year-old?
+
+From everything I’ve read that would be a definite yes. In fact, the best book I read last year is called The Mind of Napoleon, which is a book of quotes about his views on everything. Just that thick on Napoleon quotes. Obviously deeply flawed human, but man, impressive.
+
+The thing that stuck with me the most — and this is a trait we see among many of our good founders — was not his operational excellence. It was not his vision. It was not any of the things that he is well known for, that are all necessary if you want to do what he did in such a short period of time. But it was his incredible understanding of human psychology. That is something we see among our best founders.
+There was one quote there, and it felt quite applicable to the US in 2019. The French motto is something like “Freedom, brotherhood, and liberty.” He said he had thought about that for a while. “Liberty, equality, and brotherhood.” He realized that the French people actually didn’t care at all — although they said it, and that was what it was — they didn’t care at all about liberty, and they cared even less about brotherhood.
+It was really just about equality, but it was tied up with this weird French ideal of status and differentiation as well. So he talked about how you build a system — given that people say this one thing but feel this other — how you build a system where you can control the people. I was like, “Wow. I’m glad he does not run the United States because that is a dude who understands something deep that I did not and clearly was able to use it for power.”
+
+A lot of things, but one I had been thinking a lot about in the last three weeks is how, watching the US political system react from this cultural war on the right, and sort of this anti-otherness from a culture perspective, to this economic to this economic war on the left.
+I’ve studied this so many times in history, and I didn’t think it was actually going to happen. I think when you get those two forces together, fighting each other, it’s so bad. And I’ve updated myself to thinking, now, that things can actually get much worse in the US much more quickly than I thought.
+
+Pick your example. We can talk about some of the pre–World War II stuff, but I don’t think it ends well.
+
+Tell me about him. Maybe we should. I don’t know enough to say.
+
+Look, that’s a good sign.
+
+In some sense, the superhero I would most want to fund would be Batman because he doesn’t have superpowers, and he’s just a resourceful, driven dude to do the right thing. I like that better than people who just got lucky with superpowers, but if Peter Parker fits in that category, okay, we’ll fund him.
+
+Is that true?
+
+Okay, deal.
+[laughter]
+
+First of all, we’re not directed at preventing an event. We’re directed at making a good event happen more than we are at preventing a negative event. It is where I spend most of my time now.
+I think building true, superhuman artificial intelligence and figuring out how we, as a collective humanity, decide what the world is going to look like on the other side of that and making sure that it is safe, that we retain autonomy and a governance system we like, and that the benefits of that are equitably distributed in the world is the most important thing to work on.
+I think that there are parts of it that are scary. There are parts of it that are potential downsides. But the upside of this is unbelievable. We talked about sustainable economic growth is a moral good. I believe at this point, real economic sustainable growth comes from technology, and this technology is going to generate more of it than the sum total that has ever been generated by technology in human history. I think that’s going to be really great.
+
+You know, when AI started beating humans in chess, there was a short period of time where the very best thing of all was a human and an AI playing chess together. The AI would say, “Here’s six moves.” The human would pick the best one of those, and that was better. That could beat an unassisted . . . that merged version — it’s not really a merge — that teamed-up version could beat an unassisted AI.
+I don’t know exactly how long that stayed true for, and people loved that fact, but it didn’t stay true for long. The humans started making the AI worse than the AI was playing alone as it got smarter. I think we will learn that we’re just not that smart. The size of a human brain has all of these biological limitations, but you can make a really big computer with very fast interconnects between the chips.
+I suspect we will find that many versions of that merge you talk about are still not better. There may be other things that some people may choose to do. Like maybe you upload your entire brain, and then you can add a bunch of stuff to it in the computer. But I think going in the other direction, biology will be more of a limitation. That’s what we have to make a decision about — the kind of future we want.
+
+The argument against a universal basic income that I am most sympathetic to is that it is a good reason to lower immigration, and I think increasing immigration — particularly high-skill immigration — into the US is one of the most important policy things we can do. I agree that is a negative, but I think the positives of UBI are so high that I would take the trade, although I’d work as hard as I can, at a minimum, to increase the level of high-skill immigration.
+If you believe talent is equally distributed around the world, which I certainly do, 5 percent of the founders we want are in the US. Speaking in our own self-interest as the US here — not as what’s best for the globe for a minute — I’d like all the other 95 percent here.
+
+For sure.
+
+Nothing at all. They already are. If you look at the successful tech companies in the United States, the percentage of them founded by a first- or second-generation immigrant —
+
+Oh, I thought the question was specifically about immigrants.
+
+The most important thing you can get to be a founder is to pick your parents well. That’s a really sad statement about the world. If I weren’t working in OpenAI, that is a problem I would like to work on. I suspect the answer is education, but that’s only part of it.
+I do think the two great gifts I got in my life were the love of my parents and a great education. I’d like to figure out how a lot more people get that. That’s actually one benefit of a UBI. I think it would be transformative to the amount of human potential unlocked in the world, and just from a social-justice perspective, it’s so obviously the right thing to do.
+
+Yes.
+
+This is very specific to St. Louis, but I think it may be true of other cities in the Midwest that were once growing and prosperous and now are less so. I’m such a believer that momentum is, at all levels of organization — an individual’s life, a company, a city, a country — is so important, even though cities seem eternal and indestructible in a way that not many things — maybe religions also are.
+St. Louis has lost momentum, and there has been the talent drain that you would expect from that. So I would spend all of the money trying to get a few really interesting, high-growth startups that I was confident in to go move to the city of St. Louis and build enough of an ecosystem around them to make them successful and let that regenerate the talent pool in much of the city.
+
+The thing that people normally do, which is predictably awful, is cities will open these coworking spaces and say, “Hey, startups, we’ve got this really cool coworking space. There’s free espresso and colorful couches. Come.” You get the people you deserve when you do that. I’m very anti-coworking spaces, but I’ll save that rant for another time.
+No, literally what I would do is make a venture capital fund, get really good GPs to do the advice, and fund the companies to come be in St. Louis.
+
+I’d give them a higher valuation or something, but no, I would like to make them be really great companies. I would just invest in them on the condition they move to St. Louis. We talked earlier about the importance of a network effect. Rather than do this for one or two companies at a time, I would do it for enough at once, get them all in one part of the city to form something like what Y Combinator has done here.
+
+I think it is because most people are very bad at intuiting risk. They will happily breathe in coal smoke all day and then someday die of cancer and not connect that together. But if there’s a nuclear meltdown and three people die, they will march against nuclear energy forever.
+Nuclear energy is, by far, the safest form of energy humanity has ever created, much safer than solar panels because people don’t die when they fall off the roof when they’re installing them, for example.
+But the way the world was introduced to nuclear power is an image that no one will ever forget, of a mushroom cloud over Japan. It feels to some people . . . I’ve thought a lot about why the world turned against science, and one answer of many that I am willing to believe is that image, and that we learned that maybe some technology is too powerful for people to have. People are more convinced by imagery than facts. That’s the other side of nuclear energy.
+
+Well, we’ll just get out more electrons than we put in. I believe we will get net-gain nuclear fusion working in the next decade.
+
+Hot. It may not turn out to be economical. We’re still at the point where there’s errors in the exponents, and that’s always hard. It may turn out, to just debug the engineering takes so long, it doesn’t matter. It could be the kind of thing where we get fusion working in 2022, and the first commercial system isn’t deployed until 2032 or longer. These are going to be complicated — not complicated like a fission reactor, but still complicated systems.
+But I believe we will get net gain to work, and I believe there is a good chance that the engineering won’t be as hard as we think, and that the regulatory framework would be much easier than we think, and the economics will be great. At any given moment in history, there is one cheapest source of energy, and whatever that is, in a small number of decades, it usually takes over a significant part of the generating capacity of the world.
+
+Whoever does it first I’ll be happy with. They don’t tell me as much about the Chinese projects, so I don’t know, but I’d be delighted if they did.
+
+Well, I think we’ve hacked biology already to an incredible degree.
+
+Healthcare has been a catastrophic mess.
+I meant our ability to make GMOs and . . . We can do a lot with synthetic biology today. One thing, I was meeting with a company today that is looking at — and NYC had put out a request for more of this — about how you genetically modify bacteria in the ocean to pull carbon out of the atmosphere and stop climate change.
+That wouldn’t have been something that anyone would have seriously talked about 10 years ago. The fact that we can even have that conversation now, I think is awesome. We may decide not to do it for good reasons, but . . .
+We talked about growing up in St. Louis. One thing that my dad was really into when I was a kid was the Human Genome Project. Wash U, which we lived near, was one of the centers. They sequenced a human for a billion dollars. It was this huge deal. I was a kid; it wasn’t that long ago. You can sequence a human now for a hundred bucks.
+You can take a sample of your blood, and you can sequence every piece of DNA and RNA in there. Any bacteria or virus in your body, we have a perfect diagnostics for. If you have an infectious disease, I guess unless it’s a prion, we can just sequence everything. We have a perfect diagnostic. That’s amazing.
+
+Why can the tech world not convince parents to love and prioritize their children?
+
+There’s a lot of things technology can’t do. There are a lot of things that require human connection. There are a lot of things that require people. Technology can do some things, but I don’t think the biggest problem with our educational system is a technology one.
+
+For sure.
+
+By the way, one thing that I’m excited about is, if AI really does disemploy 80 percent of the world, maybe we get a great teacher —
+
+Yeah, for every child in the world. Not just a teacher, but someone to just care about and love and make that kid the best they can be.
+
+Well, we all come at this with our own bias, but in terms of where I’m choosing to spend my own time, a lot more economic growth by funding a lot more great startups, building AGI and figuring out how to distribute that fairly among citizens of the world, and nuclear fusion. I would take any of those.
+
+Oh, that, literally that. I thought you meant the economic system.
+It’s amazing to me, just studying history, how much the cost of energy correlates with the quality of life.
+
+For the economic system, that would be a huge one. For the banking system, I don’t know. It’s not Bitcoin, I’ll say that. I don’t feel uniquely or particularly well qualified to answer this, but I suspect it is doing something along the lines of providing fair financial infrastructure for poor people.
+
+Something like that is what I would guess, but I haven’t studied this.
+
+I’m excited about universal basic income. I don’t think countries are going to implement that anytime soon.
+I can imagine a crypto system where you see something that is more powerful than any government on Earth, where you actually figure out a way to give every person on Earth a coin, and then you make this gigantic network that everyone believes in, and you can do redistribution outside the control of any government. We talked a bunch of times tonight about network effects. That would be the most powerful network effect the world has ever seen economically, and I think that would be cool.
+
+I’m only laughing because whenever people put two buzzwords together, I’ve learned from YC interviews to really get skeptical.
+
+One big thing, one big thing.
+
+I don’t know. I think we could still use dollars.
+
+I’ve been thinking about that. It’s an interesting question. I don’t have an answer.
+
+I would take really cheap housing. If we could fill them all up with really cheap housing, I’d be pretty happy.
+I think one of the things that’s gone badly wrong in the United States is, we have now pursued for a long time a policy where we want housing to be an investment, not a consumption asset, and thus grow faster than the rate of inflation. After you let those curves compound out for many decades, you get the predictable disaster we’re in now, where you basically steal the future from young people.
+If you could pick one national policy that would help, I think, with redistributing economic opportunity, the cost of housing near high-quality jobs — that would be a great thing to do.
+
+Well, I will caveat this by saying if you believe what I believe about the timeline to AGI and the effect it will have on the world, it is hard to spend a lot of mental cycles thinking about anything else. So I have not thought deeply about what it would take to solve, really, any other problem in the last few years. But I don’t feel optimistic, given prior performance, that the Bay Area is really going to do the right thing on housing policy.
+
+At some point — actually, I think it may be close — the network effects that have made the Bay Area so powerful for technology startups — the costs will overcome that. That will be a real opportunity for other cities.
+
+My current belief about that is that it’s not — now that the world has kind of woken up to this — it’s not going to be one center. It’s going to be more diffuse everywhere.
+
+For sure.
+
+What I meant more is, instead of one new center or two new centers, there will be 30, and there will be clusters in different places that don’t quite get to the density of the Bay Area but get beyond critical mass. I think we’ll just see that diffused throughout the world.
+
+I have a funny metric on that. It probably doesn’t work for most people, but it is the number of times I get stopped on the street for a selfie.
+[laughter]
+
+At least with startup energy in that city, yeah.
+
+Yeah, yeah, that’s cool. There is this desperate need for a better, more affordable way to live in better-functioning cities. Cities are so important in the current world to economic opportunity, and they denied so many people now that people are really willing to try something new. I think there’s enough customer demand there that there will be economic support for it.
+
+Sure.
+
+You cannot create a market that does not want organically to exist.
+
+Whoo! We only have a few more minutes.
+[laughter]
+I didn’t spend enough time thinking about what to work on. I just let myself get pulled along. I was probably pretty obnoxious and a little bit of a jerk. I think I corrected for that quickly, but I wish I had done it faster.
+
+Weight lifting?
+
+It’s not true here.
+
+I think it’s correlated with successful founders. It’s fun to have numbers that go up and to the right. The most fun thing for me about weight lifting is . . . I’m basically financially illiterate. I can’t build an Excel model for anything. I can’t read a balance sheet. But my Excel model for weight lifting is beautiful because they’re numbers that go up and to the right, and it’s really fun to play around with that.
+
+I played a lot of poker in college, and I think I learned more about life and business from that than I learned in college. I would not say I’m a great poker player, but I’m pretty good. The thing that makes me, I think, good about that is getting good at quickly evaluating risk.
+
+It’s not that fun to watch, but it’s very fun to drive.
+
+There are very few activities that are high enough adrenaline to totally stop thinking about work, and racing cars is certainly one of them. But watching it is not that fun.
+
+Yes, I think it is rational, both to live your life aiming to never regret anything . . . If I ever am making a decision, and I feel like I’m going to regret not doing something, or I have regretted not doing something, I try to go do that thing right then.
+But on the other hand, if you can’t change it, if it’s done, it is maybe not that productive to regret. But it is a deeply human thing and, I think, sometimes helpful.
+
+For the first time since I was a kid, I have really been able, in the last few years, to take more time to (A) just do nothing with people that I love, and (B) marvel at everything in life and figure out how to look at things for the first time again. That has been a source of great beauty.
+
+For me, it was finding someone to really explain that to me, and getting to a point in my life where I was ready to do it.
+
+Sort of.
+
+How does the next person reinvent my company, or how do I re-reinvent it?
+
+The key to doing that for any organization — I think it is actually harder to reinvent an organization than it is to do it the first time. The hardest thing in business is an organization that produces repeated innovation and success because loss aversion is so high. Resistance to change is so high when you have something that’s working. Putting the risk to make it work better is not a bet that ever feels comfortable.
+I think internalizing, truly, deeply internalizing that most things in life are not as risky as they seem, most things in life are two-way doors — you can come back — and that even if people that you work with or in the press or whatever call you idiots and say, “Oh!” — that doesn’t mean you have to listen to them.
+
+I try not to think about them.
+
+Well, that’s actually not true. I try to listen to every piece of criticism, assuming that it is true and assuming that I’m in the wrong. But once I have reflected on it and decided that I’m right and this person is just engaging in bad faith, then I try to put it out of my mind entirely. I put no effort into trying to appease them.
+
+I don’t know what the Sam Altman of my generation is going to look like yet. I hope I’m not done here.
+
+I think the mimetic stuff is always super dangerous, but I don’t think you should ever try to be somebody else, or I don’t think you should ever even try to take too much inspiration from someone else’s life path.
+I still hope that the most important work I have to do, by far, is in front of me. I hope that’s the case until the day I stop working. That’s what I would encourage people to do is, don’t shoot for something that somebody else has already done. Shoot for something that no one has done yet.
+
+Thank you.
+
+I think the thing that has gone wrong in the tech industry, and maybe the country as a whole, is we — this area of the world — has failed to present a vision of the future where everyone gets to win and that everyone is excited about.
+We’re unlikely to get good at that fast enough, so I’m actually excited for the tech industry to figure out how to collaborate with Hollywood or other industries that are good at narrative and paint a vision of the future that is optimistic because pessimism is always easier than optimism. Demagogues always have an easier time winning elections with pessimism than optimism.
+I think people can kind of sense, whether they like it or not, tech is going to have a lot of influence over their lives, and it’s up to us to paint that positive narrative. In fact, a lot of what I hope OpenAI does in the next couple of years is figure out how to tell the positive AI story, not the negative one.
+
+I’m an aspiring physicist, to be clear.
+
+I actually think there is plenty of fertile ground in the field of physics. Most people aren’t working on it. Everyone wants to solve the grand unified theory, somehow or other. That is every physicist that I’ve ever met’s dream. Maybe that’s the wrong problem to be going after.
+Maybe more physicists should be working on a better plasma physics model so we can get nuclear fusion sooner. Or maybe more physicists should come work at OpenAI because physicists are usually the smartest people. Many people in the field have gotten trapped in various dead ends, and one problem with being really smart is that really smart people tend to be super mimetic, so most physicists I’ve met have the same aspiration, work on the same problem.
+Maybe it’s just too hard, and there are all these other problems. My advice to all the physicists at Berkeley would be, spend less time thinking about the problem you’re working on today that you’re not making progress on and more time thinking about what problem no other physicist is working on that would be really important to the world and that maybe you can solve.
+
+Ohh. All right, I will. I used to say there are 3,000 YC clones in the world. I have since learned that there’s 8,000 in China alone. So let’s say the whole number in the world is 16,000.
+Every time someone decides they’re going to build the next Y Combinator, the idea is always the following: “It’s going to be just like Y Combinator, except we’re going to provide free coworking space.” I always want to say to people, “Did you ever think that maybe we thought about that, and it’s a feature, not a bug, that we don’t have it?”
+I think the single thing that has differentiated YC more than any other decision we’ve made is that we do not have a coworking space. We bring the companies together once a week, but that’s it. It’s enough for a community, but it is enough to build your own identity.
+Coworking spaces have two big classes of problems. Number one, they are a band-pass filter. Good ideas — actually, no, great ideas are fragile. Great ideas are easy to kill. An idea in its larval stage — all the best ideas when I first heard them sound bad. And all of us, myself included, are much more affected by what other people think of us and our ideas than we like to admit.
+If you are just four people in your own door, and you have an idea that sounds bad but is great, you can keep that self-delusion going. If you’re in a coworking space, people laugh at you, and no one wants to be the kid picked last at recess. So you change your idea to something that sounds plausible but is never going to matter. It’s true that coworking spaces do kill off the very worst ideas, but a band-pass filter for startups is a terrible thing because they kill off the best ideas, too.
+The other thing is the average level of ambition and willingness to work hard at a coworking space is incredibly low. There’s this reversion to the mean that is not what you want in your life.
+
+Underrated. I went there for Christmas. It was awesome.
+
+It felt like being on another planet. I think as you get older, it gets harder and harder to truly have new perspective on things. Let me tell you, having no internet, no other humans around, slash plants or animals, being extremely cold, and having nothing to look at but white and rock. Man, was that a mental reset. That was really cool.
+
+Love, creativity, how we treat each other. We’re going to find out. I don’t know.
+I was talking to someone recently about all the different ways this can go. There are versions — a lot of people, a lot of techno-utopianists love them — where we all just merge with AI, and there’s no opt-out. Either you merge with AI or you become irrelevant. That sounds cool, probably, to a lot of people in this room and terrifying to 99 percent of people on Earth.
+We talked about the need for positive stories. I don’t think that’s the story that most people want to hear. I don’t think that’s exciting. I don’t think that’s a future that most people are excited about.
+But the thing that is really interesting about this is, sure, we’re going to build this thing that’s smarter than humans in every way, but we get to make a lot of decisions about how to build it. You only get to make them once, when the von Neumann probes launch from Earth, and eventually you never get to communicate again because of the speed of light. You better have gotten it right, but we do get to make them.
+I don’t know what the answer is. I do know I should not get to make it by myself. But maybe we as humans, as a whole, decide the deal we want with AI, like humans get Earth and a 100-light-year radius, and AI gets the rest of the universe, but we get to live our lives as we want, and maybe that’s OK. The option space is big, but we won’t be smarter.
+
+Arrogance. You want to be confident but not arrogant. They look, superficially, to an outside observer very similar. If a founder is intellectually honest and wants to be better — to my surprise, this is something I’ve changed my mind on — arrogance can often be cured if someone is otherwise well motivated.
+
+Getting beaten up by the market sometimes does it, but just teaching people that you can operate this way if you want, and you will be unhappy, and people won’t want to help you.
+Or you can make a slight tweak to the way you interact with people, and the way you treat people, and the way you treat your team, and the way you listen to feedback, and get this very different result. My experience is, if someone is genuinely intellectually curious, you only need to show them that one time.
+
+I think the most important thing we can do is grow, but that will take some time. It’s always easy to look back at decisions and be like, “I knew that thing was going to work and be really important.” It’s almost always bullshit when people say that.
+But the thing that I did personally that surprised me the most for that was in 2014, I think. I taught this class at Stanford, but also, which I, without their permission — they were very against it — put online, called How to Start a Startup. I still get dozens of emails per week from people around the world who watched these videos and wrote and said, “Hey, I never knew about this. I never knew this was an option, and this changed my life. Thank you.” What did you say?
+
+He did the second version of the class, yes. We did it again in 2017, and he talked.
+That taught me — I’ve done a bunch of things since — that even if we can’t fund every startup, we can put the information out there for every startup. We have tried to open-source everything we know about startups and at least make that part widely available.
+We tried to create more communities outside of just the founders we fund. We’re going to try to launch another one tomorrow. We have things like Hacker News. We try to make a bunch of groups online. But we will continue to put as much knowledge out there and create as many communities as we can.
+
+I think one thing is people don’t get out of Silicon Valley enough. I don’t do this as much anymore as I used to, but I used to make it a point — I would try to travel 12, 16 weeks a year, and I would try to meet people in other contexts or just observe the world way outside the US. That gave me a broadness of perspective that was super valuable, and it’s something most people don’t do.
+
+Didn’t they pull that experiment? The Finnish — I thought they stopped that experiment? So I don’t know how to comment on the results, but I would have loved it if there were results to discuss.
+
+One of the most important questions that I would like an answer to is, is optimism versus pessimism nature or nurture? If it is nature, can we fix that with CRISPR?
+[laughter]
+Because it is such a bad thing to have. I hope it’s a personality trait. I hope it’s something that can be improved with deliberate practice. I believe in my heart that it is, but I try so hard to avoid pessimistic people in my life that I don’t feel like I have enough of a dataset to answer that with any confidence.
+
+You do want some, and I have plenty.
+[laughter]
+But it’s like 1 in 10, 1 in 50. Something like that.
+
+Look, if you have the option to run Y Combinator, I think that’s a pretty good thing to do.
+[laughter]
+The way that Y Combinator generates wealth is still by startups getting started. As the fundamental mechanism, sure, I don’t start them, but I do think I build something that helps them do better. And what I meant more by that statement, you don’t have to start it yourself. You can join as an early employee; you can be an investor. A more precise version of that would be, “The best way to generate wealth is to own a significant piece of the startup.”
+There are many ways to do that. You can choose to be an investor; you can choose to be an early employee. You don’t have to be a founder. In fact, that’s one thing I think Silicon Valley gets wrong, is either you’re a founder or you suck. That is clearly not the case. But I do think startups are the best way to generate huge amounts of wealth quickly.
+
+I’m not familiar with the book. Could you explain social capital in this context?
+
+Got it. Great question. There’s all this data that the things that make people happy are, most of all, this sense of community and belonging and frequent community celebrations and things like that. That has declined for sure, badly. I feel like, even in my own life, I’ve watched that decline in the last 30 years. Even moving from . . . San Francisco is an awful city for a sense of community.
+
+I could answer that, but it will take — do you want a full answer on that? It’s a long one.
+
+I think in cities that become dominated by a single industry and cities that have a reward, cities that reward generation of wealth and financial success over a sense of shared humanity and community, have a very hard time preserving that fabric of social capital, community — whatever you want to call it.
+Where I grew up, no one would ever walk by a person collapsed on the side of the street on their way to work and not do something about it. I hope I never get used to the fact that that happens in San Francisco. I do blame the tech industry for a lot of things that have gone wrong with the city, but not all of them.
+But we have, over time, had this unbelievable wealth generation in this small geographic space, in this small period of time, and I think not been particularly thoughtful about the effects of that on the community as a whole. Because those problems are so hard and so hard to think about, most people just choose not to, and they just accept this.
+I think we also have fairly incompetent city government and city management. We have people that are unwilling to stand up to, certainly, the greatest housing crisis I hope I ever see, and a drug one as well. But we have a city government that has been unwilling, for the entire time I’ve lived here, to make hard decisions that are unpopular with vocal minorities of the voting base. So we have unaffordable housing, we have a homelessness epidemic, we have streets that are — again, there’s many things that I love about the city, but the fact that, if I take my trash out late at night when it’s dark and don’t put on shoes, I have to look for hypodermic needles outside my house — it’s like, really? That’s what we want to do here?
+You need strong, powerful community leaders in a way that the city hasn’t had, and you need people who are willing to embrace change. You can’t keep the city the way it was. That’s not going to happen. That ship has sailed.
+Right now, you have people who, in their unwillingness to make any changes, are just letting everything be awful. The only thing that I think will work is say, “Okay, the game has changed. The city has to change in big ways.” You need a leader empowered to do that.
+It’s going to make some people unhappy, but the complete lack of humanity and civic connection we have — yeah, I’ll never get used to people not saying hi to each other on the streets. I’ll never get used to ignoring people, not even stopping to call an ambulance for people. I don’t think I’ll ever get used to.
+
+Underrated.
+
+You know, as a kid, it was an idyllic place to grow up. As a teenager, I did get kind of bored. And as an adult, I feel such a strong pull back. People are nice to each other.
+There are seasons. One thing that I think is surprisingly awful about San Francisco and the social fabric of this city is, it’s never warm at night, or it only is four nights a year. It sounds like this very minor thing, but what it means is, you have no sense of life on the streets, and you have no people sitting outside for dinner, happy and talking to each other as they pass.
+When you go outside in San Francisco in the evenings, you’re guarded against the world because you are cold all the time. There’s not this life on the streets of the city. I think it has this huge effect on the social fabric.
+
+Thank you.

@@ -1,0 +1,10 @@
+requests
+trafilatura
+beautifulsoup4
+lxml
+pandas
+spacy
+scikit-learn
+gensim
+matplotlib
+pyyaml
