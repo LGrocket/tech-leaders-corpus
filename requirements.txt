@@ -9,3 +9,5 @@ gensim
 matplotlib
 pyyaml
 openpyxl
+vaderSentiment
+empath

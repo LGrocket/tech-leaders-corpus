@@ -1,0 +1,11 @@
+pair,speaker,group,paragraphs,mean_compound,share_negative_paras,mean_pos,mean_neg
+P1,altman,gay,1259,0.591,0.116,0.148,0.042
+P1,amodei,comparison,360,0.564,0.142,0.106,0.044
+P2,thiel,gay,702,0.193,0.332,0.096,0.067
+P2,andreessen,comparison,766,0.425,0.144,0.103,0.033
+P3,cook,gay,335,0.535,0.093,0.113,0.027
+P3,nadella,comparison,308,0.744,0.052,0.115,0.019
+P4,rabois,gay,244,0.675,0.115,0.13,0.041
+P4,sacks,comparison,308,0.319,0.276,0.114,0.059
+P5,hughes,gay,253,0.467,0.174,0.103,0.036
+P5,moskovitz,comparison,211,0.628,0.095,0.121,0.037

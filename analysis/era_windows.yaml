@@ -1,4 +1,4 @@
-# DRAFT - era-matched comparison windows (Lucas, 2026-12-09: "compare text from the same era").
+# Era-matched comparison windows (Lucas, 2026-12-09: "compare text from the same era").
 # Primary contrasts use only documents dated inside the pair's window; the full corpus is a robustness check.
 # A window runs from the later of the two speakers' first substantial long-form material to the present.
 # All windows approved by Lucas 2026-12-09.
@@ -14,7 +14,7 @@ P3:
   start: '2014-01-01'   # APPROVED by Lucas 2026-12-09
   end: null
   basis: Cook earliest 2014-09-12, Nadella 2014-12-09; window keeps every document of both (Cook 35.3k, Nadella 63.5k)
-
+P4:
   start: '2017-01-01'   # APPROVED by Lucas 2026-12-09 (option A)
   end: null
   basis: Rabois transcripts run 2017-01-10..2024-05-21; only 4.6k tokens post-2023, so the window opens at 2017

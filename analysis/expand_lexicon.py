@@ -32,6 +32,12 @@ body_mortality: [body, flesh, blood, biology, death, die, dying, mortal, immorta
 reproductive_futurism: [child, children, kid, kids, baby, future, generation, generations, legacy, descendant, birth, born, create, creation, raise, parent, father, mother]
 women_figured: [woman, women, wife, mother, sister, girl, girlfriend, daughter, female, feminine]
 sacred_apocalyptic: [god, gods, divine, salvation, apocalypse, antichrist, armageddon, heaven, utopia, abundance, transcend, eschatology]
+# --- DRAFT fields proposed from Lucas's paper notes (2026-12-09), seeds chosen by the coordinator; Lucas to approve ---
+automation_dead_labor: [automate, automation, replace, labor, labour, worker, workforce, job, agent, datacenter, robot, machine, autonomous, headcount]
+singularity_transcendence: [singularity, superintelligence, agi, upload, merge, simulation, digital, posthuman, transhuman, immortal, uploading, consciousness]
+intersubjectivity_other: [relationship, intimacy, connection, loneliness, lonely, empathy, other, stranger, friendship, friend, love, conversation, together, community]
+self_control_affect: [impulse, emotion, emotional, desire, pleasure, anxiety, fear, shame, feel, feeling, vulnerable, vulnerability, restraint, discipline]
+sex_sexuality: [sex, sexual, sexuality, gay, straight, dating, date, marriage, married, husband, romance, romantic, porn, erotic]
 """)
 
 
