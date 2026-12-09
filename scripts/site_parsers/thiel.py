@@ -130,8 +130,12 @@ def p_stanfordlawyer(soup, src):
     ps = first.parent.find_all("p")
     ps = ps[ps.index(first):]
     q, a = src.get("interviewer", "Mark Lemley"), src.get("guest", "Peter Thiel")
-    turns = []
+    turns, end_marks = [], 0
     for p in ps:
+        for b in p.find_all(["strong", "b"]):
+            if el_text(b) == "SL" and b.next_sibling is None:  # magazine end-of-article mark
+                b.decompose()
+                end_marks += 1
         if not el_text(p):
             continue
         lead = [c for c in p.contents if not (isinstance(c, str) and not c.strip())]
@@ -148,7 +152,7 @@ def p_stanfordlawyer(soup, src):
     if not turns:
         raise ParseError("no turns")
     return {"title": _title(soup, src), "date": None, "turns": turns, "method": "bs4:stanfordlawyer_bold_questions",
-            "date_note": "date from sources file"}
+            "end_marks_removed": end_marks, "date_note": "date from sources file"}
 
 
 PARSERS = {"thiel_stanfordlawyer": p_stanfordlawyer, "thiel_portalwiki": p_portalwiki, "thiel_hoover": p_hoover, "thiel_charlierose": p_charlierose, "thiel_kristol": p_kristol}

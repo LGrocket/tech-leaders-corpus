@@ -1,0 +1,265 @@
+{
+ "title": "On Innovation, Entrepreneurialism, and Law: A Conversation with Peter Thiel and Mark A. Lemley",
+ "date": null,
+ "turns": [
+  {
+   "speaker": "Mark Lemley",
+   "paras": [
+    "Walk me through how you get from coming here to study philosophy to going into innovation. That’s not a traditional career path to innovation."
+   ]
+  },
+  {
+   "speaker": "Peter Thiel",
+   "paras": [
+    "It would be somewhat misleading to say that the whole thing was meticulously planned from the time I was 8 years old. The basic trajectory was Stanford undergrad to Stanford Law School. I went straight through so I graduated from Stanford Law in ’92, when I was 24. I clerked for a year and then worked in New York. Then I came back to California to start a business and basically do something other than the professional legal track. I thought it would be interesting to use some of those legal skills on the other side of the table, so I shifted to finance and then into becoming more of an entrepreneur in the late ’90s. And I was very fortunate to come back to Silicon Valley because it was probably the best time and place in the history of the world to be an entrepreneur."
+   ]
+  },
+  {
+   "speaker": "Mark Lemley",
+   "paras": [
+    "Why do you think that was?"
+   ]
+  },
+  {
+   "speaker": "Peter Thiel",
+   "paras": [
+    "California was the last part of the frontier—you couldn’t go any farther west. So there’s something about the geography—that this is a place where we collected the dreamers and visionaries.",
+    "This is true on the tech side in Northern California and on the entertainment industry side in Southern California. The Silicon Valley ecosystem, by chance more than design, had many advantages for innovators. And there are idiosyncratic legal things like the nondisclosure agreements that tend to be very hard to enforce in California, so people end up learning a lot from what other people are doing. There is also something about Stanford University that’s somehow very significant and I didn’t fully appreciate that when I was here. It is a less tracked place than the East Coast universities. That’s a feature of its relative youth—Stanford could not differentiate itself if it simply did the same things as Harvard, Yale, and Princeton. So it all came together in just the right way. Path dependence took over; once it’s working, it works. So in the U.S. if you want to go into politics, you go to D.C., and if you want to do finance, you go to New York, and if you want to become a movie star, you go to L.A., and if you want to do tech, you should be in Silicon Valley."
+   ]
+  },
+  {
+   "speaker": "Mark Lemley",
+   "paras": [
+    "It is kind of ironic how much “local” matters, given that a lot of the technologies over the last two decades have been about the “death of distance.”"
+   ]
+  },
+  {
+   "speaker": "Peter Thiel",
+   "paras": [
+    "Well it’s possible the death of distance has been greatly exaggerated. But setting that aside, if you think of it like a search problem—trying to find the next great tech company—a problem you have as an entrepreneur, an investor, a venture capitalist, or even as a prospective employee—then probably a pretty good way to narrow that search is to say there’s about a 50 percent chance it will be within a 20-mile radius of this building."
+   ]
+  },
+  {
+   "speaker": "Mark Lemley",
+   "paras": [
+    "Right. You know that if you are the employee or if you are a venture capitalist that this is the place to come to look for those people."
+   ]
+  },
+  {
+   "speaker": "Peter Thiel",
+   "paras": [
+    "It’s also true that a lot of it comes down to how people work with other people—these enterprises tend not to be purely solitary efforts. They are fundamentally very networked. It’s not top down centralized but it’s also not decentralized in a purely atomistic way. And so this network effect puts a steep premium on geography."
+   ]
+  },
+  {
+   "speaker": "Mark Lemley",
+   "paras": [
+    "Talk to me about how that intersects with globalization. I think there is a felt sense that more and more of commerce, of capital, and maybe of innovation is showing up not just in the United States but abroad. Of course people have been coming to Silicon Valley from all over the world, but are we going to see Silicon Valley recede in relative importance as places like China or India take off as innovation centers and not just technology centers?"
+   ]
+  },
+  {
+   "speaker": "Peter Thiel",
+   "paras": [
+    "I am actually somewhat skeptical about that happening in the near future. I think of globalization and technology as two very different things. Globalization is about taking things that work and copying them so you are taking the best things in the world and just doing more of the best and scaling it. Technology at its core is about taking the best things and trying to make them qualitatively better. So you can think of globalization as horizontal or extensive and technology as vertical or intensive. The incentives are such that in much of the developing world, where the reality is people are still just desperately poor, the low-hanging fruit is to do things that are extensive in nature. For China and India, the vast bulk of it is catching up to the developed world—19th century plumbing and 20th century railroads. Maybe there are some things they can leapfrog and go straight to cell phones, but most of the focus for them is on just catching up. I think that’s where the incentives are.",
+    "Even in the Internet space, a lot of the business models in China have been simply copied from the U.S. So the first knock off of Facebook in China was simply duplicated—its look and feel, right down to “a Mark Zuckerberg production.” And then there was a copy of the copy, which was the same thing, and there was a copy of the copy of the copy, which was started by the first company to compete with the second that was copying it. The smart strategy in China, even if you are a computer-oriented entrepreneur, is to just copy things that are working. The incentives are actually not to start new things. Venture capitalists that have been focusing on that part have done quite well. I am much more skeptical about the real intensive innovations. I suspect those will happen in the developed world."
+   ]
+  },
+  {
+   "speaker": "Mark Lemley",
+   "paras": [
+    "And yet in the last two years there have been more patent applications filed in China than in the United States. Is that an indication of greater innovation or maybe that China has just chosen to imitate the legal business model of the United States?"
+   ]
+  },
+  {
+   "speaker": "Peter Thiel",
+   "paras": [
+    "It’s extremely difficult to calibrate the value of different types of patents and, certainly from the perspective of someone who has been sued by various people who had patents of dubious merit, one suspects that there is something that has gone quite badly wrong with the patent office generally."
+   ]
+  },
+  {
+   "speaker": "Mark Lemley",
+   "paras": [
+    "What do you think the role of intellectual property law is in promoting, or maybe interfering with, innovation?"
+   ]
+  },
+  {
+   "speaker": "Peter Thiel",
+   "paras": [
+    "There is a familiar argument that treating intellectual property like physical property stimulates the creation of more intellectual property. But any legal regime to enforce that involves hundreds of really arbitrary decisions, which can stimulate legal innovations rather than technological innovations. You have a system that’s easy to game. The Internet has seen tremendous innovation, much of which has not involved IP law. Biotech over the last 20 years has been the opposite: immense resources on IP law and much less innovation. Look at where people as venture capitalists, entrepreneurs, have done well—it has been the Internet, whereas biotech has been something of a wasteland. And so there is at least a question about whether the regime we have is the best one. But it’s a multidimensional problem and there may have been a lot of other things going on."
+   ]
+  },
+  {
+   "speaker": "Mark Lemley",
+   "paras": [
+    "Another factor of the difference between those two areas is the role of government regulation. Presumably there is a lot more regulation of pharmaceutical and biotechnology products than, traditionally at least, of the Internet."
+   ]
+  },
+  {
+   "speaker": "Peter Thiel",
+   "paras": [
+    "Yes. You take something like a Zynga product, an addictive Facebook game. If you had to go to the FDA and do a trial to see if it is destructive to people’s brain capabilities and then do another trial to look at whether it actually does any good, you would never create anything. So we do have this mental model of computers as being somehow in need of much less regulation than humans. Energy is very heavily regulated, and there has been disturbingly little progress in reducing our dependency on oil. Just look at the State of the Union speeches since 1974 when Nixon said we would get rid of all foreign oil dependency by 1980. And the subject has come up in most State of the Union speeches since then but progress has been distressingly slow. So I am sympathetic to the idea that the impact of heavy regulation of technology has been underappreciated, because people generally don’t understand the benefits of technologies that have not been developed."
+   ]
+  },
+  {
+   "speaker": "Mark Lemley",
+   "paras": [
+    "Do you think that’s going to change as the nature of computer technology changes, as we move from a kind of Internet or communication facilitation technology into robotics or things where the computers interact with other aspects of our life? Are we going to see more pressure for regulation?"
+   ]
+  },
+  {
+   "speaker": "Peter Thiel",
+   "paras": [
+    "We might. We had this thing last week with Watson the computer winning a Jeopardy! game. Yet it doesn’t ring alarm bells in the same way in which, say, embryonic stem cell research does. And the idea that computers might replace people, it’s vaguely disturbing. It’s an interesting footnote, but we don’t have a computational ethics commission set up by the president to explore it. People just don’t seem to have much of an intuition for this as a subject to worry about."
+   ]
+  },
+  {
+   "speaker": "Mark Lemley",
+   "paras": [
+    "And should we? Is this something we should worry about? Or perhaps celebrate?"
+   ]
+  },
+  {
+   "speaker": "Peter Thiel",
+   "paras": [
+    "It would seem like it’s important. If you think about the question of China and the U.S., are they fundamentally complementary through trade and division of labor or are they rivals? This is an important question—to figure out how to make the relationship more of the former and less of the latter. It seems to me that far more people in the U.S. are likely to lose their jobs or have their jobs be replaced by computers than by Chinese. And so I would think the question of how computers work in ways that are positive to our society is a more important question than how to manage trade relations with China. On the other hand, as a libertarian, I suspect the government will get it wrong and so it may be that we’re better off that people haven’t figured that out."
+   ]
+  },
+  {
+   "speaker": "Mark Lemley",
+   "paras": [
+    "There does seem to be some evidence, though, that suggests that innovation often occurs in spaces that aren’t heavily regulated at the moment."
+   ]
+  },
+  {
+   "speaker": "Peter Thiel",
+   "paras": [
+    "I agree. As we discussed, compare drugs with computers. There is also this question about whether technology is a giant trap that humanity has built for itself and we will build all these machines that will eventually destroy us all; whether the Amish had it right, that it all started to go wrong with the development of the steam engine in the late 18th century or something like that. My view is that what technology and globalization have in common is that we have gone too far to turn back. So globalization has good aspects and bad aspects but there is no good future in a world in which we abandon globalization. And I think similarly there is no good future in which we do not try to push technology faster and harder."
+   ]
+  },
+  {
+   "speaker": "Mark Lemley",
+   "paras": [
+    "What about government investment in technology? People sometimes lament the absence of major investments in fundamental research that the government used to make for things like the space race. Are we losing something by just relying on the private sector to do this?"
+   ]
+  },
+  {
+   "speaker": "Peter Thiel",
+   "paras": [
+    "There has been a decent amount of government investment over a number of decades. There’s a question whether it’s been effective. Nixon declared war on cancer in 1971, 40 years ago. We spent something on the order of $100 billion on cancer research over that period. And there certainly has been some progress, but it has been much, much less than people reasonably were hoping for in the early ’70s. So it’s a very tricky question—whether problems are hard and therefore require more money or whether there is something about the channel that’s broken and therefore the government should be spending less money on it. That’s the debate. I think it works best if you have a specific plan. If there is a role for government in pushing technology or innovation, it probably works best when it’s a coordinating role around a specific plan. But that’s not what people in our government believe. Nobody on the right believes it, but even on the left they don’t.",
+    "Take the energy problem. If you said there was a specific energy technology we had to develop and deploy—nuclear reactors everywhere or all cars running on electricity with batteries at all gas stations and so on—if you focused on a single specific plan, I think that’s the kind of thing the government could do best. If you are in government and you are agnostic, then you say, well, we don’t actually know what’s going to work and we are going to try a lot of different things—that’s likely to work unusually badly. The paradox on the innovation side with the Obama administration is that it believes in spending but not planning. I think it should either believe in the government and have a specific plan and try to implement that plan or it should get out of the way. But the administration is sort of stuck in this in-between zone, which is where it’s very different from the focused Sputnik realm, for example."
+   ]
+  },
+  {
+   "speaker": "Mark Lemley",
+   "paras": [
+    "What’s interesting about that idea is that it’s motivated by the best of intentions: trying to get the same sorts of benefits we get out of the private sector. We don’t know what the right way to cure cancer is so let’s invest in a bunch of interesting research and see what works."
+   ]
+  },
+  {
+   "speaker": "Peter Thiel",
+   "paras": [
+    "Although in the context of a specific company, it tends to be one well-defined thing. When people present a business plan to me and say “we have this idea and we have five different ways we can make money with it” versus “we have this idea and we have this one specific way that is going to make money,” the second is much better than the first. When you say there are lots of things we could do, that suggests you don’t really know what you are going to do. And when people say that the energy future will involve many different types of energy, I think that’s actually symptomatic of people having no idea. In the past it has typically been one dominant type of energy that’s replaced another—coal replaced wood and oil replaced coal. I would add that—with projects like the space program or the Manhattan Project—these were not projects that crowd-sourced innovation. We are now somehow in this zone where people believe in efficient markets. And there’s a version of this with technology. But I am very skeptical that it actually works even though that’s the dominant mode."
+   ]
+  },
+  {
+   "speaker": "Mark Lemley",
+   "paras": [
+    "So let’s think about how that might affect the role of universities in research and innovation. One of the reasons the government is hesitant to pick only one project is that there is only one government, at least in the United States, investing here and so it’s trying to be technology agnostic and not pick sides. But a bunch of different universities do topflight research. So should universities be in the business of doing what the federal government did 30, 40, 50 years ago and pick some particular piece of research and invest heavily in it?"
+   ]
+  },
+  {
+   "speaker": "Peter Thiel",
+   "paras": [
+    "The sort of somewhat lazy agnosticisms about what is going to work is not just a problem in government, it’s a problem on the venture capital side, and probably also on the university side where you have this very complicated political climate that people generally don’t seem to have enough conviction to override."
+   ]
+  },
+  {
+   "speaker": "Mark Lemley",
+   "paras": [
+    "You recently launched a fellowship program designed to get young people into the business world. How did that come about and how does it play into all this?"
+   ]
+  },
+  {
+   "speaker": "Peter Thiel",
+   "paras": [
+    "What motivated our program was realizing that many talented entrepreneurs had stopped out of college—they took some time off, started companies, and then never went back. The idea was to see if we could identify 20 people and sponsor them for two years—a sustained enough period that they could work on something and see what would happen. We launched this “20 under 20” Thiel Fellowship through my foundation in September of last year and we are in the process of reviewing the first round of applicants. The number and quality of applicants was overwhelming. The strongest candidates came from all kinds of backgrounds: prestigious colleges, community colleges, high school, homeschooling, and graduate school. They’re really impressive people. We hope to announce the grants soon, and all we ask of them is that they work hard on innovation."
+   ]
+  },
+  {
+   "speaker": "Mark Lemley",
+   "paras": [
+    "In a sense this is an alternative to the traditional venture capital model. Is venture capital broken?"
+   ]
+  },
+  {
+   "speaker": "Peter Thiel",
+   "paras": [
+    "I think something has gone very strangely wrong with venture capital. People have not really made any money in it for 11 or 12 years. And you have all sorts of complicated debates about what’s happening, maybe there aren’t enough innovations, etc. As a venture capitalist I am somewhat biased to the idea that it’s not an irreducibly broken problem but people have not been willing to fund more innovative breakthroughs—they only want to fund “sure” things. But those turn out to be lower return things that ultimately don’t add up."
+   ]
+  },
+  {
+   "speaker": "Mark Lemley",
+   "paras": [
+    "It’s remarkable to me how often venture capitalists are extraordinarily risk averse."
+   ]
+  },
+  {
+   "speaker": "Peter Thiel",
+   "paras": [
+    "It’s like the government or universities in that it’s best not to have too strong an opinion. The problem with that is you end up waiting for something to work. It’s hard to know precisely how to fix it. What I am trying to do with Founders Fund, my venture firm, is to tilt it a bit more in the direction of committing to companies that take a few more years to build, that are somewhat longer term, but that if they work will be more valuable. So I am skewing it a little bit more that way, although hopefully not so far as to get to a point where there is no feedback mechanism on reality."
+   ]
+  },
+  {
+   "speaker": "Mark Lemley",
+   "paras": [
+    "And are you optimistic about the future?"
+   ]
+  },
+  {
+   "speaker": "Peter Thiel",
+   "paras": [
+    "I think the optimism-pessimism question comes down to the technology. I do think there has been less technological progress outside of certain areas like computers and the Internet over the last 20 to 25 years. So I think something has gone a bit wrong with the tech story. If you look at what people in 1968 thought the future was going to be like, it was going to have permanent lunar bases and flying cars. But the present has fallen significantly short of people’s expectations. So that’s a deep problem. I am somewhat more hopeful about the next 40 years because people are starting to see that something has gone wrong. And so questions about technology and the future are starting to reemerge as important topics. A lot of the very intense debates in the U.S. at this point are about our society in 20 years and what to do to make our country better off in 20 years. The debate is still not focused as much on technology as I would like it to be, but we were having that debate—whereas 10 or 15 years ago, it was just assumed it would get better and there was no need to even have a debate about the future.",
+    "The idea of the future was a very important idea in the ’50s and ’60s—a classic era of science fiction. As we stopped thinking about the future, it stopped happening as much. The literary version of this is to look at the way science fiction as a genre has collapsed. But as a result of the economic crisis of the last few years, we are coming back to thinking very seriously about the future and it is becoming a more important topic of the discussion."
+   ]
+  },
+  {
+   "speaker": "Mark Lemley",
+   "paras": [
+    "One of the things I love about reading science fiction, especially historical science fiction, is that it’s an excellent window into what people thought the future was going to be. And so part of the answer might be not so much that we are not thinking about the future as that we have moved it in different directions, right? The 1940s, ’50s, ’60s vision is very hardware, space, externally focused. The more recent stuff you read in science fiction is either more life alteration-focused or computer technology-based."
+   ]
+  },
+  {
+   "speaker": "Peter Thiel",
+   "paras": [
+    "In the 1960s, it was not just space but also ideas like planting forests in the deserts and radically different architecture. But it has since become focused on much smaller things. So I think you are right that we have settled on small things instead of big things—and in particular on computers, and some aspects of biotechnology, but mostly it has been driven by the computer information age. The question now is whether it has to go back to the connection between information technology and the real world. And these are things like robotics, self-driving cars, a sort of smart grid, applying information technology to all sorts of other areas. So it has been a largely self-contained bubble and it has created a lot of value within the bubble but not that much outside of it. And I think maybe the next few decades will involve some combination of bringing computer technology back to bear on problems that were explored less over the last 40 years."
+   ]
+  },
+  {
+   "speaker": "Mark Lemley",
+   "paras": [
+    "Is that where we ought to be looking? To the external world and not just internal communications?"
+   ]
+  },
+  {
+   "speaker": "Peter Thiel",
+   "paras": [
+    "Broadly speaking, yes. There may still be a lot that happens internally so it’s not obvious to me that the Internet is near the end of the innovation period. But I think it is a more mature industry than people realize; the really great gains from here on I would expect would be in applying information technology to everything else."
+   ]
+  },
+  {
+   "speaker": "Mark Lemley",
+   "paras": [
+    "Now to Stanford Law School—what did you learn that helped you in the real world, given that you didn’t go into law practice, except briefly?"
+   ]
+  },
+  {
+   "speaker": "Peter Thiel",
+   "paras": [
+    "Clearly, the set of skills you have as a lawyer—there is a way in which it’s the closest educational analogue for becoming an entrepreneur. It’s interdisciplinary; you learn about a lot of different fields and you try to figure out how they intersect. And there is an aspect of law that’s not actually specialized; that is, in some sense, what you need as an entrepreneur. And there are many specific skills that overlap—for example, you take complex amounts of information and try to figure out how to distill them. I think the biggest difference is probably that a lot of people who are entrepreneurs tend to be willing to take more risk than people who are lawyers. But in terms of the actual skill set, I think the overlap is much greater than people estimate. I’m not sure that you can teach entrepreneurship directly though; I am deeply skeptical about that. But indirectly you can acquire skills that may help. So from my end I do think it was an extremely valuable few years. There are many ways to become an entrepreneur; even people who went to law school should consider it as an option."
+   ]
+  }
+ ],
+ "method": "bs4:stanfordlawyer_bold_questions",
+ "end_marks_removed": 1,
+ "date_note": "date from sources file"
+}

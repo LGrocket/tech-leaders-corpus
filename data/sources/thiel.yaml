@@ -22,6 +22,19 @@ docs:
   target: [Peter Thiel]
   transcript_quality: published
   notes: raw is the publisher's transcript fragment loaded by https://charlierose.com/videos/6318 ; date = broadcast date shown on the episode page (09/19/2014). Same segment also in full-episode page /videos/23840 (not taken, duplicate). One turn labelled 'Ok:' by the captioner (probably Thiel, unverified) is dropped as an unmatched label.
+- doc_id: thiel_stanfordlawyer_2011
+  url: https://law.stanford.edu/stanford-lawyer/articles/q-a-legal-matters-with-peter-thiel-92-ba-89-bs-89-and-mark-a-lemley-ba-88/
+  stratum: core
+  genre: interview
+  venue: Stanford Lawyer magazine, issue 84 (conversation with Mark A. Lemley)
+  title: 'On Innovation, Entrepreneurialism, and Law: A Conversation with Peter Thiel and Mark A. Lemley'
+  date: '2011-05-31'
+  parser: thiel_stanfordlawyer
+  interviewer: Mark Lemley
+  guest: Peter Thiel
+  target: [Peter Thiel]
+  transcript_quality: published
+  notes: 'BORDERLINE: edited print Q&A of a spoken conversation (publisher text, questions in bold, answers unlabelled after the first), not a verbatim transcript; included as the only 2006-2013 item found. Speaker attribution is by layout (bold lead = Lemley). Date = page date (May 31, 2011; Spring 2011 issue); conversation date not stated'
 - doc_id: thiel_kristol_2014
   url: https://conversationswithbillkristol.org/transcript/peter-thiel-transcript/
   stratum: core

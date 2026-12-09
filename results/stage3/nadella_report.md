@@ -65,7 +65,7 @@
 | Chicago Booth, Fortune 2020, Stanford GSB 2019, Wharton, NPR 2017, Goldman Sachs | under 2k Nadella tokens, or a write-up rather than a full transcript |
 | news.microsoft.com speeches (Build, Ignite, Inspire, WPC …) | keynotes (excluded genre) |
 | BG2 (2024, 2025), All-In Davos 2025, 20VC, Bloomberg | only AI/third-party transcripts on aggregator sites (happyscribe, podshrink, fireflies, lawwu), with no reliable speaker labels; singjupost doesn't have them |
-| Decoder: freakonomics.com/podcast/satya-nadella (2017 episode) | redirects to the full-interview Extra (no duplicate taken) |
+| freakonomics.com/podcast/satya-nadella (2017 episode) | redirects to the full-interview Extra (no duplicate taken) |
 
 ## Shortfall, and decisions for Lucas
 
