@@ -1,0 +1,75 @@
+corpus,measure,cls,n
+tech_leaders,feel_kind,feel like/that (epistemic),295
+tech_leaders,feel_kind,feel (other),407
+tech_leaders,touch_kind,touch (other),15
+tech_leaders,touch_kind,touch on/base (topic),10
+tech_leaders,touch_subject,person,5
+tech_leaders,touch_subject,tech_or_change,5
+tech_leaders,touch_subject,other,3
+tech_leaders,touch_subject,none,2
+tech_leaders,touch_object,tech_or_change,2
+tech_leaders,touch_object,none,3
+tech_leaders,touch_object,other,6
+tech_leaders,touch_object,person,4
+tech_leaders,embrace_object,tech_or_change,19
+tech_leaders,embrace_object,none,1
+tech_leaders,embrace_object,other,4
+guests_nontech,feel_kind,feel like/that (epistemic),263
+guests_nontech,feel_kind,feel (other),486
+guests_nontech,touch_kind,touch (other),37
+guests_nontech,touch_kind,touch on/base (topic),5
+guests_nontech,touch_subject,tech_or_change,4
+guests_nontech,touch_subject,none,10
+guests_nontech,touch_subject,person,12
+guests_nontech,touch_subject,other,11
+guests_nontech,touch_object,other,15
+guests_nontech,touch_object,none,6
+guests_nontech,touch_object,person,10
+guests_nontech,touch_object,tech_or_change,6
+guests_nontech,embrace_object,none,5
+guests_nontech,embrace_object,other,9
+guests_nontech,embrace_object,tech_or_change,7
+guests_nontech,embrace_object,person,5
+guests_techtopic,feel_kind,feel (other),83
+guests_techtopic,feel_kind,feel like/that (epistemic),59
+guests_techtopic,touch_kind,touch (other),6
+guests_techtopic,touch_kind,touch on/base (topic),1
+guests_techtopic,touch_subject,none,3
+guests_techtopic,touch_subject,person,1
+guests_techtopic,touch_subject,other,1
+guests_techtopic,touch_subject,tech_or_change,1
+guests_techtopic,touch_object,other,4
+guests_techtopic,touch_object,none,1
+guests_techtopic,touch_object,tech_or_change,1
+guests_techtopic,embrace_object,other,1
+npr,feel_kind,feel (other),87
+npr,feel_kind,feel like/that (epistemic),59
+npr,embrace_object,person,2
+npr,embrace_object,none,2
+npr,embrace_object,other,3
+npr,embrace_object,tech_or_change,2
+npr,touch_kind,touch (other),10
+npr,touch_kind,touch on/base (topic),1
+npr,touch_subject,person,2
+npr,touch_subject,other,3
+npr,touch_subject,none,4
+npr,touch_subject,tech_or_change,1
+npr,touch_object,other,5
+npr,touch_object,person,3
+npr,touch_object,none,2
+cnn,touch_kind,touch (other),110
+cnn,touch_kind,touch on/base (topic),10
+cnn,touch_subject,person,37
+cnn,touch_subject,other,10
+cnn,touch_subject,tech_or_change,14
+cnn,touch_subject,none,49
+cnn,touch_object,other,44
+cnn,touch_object,none,28
+cnn,touch_object,person,32
+cnn,touch_object,tech_or_change,6
+cnn,feel_kind,feel (other),971
+cnn,feel_kind,feel like/that (epistemic),460
+cnn,embrace_object,other,27
+cnn,embrace_object,tech_or_change,24
+cnn,embrace_object,person,14
+cnn,embrace_object,none,11

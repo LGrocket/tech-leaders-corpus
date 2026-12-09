@@ -1,0 +1,315 @@
+corpus	word	class	doc_id	sentence
+tech_leaders	touch	person->tech_or_change	altman_yc_mastersofscale_uncut	One thing I’m particularly proud of the organization on is, without me having to legislate it, if there’s a company we look at where we think we’d make a lot of money, but we think it might be bad for the world we won’t 
+tech_leaders	embrace	tech_or_change	altman_cwt061	You need strong, powerful community leaders in a way that the city hasn’t had, and you need people who are willing to embrace change.
+tech_leaders	embrace	none	altman_stripe_sessions_2023	We're seeing a huge divergence between people at companies -- like individual people at companies and companies that embrace versus companies that don't embrace AI tools.
+tech_leaders	embrace	tech_or_change	altman_stripe_sessions_2023	We're seeing a huge divergence between people at companies -- like individual people at companies and companies that embrace versus companies that don't embrace AI tools.
+tech_leaders	touch	person->none	altman_lex419	I think I could just feel like a victim forever, or I can say this is the most important work I’ll ever touch in my life and I need to get back to it.”
+tech_leaders	embrace	tech_or_change	altman_lex419	Nuclear fission, I think, is also quite amazing, and I hope as a world we can re-embrace that.
+tech_leaders	embrace	tech_or_change	altman_sj_ted2025_live	But we have to embrace this with caution but not fear or we will get run by with other people that use AI to do better.
+tech_leaders	embrace	tech_or_change	altman_sj_fed_bowman	Government has got to embrace this technology, and we’ll be able to do everything better.
+tech_leaders	embrace	tech_or_change	altman_sj_tucker_carlson	What it looks like to me now and again this may evolve again over time is that it’ll be a huge up leveling of people where everybody will be a lot more powerful or everybody that embraces the technology, but a lot more p
+tech_leaders	embrace	tech_or_change	altman_sj_g20	And you have to embrace it continuously all the way through.
+tech_leaders	embrace	tech_or_change	altman_sj_g20	So I think countries need to embrace this.
+tech_leaders	touch	person->none	altman_sj_berman_rsi	And most of the time it’s, “I am incredibly lucky to get to do what I think is the most interesting and impactful work in the world, certainly that I will ever touch.”
+tech_leaders	embrace	tech_or_change	altman_sj_berman_rsi	I think if we can just take what’s working today for the early adopters and get a lot more people to embrace this, we’ll already be a significant fraction of the way there.
+tech_leaders	touch	tech_or_change->other	altman_sj_raj_shamani	I’m a tech fan, a curious person about the world and a believer that AI is going to be this thing that touches all of our lives, hopefully in mostly super positive ways.
+tech_leaders	touch	other->other	andreessen_charlierose_2012	A lot of VCs between by 2002 and 2006 or 2007 just simply would not touch those companies and of course that's when Facebook started and Twitter was started and LinkedIn was started.
+tech_leaders	touch	person->person	andreessen_ferriss163	Create organizations or models that can let things scale so that they can touch more people.
+tech_leaders	embrace	tech_or_change	cook_msnbc_revolution2018	And now, those people that embrace that, they’re going to do incredibly well, and certainly the system to help people retrain has to be put in place and largely needs a lot of work right now to do that, but I think there
+tech_leaders	touch	tech_or_change->other	cook_msnbc_revolution2018	I think that in today’s environment, software touches everything we do all day long, from the way you get your news to the way you order things.
+tech_leaders	touch	tech_or_change->person	cook_npr2018	Because coding is not just for software engineers — the truth is software is touching us all, every minute of the day.
+tech_leaders	touch	other->person	cook_outside2020	We asked ourselves what we could do on contact tracing and sort of exposure notification and decided, you know, we should work with Google on this because the sum of both of us touch so many more people.
+tech_leaders	embrace	other	hughes_recode_decode_2018	At the end of the day, though it’s once a belief that I had because of the empirical evidence that shows the effectiveness, and one that I feel like is a moral case, I believe that the best way to respect the dignity of 
+tech_leaders	embrace	other	hughes_recode_decode_2018	However, I do think that Trump’s election has been a wake-up call on the left and the right that a lot of people feel that the system is rigged against them and they are willing to embrace a very, very different perspect
+tech_leaders	embrace	tech_or_change	hughes_worth_kirkpatrick_2018	I think there is one route to go where he and other tech leaders really embrace this moment, and I mean proactively embrace it as an opportunity to talk about privacy and democracy and to truly welcome these conversation
+tech_leaders	embrace	tech_or_change	hughes_worth_kirkpatrick_2018	I think there is one route to go where he and other tech leaders really embrace this moment, and I mean proactively embrace it as an opportunity to talk about privacy and democracy and to truly welcome these conversation
+tech_leaders	embrace	other	hughes_worth_kirkpatrick_2018	And the question, then, in the short term is, you know, how much does he and do they embrace the questions of how to do that?
+tech_leaders	touch	tech_or_change->person	moskovitz_ferriss686	I have one in here that touched me in a personal way, but there are many that are quite good.
+tech_leaders	embrace	tech_or_change	moskovitz_ericries	I just want to actively steer it, but we should embrace the change.
+tech_leaders	embrace	tech_or_change	nadella_dwarkesh2025	We were able to embrace it with everything we did, whether it was HTML in Word or building a new thing called the browser ourselves and competing for it, and then building a web server on our server stack and go after it
+tech_leaders	touch	tech_or_change->tech_or_change	rabois_saastr_teams_2017	But then you have to divide responsibilities so that the team’s performance is maximized, which may mean that this COO doesn’t touch product ever.
+tech_leaders	embrace	tech_or_change	rabois_saastr_teams_lobo	So sometimes you don’t have to really like the idea or understand the idea even to know that the people are still worth backing and then that gives you opportunity to embrace the idea later.
+tech_leaders	embrace	other	rabois_floodgate_patternbreakers	But at some point you learn to embrace the roller coaster ride, and you actually go on dates, and you take your kids to roller coasters.
+tech_leaders	embrace	tech_or_change	rabois_operators_ep14	SEO is a little bit like that, where you're playing for time, because Google doesn't usually move overnight in reorienting its search results, but over a decade, you definitely want to try to eliminate your dependency on
+tech_leaders	embrace	tech_or_change	rabois_operators_ep14	You're embrace it.
+tech_leaders	embrace	tech_or_change	rabois_foundersjournal_2024	And then challenged them to give the opportunities to thrive and then watch, you know, how they embraced the challenges.
+tech_leaders	embrace	tech_or_change	sacks_upfront_2019	And cities have now embraced it and accepted it.
+tech_leaders	touch	none->none	sacks_nfx_2020	A good number, anything touching for example, the restaurant industry or travel or anything like that, the disruption is 80, 90, 100%.
+tech_leaders	touch	other->other	sacks_allin_e111	Number two, never touch a document.
+tech_leaders	touch	person->other	sacks_allin_e111	You can't use email, you can't touch documents, and by the way, if you're a business person, don't ever go into politics because they will investigate every deal you ever did privately prior to getting into politics.
+tech_leaders	touch	none->other	sacks_allin_e111	Look, any normal person who wants to serve in government can't use email, can't touch a document, and every deal they've ever done gets investigated.
+guests_nontech	touch	tech_or_change->other	lex_adam-frank	The fire is this presence and this is where it touches things like whatever you want to say it, the sacred, spirituality, whatever you want to talk about.
+guests_nontech	touch	none->none	lex_adam-frank	Then a review came out in the Wall Street Journal, kind of criticized, not capitalism, but we criticized all industrial economies for that they had been touched by the blind spots, socialism, communism.
+guests_nontech	embrace	none	lex_andrew-callaghan	They’re so embracing depending on who you are.
+guests_nontech	touch	none->person	lex_andrew-callaghan	And he said, “I just smoked a dude in the Magnolia playground for touching my sister,” molesting his sister.
+guests_nontech	embrace	none	lex_andrew-callaghan	I believe in a free internet, which I think is more embraced now by conservatives.
+guests_nontech	touch	person->other	lex_andrew-callaghan	Since I touched a microphone, rappers have gravitated toward me.
+guests_nontech	touch	person->person	lex_bassem-youssef	They didn’t touch him because he was an Arab.
+guests_nontech	touch	tech_or_change->other	lex_bassem-youssef	Maybe I’m not, because I was put into that, it’s like, because that touched your insecurities.
+guests_nontech	touch	none->none	lex_charan-ranganath	I think the most beautiful, but incredibly hard to put your finger on, is this idea of the internal model, that it’s like there’s everything you see, and there’s everything you hear, and touch, and taste, every breath yo
+guests_nontech	touch	person->none	lex_ed-barnhart	Can I touch?
+guests_nontech	touch	none->other	lex_ed-barnhart	Don’t touch our walls.
+guests_nontech	embrace	other	lex_ed-barnhart	That small dedicated groups of people are what changed the world, and they inspire big groups of people to embrace their vision.
+guests_nontech	embrace	tech_or_change	lex_gary-gallagher	The African American population, nearly four million of them by 1860, of course, would have embraced it instantly and yearned for it.
+guests_nontech	embrace	other	lex_gary-gallagher	And you have to at least appreciate, you don’t have to embrace the complexity.
+guests_nontech	embrace	person	lex_gary-gallagher	He hates… His slaveholders were part of his enemies when he was growing up, then he embraced them after the war.
+guests_nontech	touch	person->other	lex_gregory-aldrete	So, if you can touch their emotions, all sorts of other things become less important.
+guests_nontech	touch	tech_or_change->other	lex_irving-finkel	Nothing that touched America or China or Birmingham.
+guests_nontech	embrace	person	lex_jack-weatherford	She jumps off the cart and she runs to him and they reunited and he grabs her, embraces her, and then he said, “This is the goal.
+guests_nontech	embrace	other	lex_jack-weatherford	but he was very quick to embrace any kind of other technology that he saw.
+guests_nontech	embrace	other	lex_jack-weatherford	So then the sky could embrace all religions, all religions, and all people were trying to attain the same form of enlightenment.
+guests_nontech	embrace	tech_or_change	lex_jack-weatherford	As a former teacher, I embrace that idea out of pure greed and self-interest.
+guests_nontech	touch	person->tech_or_change	lex_james-holland	He said, “But I could leave my purse on the wall and no one would touch it.
+guests_nontech	touch	person->tech_or_change	lex_james-holland	I could leave it on a wall for a week and no one would touch it.”
+guests_nontech	touch	other->tech_or_change	lex_janna-levin	Absolutely genius, but he didn’t like that the apple fell from the tree, even though the earth wasn’t touching it.
+guests_nontech	embrace	other	lex_jennifer-burns	and so there’s a great reluctance to embrace Friedman’s-
+guests_nontech	embrace	tech_or_change	lex_jennifer-burns	And so there’s a great reluctance to embrace Friedman’s ideas because it seems like you would then have to embrace his politics.
+guests_nontech	embrace	other	lex_jennifer-burns	And so there’s a great reluctance to embrace Friedman’s ideas because it seems like you would then have to embrace his politics.
+guests_nontech	embrace	person	lex_jennifer-burns	I think he would struggle, and he wholeheartedly embraced Reagan, and he worked to minimize the parts of the Reagan legacy he didn’t like.
+guests_nontech	embrace	person	lex_jennifer-burns	I think he would find it harder to embrace Trump because he’s not of that style, and he just had a different style.
+guests_nontech	touch	person->tech_or_change	lex_jordan-jonas	And walked over, you actually touch it and you’re just like, “Whoa.
+guests_nontech	touch	none->other	lex_jordan-jonas	I am going to go back, touch my face, draw my elbow tight, and then the arrow’s going to let loose.
+guests_nontech	embrace	other	lex_julia-shaw	But I think that there’s been a move towards more people embracing open relationships and non-traditional relationship structures, and I think that is healthy to at least have as an option.
+guests_nontech	embrace	tech_or_change	lex_julia-shaw	If they have what we might refer to as a homosexual lifestyle, so they engage in going to queer parties, maybe go on Grindr or other gay apps, that would be much more a lifestyle thing where you’ve embraced it and you se
+guests_nontech	touch	tech_or_change->none	lex_julia-shaw	Like you’re play acting, but it’s touching at something deep inside you psychologically, and so it, that’s where it sort of feels weird, but it also makes sense.
+guests_nontech	touch	person->tech_or_change	lex_nick-lane	You’ve got one pain from this sharp edge, and number two, probably you’ve touched it and realized it’s there, it’s a sharp edge, and you’ve got the visual input.
+guests_nontech	touch	other->none	lex_norman-ohler	And then they would measure how the soles, you know, kept up in the stress, and they had different layers in the concentration camp, like all the surfaces the German soldiers would touch when they conquered Europe.
+guests_nontech	touch	person->other	lex_norman-ohler	He never touched alcohol.
+guests_nontech	touch	other->other	lex_paul-rosolie-2	It’s the only thing that’s cuter than a puppy, like watching a snake touch its mouth to water and you just see that little mouth going as they suck water in.
+guests_nontech	touch	none->person	lex_paul-rosolie-2	“You guys are not going to touch me.”
+guests_nontech	touch	other->other	lex_paul-rosolie-2	Don’t let the paddle touch the wooden boat.
+guests_nontech	touch	none->person	lex_paul-rosolie-2	And I just remember touching them with so much reverence, thinking about the incredible history and how that before these rivers existed, those pacus were swimming through the water and trying to survive through history,
+guests_nontech	touch	none->other	lex_paul-rosolie-2	And the matriarchs backed this girl up against a wall, and she was terrified standing there with her back against the wall, and the elephant just put a trunk out and touched the girl’s stomach.
+guests_nontech	touch	none->other	lex_paul-rosolie-2	And then the other elephants came and they all started touching her stomach.
+guests_nontech	touch	none->other	lex_paul-rosolie-2	and I could go touch the moon, I’d be, nope.
+guests_nontech	embrace	other	lex_paul-rosolie-2	He came down and even though he was a western scientist from Harvard, he embraced the Indigenous perspective on the world, on creation, on spirituality.
+guests_nontech	embrace	person	lex_tal-wilkenfeld	So he took me to the Comedy Store and every single one of those comedians embraced me like I was family.
+guests_nontech	touch	other->other	lex_tal-wilkenfeld	And there’s a lot to pay attention to how my fingers are touching the string here.
+guests_nontech	embrace	other	lex_yuval-noah-harari	The holy deal of liberal democracy is embracing fallibility.
+guests_nontech	embrace	tech_or_change	lex_yuval-noah-harari	And I basically embraced it, I breathed it.
+guests_nontech	embrace	none	cwt_roman-mars	It’s a piece of design and branding that is a lovely thing to embrace if it’s beautiful enough to embrace.
+guests_nontech	embrace	none	cwt_roman-mars	It’s a piece of design and branding that is a lovely thing to embrace if it’s beautiful enough to embrace.
+guests_nontech	embrace	tech_or_change	cwt_roman-mars	That’s another place where they really embrace it.
+guests_nontech	touch	person->other	cwt_luis-garicano	In England, the United Kingdom has this view that if you touch any bird, that construction has to be completely stopped.
+guests_nontech	touch	person->person	dwarkesh_ada-palmer-2	You can’t touch him.”
+guests_nontech	touch	other->person	dwarkesh_ada-palmer-2	What this really creates is bubbles of privileged access, where if you’re in with the government, you can be as heretical as you like, and the Inquisition can’t touch you.
+guests_nontech	touch	person->person	dwarkesh_ada-palmer-2	They just won’t do it, and they’re more powerful than those agents are, so they can’t touch you.
+guests_nontech	touch	other->person	dwarkesh_ada-palmer-2	Therefore all of their gay scholar and artist friends are rushing to get jobs working for cardinals, because if you work for a cardinal, nobody can touch you.
+guests_nontech	touch	other->person	dwarkesh_ada-palmer-2	So if you work for the cardinal or you work for the duke, you can be doing very radical magic, radical philosophy, radical politics, radical sexuality, and nobody in authority can touch you because authority’s trumped by
+guests_nontech	embrace	tech_or_change	dwarkesh_adam-brown-gr	That’s a possibility, but not a possibility that Einstein really wanted to embrace.
+guests_nontech	touch	other->none	dwarkesh_adam-brown-gr	The second largest amount is stored in the nuclear binding energy of the protons and the neutrons to each other, given by the strong force and the weak force, which again chemical reactions don’t touch at all.
+guests_nontech	touch	other->tech_or_change	dwarkesh_adam-brown-gr	The bulk of the energy—99% of the energy—is stored not in the electromagnetic interaction, not in the strong interaction, but in the rest mass energy of the protons and neutrons, something that neither chemical reactions
+guests_nontech	touch	other->person	dwarkesh_adam-brown-gr	But gravity can touch them.
+guests_nontech	embrace	none	dwarkesh_stephen-kotkin	There's this huge break in the socialist movement between those who are real revolutionaries and want to overthrow, eradicate capitalism to get to the just and prosperous and peaceful future, and those who want to use th
+guests_techtopic	touch	none->other	lex_roman-yampolskiy	There was no funding, no journals, no conferences known in academia would dare to touch anything with the word singularity in it.
+guests_techtopic	embrace	other	lex_joscha-bach-3	You need to be able to embrace the architecture of the other to some degree, or find some shared common ground.
+guests_techtopic	touch	none->none	lex_joscha-bach-3	Loving other people, and being loved by other people, and building a space in which you can be safe, and can experiment, and touch a lot, and be close to somebody a lot.
+guests_techtopic	touch	none->other	lex_joscha-bach-3	So imagine that all the cells in your body are sending signals in a similar way as neurons are doing, just by touching the other cells and sending chemicals to them, the other cells interpreting them, learning how to rea
+guests_techtopic	touch	person->tech_or_change	lex_deepseek-dylan-patel-nathan-lambert	And also the Llama license has this horrible thing where you have to name your model Llama if you touch it to the Llama model.
+guests_techtopic	touch	other->other	lex_michael-levin-2	The cells at your paw had touched the lever.
+guests_techtopic	touch	tech_or_change->other	cwt_terence-tao	Any part of mathematics that touches the primes, if you know the Riemann hypothesis, normally your results get stronger.
+npr	embrace	person	NPR-5664	Do they start to move away for Trump, or do they start to embrace him?
+npr	embrace	person	NPR-5664	You look at someone like Ted Cruz, who was embracing Donald Trump for months, I mean, saying he was a great guy; he's great for the party.
+npr	embrace	none	NPR-5664	If you're a candidate in a swing state, that's going to be up to the candidate themselves, in terms of if they want to embrace of move away from him.
+npr	embrace	other	NPR-9828	I want everybody to take a stand, and what this resolution does is embracing the remarks of a great Republican president, Ronald Reagan, who gave I think some of the most eloquent tributes of any American president to th
+npr	embrace	none	NPR-10837	And so the argument, actually, that's now being embraced by the White House is that, essentially, they were, like, click-bait chumps.
+npr	touch	person->other	NPR-11554	As soon as you touch politics here, and if there's a crowd in front of you, the government gets worried.
+npr	touch	other->other	NPR-19736	When a user steps into the shoe, when their heel touches the foot bed, it triggers a sensor.
+npr	embrace	other	NPR-21704	We've seen them embrace each other and decide that they're going to do something about this.
+npr	embrace	tech_or_change	NPR-9136	So if people can abandon this as a partisan issue and embrace it as a human issue, as an American issue, to say, this is so far out of whack that this is not normal.
+npr	touch	person->other	NPR-2634	They're not yet touching the brake, but some Fed officials are saying it's time to touch the brake.
+npr	touch	none->other	NPR-2634	They're not yet touching the brake, but some Fed officials are saying it's time to touch the brake.
+npr	embrace	other	NPR-22141	We are stronger where we embrace other cultures and other people coming into our country.
+npr	touch	other->person	NPR-24493	And what really touched me about this - Bingta is a Muslim.
+npr	touch	none->person	NPR-9282	By the way, he gave me permission to touch him.
+npr	touch	other->other	NPR-8444	The detention issue touch every Syrians - every.
+npr	touch	none->none	NPR-44690	I went there to sort of touch these events that I felt were distant from me.
+npr	touch	none->none	NPR-44690	What happened was I ended up being touched by them in profound ways.
+npr	embrace	tech_or_change	NPR-20031	Doesn't everyone deserves to have their stories told and see themselves on screens and part of the, you know, cultural storytelling that we all embrace and enjoy?
+npr	touch	tech_or_change->person	NPR-19503	And it kind of touched me in my heart.
+cnn	touch	person->other	CNN-222382	At one point, we touched ten percent of GDP, it was absolute appalling, and --
+cnn	touch	other->none	CNN-226511	Either, a, we're not looking in the right place, or, b, the airplane touched down, not unlike Captain Sullenberger did on the miracle on the Hudson, where the airplane touched the water or maybe it's on land somewhere.
+cnn	touch	other->other	CNN-226511	Either, a, we're not looking in the right place, or, b, the airplane touched down, not unlike Captain Sullenberger did on the miracle on the Hudson, where the airplane touched the water or maybe it's on land somewhere.
+cnn	touch	tech_or_change->none	CNN-226511	But if it did ditch (ph), it touched down in a controlled state.
+cnn	touch	person->none	CNN-226511	But I would be inclined to believe that if they touched down in a controlled state, somebody would have grabbed the emergency locator transmitters, which have to be manually activated on that airplane.
+cnn	touch	other->other	CNN-227749	And it's an extraordinary exercise -- Chinese, Japanese, Koreans, New Zealanders, Australians, some of whom get on well, some of them who don't, are all engaged in an exercise which shows just how much the plight of thos
+cnn	touch	none->none	CNN-228125	I have once again been touched by the strength of the American spirit that our country was built upon.
+cnn	touch	other->other	CNN-228132	As I picked Reeva up, my fingers touched her head.
+cnn	touch	tech_or_change->person	CNN-228411	I've heard from people today, you know, who said, my children, his hands were the first hands on the planet that touched my children.
+cnn	touch	tech_or_change->other	CNN-228411	And it touches my heart to hear things like that.
+cnn	touch	person->other	CNN-228411	He touched so many.
+cnn	touch	none->none	CNN-229050	It was really touch and go.
+cnn	embrace	other	CNN-229290	I try to reconcile that with the fact that he embraced just a few days ago the Hamas terrorist organization that denies the Holocaust and openly calls for a new extermination of the six million Jews in Israel.
+cnn	embrace	other	CNN-229290	He can't say the Holocaust was terrible, but at the same time embrace those who deny the Holocaust and seek to perpetrate another destruction of the Jewish people.
+cnn	embrace	other	CNN-229290	I think what President Abbas is trying to do is to placate Western public opinion that understands that he delivered a terrible blow to the peace process by embracing these Hamas terrorists.
+cnn	embrace	tech_or_change	CNN-229475	That there will hopefully be some constructive candid conversations that we need to have about healing and not just tolerating people, but understanding people because it is our diversity, it's our differences that reall
+cnn	embrace	person	CNN-230608	Like the great wall and bed rock that embrace us today, nothing can ever break us.
+cnn	embrace	tech_or_change	CNN-233478	What we need to do is embrace it -
+cnn	touch	none->none	CNN-233928	Well, a lot of zigzagging and a lot of piles and a lot of agility movement, and a lot of touching because coming through, coming through.
+cnn	touch	tech_or_change->person	CNN-234012	I think it touches us so meaningfully.
+cnn	embrace	tech_or_change	CNN-238273	And I think there is a moment there, where, you know, he goes from sort of giving up to really wanting to fight for his life and embraced this like sort of miraculous moment of luck where the bullet misses him.
+cnn	touch	none->none	CNN-238562	You have a severely mentally ill mother who`s being deceptive, who`s -- who`s avoiding -- avoiding being touched by anybody, and this is exactly the kind of a scenario that you need an Amber Alert for.
+cnn	embrace	none	CNN-252334	You know, I've always felt embraced by Indiana, by Indianapolis.
+cnn	touch	other->other	CNN-253411	A thousand hands touched this case.
+cnn	touch	none->person	CNN-253411	About the last occasion he had to see his mother, really touched us.
+cnn	touch	none->other	CNN-255055	You don't talk amongst yourselves and don't touch anything.
+cnn	touch	person->other	CNN-255055	Did you touch that envelope with your bare hands?
+cnn	touch	person->person	CNN-256278	That the areas covered by your swimsuit if anybody ever touches you there, anybody, that you report it to an adult and you keep speaking up, this is not your fault.
+cnn	touch	none->person	CNN-260094	Don't touch me.
+cnn	touch	none->person	CNN-260094	Don't touch me.
+cnn	touch	none->person	CNN-260106	Don't touch me.
+cnn	touch	none->person	CNN-260106	Don't touch me.
+cnn	touch	none->person	CNN-260106	I'm not under arrest; you don't have the right to touch me in my car.
+cnn	touch	person->other	CNN-260686	So for us it was very important that he touched a lot on that.
+cnn	touch	none->none	CNN-261517	What they have done is they have shut down this network for ten days and that means they are going to have to rely on other networks and their capabilities which were not touched by this attack and then they are going to
+cnn	embrace	person	CNN-264856	It led me to embrace Jesus Christ as my lord and savior.
+cnn	embrace	other	CNN-264924	But until there is peace, until there is opportunities, until there is safety in the places that are driving out these 60 million people, then we as a global community have a responsibility to embrace those who are refug
+cnn	embrace	other	CNN-264954	I could be spared the faux outrage from the left who routinely says that Christian politicians who embrace their faith are basically unfit for office.
+cnn	embrace	other	CNN-264954	Because the problem is when liberals say that conservatives who embrace their faith are unfit for office, they're doing the same thing but they refuse to acknowledge that.
+cnn	touch	tech_or_change->other	CNN-268242	If you can read or hear about the charities he's doing, this is something that touched my heart.
+cnn	touch	none->none	CNN-269266	And we've all learned that we don't want to touch -- catch terrorists at the cockpit door.
+cnn	embrace	other	CNN-269826	Both before the visit of the Holy Father and afterwards, there is quite an increase in the number of people who wish to embrace Catholic faith.
+cnn	embrace	tech_or_change	CNN-271251	To be able to embrace that.
+cnn	touch	tech_or_change->person	CNN-282218	It's the thing about everybody has a great first story how it touches you, how his music made something very specific for you, you know.
+cnn	touch	none->none	CNN-283293	For two reasons, I think people want to believe in miracles and then you look at videos like that where the child or individual react to touch, people think it`s the brain, but it`s not a brain, it`s a reflex.
+cnn	touch	person->other	CNN-283506	So they touch the animal, and giving the llamas kisses.
+cnn	touch	none->other	CNN-283506	I had residents who don't speak English singing in the native tongue to the animals and touching the animals.
+cnn	touch	person->person	CNN-302920	I've -- we've had one witness who said she was in the room where they have the side agreements and they were passing them around and she touched them as they went by, but did not read them.
+cnn	embrace	none	CNN-307164	But the plan he has embraced, Trumpcare, helps the rich and hurts the average American.
+cnn	embrace	person	CNN-310092	We embraced all our citizens.
+cnn	touch	tech_or_change->none	CNN-313984	His view was still that it was probably -- although literally true, his concern was it could be misleading, because the nature of the investigation was such that it might well touch -- obviously, it would touch the campa
+cnn	touch	tech_or_change->other	CNN-313984	His view was still that it was probably -- although literally true, his concern was it could be misleading, because the nature of the investigation was such that it might well touch -- obviously, it would touch the campa
+cnn	touch	none->other	CNN-316198	But let me tell you that any issue of touching the sovereignty of the country, we are not going to discuss.
+cnn	touch	none->other	CNN-320795	That means barely not even touched half of the folks to get out of there.
+cnn	embrace	other	CNN-322452	I'm proud of a lot of the owners from this last week because they were down on the field, many of them embracing their teammates, arm in arm, locked.
+cnn	touch	person->tech_or_change	CNN-322584	There's not a person's life that he didn't touch that wouldn't say those things.
+cnn	touch	none->other	CNN-322584	It was -- you know, my mom talked about one time where he just walked by and he just had to touch my shoulder.
+cnn	embrace	person	CNN-322584	But the people there embraced me and those two men who were giving him CPR stayed by my side the entire night.
+cnn	touch	none->other	CNN-326195	And tried, you know, touched her breast and so forth.
+cnn	touch	none->none	CNN-326195	-- anything that is unwanted by a woman, any touching of her body, which she has the right to decide who may choose to touch -- who may touch her body and who may not, is I think, something that has to be taken seriously
+cnn	touch	other->other	CNN-326195	-- anything that is unwanted by a woman, any touching of her body, which she has the right to decide who may choose to touch -- who may touch her body and who may not, is I think, something that has to be taken seriously
+cnn	embrace	person	CNN-330176	And certainly Trump has shown a penchant for attacking people one day and embracing them the next.
+cnn	embrace	tech_or_change	CNN-334318	We have to embrace the future and the future is all about technology.
+cnn	embrace	tech_or_change	CNN-334318	Well, you have to embrace the future.
+cnn	embrace	tech_or_change	CNN-334318	You have to embrace the technology that did not exist in years past.
+cnn	touch	person->other	CNN-336645	If you fall asleep on auto pilot at 75 miles per hour and the thing is beeping for seconds after seconds, and you don't touch the wheel, I mean, you know, we can talk about this all day.
+cnn	embrace	tech_or_change	CNN-337415	Now, after the end of the Cold War, we had this belief that history had ended and everyone was going to be a democracy and everybody was going to embrace capitalism as we understand it was free economics and the like.
+cnn	embrace	other	CNN-337415	They have most certainly not embrace democracy.
+cnn	embrace	other	CNN-337415	They've actually gotten more autocratic and they have embraced the definition of the world economic order that basically means we will take all the benefits of global trade and global economics.
+cnn	embrace	tech_or_change	CNN-340010	And the thing that the fundamentalist, Southern Baptist Convention, which is one strict fundamentalist now are adopting and embracing individual with moral deficiencies is amazing to me.
+cnn	embrace	none	CNN-342594	And look, here's the important thing, of all the people on the face of it planet that Donald Trump should have brought inside the tent, embrace, given love should have been --
+cnn	embrace	tech_or_change	CNN-343080	The reality is that separating children from families is a policy that is so abhorrent and cruel that the Trump administration can't decide whether it wants to embrace it, which Stephen Miller and Jeff Sessions have done
+cnn	touch	none->person	CNN-343284	And one little girl who was just sobbing in the middle of the floor and couldn't be consoled, the workers who are in the room were trying to help this little girl out they were giving her a book and a toy, but they could
+cnn	touch	none->other	CNN-343284	And I mean, I guess you know the reason they're not allowed to touch a toddler or an infant is for, you know, the preventing kind of abuse, at the same time, the idea of a child not being -- getting any kind of affection
+cnn	embrace	tech_or_change	CNN-345395	I think what we need is a solution that is going to work for the United Kingdom and sure we leave the European Union and embrace that bright future that we both agree.
+cnn	touch	none->none	CNN-345575	I think I was surprised and quite touched by the concern that people had.
+cnn	embrace	tech_or_change	CNN-347493	Do I embrace it?
+cnn	embrace	other	CNN-348816	The last thing we need to do is to monkey this up by trying to embrace a socialist agenda with huge tax increases and bankrupting the state.
+cnn	touch	tech_or_change->other	CNN-350720	And Anita Hill continued to speak out over the years on behalf of younger women and, you know, I think it's true that Judge Kavanaugh has tremendous organized support but what I've been struck by is the anger of women wh
+cnn	touch	tech_or_change->other	CNN-355527	And every single time it gets cut or washed it touches different machinery so there's so many different points of contamination that can happen.
+cnn	embrace	person	CNN-360779	Now, to your point though, John, is it so good to have this administration embraced Guaido and Carlos Vecchio so closely?
+cnn	embrace	tech_or_change	CNN-360779	And so you know, I think this administration would be wise to step back and let other governments embrace it.
+cnn	touch	other->person	CNN-367620	What kind of life would that be, him not being able, you know, nobody touch him, he can't have friends.
+cnn	embrace	tech_or_change	CNN-370528	I told them to enjoy the moment, and embrace it, and just have fun and love it.
+cnn	embrace	tech_or_change	CNN-370635	Either it's to retrieve behind nationalist attitudes and borders or it's embracing the European Union as the leader that we have to reconquer sovereignty.
+cnn	touch	tech_or_change->tech_or_change	CNN-374758	I think what this shows more broadly is a pattern in this administration where the country's business cannot get done because of these horrifying scandals that touch the White House.
+cnn	embrace	tech_or_change	CNN-374994	Having awareness of each contribution that's made to the nation by people, by the community and to embrace that.
+cnn	embrace	none	CNN-374994	That's what she always said, embrace what each of us bring to the table.
+cnn	embrace	tech_or_change	CNN-384228	But if there are witnesses that the Republicans suggest that will actually contribute to the fact finding, I think the Committee will embrace it.
+cnn	embrace	none	CNN-385666	My Republican colleagues have said that since you receive such adulation from -- and embracing from your own fellow colleagues, that what occurred, the incident that occurred with the president and his cronies, you know,
+cnn	embrace	other	CNN-393576	As a daughter, a sister, wife and mother, we embrace Vanessa, Natalia, Bianka, and Capri.
+cnn	touch	person->other	CNN-393576	So when I watched the highlights of her playing, and on about the third or fourth time she touched the ball, Gianna passed it when she was open.
+cnn	touch	person->other	CNN-394853	Basic hand washing measures, making sure you're washing your hands frequently and using hand sanitizer, staying at home if you're sick, making sure you're not touching your face, especially when you're out and about and 
+cnn	touch	none->other	CNN-394853	Basic hand washing measures, making sure you're washing your hands frequently and using hand sanitizer, staying at home if you're sick, making sure you're not touching your face, especially when you're out and about and 
+cnn	embrace	other	CNN-396718	And I think, to some extent, I mean, for all the obvious reasons, the media, the partisanization of the media, all that, but there's something in the human spirit, there's something in the human condition that appreciate
+cnn	touch	none->other	CNN-398450	So anyone who's touched anything I know, fork, spoon, plate, cup, glass, we have to treat it as hot with real virus (ph).
+cnn	touch	none->other	CNN-398462	So anyone who's touched anything I know, fork, spoon, plate, cup, glass, we have to treat it as hot with real virus (ph).
+cnn	touch	person->other	CNN-398653	I mean they're just touching each other.
+cnn	touch	person->other	CNN-398877	I think this is a really difficult time and we do understand that everyone is touching its patience when it comes to the lockdown, because it's certainly a social disruption and no man will like we have that.
+cnn	touch	none->none	CNN-398886	We do understand that everyone is touching patients when it comes to the lockdown.
+cnn	embrace	tech_or_change	CNN-399725	They're embracing it as well as the wearing of masks.
+cnn	embrace	tech_or_change	CNN-403531	So the opportunity is there for the police to embrace it.
+cnn	embrace	other	CNN-403531	And this is really then about the professionalization of the police, building a police force that is prepared to embrace scientific knowledge and theory.
+cnn	touch	person->person	CNN-412222	They didn't touch him.
+cnn	touch	none->none	CNN-335406	In the past, we have been talking about the importance of not touching suspicious packages, not moving packages, not handling packages.
+cnn	touch	person->other	CNN-407006	The thing about the face shields, we think that that could protect the individuals and that it would decrease the ability for them to touch their eyes and spread viruses as well as those droplets coming towards them.
+cnn	embrace	other	CNN-265110	His responsibility is to go out into the crowd and embrace the public and really touch the people.
+cnn	touch	none->person	CNN-265110	His responsibility is to go out into the crowd and embrace the public and really touch the people.
+cnn	touch	none->person	CNN-265110	Literally, touch the people.
+cnn	embrace	person	CNN-314498	Had the opportunity to embrace him after the player introductions and say thank you to him for his heroism, saved the lives of my colleagues.
+cnn	touch	none->none	CNN-330072	Whether that then translates into a White House run is a very big leap to take, but like so many people I was so touched by the depth of her feeling and reminder of the people that we are as Americans.
+cnn	touch	none->none	CNN-227121	So there are also in our numbers who have shown appreciation for what we have done, and we're really touched by that.
+cnn	embrace	tech_or_change	CNN-291476	But Barrack Obama's failed domestic policy that Hillary Clinton has embraced is not going to be embraced by the American people.
+cnn	embrace	none	CNN-291476	But Barrack Obama's failed domestic policy that Hillary Clinton has embraced is not going to be embraced by the American people.
+cnn	embrace	none	CNN-314683	Those are the type of things any president should want to embrace.
+cnn	embrace	other	CNN-304029	To heal our land and restore a culture of life, we must continue to be a movement that embraces all, cares for all, and shows respect for the dignity and worth of every person.
+cnn	embrace	none	CNN-375770	If we can tackle this and advance the principles that California advanced in the Obama administration embraced, we're going to make some progress.
+cnn	touch	person->other	CNN-376881	You know, we can touch a number of issues that are -- we're sensitive about because you can see the lights behind us.
+cnn	touch	none->person	CNN-256559	He said he was just curious about girls and he had gone in and just basically touched them over their clothes while they were sleeping.
+cnn	touch	person->none	CNN-256559	But there was another incident where -- two different incidents where girls were like laying on the couch and it was a -- and he had touched over the couch and actually touched the breast while they were sleep.
+cnn	touch	none->other	CNN-256559	But there was another incident where -- two different incidents where girls were like laying on the couch and it was a -- and he had touched over the couch and actually touched the breast while they were sleep.
+cnn	touch	none->person	CNN-256559	and I feel like, through that, as we came to that point where, you know, Josh shared at, you know, improperly touching the young one, we were devastated and we said, we've got to send him out of the home.
+cnn	touch	none->person	CNN-256559	This was like touching somebody over their clothes.
+cnn	touch	person->person	CNN-256559	There were a couple of incidents where he touched them under their clothes, but it was like a few seconds
+cnn	touch	none->person	CNN-256559	This was like touching somebody over their clothes.
+cnn	touch	person->person	CNN-256559	There were a couple of incidents where he touched them under their clothes but it was like a few seconds
+cnn	embrace	person	CNN-322648	I hope the world just embraces the people that lost their loved ones, and understand.
+cnn	touch	none->other	CNN-401025	I have been noticing there's so much less discussion about hand washing and trying not to touch your face or touch other things.
+cnn	touch	none->other	CNN-401025	I have been noticing there's so much less discussion about hand washing and trying not to touch your face or touch other things.
+cnn	touch	none->none	CNN-223994	I mean, four out of five of us are touched in some way by mental illness.
+cnn	touch	none->none	CNN-274763	I think we are all touched, your audience, and our team in Berlin and Munich and Rome, we are touched by pictures, videos, we see on CNN of the children starving, most recently in the context of Madaya.
+cnn	touch	none->none	CNN-274763	I think we are all touched, your audience, and our team in Berlin and Munich and Rome, we are touched by pictures, videos, we see on CNN of the children starving, most recently in the context of Madaya.
+cnn	touch	tech_or_change->other	CNN-274763	And, what I think is important, the app never touches the money but then goes to the United Nations World Food Program, which then organizes the distribution through these control mechanisms.
+cnn	touch	person->tech_or_change	CNN-395811	So I did take the precaution of wiping down with a Clorox wipe every surface before I touched it, but I frankly felt fairly safe about that travel.
+cnn	touch	none->other	CNN-414042	Avoid touching your eyes, nose, mouth.
+cnn	touch	person->person	CNN-295997	If somebody touch me in the wrong way, I Rosa Castillo will stand up and speak and say what I have to say and -- happen.
+cnn	touch	person->none	CNN-387699	You had to be straight down the yellow line in the middle of the road on anything you touched.
+cnn	touch	person->person	CNN-272737	Well I think it's an extraordinary combination of people feeling a connection with the product, where they felt they were touching him, and really not caring if he was a nice guy or a bastard.
+cnn	touch	person->other	CNN-272737	And that vision was hard to sell, but when people got it, they felt that he had touched something deep within them, because when they used his products, they were really touching him and his vision.
+cnn	touch	person->person	CNN-272737	And that vision was hard to sell, but when people got it, they felt that he had touched something deep within them, because when they used his products, they were really touching him and his vision.
+cnn	embrace	none	CNN-382644	And it seems to me that the green light that President Trump gave to Erdogan, or at least as Turkey sees it, was not necessarily embraced by parts of U.S. government bureaucracy, including the military, which has develop
+cnn	embrace	person	CNN-407929	If in the course of the evening somebody embraces somebody in a joyous moment, in an exciting moment, that is due these ladies.
+cnn	touch	none->none	CNN-310560	They are touched and moved, but it's not shaking their determination in the fight against terrorism.
+cnn	embrace	other	CNN-255847	Every day I see my daughter is growing up here and embracing life here and achieving her goals.
+cnn	embrace	other	CNN-413908	I never thought Donald Trump would embrace my vision, or continue my policies.
+cnn	embrace	other	CNN-413248	And as you well know, Judge, it was upheld eight years ago in a five- to-four decision, where Chief Justice Roberts wrote a critical, decisive piece of the majority opinion, but Justice Scalia, for whom you clerked, your
+cnn	touch	none->other	CNN-322573	Like, oh, I'll take that, don't touch that stuff.
+cnn	embrace	other	CNN-352382	It's not like there is some Mr. Congeniality to turn to in Saudi Arabia that's going to embrace all of Western civilization and Western values.
+cnn	embrace	other	CNN-352382	But I least -- I hope that we can get to be directionally correct with Saudi Arabia where they're not looking to embrace these authoritarian tendencies but instead will normalize.
+cnn	embrace	tech_or_change	CNN-329241	I do, but I just want to, you know, clarify that the sanctions were not ones that he embraced.
+cnn	embrace	tech_or_change	CNN-245477	But, you know, as screen sizes got bigger and bigger and bigger people really saw the value of having that larger screen to watch videos on, to take selfies on, and this year Apple really embraced that with the iPhone 6 
+cnn	embrace	other	CNN-318362	The economic formats of that is not very good and I would love to see this administration embrace more economists because probably they don't have a lot.
+cnn	embrace	tech_or_change	CNN-282043	The war that she embraced with Dick Cheney, George Bush.
+cnn	embrace	other	CNN-282043	And, embracing the Libya debacle which Barack Obama, himself, admitted was a disaster.
+cnn	touch	tech_or_change->other	CNN-250742	We've seen technological wonders that touch every aspects of our lives.
+cnn	touch	none->person	CNN-244296	Don't touch me (bleep).
+cnn	touch	none->person	CNN-244296	Don't touch me.
+cnn	touch	person->tech_or_change	CNN-261149	When I touch it, it reminds me of Syria.
+cnn	touch	person->none	CNN-396223	You keep them away from the clothes and their bedding and also their utensils and plates and anything else they've touched.
+cnn	touch	person->none	CNN-381415	I'll note here that in the Democrats' mania to overturn the 2016 elections, everything they touch gets hopelessly politicized.
+cnn	touch	person->other	CNN-394707	You know, at any given time, an individual can touch their face or mucous membranes up to 20 times.
+cnn	touch	person->other	CNN-394707	So if you're washing your hands often, when you're touching these types of high-touch surfaces, those things go a long way.
+cnn	embrace	person	CNN-361192	You know, I think that this is an opportunity and it is a window for change it is a moment where we can come together and really talk about our values, that we are a nation that embraces immigrants, we are a nation that 
+cnn	touch	other->none	CNN-255735	Obviously, an understanding in that family, if you can't hug, and you can't touch, and certainly what went on was wrong, and understood to be wrong.
+cnn	touch	tech_or_change->person	CNN-323383	You know, these people in these $250,000, $300,000 homes, when it touches their kids, you know, or their husbands or their wives or-- well, now it`s time to do something about it-- because people before, it didn`t matter
+cnn	touch	person->person	CNN-326528	And he touched me over my clothing, what was left of it.
+cnn	touch	person->person	CNN-326528	And he tried to get me to touch him, as well.
+cnn	embrace	person	CNN-350514	Democrats need to embrace her and I would hope that some of the thoughtful Republicans would embrace her as well.
+cnn	embrace	person	CNN-350514	Democrats need to embrace her and I would hope that some of the thoughtful Republicans would embrace her as well.
+cnn	embrace	none	CNN-330133	Tell a story about woman who was not embraced for her individuality.
+cnn	touch	person->person	CNN-337087	And by going after these oligarch trustees, we're finally touching Putin himself.
+cnn	touch	other->tech_or_change	CNN-391542	The Inspector General said in a response actually from Senator Graham, when James Comey said he was vindicated by the Inspector General's report, the Inspector General said, no one who touched this was vindicated.
+cnn	embrace	person	CNN-290930	Nonetheless, what's dramatic here is the way we reflected -- I would almost say distaste towards Erdogan despite what happened with the coup, which was a dramatic event for most Turks, while Putin immediately rushed in a
+cnn	embrace	other	CNN-318530	We will be monitoring that carefully and certainly having conversations with any and all that we see who may not be fully embracing not just the spirit of those sanctions, but the operational execution of those sanctions
+cnn	embrace	other	CNN-343767	This administration has embraced the visa waiver program referring to it as the gold standard.
+cnn	embrace	person	CNN-287531	And we are standing up loud and proud and saying it embraces all people.
+cnn	touch	none->person	CNN-320225	Probably because I prayed about it and said, OK, Lord, what can I say that's going to touch these people?
+cnn	embrace	other	CNN-333811	I mean, this is a tricky area for people who are critical of the President of the United States, people who distrust the president of the United States, if we are talking about incremental changes when it comes to gun co
+cnn	touch	person->other	CNN-244104	Probably we touched those topics which are not frequent on state- run TV channels.
+cnn	embrace	other	CNN-360905	Yes, I mean, the president obviously has really embraced the fatalism here over the past few days.
+cnn	touch	person->tech_or_change	CNN-398378	States should take gradual steps, and that includes a lot of distancing in businesses, a lot of disinfection of surfaces, and the things that people would touch as we've talked about before.
+cnn	embrace	none	CNN-343165	So the market is saying, this is a warning sign, but the market yet hasn't embraced that this is the beginning of a full blown trade war.
+cnn	embrace	tech_or_change	CNN-343165	That was the phrase that people embraced and now they're realizing that with the exception of the U.S., growth is going down around the world.
+cnn	touch	none->none	CNN-320381	We have 31,000 employees in the Houston Independent School District, so we know they've been touched as well.
+cnn	touch	person->none	CNN-289907	Anything he touched he excelled in.
+cnn	touch	other->other	CNN-305139	These words really touched me a lot as there's no hope we see each other again here, only in heaven.

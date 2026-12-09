@@ -11,3 +11,4 @@ pyyaml
 openpyxl
 vaderSentiment
 empath
+scipy
