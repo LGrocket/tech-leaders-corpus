@@ -10,7 +10,8 @@ docs:
   - Tim Cook
   transcript_quality: auto
   date: '2012-02-14'
-  notes: 'THIRD-PARTY transcript (fortune.com, Philip Elmer-DeWitt), "edited transcript" made by Fortune from Apple''s audio webcast; interviewer questions are not given (replaced by bold topic headings, dropped); all body text is Cook''s; date = event date (Tuesday 14 Feb 2012, per the article published 15 Feb 2012); BORDERLINE genre: investor-conference fireside Q&A'
+  notes: 'THIRD-PARTY transcript (fortune.com, Philip Elmer-DeWitt), "edited transcript" made by Fortune from Apple''s audio webcast; interviewer questions are not given (replaced by bold topic headings,
+    dropped); all body text is Cook''s; date = event date (Tuesday 14 Feb 2012, per the article published 15 Feb 2012); BORDERLINE genre: investor-conference fireside Q&A'
 - doc_id: cook_sj_charlierose2014
   url: https://singjupost.com/transcript-charlie-rose-interviews-tim-cook-september-12-2014/
   stratum: core
@@ -22,7 +23,9 @@ docs:
   - TIM COOK
   transcript_quality: auto
   date: '2014-09-12'
-  notes: 'THIRD-PARTY transcript (singjupost.com), accuracy unverified. The page is a COMPOSITE (2026 retrospective framing): this doc keeps only the part up to the Bono/U2 section, = the 2014 PBS interview (Apple Watch launch, Beats, IBM, Snowden, U2 free album); date = air date of part 1 stated on the page (12 Sept 2014). The rest of the page is doc cook_sj_charlierose2015. Boundary set by content, not by a marker on the page.'
+  notes: 'THIRD-PARTY transcript (singjupost.com), accuracy unverified. The page is a COMPOSITE (2026 retrospective framing): this doc keeps only the part up to the Bono/U2 section, = the 2014 PBS interview
+    (Apple Watch launch, Beats, IBM, Snowden, U2 free album); date = air date of part 1 stated on the page (12 Sept 2014). The rest of the page is doc cook_sj_charlierose2015. Boundary set by content, not
+    by a marker on the page.'
 - doc_id: cook_sj_charlierose2015
   url: https://singjupost.com/transcript-charlie-rose-interviews-tim-cook-september-12-2014/
   stratum: core
@@ -34,19 +37,9 @@ docs:
   - TIM COOK
   transcript_quality: auto
   date: '2015-12-20'
-  notes: 'THIRD-PARTY transcript (singjupost.com), accuracy unverified. Second part of a COMPOSITE page (same page as cook_sj_charlierose2014, fetched separately). Content dates it to the 60 Minutes interview by Charlie Rose (aired 20 Dec 2015): Cook discusses his coming out (Oct 2014), 1.5 million apps, Angela Ahrendts hire, car-project hiring ("I can see you''re not buying it"), encryption. date = 60 Minutes air date (recording date not stated; autumn 2015). INFERRED attribution: Lucas to confirm.'
-- doc_id: cook_time2016
-  url: https://time.com/4261796/tim-cook-transcript/
-  stratum: core
-  genre: interview
-  venue: TIME (Nancy Gibbs and Lev Grossman), on Apple vs FBI encryption
-  parser: cook_bold_q
-  selector: article
-  target:
-  - COOK
-  transcript_quality: published
-  date: '2016-03-10'
-  notes: date = interview date stated on the page (10 March 2016); questions are unlabelled bold paragraphs (assigned to INTERVIEWER)
+  notes: 'THIRD-PARTY transcript (singjupost.com), accuracy unverified. Second part of a COMPOSITE page (same page as cook_sj_charlierose2014, fetched separately). Content dates it to the 60 Minutes interview
+    by Charlie Rose (aired 20 Dec 2015): Cook discusses his coming out (Oct 2014), 1.5 million apps, Angela Ahrendts hire, car-project hiring ("I can see you''re not buying it"), encryption. date = 60 Minutes
+    air date (recording date not stated; autumn 2015). INFERRED attribution: Lucas to confirm.'
 - doc_id: cook_sj_fortune_china2017
   url: https://singjupost.com/transcript-of-adam-lashinsky-interviews-tim-cook-on-apples-future-in-china/
   stratum: core
@@ -72,17 +65,18 @@ docs:
   transcript_quality: published
   notes: cold-open teaser clips (announcer + Cook soundbites that recur later) dropped via start_regex
 - doc_id: cook_npr2018
-  url: https://www.npr.org/2018/06/05/616980803/transcript-apple-ceo-tim-cook-on-screen-time-controls-working-with-china
+  url: https://www.kpcw.org/2018-06-05/transcript-apple-ceo-tim-cook-on-screen-time-controls-working-with-china
   stratum: core
   genre: interview
-  venue: NPR Morning Edition (Steve Inskeep), WWDC 2018
+  venue: NPR Morning Edition (Steve Inskeep), WWDC 2018 (NPR transcript as syndicated on member station KPCW)
   parser: cook_labels
   target:
   - TIM COOK
   - COOK
   transcript_quality: published
   date: '2018-06-04'
-  notes: date = interview day (opening day of WWDC, 4 June 2018) per NPR; transcript published 5 June 2018; NPR note says rush transcript by a contractor
+  notes: NPR's own transcript (copyright NPR) served by NPR member station KPCW via NPR's syndication; www.npr.org was unreachable through this environment's proxy (connection closed). date = interview
+    day (Monday 4 June 2018, opening day of WWDC) per the page; transcript published 5 June 2018
 - doc_id: cook_cbs2019
   url: https://www.cbsnews.com/news/apple-tim-cook-interview-wwdc-2019-cbs-news-exclusive/
   stratum: core
@@ -105,7 +99,7 @@ docs:
   - Tim Cook
   - Cook
   transcript_quality: published
-  notes: 'publisher transcript ("speech recognition software and human transcribers"); host narration labelled "Roberts (narrating)" kept as host turns'
+  notes: publisher transcript ("speech recognition software and human transcribers"); host narration labelled "Roberts (narrating)" kept as host turns
 - doc_id: cook_dualipa2023
   url: https://aletteraday.substack.com/p/letter-147-tim-cook-and-dua-lipa
   stratum: core
@@ -116,5 +110,10 @@ docs:
   - Tim Cook
   transcript_quality: auto
   date: '2023-11-17'
-  notes: 'THIRD-PARTY transcript (aletteraday.substack.com newsletter "A Letter a Day" #147), accuracy unverified; date = episode release date (17 Nov 2023, per BBC/Audible/TheTVDB listings; Service95 page dated 16 Nov); recording date not stated'
-dropped: []
+  notes: 'THIRD-PARTY transcript (aletteraday.substack.com newsletter "A Letter a Day" #147), accuracy unverified; date = episode release date (17 Nov 2023, per BBC/Audible/TheTVDB listings; Service95 page
+    dated 16 Nov); recording date not stated'
+dropped:
+- doc_id: cook_time2016
+  url: https://time.com/4261796/tim-cook-transcript/
+  reason: 'time.com answers 406 Not Acceptable to the project crawler User-Agent (served to a browser UA): treated as a refusal, not worked around. TIME publisher transcript of 10 Mar 2016 interview (Gibbs/Grossman),
+    ~6-7k Cook tokens. Lucas to decide.'
