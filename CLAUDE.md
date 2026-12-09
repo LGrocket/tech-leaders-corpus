@@ -45,7 +45,7 @@ Accurate document dates still matter for era matching. Use the **recording/event
 
 ### Era matching
 
-Between-speaker contrasts compare material from the same era. Each pair gets a window (from the later of the two speakers' first substantial interview material to the present), drafted in `analysis/era_windows_DRAFT.yaml` for Lucas to approve. Primary contrasts use only in-window documents; the full date range is a robustness check.
+Between-speaker contrasts compare material from the same era. Each pair gets a window (from the later of the two speakers' first substantial interview material to the present), drafted in `analysis/era_windows.yaml` for Lucas to approve. Primary contrasts use only in-window documents; the full date range is a robustness check.
 
 ### Corpus: interviews only
 
@@ -180,3 +180,4 @@ sacred_apocalyptic: [god, gods, divine, salvation, apocalypse, antichrist, armag
 | 2026-12-09 | Andreessen: Lex #458 kept out (reserve, venue comparison only); Charlie Rose caption transcripts kept; Uncommon Knowledge dated 2025-01-09; read-aloud Techno-Optimist Manifesto passage removed. |
 | 2026-12-09 | Cook: Charlie Rose composite page split kept (2015 attribution inferred); Goldman Sachs 2012 Q&A dropped (investor genre); shortfall accepted. Hughes: short CNN doc kept; shortfall accepted (Columbia oral history 403, not worked around). Thiel: Stanford Lawyer 2011 dropped (edited print Q&A). Nadella: Tools and Weapons and Latent Space/No Priors skipped. TIME 2016 (Cook) not fetched (crawler refused). |
 | 2026-12-09 | Sacks: shortfall accepted; allintranscripts (AWS Transcribe + GPT) All-In docs kept as `auto`, with a robustness rerun excluding them; Torenberg 2024 dropped (host-edited); P4 rates reported by venue and role (co-host vs interviewee). |
+| 2026-12-09 | Era windows approved: P1 2023, P2 2014, P3 2014, P4 2017, P5 2018 (all open-ended); see `analysis/era_windows.yaml`. Stage 3 collection closed (104 docs). |
