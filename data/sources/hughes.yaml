@@ -32,6 +32,7 @@ docs:
   parser: hughes_br_labels
   selector: table#cnnArticleWireFrame
   p_selector: p.cnnBodyText
+  inline_caps_labels: true
   target:
   - CHRIS HUGHES
   - HUGHES
@@ -55,11 +56,11 @@ docs:
   stratum: core
   genre: interview
   venue: Amanpour and Company (Hari Sreenivasan), PBS
-  parser: labels
+  parser: hughes_br_labels
   selector: div.transcript-content
   target:
   - HUGHES
-  - CHRIS HUGHES, CO-FOUNDER, FACEBOOK
+  - CHRIS HUGHES
   transcript_quality: published
   date: '2020-01-13'
   notes: 'date = broadcast date shown on the page (January 13, 2020)'
@@ -73,8 +74,9 @@ docs:
   target:
   - Chris Hughes
   transcript_quality: published
+  start_regex: I'm Mary Long, and that's Chris Hughes
   date: '2025-05-10'
-  notes: 'date = recording date stated on the page (recorded on May 10, 2025); published 2025-05-16'
+  notes: 'cold-open clip and ad before the host intro dropped; date = recording date stated on the page (recorded on May 10, 2025); published 2025-05-16'
 - doc_id: hughes_firingline_2025
   url: https://www.pbs.org/wnet/firing-line/?p=9311
   stratum: core
@@ -85,8 +87,9 @@ docs:
   target:
   - HUGHES
   transcript_quality: published
+  start_regex: Chris Hughes, welcome to Firing Line
   date: '2025-06-13'
-  notes: 'date = air date on the page (June 13, 2025); archival clip labelled "HUGHES NYT video 2019" is excluded (not part of the interview)'
+  notes: 'cold open (teaser clips of Hughes interleaved with narration, which the transcript labels as HUGHES) dropped; kept from the host''s welcome; date = air date on the page (June 13, 2025); archival clip labelled "HUGHES NYT video 2019" is excluded (not part of the interview)'
 - doc_id: hughes_capitalisnt_2025
   url: https://www.capitalisnt.com/episodes/revealing-the-secret-architects-of-capitalism-with-chris-hughes
   stratum: core
@@ -97,5 +100,6 @@ docs:
   target:
   - Chris Hughes
   transcript_quality: published
+  start_regex: From the fall of the Berlin Wall to the Great Financial Crisis
   date: '2025-07-10'
-  notes: 'date = episode publication date (July 10, 2025); recording date not stated'
+  notes: 'cold open (Hughes teaser + archival clips) dropped; date = episode publication date (July 10, 2025); recording date not stated'

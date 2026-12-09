@@ -63,7 +63,11 @@ docs:
   - TIM COOK, CEO, APPLE
   - COOK
   transcript_quality: published
-  notes: cold-open teaser clips (announcer + Cook soundbites that recur later) dropped via start_regex
+  notes: 'cold-open teaser clips (announcer + Cook soundbites that recur later) dropped via start_regex; date = taping date: town hall taped at Lane Tech High School, Chicago, on 28 Mar 2018 (the day after
+    Apple''s Chicago education event; first soundbites published 28 Mar), full hour broadcast 6 Apr 2018'
+  selector: div.entry-content
+  stop_regex: ^MS NOW$
+  date: '2018-03-28'
 - doc_id: cook_npr2018
   url: https://www.kpcw.org/2018-06-05/transcript-apple-ceo-tim-cook-on-screen-time-controls-working-with-china
   stratum: core
@@ -71,12 +75,16 @@ docs:
   venue: NPR Morning Edition (Steve Inskeep), WWDC 2018 (NPR transcript as syndicated on member station KPCW)
   parser: cook_labels
   target:
+  - Apple CEO Tim Cook
   - TIM COOK
-  - COOK
+  - Tim Cook
   transcript_quality: published
   date: '2018-06-04'
   notes: NPR's own transcript (copyright NPR) served by NPR member station KPCW via NPR's syndication; www.npr.org was unreachable through this environment's proxy (connection closed). date = interview
     day (Monday 4 June 2018, opening day of WWDC) per the page; transcript published 5 June 2018
+  selector: div.ArtP-articleBody
+  bold_q: true
+  stop_regex: ^Copyright \d{4} NPR
 - doc_id: cook_cbs2019
   url: https://www.cbsnews.com/news/apple-tim-cook-interview-wwdc-2019-cbs-news-exclusive/
   stratum: core
@@ -89,6 +97,7 @@ docs:
   transcript_quality: published
   date: '2019-06-03'
   notes: date = interview day (after the WWDC keynote, 3 June 2019) per CBS press release; extended transcript published by CBS
+  selector: section.content__body
 - doc_id: cook_outside2020
   url: https://www.outsideonline.com/podcast/tim-cook-health-fitness-podcast/
   stratum: core
@@ -99,7 +108,11 @@ docs:
   - Tim Cook
   - Cook
   transcript_quality: published
-  notes: publisher transcript ("speech recognition software and human transcribers"); host narration labelled "Roberts (narrating)" kept as host turns
+  notes: publisher transcript ("speech recognition software and human transcribers"); date = episode publication date (datePublished 2020-12-09); recorded at Apple Park "several weeks after" the 15 Sept
+    2020 Apple event (exact recording date not stated); host narration labelled "Roberts (narrating)" kept as host turns; one mislabelled line "Cook. Uh." (+ "It's a pond.", 4 words) sits in a Roberts turn
+    and is dropped
+  selector: div.c-content-expand__body
+  date: '2020-12-09'
 - doc_id: cook_dualipa2023
   url: https://aletteraday.substack.com/p/letter-147-tim-cook-and-dua-lipa
   stratum: core
@@ -112,8 +125,14 @@ docs:
   date: '2023-11-17'
   notes: 'THIRD-PARTY transcript (aletteraday.substack.com newsletter "A Letter a Day" #147), accuracy unverified; date = episode release date (17 Nov 2023, per BBC/Audible/TheTVDB listings; Service95 page
     dated 16 Nov); recording date not stated'
+  selector: div.available-content
+  stop_regex: ^Thank you for reading A Letter a Day
 dropped:
 - doc_id: cook_time2016
   url: https://time.com/4261796/tim-cook-transcript/
   reason: 'time.com answers 406 Not Acceptable to the project crawler User-Agent (served to a browser UA): treated as a refusal, not worked around. TIME publisher transcript of 10 Mar 2016 interview (Gibbs/Grossman),
     ~6-7k Cook tokens. Lucas to decide.'
+- doc_id: cook_nbc_rockcenter2012
+  url: https://www.cultofmac.com/news/tim-cooks-interview-with-nbc-rock-centers-brian-williams
+  reason: 'too short: NBC Rock Center (Brian Williams, 6 Dec 2012) script transcript (third-party copy on cultofmac.com) yields only 809 Cook tokens after removing Williams'' voice-over; below the ~2,000-token
+    floor. Parser entry kept in git history (narration_regex in cook_labels).'

@@ -76,6 +76,9 @@ def p_recode_vox(soup, src):
 LABEL_BR = re.compile(r"^(?:\[\d{1,2}:\d{2}(?::\d{2})?\]\s*)?([A-Z][A-Za-z .\-’']{1,40}?)(,[^:]{1,60})?\s*:\s*")
 
 
+INLINE_CAPS = re.compile(r"(?<=[.?!\"”'—-])\s+(?=[A-Z][A-Z.\-']+(?: [A-Z][A-Z.\-']+){0,3}(?:,[^:]{1,60})?:\s)")
+
+
 def _lines(p: Tag) -> list[tuple[str, str]]:
     """Split p at <br> into (text, bold_text) lines."""
     out, cur, bold = [], [], []
@@ -102,9 +105,18 @@ def p_br_labels(soup, src):
         ps = body.select(src["p_selector"])
     start_re = re.compile(src["start_regex"]) if src.get("start_regex") else None
     stop_re = re.compile(src["stop_regex"]) if src.get("stop_regex") else None
-    turns, cur, skipped, stopped = [], None, 0, False
+    turns, cur, skipped, stopped, n_inline = [], None, 0, False, 0
     for p in ps:
-        for t, bold in _lines(p):
+        lines = _lines(p)
+        if src.get("inline_caps_labels"):
+            # CNN rush transcripts sometimes run the next speaker's "NAME:" into the same line
+            split = []
+            for t, bold in lines:
+                parts = INLINE_CAPS.split(t)
+                n_inline += len(parts) - 1
+                split += [(x, bold if i == 0 else "") for i, x in enumerate(parts)]
+            lines = split
+        for t, bold in lines:
             if stop_re and stop_re.search(t):
                 stopped = True
                 break
@@ -132,7 +144,8 @@ def p_br_labels(soup, src):
         raise ParseError("no labelled lines")
     title = norm(meta(soup, "og:title") or soup.title.get_text())
     return {"title": title, "date": None, "turns": turns, "method": f"bs4:br_split_labels({sel})",
-            "dropped_cold_open_segments": dropped, "stage_directions_skipped": skipped}
+            "dropped_cold_open_segments": dropped, "stage_directions_skipped": skipped,
+            "embedded_labels_split": n_inline}
 
 
 PARSERS = {"hughes_recode_vox": p_recode_vox, "hughes_br_labels": p_br_labels}

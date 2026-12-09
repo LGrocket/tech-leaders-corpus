@@ -1,0 +1,156 @@
+That’s correct.
+
+Yeah, sometimes.
+
+Yeah. Well, we announced the new curriculum called Everyone Can Create, in recognition that, in addition to the regular courses that people get in school, that you could actually, if you intersect those with technology, you can amplify the level of learning and creativity in these classes. The purpose is that our view is that education is the great equalizer of people. And if you look at many of the issues that we face in society today, that you can find their root in that people don’t have access to quality education. Maybe they don’t have access at all. And that the country should be investing more in that. And what we’ve identified some areas that we think we can help in. One of those is in coding education.
+
+And so we not only have a curriculum around coding, but we crafted our own programming language, created it.
+
+Yes, yes.
+
+That’s right.
+
+What we’re doing is — what we’ve found is that most all teachers want a level of coding fortheir classes. You know, I talked to a teacher in Toronto a couple months ago, that has integratedcoding into her mathematics class and she’s found that her students learned the mathematicslessons much faster and much deeper with coding introduced.
+You know, our products help engage students in the learning process more. I mean, this is a, thisis a proven thing. And so what we’re doing at Northwestern is working between Northwestern andLane Tech, which is the high school that you’re at, obviously, working together to offer training toevery teacher in the, in the system, that wants to come. Free training. Free professionaldevelopment. And helping them integrate coding into their classes.
+
+Yes, I think – number one, I think we all have to get comfortable that education is sort of life long – a life long requirement. It’s no longer sufficient to go to school for 12 years and maybe some more in college and then call it quits for a lifetime. Jobs will be cannibalized over time and replaced by others. And now, those people that embrace that, they’re going to do incredibly well, and certainly the system to help people retrain has to be put in place and largely needs a lot of work right now to do that, but I think there are going to be incredible jobs in AI, AR. I’m a huge fan of augmented reality. I think it is huge –
+
+– it’s profound, right? There will be still incredible jobs in many, many fields that exist today. I think we’re probably – I think the narrative around doom and gloom is not correct.
+
+Well, I think it’s more of – if you look back in history – when I started working as an intern, if I had a question for the accounting department, I went to the accounting manager and they would take a journal and open up the journal and find where they had manually recorded something. Obviously spreadsheets came along and that automated some of that and then more and more things happened over the time with enterprise systems, et cetera. And so, we’ve had this significant productivity change in the United States for a long time, and there have been jobs that have been displaced, but frankly, many more jobs have been created than displaced. What we didn’t do a good job of is taking care of the people that were displaced and getting them into the jobs that were being created. That is a muscle the U.S. has not done a good job of building.
+
+Yes, I think as is the case in most huge problems that are complex, we should not all sit around waiting for government to tell us what to do. This should be something that government and business are working together on, and I do believe we have a responsibility. I feel it.
+
+Well I am a worker.
+
+Of a sort. I think most people would say I’m worker, but – –
+
+– – but no, I think that all of us should count on there’s an element of what each of us do that will be automated over time. And part of that, by the way, we should all say thank God because we’re all working too much. Wouldn’t society be great if we all work a little less, but we didn’t have to dial down our output? That wouldn’t be so bad, but I do think that we all have to get used to the idea of continually learning, refreshing our skills for the jobs of tomorrow. The jobs of tomorrow right now are heavily software-based. If you look in this country today, there’s a half a million jobs that are not being filled; they’re all software. Of that half a million – there’s more jobs that aren’t being filled other than software, but there’s a half million just software. And so – – I mean there’s huge, that’s a huge gap. That number’s projected to go to two million over the next three to four years. And so that is enormous, right? And we’ve got to get more people interested in coding, we’ve got to reach out to women and under-represented minorities that have been too low in coding. (APPLAUSE) And I feel, for Apple, we’re going – – we’re taking the responsibility of doing that. We’re not just saying hey this school only has 20 percent women in this curriculum and so I can’t hire any more women. I think that’s a cop out. I think the businesses doing that are not viewing their responsibility correctly. Businesses should be more than about making revenues and profits.
+
+Yes, what it does, Chris, is that it allows you to take earnings that you are earning in other countries in the world – maybe you’re earning them in Latin America or the Middle East or wherever you’re selling your product – and it allows you to take those earnings and invest in the United States without a further penalty.
+
+No that’s an ongoing thing.
+
+That is ongoing and that was the biggest thing in the tax thing from a corporate point of view. For your viewers, I want to distinguish corporate versus individuals.
+
+I – we took no position on individual because we would just be a part of the peanut gallery. We have no special expertise there. It’s not something I would have done, right, or in that way, but the corporate piece I do believe is good for America because I think what the result of it will be is America will have higher investments.
+
+And that’s essential.
+
+Well, we’re hiring at least 20,000 people in the U.S., right, so that’s not a small amount. But number of jobs we will create including that work for other people, we’ve already created 2 million in the U.S. At 1.5 million of those…
+
+Well – but not too far – iterating out too far. A million and a half of those write apps, for your iPhone and your iPad. A million and a half. And the unbelievable thing about this is, the party of one can sit in the basement of their home, whether they’re in a rural area, urban area, wherever they would like to be, and they can create an app, and all of a sudden, they can sell their products around the world. That has been an unbelievable, empowering thing.
+
+Here’s what I see. Can we build – we are building things in the United States. And it’s not true that iPhone isn’t built in the United States. Let’s talk about that for a minute.
+
+Here’s the truth. There are components of iPhone built in the United States. The glass is from Kentucky, their mini chips – silicon chips – that are all made from all over the United States. There’s equipment that goes into manufacturing that’s all over the U.S. The very sophisticated face I.D. module on the iPhone X will be made in the United States.
+
+In Texas, yes. And so there are plants going in, in many different places and we have always made many of the parts here. What people just fixate on because I think it’s just a misunderstanding, is that they just see where the final product is assembled and say, oh, that is not done in the U.S. But in a global world, you begin to do things in a variety of countries, and so you source components somewhere, some other components somewhere else, you assemble yet somewhere else. And then those product go everywhere in the world. That’s how a global system works.
+
+I don’t feel political pressure. Look, what we want to do at Apple – we know that Apple could only have been created in the United States. (APPLAUSE) We know that. This company would not have been started in any other country in the world. It would not have flourished in any other country in the world. The vast majority of our research and development is done here. And – and so we love this country. You know, we are patriots. This – this is our country. And – and so what we – we – we want to create as many jobs as we can in the U.S. We don’t need any political pressure for that. We’re already been doing this. And – (APPLAUSE) And we want those to be as across as much of the U.S. as possible. We’ve got a huge amount of people in California, we have a huge amount of people in Texas as a company. And so we said you know, we’re going to–we’re going to create a new site. And we’re going to create it in a state other than California and Texas.
+
+There’s plenty more.
+
+There’s plenty more. And we’re not – we’re not doing the – the beauty contest kind of thing. We’re not – that’s not Apple. And – (APPLAUSE)
+
+I – I think that each state – I think the great thing about the U.S. is – is freedom. And I think if states want to compete for things, then – then god bless them. I think that’s – that’s sort of – that’s a part of America. And so I don’t – I don’t condemn it. I think it’s their decision. But from our point of view, we didn’t want to create this contest. Because I think – because I think what comes out of that is you wind up putting people through a ton of work to select one. And – and so you wind up – that is a case where you have a winner and a lot of losers, unfortunately. I don’t like that. You know, my – (APPLAUSE) I – most – most things in life I do not view as win-lose. We always – the – the best things you can ever do in business is find the win-win. You know, whoever you’re working with. If you’re trading between countries, you find a way for both to win. If you’re working with a partner in business, find a way for both to win. That contest is set up as a win-lose and not something I want Apple to be a part of.
+
+Yeah. Look, we – we’ve never believed that these detailed profiles of people – that has incredibly deep personal information that is patched together from several sources – should exist. That the connection of all of these dots that you could use them in such devious ways if someone wanted to do that that this was one of the things that were possible in life, but shouldn’t exist.
+
+Shouldn’t be allowed to exist. And so, I think the best regulation is no regulation is self regulation. That is the best regulation, because regulation can have unexpected consequences, right? However, I think we’re beyond that here, and I do think that it’s time for a set of people to think deeply about what can be done here.
+
+Well, the skeptic in you would be wrong. (LAUGHTER) The truth is we could make a ton of money if we monetized our customer. If our customer was our product, we could make a ton of money. We’ve elected not to do that. Because we don’t – (APPLAUSE) Our products are iPhones and iPads and Macs and HomePods and the Watch, et cetera, and if we can convince you to buy one, we’ll make a little bit of money, right? But you are not our product.
+
+You are our customer. You are a jewel, and we care –
+
+We care about the user experience. And we’re not going to traffic in your personal life. I think it’s an invasion of privacy. I think it’s – privacy to us is a human right. It’s a civil liberty, and in something that is unique to America, you know, this is like freedom of speech and freedom of the press and privacy is right up there for us. And so, we’ve always done this. This is not something that we just started last week when we saw something happening. We’ve been doing this for years.
+
+Well, I don’t think all companies are in the same position, right?
+
+And so, I think one thing that is necessary is for – I think everybody needs to understand Silicon Valley is not monolithic.
+
+Right? I know it’s easy to kind of group people that are the same market cap or they’re big together, and think of it like –
+
+But life is really different than that. These companies are really different company to company. And, so, what I think has to be done – we have to think about how this – these profiles can be abused. And I might have a different view than you. I might be more on the privacy side than most, right? I – and I suspect everybody has a personal different level of sharing that they will do, but everybody should know what they’re doing. Everybody should know what they’re giving up. And not only the specific data points, but the issue is more of the whole line that people can draw, right? It’s the – when I know this, plus this, plus this, plus this I can infer a whole bunch of other things and that can be abused. And it can be abused against our democracy. It can be abused for an advertiser as well. To me it’s creepy when I look at something and all of a sudden it’s chasing me all the way across the web. I don’t like that.
+
+So, I think what has to be done is the type of information has to be looked at that companies can hold. I think the connection and sources of data have to be looked at. When you own many different properties, when you’re the owner of many different properties and I can take the information I’ve learned about you from this property, add it to what I learned about you here and here and here. And there’s no reasonable alternative for people.
+
+This is not good.
+
+Of course.
+
+Yes.
+
+We’ve always been – we’ve always been focused on curation. We’ve also believed in curation.
+
+So, we’ve always felt, as a platform owner, that’s a huge responsibility and that we should curate and so we –
+
+Whatever you want to call us, we curate. We believe that – that – we don’t want porn on our app store. What – we want families to be able to feel comfortable there. (APPLAUSE) We don’t – we don’t want hate speech on our app store, right? (APPLAUSE) And we don’t want the ability to recruit terrorists on the app store.
+
+And so, we’re looking at every app in detail, what is it doing, is it doing what it’s saying it’s doing is it meeting the privacy policy that they’re stating, right? And so, we’re always looking at that. Should we raise the bar even more? We’re always looking at improving and raising the bar. But we do carefully review each app and police now. And we don’t subscribe to the view that you have to let everybody in that wants to or if you don’t, you don’t believe in free speech.
+
+Right? We don’t believe that – we don’t believe that because we don’t like the guy on the corner store, what you sell in that store says something about you and if you don’t want to sell that other thing, you don’t sell it. It doesn’t mean that you can’t use an iPhone to go to your browser and go to some porno site, if you want to do that, but –
+
+I’m not making fun of it.
+
+But I’m just saying that it’s not what we want to put in our store. We want kids to go to the store, right, because kids – there’s a lot of learning, education apps in the store. And so, this is something that we’ve always felt really responsible for.
+
+What would I do? I wouldn’t be in this situation.
+
+The question for us is did they meet the guidelines of the App Store and do they meet their policy, right? And – but, I think that well-crafted regulation could change that policy, right? And if that happened or if we raised the bar some, then we have to look at it, but –
+
+Yes.
+
+Yes, it’s a good question. First of all, we don’t stream it. We don’t stream it. We place the app in the App Store so somebody can go in and download it, and they stream the content. So the question on the – that certain app is we don’t want to take a view that throttles the public discourse on something, right? Public discourse is an important part of democracy. Discourse is – democracy without discourse is not a democracy, right? And so, now do I like their tactics, their positions? Honestly, no, and some of the things they’ve said are unbelievably distasteful, and I don’t even think represent their members well, right, from the people that I know from my heritage in the South and so forth. But their point of view, along with the alternate point of view, I think it’s actually important for the public to hear that, and I wish it could be done in a not vitriolic tone and the – all of the accusation and personal attack that is on there. I don’t subscribe to any of that at all. And you can bet that we continue to monitor and if it walks into the path of hate speech or some of these other things then we’re cutting it off. All right. (APPLAUSE)
+
+But I do want to make this point is in a – in a democracy, free speech has to have as wide a definition as possible.
+
+Right. It doesn’t have to include hate speech. At least in my definition of it, right. And certainly our store isn’t subject, we’re not the government, it’s not subject to that – to that rule but I – we do want to allow as wide a discourse as possible without stepping over the line, right.
+
+It’s a great question. One, it – I would make sure I understood the privacy policy of every app and website that you frequent. Every one of those. And I think that – the problem would be is they’re 20 pages long and written by lawyers and that is one of the problems in and of itself, they’re not written in plain English because they don’t want people to understand them. But I do think it’s important that people try to understand what it is that you’re giving up and I think in many cases you might elect to do something different than you’re doing, maybe go some to another business or whatever that has a policy that is more in line with your values. So I think that’s the most important thing is to become deeply aware. I would also – if you’re very concerned about privacy – I’d go into private browsing mode. We placed that in Safari and so that will prevent some things from happening, not everything. I would think about blocking cookies, these little things that follow you everywhere you’re going and so forth. I would be, if you have kids or if you’re a guardian, I would be extremely careful as to what they’re doing and – because I think that the preying on kids is the worst thing in the world that can occur and it is something that I deeply worry about.
+
+Yeah.
+
+Yeah.
+
+Yeah.
+
+Yes.
+
+Yeah. Yes. Absolutely. The – here, let me give you the short version of this is the cyber risk for all of us, individually and as a company, has gone up exponentially even since that occurred. The only way to protect your data is to encrypt it. There is no other way known today. And so, if I were you, I would do business with no one that wasn’t doing that. Now, it is a thorny issue from a law enforcement point of view, because they may want to know what you’re saying, and I don’t have access to what you’re saying. And my view is kind of simple, is I don’t think that you as a user expect me to know what you’re telling people, right?
+
+I’m not eavesdropping on your messages and on your phone calls, and don’t think I should be in that position. And so, if they tried to compel us, as they did 2 years ago – they tried to force us to create a piece of software that would have it stolen, opened hundreds of millions of iPhones in the world. We said, “Hey, there’s lots of things technology can do. That one shouldn’t be done. It should never be created.” And so we refused. They said, “You can’t refuse. We can make you do it.” We said, “No, you can’t. It’s against the Constitution.” And – and right before they went to court, they dropped the case. And – and so if that same circumstance rose again, we would fight. Because this – this, again, is a value of America, right? You should not be able to compel somebody to write something that is bad for civilization. Right? (APPLAUSE) This is a fundamental wrong. (APPLAUSE)
+
+Yeah, I think on the student visa piece, I think part of it is the rhetoric. I think part of it is the cost of college is too high, and that not only effects our folks domestically, but it effects the international as well, and there are other international schools that are becoming more competitive as well. But here’s what were seeing. I talked to a lot of folks in our company. The DACA situation is one that I am truthfully, as an American, deeply offended by. (APPLAUSE) The DACA situation is not an immigration issue. It’s a moral issue. This is a moral issue, and – (APPLAUSE) – this is one that goes to the core of who we are as Americans. Who among us would think that it’s the right thing to do to kick somebody out of this country that came here when they were one, two, three-years old, that have only known this country as their home, that know no other country as their home. This just doesn’t make any sense. And so I don’t like that the gun was ever fired here. It should have never been fired –
+
+It should have never been done.
+
+The Attorney General should not have revoked it. Whoever revoked it should not have done this. (APPLAUSE) And I don’t see this as a partisan issue. This is not about whether you’re red or blue, conservative or liberal. This is about America, right? This is that simple. And so, I’m very disappointed with both parties that they have not acted. (APPLAUSE)
+
+I was just on the Hill a few weeks ago – two or three weeks ago, and this was a subject in every meeting I had because at this stage, the people who can change this are inside the Beltway. And so all of us that feel passionately about this have to put our emphasis on those people that can vote, and we’ve got to bring them to action.
+
+Both parties – both people privately are telling – both parties, everybody I’m meeting with, regardless of whether they have an R by their name or a D, are telling me that they do not want any of the DACA folks to leave this country –
+
+– but they’re not doing anything –
+
+– and that has to change.
+
+You push on Congress and you push on the administration.
+
+Oh, absolutely. I’m personally lobbying on this. (APPLAUSE) I think that without rancor people can discuss the future immigration strategy for the United States.
+
+Yeah, I think – we’ve been in the classroom for 40 years and so that, that’s a big difference. I think too many people are standing on the sidelines and saying, and blaming the teacher or blaming the administration or blaming whatever. And honestly, our perspectives are – teachers are jewels. And we’re not – we don’t believe that technology can replace teachers. We think it’s the amplification. (APPLAUSE) Our products are tools. And we make tools for people to be able to amplify their performance. Right? They help people, not replace people. And so it’s the intersection of an inspirational teacher that cares deeply and we, honestly, 99.9 percent of the teachers I’ve met fall in that category.
+
+I would be distracted even before a smartphone. Amazingly.
+
+Yeah.
+
+Well, I want America to be strong. First and foremost, I want America to be strong. And I believe that I – one base for that, is I think everyone needs to learn to code. I think that in today’s environment, software touches everything we do all day long, from the way you get your news to the way you order things. Software is nothing more, or coding is nothing more than a way to express yourself. It’s a language. The core skills in coding – critical thinking, problem-solving – these are things that are modern-day skills required for living. You need critical thinking to detect what’s fake and what’s real. Right?
+
+Well – (LAUGHTER/APPLAUSE) And problem-solving skill is a basic skill, whether you’re in construction, whether you’re in farming – and it doesn’t matter what kind of field you’re in – problem-solving is a basic skill. And so it’s not our expectation that everybody becomes a software programmer for life, by any means. The vast majority will not. But it’s important that people understand the basics of coding, just like it’s important for people to understand the basics of mathematics or other kind of core subjects.
+
+Well, because tech has become such a large percentage of the economy, generally speaking the problems of the country are the issues that tech needs to deal with, right? And so, we talked about retraining earlier.
+
+Tech needs to play a major role in this. We didn’t talk as much about diversity, but tech needs to increase diversity in a major way.
+
+Right? (APPLAUSE) Tech needs to create jobs, right, because the country needs jobs. That’s a major role. I think we have incredibly great people in the United States. I think keeping America – making sure that America is welcoming to people, because the products of today and tomorrow will be global products. And so you have to have people that represent the market that you’re selling to and so you need people from around the world. And so I think it’s very important that we’ve had that mindset. And I am optimistic that we will. Current issues aside I think the arc for America points in the right direction. (APPLAUSE)
