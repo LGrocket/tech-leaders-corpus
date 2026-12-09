@@ -259,7 +259,7 @@ def p_posthaven(soup, src):
         method = "bs4:posthaven_fulltext"
     else:
         method = "bs4:posthaven_blocks"
-    title = norm(soup.select_one(".post-title h2, .post-title h1, h2, h1").get_text())
+    title = norm(meta(soup, "og:title") or soup.select_one(".post-title").get_text())
     date = None
     tm = soup.find("time") or soup.select_one(".posthaven-formatted-date")
     if tm:
@@ -284,7 +284,7 @@ def p_darioamodei(soup, src):
     if tm:
         date = parse_date(tm.get("datetime") or tm.get_text())
         if re.fullmatch(r"[A-Z][a-z]+ \d{4}", norm(tm.get_text())):
-            note = f"date precision: month only (page shows '{norm(tm.get_text())}'; day from datetime attr is a placeholder)"
+            note = f"date precision: month only (page shows '{norm(tm.get_text())}'; day taken from the datetime attribute, unverified)"
     return {"title": title, "date": date, "paras": paras, "method": "bs4:darioamodei_blocks", "note": note}
 
 

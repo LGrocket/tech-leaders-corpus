@@ -38,7 +38,7 @@ docs:
   target:
   - Sam Altman
   start_regex: does his own tech check
-  notes: 'cold open + teaser clips interleaved with host intro dropped (teaser duplicates later passages); kept from first interview question'
+  notes: cold open + teaser clips interleaved with host intro dropped (teaser duplicates later passages); kept from first interview question
   transcript_quality: published
 - doc_id: altman_blog_2279512
   url: https://blog.samaltman.com/2279512
@@ -54,6 +54,7 @@ docs:
   venue: blog.samaltman.com
   parser: posthaven
   ghostwriting_risk: low
+  notes: 'BORDERLINE: product/company/recruiting announcement on personal blog (possible corporate PR) - Lucas to decide'
 - doc_id: altman_blog_sora-2
   url: https://blog.samaltman.com/sora-2
   stratum: secondary
@@ -61,6 +62,7 @@ docs:
   venue: blog.samaltman.com
   parser: posthaven
   ghostwriting_risk: low
+  notes: 'BORDERLINE: product/company/recruiting announcement on personal blog (possible corporate PR) - Lucas to decide'
 - doc_id: altman_blog_abundant-intelligence
   url: https://blog.samaltman.com/abundant-intelligence
   stratum: secondary
@@ -103,6 +105,7 @@ docs:
   venue: blog.samaltman.com
   parser: posthaven
   ghostwriting_risk: low
+  notes: 'BORDERLINE: product/company/recruiting announcement on personal blog (possible corporate PR) - Lucas to decide'
 - doc_id: altman_blog_what-i-wish-someone-had-told-me
   url: https://blog.samaltman.com/what-i-wish-someone-had-told-me
   stratum: secondary
@@ -117,6 +120,7 @@ docs:
   venue: blog.samaltman.com
   parser: posthaven
   ghostwriting_risk: low
+  notes: 'BORDERLINE: product/company/recruiting announcement on personal blog (possible corporate PR) - Lucas to decide'
 - doc_id: altman_blog_dall-star-e-2
   url: https://blog.samaltman.com/dall-star-e-2
   stratum: secondary
@@ -124,6 +128,7 @@ docs:
   venue: blog.samaltman.com
   parser: posthaven
   ghostwriting_risk: low
+  notes: 'BORDERLINE: product/company/recruiting announcement on personal blog (possible corporate PR) - Lucas to decide'
 - doc_id: altman_blog_helion
   url: https://blog.samaltman.com/helion
   stratum: secondary
@@ -131,6 +136,7 @@ docs:
   venue: blog.samaltman.com
   parser: posthaven
   ghostwriting_risk: low
+  notes: 'BORDERLINE: product/company/recruiting announcement on personal blog (possible corporate PR) - Lucas to decide'
 - doc_id: altman_blog_the-strength-of-being-misunderstood
   url: https://blog.samaltman.com/the-strength-of-being-misunderstood
   stratum: secondary
@@ -271,6 +277,7 @@ docs:
   venue: blog.samaltman.com
   parser: posthaven
   ghostwriting_risk: low
+  notes: 'BORDERLINE: product/company/recruiting announcement on personal blog (possible corporate PR) - Lucas to decide'
 - doc_id: altman_blog_quora
   url: https://blog.samaltman.com/quora
   stratum: secondary
@@ -309,10 +316,11 @@ docs:
 - doc_id: altman_blog_2017-yc-annual-letter
   url: https://blog.samaltman.com/2017-yc-annual-letter
   stratum: secondary
-  genre: blog
+  genre: letter
   venue: blog.samaltman.com
   parser: posthaven
-  ghostwriting_risk: low
+  ghostwriting_risk: high
+  notes: YC annual letter (corporate letter)
 - doc_id: altman_blog_time-to-take-a-stand
   url: https://blog.samaltman.com/time-to-take-a-stand
   stratum: secondary
@@ -893,7 +901,8 @@ docs:
   genre: interview
   venue: Y Combinator podcast (uncut Masters of Scale interview with Reid Hoffman)
   parser: yc
-  target: [Sam Altman]
+  target:
+  - Sam Altman
   transcript_quality: published
 - doc_id: altman_stripe_sessions_2023
   url: https://assets.stripeassets.com/fzn2n1nzq965/1XhbMqV9Zr9HeCoAOsWYpn/b6c802ff78f2f96c887f24939d8ed4c6/NEW_KEY_02__Fireside_chat_with_Sam_Altman_V7.vtt
@@ -903,9 +912,11 @@ docs:
   title: Sam Altman in conversation with John Collison
   date: '2023-05-03'
   parser: vtt
-  target: [SAM ALTMAN]
+  target:
+  - SAM ALTMAN
   transcript_quality: published
-  notes: 'raw is the publisher''s English WebVTT caption file (human captions with >> NAME: labels), linked from https://stripe.com/sessions/2023/fireside-chat-with-sam-altman ; date = uploadDate in the session page VideoObject JSON-LD (upload date, may lag the event by days)'
+  notes: 'raw is the publisher''s English WebVTT caption file (human captions with >> NAME: labels), linked from https://stripe.com/sessions/2023/fireside-chat-with-sam-altman ; date = uploadDate in the
+    session page VideoObject JSON-LD (upload date, may lag the event by days)'
 - doc_id: altman_stripe_sessions_2026
   url: https://assets.stripeassets.com/fzn2n1nzq965/47u01qnuYL2fRNP89nDf8Y/ffdb49afcf17d6ae94ae284217b6e4f6/KEY03_-_Sam_Altman_Fireside.vtt
   stratum: core
@@ -914,10 +925,14 @@ docs:
   title: A conversation with Sam Altman
   date: '2026-04-29'
   parser: vtt
-  voice_map: {'0': Patrick Collison, '1': Sam Altman}
-  target: [Sam Altman]
+  voice_map:
+    '0': Patrick Collison
+    '1': Sam Altman
+  target:
+  - Sam Altman
   transcript_quality: published
-  notes: 'raw is the publisher''s WebVTT caption file linked from https://stripe.com/sessions/2026/a-conversation-with-sam-altman ; captions carry anonymous voice IDs <v 0>/<v 1>; mapping 1=Altman set by hand (voice 0 opens the event as host, voice 1 replies ''It''s a busy week, but I''m happy to be here'') - Lucas to confirm; date = uploadDate in the session page VideoObject JSON-LD'
+  notes: raw is the publisher's WebVTT caption file linked from https://stripe.com/sessions/2026/a-conversation-with-sam-altman ; captions carry anonymous voice IDs <v 0>/<v 1>; mapping 1=Altman set by
+    hand (voice 0 opens the event as host, voice 1 replies 'It's a busy week, but I'm happy to be here') - Lucas to confirm; date = uploadDate in the session page VideoObject JSON-LD
 - doc_id: altman_essay_startup_playbook
   url: https://playbook.samaltman.com/
   stratum: secondary
@@ -927,8 +942,7 @@ docs:
   selector: div.container-content
   date: '2015-11-05'
   ghostwriting_risk: low
-  notes: 'page undated; date = earliest dated reference (Hacker News item 10514729, 5 Nov 2015; YC blog announcement 6 Nov 2015)'
-
+  notes: page undated; date = earliest dated reference (Hacker News item 10514729, 5 Nov 2015; YC blog announcement 6 Nov 2015)
 - doc_id: altman_essay_moores_law_for_everything
   url: https://moores.samaltman.com/
   stratum: secondary
