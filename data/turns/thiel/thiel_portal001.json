@@ -1971,7 +1971,7 @@
   {
    "speaker": "Peter Thiel",
    "paras": [
-    "If you can get him back in. If you were able to get him back in, I think you'd be able to solve a lot of problems. End"
+    "If you can get him back in. If you were able to get him back in, I think you'd be able to solve a lot of problems."
    ]
   },
   {
@@ -1993,9 +1993,10 @@
    ]
   }
  ],
- "method": "bs4:singjupost_labels",
+ "method": "bs4:portalwiki_labels",
  "dropped_cold_open_segments": 0,
  "embedded_labels_split": 0,
  "note": null,
- "date_note": "no date found"
+ "date_note": "no date found",
+ "end_markers_removed": 1
 }

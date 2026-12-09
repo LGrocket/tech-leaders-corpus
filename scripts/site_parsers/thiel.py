@@ -102,4 +102,20 @@ def p_kristol(soup, src):
             "headings_skipped": skipped, "date_note": "date from sources file"}
 
 
-PARSERS = {"thiel_hoover": p_hoover, "thiel_charlierose": p_charlierose, "thiel_kristol": p_kristol}
+def p_portalwiki(soup, src):
+    """theportal.wiki (fan wiki, third-party): generic bold-label transcript (extract.p_singjupost logic inside
+    div.mw-parser-output), plus removal of a stray editor marker 'End' left at the end of one paragraph
+    (a line containing only 'End' inside the <p>; not speech)."""
+    from extract import p_singjupost
+    res = p_singjupost(soup, src)
+    n = 0
+    for t in res["turns"]:
+        for i, p in enumerate(t["paras"]):
+            if p.endswith(" End"):
+                t["paras"][i], n = p[:-4], n + 1
+    res["method"] = "bs4:portalwiki_labels"
+    res["end_markers_removed"] = n
+    return res
+
+
+PARSERS = {"thiel_portalwiki": p_portalwiki, "thiel_hoover": p_hoover, "thiel_charlierose": p_charlierose, "thiel_kristol": p_kristol}

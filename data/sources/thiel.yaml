@@ -10,7 +10,7 @@ docs:
   parser: thiel_charlierose
   target: [Peter Thiel]
   transcript_quality: published
-  notes: raw is the publisher's transcript fragment loaded by the episode page https://charlierose.com/videos/10728 (caption-derived, speaker-labelled); date = broadcast date shown on the episode page (07/25/2005). The same segment is also in the full-episode page /videos/25269 (not taken, duplicate). Two captioner mislabels ('Nafta In The U.S. Today:') are left as unmatched labels and dropped.
+  notes: raw is the publisher's transcript fragment loaded by the episode page https://charlierose.com/videos/10728 (caption-derived, speaker-labelled); date = broadcast date shown on the episode page (07/25/2005). The same segment is also in the full-episode page /videos/25269 (not taken, duplicate). One captioner mislabel (a 2-line Rose question labelled 'Nafta In The U.S. Today:') is left as unmatched labels and dropped.
 - doc_id: thiel_charlierose_2014
   url: https://charlierose.com/video/transcripts/6318
   stratum: core
@@ -47,7 +47,7 @@ docs:
   genre: podcast
   venue: The Portal ep. 1 (Eric Weinstein)
   date: '2019-07-17'
-  parser: labels
+  parser: thiel_portalwiki
   selector: div.mw-parser-output
   target: [Peter Thiel, PETER THIEL]
   transcript_quality: auto
@@ -118,6 +118,8 @@ docs:
   genre: podcast
   venue: The Rubin Report (Dave Rubin)
   parser: singjupost
+  date: '2025-03-02'
+  notes: date = premiere date stated in the singjupost intro ('premiered on Mar 2, 2025'; the parser's date regex only reads full month names, page publication date was 2025-03-05)
   target: &id001 [Peter Thiel, PETER THIEL, THIEL, Thiel]
   transcript_quality: auto
 - doc_id: thiel_sj_peterson
