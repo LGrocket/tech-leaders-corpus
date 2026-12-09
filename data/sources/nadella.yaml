@@ -1,0 +1,120 @@
+speaker: nadella
+docs:
+- doc_id: nadella_ms_govcloud2014
+  url: https://news.microsoft.com/speeches/satya-nadella-and-curt-kolcun-one-government-cloud-fireside-chat/
+  stratum: core
+  genre: interview
+  venue: Microsoft One Government Cloud fireside chat (Curt Kolcun)
+  parser: labels
+  selector: div.entry-content
+  target: [SATYA NADELLA]
+  transcript_quality: published
+- doc_id: nadella_freakonomics2017
+  url: https://freakonomics.com/podcast/extra-satya-nadella-full-interview/
+  stratum: core
+  genre: podcast
+  venue: Freakonomics Radio (Stephen Dubner), full interview
+  parser: nadella_freakonomics
+  target: [NADELLA, Satya NADELLA]
+  transcript_quality: published
+- doc_id: nadella_decoder2021
+  url: https://www.theverge.com/22549385/microsoft-satya-nadella-interview-windows-11-decoder
+  stratum: core
+  genre: podcast
+  venue: Decoder with Nilay Patel (The Verge)
+  parser: nadella_boldqa
+  para_selector: p.duet--article--standard-paragraph
+  skip_regex: '^Listen to Decoder'
+  host: Nilay Patel
+  guest: Satya Nadella
+  target: [Satya Nadella]
+  transcript_quality: published
+  notes: 'Verge transcript, edited for clarity; no speaker labels: bold paragraphs = interviewer, plain = Nadella'
+- doc_id: nadella_tedworklife2022
+  url: https://www.ted.com/podcasts/worklife/satya-nadella-is-building-the-future-transcript
+  stratum: core
+  genre: podcast
+  venue: WorkLife / ReThinking with Adam Grant (TED Audio Collective)
+  parser: nadella_ted
+  target: [Satya Nadella]
+  transcript_quality: published
+- doc_id: nadella_decoder2023
+  url: https://www.theverge.com/23589994/microsoft-ceo-satya-nadella-bing-chatgpt-google-search-ai
+  stratum: core
+  genre: podcast
+  venue: Decoder with Nilay Patel (The Verge)
+  parser: nadella_boldqa
+  para_selector: p.duet--article--standard-paragraph
+  skip_regex: '^Listen to Decoder'
+  host: Nilay Patel
+  guest: Satya Nadella
+  target: [Satya Nadella]
+  transcript_quality: published
+  notes: 'Verge transcript; no speaker labels: bold paragraphs = interviewer, plain = Nadella'
+- doc_id: nadella_freakonomics2023
+  url: https://freakonomics.com/podcast/satya-nadellas-intelligence-is-not-artificial/
+  stratum: core
+  genre: podcast
+  venue: Freakonomics Radio (Stephen Dubner)
+  parser: nadella_freakonomics
+  target: [NADELLA, Satya NADELLA]
+  transcript_quality: published
+  notes: narrated episode; only interview tape (blockquotes) parsed, narration skipped
+- doc_id: nadella_axelspringer2023
+  url: https://ca.news.yahoo.com/microsoft-ceo-satya-nadella-talks-083001602.html
+  stratum: core
+  genre: interview
+  venue: Axel Springer Award conversation, Berlin (Mathias Döpfner); Business Insider transcript syndicated on Yahoo
+  parser: nadella_boldqa
+  para_selector: p.mb-4
+  stop_regex: '^Disclosure: Axel Springer'
+  host: Mathias Döpfner
+  guest: Satya Nadella
+  target: [Satya Nadella]
+  transcript_quality: published
+  notes: 'Business Insider transcript (lightly edited) via Yahoo syndication; no labels: bold = interviewer, plain = Nadella'
+- doc_id: nadella_eladgil2023
+  url: https://blog.eladgil.com/p/fireside-chat-with-satya-nadella
+  stratum: core
+  genre: interview
+  venue: Fireside chat hosted by Stripe (Elad Gil)
+  parser: nadella_boldname
+  selector: div.available-content
+  start_regex: '^Transcript:?$'
+  target: [Satya Nadella]
+  transcript_quality: published
+- doc_id: nadella_dwarkesh2025
+  url: https://www.dwarkesh.com/p/satya-nadella
+  stratum: core
+  genre: podcast
+  venue: Dwarkesh Podcast (Dwarkesh Patel)
+  parser: substack_transcript
+  target: [Satya Nadella]
+  transcript_quality: published
+- doc_id: nadella_dwarkesh2025b
+  url: https://www.dwarkesh.com/p/satya-nadella-2
+  stratum: core
+  genre: podcast
+  venue: Dwarkesh Podcast (Dwarkesh Patel, Dylan Patel), Fairwater 2 datacenter
+  parser: substack_transcript
+  target: [Satya Nadella]
+  transcript_quality: published
+  notes: co-host Dylan Patel and Scott Guthrie also speak; only Nadella turns kept
+- doc_id: nadella_possible2026
+  url: https://www.possible.fm/podcasts/satya-nadella-on-making-human-and-token-capital-compound/
+  stratum: core
+  genre: podcast
+  venue: Possible (Reid Hoffman, Aria Finger)
+  parser: labels
+  selector: div.wpb_text_column
+  target: [SATYA]
+  transcript_quality: published
+  notes: publisher transcript "generated with the help of AI and lightly edited"
+- doc_id: nadella_sj_dealbook2026
+  url: https://singjupost.com/transcript-satya-nadella-on-new-algorithm-dealbook-summit-2026/
+  stratum: core
+  genre: interview
+  venue: DealBook Summit 2026 (Andrew Ross Sorkin)
+  parser: singjupost
+  target: [SATYA NADELLA, Satya Nadella]
+  transcript_quality: auto

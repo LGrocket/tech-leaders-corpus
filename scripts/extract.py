@@ -216,7 +216,8 @@ def p_singjupost(soup, src):
         tm = (soup.find("time", class_=re.compile("published|entry-date")) or soup.find("time"))
         pt = meta(soup, "article:published_time") or (tm.get("datetime") if tm else None)
         if pt:
-            date, basis = pt[:10], "date = singjupost page publication date (event date not stated; event may be earlier)"
+            site = "singjupost" if src["parser"] == "singjupost" else "source"
+            date, basis = pt[:10], f"date = {site} page publication date (event date not stated; event may be earlier)"
     return {"title": title, "date": date, "turns": turns, "method": "bs4:singjupost_labels",
             "dropped_cold_open_segments": dropped, "embedded_labels_split": n_embedded,
             "note": ("THIRD-PARTY transcript (singjupost.com), accuracy unverified" if src["parser"] == "singjupost"

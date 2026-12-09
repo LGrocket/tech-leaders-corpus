@@ -5,30 +5,6 @@
   {
    "speaker": "Ben",
    "paras": [
-    "On this episode of the Ben Greenfield Fitness Podcast:"
-   ]
-  },
-  {
-   "speaker": "Keith",
-   "paras": [
-    "Here are my goals. Tell me what you do. Take whatever test you need to take, and throw it through whatever machine or whatever combination amount of machine you need. But then, tell me what I should do to achieve my goals."
-   ]
-  },
-  {
-   "speaker": "Ben",
-   "paras": [
-    "What it is you’re excited about? What do you think the future will look like about the fitness industry as a whole from your perspective as an investor or somebody who’s involved with it on a personal level?"
-   ]
-  },
-  {
-   "speaker": "Keith",
-   "paras": [
-    "I have a vision of how it should evolve. But, I’m looking for an entrepreneur who wants to do all the hard work where I can just give them the capital."
-   ]
-  },
-  {
-   "speaker": "Ben",
-   "paras": [
     "Health, performance, nutrition, longevity, ancestral living, biohacking, and much more. My name is Ben Greenfield. Welcome to the show.",
     "Well, every so often, I get the opportunity to interview someone who you may not consider to be some type of fitness, nutrition, health, longevity, biohacking expert, physiologist, scientist, but instead a super intriguing and super successful person who utilizes a lot of these concepts in their own life. And, today’s guest is no exception. So, I think you’ll dig this show.",
     "My cookbook is now available on Amazon, in case you didn’t hear. That’s right. “Boundless Cookbook,” which is chock-full of everything from wild plant recipes to superfood smoothies to biohacked cocktails to crazy meat rubs, it’s all there now in its mouthwatering taste but entertaining goodness. So, check it out. BoundlessCookbook.com is where you can find out more about the book. But, it’s also available now, did I mention, on Amazon. It’s available on Kindle. Audible, no. Who wants an audio cookbook? Come on. Although, it actually does have a lot of… I wrote a lot of extra content in there about the science of the recipes. You learn as you go. But, there’s no Audible version available. However, it’s available on Amazon. It’s available at BoundlessCookbook.com.",
@@ -819,6 +795,6 @@
   }
  ],
  "method": "bs4:rabois_named_labels",
- "dropped_cold_open_segments": 0,
+ "dropped_cold_open_segments": 4,
  "date_note": "date = page publication date"
 }

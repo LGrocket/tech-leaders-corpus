@@ -5,20 +5,6 @@
   {
    "speaker": "Keith Rabois",
    "paras": [
-    "When you learn that there's going to be a bit of ups and downs, it's kind of part of the territory, you learn to get excited by that, and the challenges become positive challenges versus challenging."
-   ]
-  },
-  {
-   "speaker": "Mike Maples",
-   "paras": [
-    "That's Keith Rabois, original member of the PayPal Mafia. Not only that, he was a key player at the startup teams at LinkedIn, Square, and was later a founder of Opendoor. Keith has seen the differences and similarities between some of the greatest founders of our time, and as you will soon see, knows more about startups than just about anybody, anywhere. This is Mike Maples, Jr., and it's go time with Keith Rabois.",
-    "How many people have built startups with Peter Thiel, Reid Hoffman and Jack Dorsey, while later founding a billion dollar startup while working with Vinod Khosla? It would be hard to find someone with more varied exposure to startup excellence than Keith Rabois. When it comes to leadership methods, Keith has seen many great leaders in action, and synthesized his own leadership philosophies in ways that are incredibly valuable for startup founders. Through it all, he's maintained his contrarian streak, which is a key factor to his success. Now in his current state, is a partner at Founders Fund. Let's talk to him.",
-    "Keith Rabois, thanks for joining the podcast."
-   ]
-  },
-  {
-   "speaker": "Keith Rabois",
-   "paras": [
     "Pleasure to be here with you."
    ]
   },
@@ -517,6 +503,6 @@
   }
  ],
  "method": "bs4:rabois_named_labels",
- "dropped_cold_open_segments": 0,
+ "dropped_cold_open_segments": 2,
  "date_note": "no date found"
 }
