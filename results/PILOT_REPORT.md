@@ -101,3 +101,44 @@ The pilot took one session: 9 parsers, 141 documents, and about 285k tokens. Fet
 - `data/sources/{altman,amodei}.yaml` holds the per-document metadata, parser, speaker aliases, and start markers. It is the single source of truth.
 - `data/turns/` holds full labelled transcripts before diarization, for audit.
 - `results/checks/` holds the verbatim log and the diarization check log.
+
+---
+
+## Addendum (2026-12-09): Lucas's decisions applied
+
+| # | Decision | Done |
+|---|---|---|
+| 1 | Include third-party transcripts, flagged | 18 singjupost.com transcripts added (14 Altman, 4 Amodei) as `transcript_quality=auto`, each noted "THIRD-PARTY transcript, accuracy unverified". |
+| 2 | Drop the borderline announcement posts | The 7 posts were removed (raw, text, manifest). They are still listed under `dropped:` in `data/sources/altman.yaml`, with the reason. |
+| 3 | Stripe 2026 voice mapping | Recorded as confirmed in the source notes. |
+| 4 | Musk | Not in the study: `CLAUDE.md` makes him an optional extra after all five pairs, and nothing was collected. `case_study` is removed from the code; groups stay `gay\|comparison`. |
+| — | Same-era comparison | `analysis/era_windows_DRAFT.yaml` sets P1 = 2023-01-01 onward, when Amodei's long-form material begins. The full corpus becomes a robustness check. |
+
+**Third-party transcripts: selection and handling**
+- **Excluded:** the UN Security Council hearing (testimony), the AWS keynote and the Jamie Dimon IPO roadshow (corporate marketing), pages where the target doesn't speak, and singjupost's copy of Dwarkesh (we have the publisher's).
+- **Robots:** singjupost's robots.txt blocks AI-*training* crawlers and allows all other agents except on admin paths. Our research User-Agent is allowed.
+- **"Show more" toggle:** each page splits the transcript into a hidden block that is served to every visitor, so it is not a paywall. It often splits a paragraph in half, so the halves are rejoined in code; the raw file is untouched.
+- **Label variants:** bold names, plain all-caps names, `NAME (hh:mm:ss – hh:mm:ss):`, italic cold opens, and one garbled "Sure AUDIENCE:", which is split out so the audience question isn't attributed to Altman. Leading timestamps are stripped.
+- **Teasers:** a paragraph is dropped if at least half its words are in sentences that recur later in the same text. Sentences of at least 6 words are compared, ignoring case and whitespace. This caught one teaser. The Garry Tan cold-open montage mostly doesn't recur verbatim (1 of 4 sentences) and is kept.
+- **Dates:** the event date stated in the transcript intro (10 documents). Otherwise the page's publication date, noted as possibly later than the event (6). Lex #367 uses lexfridman.com's episode date. **Check:** the DealBook page is titled "Summit 2025" but dated Nov 2026.
+- **Lex #367** comes from the third-party transcript, which fills the gap noted in section 4.
+
+**Defect found and fixed: duplicated footnotes on darioamodei.com.** Re-sampling with a larger sample and a new seed caught it. Each footnote marker carries a hidden tooltip containing the full footnote text, and that text was being spliced mid-sentence *and* duplicated, since it also appears in the footnote list. Removing it took about 5,900 tokens out of 7 essays. The verbatim check now applies the same two documented removals, hidden tooltips and footnote markers, to its reference text. The lesson: 3 passages per document is too few. **I'll use 6 per document from now on**, for the fan-out too.
+
+**Checks after these changes**
+- verify: 152 rows, 0 errors.
+- Verbatim: 912/912 passages (6 per document, seed 7) and 456/456 (3 per document, default seed).
+- Diarization: all 28 transcripts re-read (`results/checks/diarization_checks.md`).
+
+**Totals (tokens)**
+
+| | Altman, all dates | Altman, 2023+ | Amodei, all dates | Amodei, 2023+ |
+|---|---:|---:|---:|---:|
+| core, published | 53,115 (7) | 35,566 (5) | 57,359 (3) | 57,359 (3) |
+| core, third-party | 92,062 (14) | 83,703 (13) | 31,004 (4) | 31,004 (4) |
+| secondary | 105,885 (117) | **8,305 (8)** | 59,885 (7) | 59,885 (7) |
+
+**New shortfall from era matching.** Within the window, Altman's secondary is about 8k tokens against Amodei's 60k. Since 2023 Altman publishes long-form writing either on openai.com (corporate, excluded) or in paywalled op-eds (Washington Post), and his blog has gone quiet. This is structural, so I haven't padded it. Options:
+- (a) report the P1 secondary contrast as underpowered;
+- (b) allow openai.com posts signed by Altman, coded `letter` / `ghostwriting_risk=high`;
+- (c) run the P1 secondary contrast on the full date range, with the era caveat.

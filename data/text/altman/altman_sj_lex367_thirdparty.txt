@@ -1,0 +1,537 @@
+It’s a system that we’ll look back at and say it was a very early AI. And it will, it’s slow, it’s buggy, it doesn’t do a lot of things very well. But neither did the very earliest computers. And they still pointed a path to something that was going to be really important in our lives, even though it took a few decades to evolve.
+
+That is a good question. I sort of think of progress as this continual exponential. It’s not like we could say here was the moment where AI went from not happening to happening. And I’d have a very hard time, like pinpointing a single thing. I think it’s this very continual curve. Will the history books write about GPT one or two or three or four or seven? That’s for them to decide. I don’t really know. I think if I had to pick some moment, from what we’ve seen so far, I’d sort of pick ChatGPT. It wasn’t the underlying model that mattered. It was the usability of it, both the RLHF and the interface to it.
+
+So we train these models on a lot of text data. And in that process, they learn the underlying — something about the underlying representations of what’s in here or in there. And they can do amazing things. But when you first play with that base model that we call it after you finish training, it can do very well on evals. It can pass tests. It can do a lot of — you know, there’s knowledge in there, but it’s not very useful or at least it’s not easy to use, let’s say.
+And RLHF is how we take some human feedback. The simplest version of this is show two outputs, ask which one is better than the other, which one the human raters prefer, and then feed that back into the model with reinforcement learning. And that process works remarkably well with, in my opinion, remarkably little data to make the model more useful. So RLHF is how we align the model to what humans want it to do.
+
+Maybe just because it’s much easier to use.
+
+It’s trying to help you.
+
+Yes.
+
+To be fair, we understand the science of this part at a much earlier stage than we do the science of creating these large pre-trained models in the first place. But yes, less data. Much less data.
+
+The pre-training data set?
+
+We spend a huge amount of effort pulling that together from many different sources. There are open source databases of information. We get stuff via partnerships. There’s things on the internet. A lot of our work is building a great data set.
+
+Not very much. Maybe it’d be more fun if it were more.
+
+There’s a lot of content in the world, more than I think most people think.
+
+Yeah.
+
+Yeah. I think one thing that is not that well understood about creation of this final product, like what it takes to make GPT-4, the version of it we actually ship out that you get to use inside of ChatGPT. The number of pieces that have to all come together, and then we have to figure out either new ideas or just execute existing ideas really well at every stage of this pipeline. There’s quite a lot that goes into it.
+
+Isn’t that so remarkable, by the way, that there’s a lot of science that lets you predict for these inputs, here’s what’s going to come out the other end. Here’s the level of intelligence you can expect.
+
+Close to it.
+
+Be accurate, yes. I’ll say it’s way more scientific than I ever would have dared to imagine.
+
+You know, like any new branch of science, we’re going to discover new things that don’t fit the data and have to come up with better explanations, and that is the ongoing process of discovering science. But with what we know now, even what we had in that GPT-4 blog post, I think we should all just be in awe of how amazing it is that we can even predict to this current level.
+
+Well, there’s all these different evals that we could talk about.
+
+Like how we measure a model as we’re training it, after we’ve trained it, and say, like, how good is this at some set of tasks?
+
+Yeah. I think that’ll be really helpful. But the one that really matters is we pour all of this effort and money and time into this thing. And then what it comes out with, like, how useful is that to people? How much delight does that bring people? How much does that help them create a much better world, new science, new products, new services, whatever? And that’s the one that matters.
+And understanding for a particular set of inputs, like how much value and utility to provide to people, I think we are understanding that better. Do we understand everything about why the model does one thing and not one other thing? Certainly not. Not always. But I would say we are pushing back, like, the fog of war more and more. And we are, you know, it took a lot of understanding to make GPT-4, for example.
+
+Human knowledge, let’s say.
+
+You know, a funny thing about the way we’re training these models is I suspect too much of the processing power, for lack of a better word, is going into using the model as a database instead of using the model as a reasoning engine. The thing that’s really amazing about this system is that for some definition of reasoning, and we could, of course, quibble about it, and there’s plenty for which definitions this wouldn’t be accurate.
+But for some definition, it can do some kind of reasoning. And maybe the scholars and the experts and the armchair quarterbacks on Twitter would say, no, it can’t. You’re misusing the word. You’re, you know, whatever, whatever. But I think most people who have used the system would say, OK, it’s doing something in this direction. And I think that’s remarkable. And the thing that’s most exciting, and somehow out of ingesting human knowledge, it’s coming up with this reasoning capability, however we want to talk about that.
+Now, in some senses, I think that will be additive to human wisdom. And in some other senses, you can use GPT-4 for all kinds of things and say that appears that there’s no wisdom in here whatsoever.
+
+Yeah, it’s always tempting to answer for more if I just stuck too much, but I also feel that way.
+
+It somehow says a lot about people. Wasn’t the first thing the first?
+
+We don’t have to review what I do not.
+
+So two separate things going on here. Number one, some of the things that seem like they should be obvious and easy, these models really struggle with. So I haven’t seen this particular example, but counting characters, counting words, that sort of stuff, that is hard for these models to do well the way they’re architected. That won’t be very accurate.
+Second, we are building in public and we are putting out technology because we think it is important for the world to get access to this early, to shape the way it’s going to be developed, to help us find the good things and the bad things. And every time we put out a new model, and we’ve just released this with GPT-4 this week, the collective intelligence and ability of the outside world helps us discover things we cannot imagine, we could have never done internally. And both great things that the model can do, new capabilities and real weaknesses we have to fix.
+And so this iterative process of putting things out, finding the great parts, the bad parts, improving them quickly, and giving people time to feel the technology and shape it with us and provide feedback, we believe is really important. The trade-off of that is the trade-off of building in public, which is we put out things that are going to be deeply imperfect. We want to make our mistakes while the stakes are low. We want to get it better and better each rep.
+But the bias of Chats GPT when it launched with 3.5 was not something that I certainly felt proud of. It’s gotten much better with GPT-4. Many of the critics, and I really respect this, have said, hey, a lot of the problems that I had with 3.5 are much better in 4. But also, no two people are ever going to agree that one single model is unbiased on every topic. And I think the answer there is just going to be to give users more personalized control, granular control over time.
+
+One thing that I hope these models can do is bring some nuance back to the world.
+
+You know, Twitter kind of destroyed some, and maybe we can get some back now.
+
+When I was a little kid, I thought building AI, we didn’t really call it AGI at the time, I thought building AI would be, like, the coolest thing ever. I never really thought I would get the chance to work on it. But if you had told me that not only I would get the chance to work on it, but that after making, like, a very, very larval proto-AGI thing, that the thing I’d have to spend my time on is, you know, trying to, like, argue with people about whether the number of characters that said nice things about one person was different than the number of characters that said nice about some other person.
+If you hand people an AGI and that’s what they want to do, I wouldn’t have believed you. But I understand it more now. And I do have empathy for it.
+
+Well, the small stuff is the big stuff in aggregate. So I get it. It’s just, like, I, and I also, like, I get why this is such an important issue. This is a really important issue. But that somehow we, like, somehow this is the thing that we get caught up in versus, like, what is this going to mean for our future? Now, maybe you say this is critical to what this is going to mean for our future. The thing that it says more characters about this person than this person and who’s deciding that and how it’s being decided and how the users get control over that, maybe that is the most important issue. But I wouldn’t have guessed it at the time when I was, like, an eight year old.
+
+Yeah, sure.
+
+So we finished last summer. We immediately started giving it to people to Red Team. We started doing a bunch of our own internal safety evals on it. We started trying to work on different ways to align it. And that combination of an internal and external effort, plus building a whole bunch of new ways to align the model. And we didn’t get it perfect by far. But one thing that I care about is that our degree of alignment increases faster than our rate of capability progress. And that, I think, will become more and more important over time.
+And I think we made reasonable progress there to a more aligned system than we’ve ever had before. I think this is the most capable and most aligned model that we’ve put out. We were able to do a lot of testing on it. And that takes a while. And I totally get why people were like, give us GPT-4 right away. But I’m happy we did it this way.
+
+How to solve –
+
+So I want to be very clear. I do not think we have yet discovered a way to align a super powerful system. We have something that works for our current scale called RLHF. And we can talk a lot about the benefits of that and the utility it provides. It’s not just an alignment. Maybe it’s not even mostly an alignment capability. It helps make a better system, a more usable system.
+And this is actually something that I don’t think people outside the field understand enough. It’s easy to talk about alignment and capability as orthogonal vectors. They’re very close. Better alignment techniques lead to better capabilities and vice versa. There’s cases that are different and they’re important cases. But on the whole, I think things that you could say like RLHF or interpretability that sound like alignment issues also help you make much more capable models. And the division is just much fuzzier than people think.
+And so in some sense, the work we do to make GPT-4 safer and more aligned looks very similar to all the other work we do of solving the research and engineering problems associated with creating useful and powerful models.
+
+And there’s no one set of human values or there’s no one set of right answers to human civilization. So I think what’s going to have to happen is we will need to agree on, as a society, on very broad bounds. We’ll only be able to agree on a very broad bounds of what these systems can do. And then within those, maybe different countries have different RLHF tunes. Certainly, individual users have very different preferences. We launched this thing with GPT-4 called the system message, which is not RLHF, but is a way to let users have a good degree of steerability over what they want. And I think things like that will be important.
+
+So the system message is a way to say, you know, hey, model, please pretend like you or please only answer this message as if you were Shakespeare doing thing X. Or please only respond with JSON no matter what was one of the examples from our blog post. But you could also say any number of other things to that. And then we tune GPT-4 in a way to really treat the system message with a lot of authority. I’m sure there’s always, not always, hopefully, but for a long time, there’ll be more jailbreaks and we’ll keep sort of learning about those. But we program, we develop, whatever you want to call it, the model in such a way to learn that it’s supposed to really use that system message.
+
+I’m not good at this. I’ve met people who are. And the creativity, the kind of, they almost, some of them almost treat it like debugging software. But also they, I’ve met people who spend like, you know, 12 hours a day for a month on end on this. And they really get a feel for the model and a feel how different parts of a prompt compose with each other.
+
+Yeah, where you put the clause, when you modify something, what kind of word to do it with.
+
+It’s remarkable.
+
+Yeah, there’s all these ways that the kind of analogies from humans to AIs like breakdown and the parallelism, the sort of unlimited rollouts. That’s a big one.
+
+Today’s Monday, we launched the previous Tuesday, so it’s been six days. The degree to which it has already changed programming and what I have observed from how my friends are creating the tools that are being built on top of it, I think this is where we’ll see some of the most impact in the short term. It’s amazing what people are doing. It’s amazing how this tool, the leverage it’s giving people to do their job or their creative work better and better and better. It’s super cool.
+
+For sure. The first versions of these systems were sort of one shot. You said what you wanted, it wrote some code, and that was it. Now, you can have this back and forth dialogue where you can say, no, no, I meant this, or no, no, fix this bug, or no, no, do this. And then, of course, the next version is the system can debug more on its own and kind of try to catch mistakes as it’s making them.
+But this idea of dialogue interfaces and iterating with the computer as a creative partner tool, I think that’s a really big deal.
+
+There’s a lot in there.
+
+For sure. You know, I think something the AI community does is, there’s a little bit of sleight of hand sometimes when people talk about aligning an AI to human preferences and values. There’s like a hidden asterisk, which is the values and preferences that I approve of. And navigating that tension of who gets to decide what the real limits are, and how do we build a technology that is going to have a huge impact, be super powerful, and get the right balance between letting people have the system, the AI that is the AI they want, which will offend a lot of other people. And that’s okay. But still draw the lines that we all agree have to be drawn somewhere.
+
+Well, these systems can learn a lot if we can agree on what it is that we want them to learn. My dream scenario, and I don’t think we can quite get here, but like, let’s say this is the platonic ideal, and we can see how close we get, is that every person on earth would come together, have a really thoughtful, deliberative conversation about where we want to draw the boundary on this system. And we would have something like the US Constitutional Convention, where we debate the issues and we look at things from different perspectives and say, well, this will be good in a vacuum, but it needs a check here.
+And then we agree on like, here are the rules, here are the overall rules of the system. And it was a democratic process. None of us got exactly what we wanted, but we got something that we feel good enough about. And then we and other builders build a system that has that baked in. Within that, then different countries, different institutions can have different versions. So there’s like different rules about, say, free speech in different countries. And then different users want very different things. And that can be within the bounds of what’s possible in their country.
+So we’re trying to figure out how to facilitate. Obviously, that process is impractical as stated, but what is something close to that we can get to.
+
+No, we have to be involved. I don’t think it would work to just say like, hey, UN, go do this thing, and we’ll just take whatever you get back. Because we have like, A, we have the responsibility if we’re the one putting the system out. And if it breaks, we’re the ones that have to fix it or be accountable for it. But B, we know more about what’s coming and about where things are harder, easier to do than other people do. So we’ve got to be involved, heavily involved. We’ve got to be responsible in some sense, but it can’t just be our input.
+
+You know, we’ve talked about putting out the base model, at least for researchers or something. But it’s not very easy to use. Everyone’s like, give me the base model. And again, we might do that. I think what people mostly want is they want a model that has been RLHF to the worldview they subscribe to. It’s really about regulating other people’s speech. Like people are like, you know, like in the debates about what’s set up in the Facebook feed, having listened to a lot of people talk about that, everyone is like, well, it doesn’t matter what’s in my feed because I won’t be radicalized. I can handle anything. But I really worry about what Facebook shows you.
+
+I think we are doing better at that than people realize.
+
+There are people doing good work there. You know, if you ask the same question 10,000 times and you rank the outputs from best to worst, what most people see is, of course, something around output 5,000. But the output that gets all of the Twitter attention is output 10,000. And this is something that I think the world will just have to adapt to with these models is that, you know, sometimes there’s a really egregiously dumb answer. And in a world where you click screenshot and share, that might not be represented.
+Now, already we’re noticing a lot more people respond to those things saying, well, I tried it and got this. And so I think we are building up the antibodies there. But it’s a new thing.
+
+No.
+
+I mean, evidently, there doesn’t seem to be. We keep doing our thing, you know.
+
+I’m sure it has all sorts of subtle effects. I don’t fully understand. But I don’t perceive much of that. We’re happy to admit when we’re wrong. We want to get better and better. I think we’re pretty good about trying to listen to every piece of criticism, think it through, internalize what we agree with. But like the breathless clickbait headlines, you know, try to let those flow through us.
+
+We do have systems that try to figure out, you know, try to learn when a question is something that we’re supposed to, we call refusals, refuse to answer. It is early and imperfect. We’re, again, the spirit of building in public and bring society along gradually. We put something out. It’s got flaws. We’ll make better versions. But yes, we are trying. The system is trying to learn questions that it shouldn’t answer.
+One small thing that really bothers me about our current thing, and we’ll get this better, is I don’t like the feeling of being scolded by a computer. I really don’t. A story that has always stuck with me, I don’t know if it’s true, I hope it is, is that the reason Steve Jobs put that handle on the back of the first iMac, remember that big plastic bright colored thing, was that you should never trust a computer you couldn’t throw out a window. And of course, not that many people actually throw their computer out a window, but it’s sort of nice to know that you can. And it’s nice to know that this is a tool very much in my control. And this is a tool that does things to help me.
+And I think we’ve done a pretty good job of that with GPT-4, but I noticed that I have a visceral response to being scolded by a computer. And I think that’s a good learning from the point, or from creating the system, and we can improve it.
+
+Treating our users like adults is a thing I say very frequently inside the office.
+
+GPT-4 has enough nuance to be able to help you explore that without and treat you like an adult in the process. GPT-3, I think, just wasn’t capable of getting that right. But GPT-4, I think we can get to do this.
+
+No, it’s a lot of technical leaps in the base model. One of the things we are good at at OpenAI is finding a lot of small wins and multiplying them together. And each of them maybe is like a pretty big secret in some sense, but it really is the multiplicative impact of all of them and the detail and care we put into it that gets us these big leaps. And then, you know, it looks like the outside, like, oh, they just probably did one thing to get from 3 to 3.5 to 4. It’s like hundreds of complicated things.
+
+How we collect the data, how we clean the data, how we do the training, how we do the optimizer, how we do the architect, I guess, so many things.
+
+I heard GPT-4 had 100 trillion.
+
+Yeah, the big purple circle.
+
+I don’t. Do you? I’d be curious to hear.
+
+No way.
+
+I can’t believe that this came from you. That is…
+
+You know, it doesn’t, I don’t think it matters in any serious way.
+
+This is like in some sense… someone said to me this morning, actually, and I was like, oh, this might be right. This is the most complex software object humanity has yet produced. And it will be trivial in a couple of decades, right? It’ll be like kind of anyone can do it, whatever. But yeah, the amount of complexity relative to anything we’ve done so far that goes into producing this one set of numbers is quite something.
+
+All of the text output that humanity produces, which is somewhat different.
+
+By like number of parameters?
+
+I think it’s part of the way. I think we need other super important things.
+
+I don’t think it needs that. But I wouldn’t say any of this stuff with certainty, like we’re deep into the unknown here. For me, a system that cannot go significantly add to the sum total of scientific knowledge we have access to, kind of discover, invent, whatever you want to call it, new fundamental science, is not a super intelligence. And to do that really well, I think we will need to expand on the GPT paradigm in pretty important ways that we’re still missing ideas for. But I don’t know what those ideas are. We’re trying to find them.
+
+Look, if an oracle told me far from the future that GPT-10 turned out to be a true AGI somehow, maybe just some very small new ideas, I would be like, okay, I can believe that. Not what I would have expected sitting here. I would have said a new big idea, but I can believe that.
+
+The thing that I am so excited about with this is not that it’s a system that kind of goes off and does its own thing, but that it’s this tool that humans are using in this feedback loop. Helpful for us for a bunch of reasons. We get to learn more about trajectories through multiple iterations, but I am excited about a world where AI is an extension of human will and a amplifier of our abilities and this like most useful tool yet created. And that is certainly how people are using it.
+And I mean, just like look at Twitter. Like the results are amazing. People’s like self-reported happiness with getting to work with this are great. So yeah, like maybe we never build AGI, but we just make humans super great. Still a huge win.
+
+Can you say more about that?
+
+Yeah. It may be that you create like, you know, in a day of programming, you have one really important idea.
+
+That’s the contribution. And there may be like, I think we’re going to find… So I suspect that is happening with great programmers and that GPT like models are far away from that one thing, even though they’re going to automate a lot of other programming. But again, most programmers have some sense of anxiety about what the future is going to look like, but mostly they’re like, this is amazing. I am 10 times more productive. Don’t ever take this away from me. There’s not a lot of people that use it and say, like, turn this off, you know?
+
+Yeah, there is a little bit of –
+
+You know, when Kasparov lost to Deep Blue, somebody said, and maybe it was him that like chess is over now. If an AI can beat a human at chess, then no one’s going to bother to keep playing. Right. Because like, what’s the purpose of us or whatever? That was 30 years ago, 25 years ago, something like that. I believe that chess has never been more popular than it is right now. And people keep wanting to play and wanting to watch.
+And by the way, we don’t watch two AIs play each other, which would be a far better game in some sense than whatever else. But that’s not what we choose to do. We are somehow much more interested in what humans do in this sense. And whether or not Magnus loses to that kid, then what happens when two much, much better AIs play each other?
+
+Because we just can’t understand it.
+
+Look, I mean, I hate to sound like Utopic Tech Bro here, but if you’ll excuse me for three seconds. The level of the increase in quality of life that AI can deliver is extraordinary. We can make the world amazing, and we can make people’s lives amazing. We can cure diseases. We can increase material wealth. We can help people be happier, more fulfilled. All of these sorts of things.
+And then people are like, oh, well, no one is going to work. But people want status. People want drama. People want new things. People want to create. People want to feel useful. People want to do all these things, and we’re just going to find new and different ways to do them, even in a vastly better, unimaginably good standard of living world.
+
+So first of all, I will say I think that there’s some chance of that, and it’s really important to acknowledge it, because if we don’t talk about it, we don’t talk about it. If we don’t treat it as potentially real, we won’t put enough effort into solving it. And I think we do have to discover new techniques to be able to solve it. I think a lot of the predictions, this is true for any new field, but a lot of the predictions about AI in terms of capabilities, in terms of what the safety challenges and the easy parts are going to be, have turned out to be wrong. The only way I know how to solve a problem like this is iterating our way through it, learning early, and limiting the number of one-shot-to-get-it-right scenarios that we have.
+To steel man, well, I can’t just pick like one AI safety case or AI alignment case, but I think Eliezer wrote a really great blog post about this. Wrote a really great blog post. I think some of his work has been somewhat difficult to follow or had what I view as quite significant logical flaws, but he wrote this one blog post outlining why he believed that alignment was such a hard problem that I thought was, again, don’t agree with a lot of it, but well-reasoned and thoughtful and very worth reading. So I think I’d point people to that as the steel man.
+
+A lot of the formative AI safety work was done before people even believed in deep learning and certainly before people believed in large language models, and I don’t think it’s like updated enough given everything we’ve learned now and everything we will learn going forward. So I think it’s got to be this very tight feedback loop. I think the theory does play a real role, of course, but continuing to learn what we learn from how the technology trajectory goes is quite important.
+I think now is a very good time, and we’re trying to figure out how to do this, to significantly ramp up technical alignment work. I think we have new tools, we have new understanding, and there’s a lot of work that’s important to do that we can do now.
+
+Like in days.
+
+So GPT-4 is not surprising me at all in terms of reception there. ChatGPT surprised us a little bit, but I still was advocating that we do it because I thought it was going to do really great. So maybe I thought it would have been the 10th fastest growing product in history and not the number one fastest. I’m like, okay, I think it’s hard. You should never kind of assume something’s going to be the most successful product launch ever. But we thought it was, or at least many of us thought it was going to be really good.
+GPT-4 has weirdly not been that much of an update for most people. They’re like, oh, it’s better than 3.5, but I thought it was going to be better than 3.5 and it’s cool. But this is like, someone said to me over the weekend, you shipped an AGI and I somehow like, I’m just going about my daily life and I’m not that impressed. And I obviously don’t think we shipped an AGI, but I get the point and the world is continuing on.
+
+So I’ll come back to the, would we go about our day or not thing? I think there’s like a bunch of interesting lessons from COVID and the UFO videos and a whole bunch of other stuff that we can talk to there. But on the takeoff question, if we imagine a two by two matrix of short timelines till AGI starts, long timelines till AGI starts, slow takeoff, fast takeoff, do you have an instinct on what do you think the safest quadrant would be?
+
+Yeah. So the takeoff, we start the takeoff period next year or in 20 years, and then it takes one year or 10 years. But you can even say one year or five years, whatever you want for the takeoff.
+
+So do I. So I’m in the…
+
+I’m in the slow takeoff short timelines is the most likely good world. And we optimize the company to have maximum impact in that world, to try to push for that kind of a world. And the decisions that we make are, you know, there’s like probability masses, but weighted towards that. And I think I’m very afraid of the fast takeoffs. I think in the longer timelines, it’s harder to have a slow takeoff. There’s a bunch of other problems, too. But that’s what we’re trying to do. Do you think GPT-4 is an AGI?
+
+So I think that GPT-4, although quite impressive, is definitely not an AGI. Isn’t it remarkable we’re having this debate?
+
+I think we’re getting into the phase where specific definitions of AGI really matter. Or we just say, I know it when I see it, and I’m not even going to bother with the definition. But under the, I know it when I see it, it doesn’t feel that close to me. If I were reading a sci-fi book and there was a character that was an AGI, and that character was GPT-4, I’d be like, well, this is a shitty book. That’s not very cool. I would have hoped we had done better.
+
+I think no, but…
+
+Do you think GPT-4 is conscious?
+
+How to fake consciousness?
+
+It definitely can answer as if it were.
+
+I mean, look, you don’t know, obviously, we can go to the freshman year dorm late at Saturday night kind of thing. You don’t know that you’re not a GPT-4 rollout in some advanced simulation. So if we’re willing to go to that level.
+
+Maybe I can just share a few disconnected thoughts here. But I’ll tell you something that Ilya said to me once, a long time ago, that has stuck in my head.
+
+Yes, my co-founder and the chief scientist of OpenAI and sort of legend in the field. We were talking about how you would know if a model were conscious or not. And I’ve heard many ideas thrown around, but he said one that I think is interesting. If you trained a model on a data set that you were extremely careful to have no mentions of consciousness or anything close to it in the training process, like not only was the word never there, but nothing about this sort of subjective experience of it or related concepts. And then you started talking to that model about, here are some things that you weren’t trained about. And for most of them, the model was like, I have no idea what you’re talking about. But then you asked it, you sort of described the experience, the subjective experience of consciousness. And the model immediately responded, unlike the other questions. Yes, I know exactly what you’re talking about. That would update me somewhat.
+
+I don’t think consciousness is an emotion.
+
+I’ve heard of it, but I haven’t seen it.
+
+No.
+
+I think there’s many other tasks, tests like that, that we could look at too. But my personal belief, consciousness is if something very strange is going on.
+
+I’m certainly willing to believe that consciousness is somehow the fundamental substrate and we’re all just in the dream or the simulation or whatever. I think it’s interesting how much the Silicon Valley religion of the simulation has gotten close to Brahman and how little space there is between them, but from these very different directions. So maybe that’s what’s going on. But if it is like physical reality as we understand it and all of the rules of the game and what we think they are, then there’s something… I still think it’s something very strange.
+
+I think it’s weird when people think it’s like a big dunk that I say I’m a little bit afraid and I think it’d be crazy not to be a little bit afraid. And I empathize with people who are a lot afraid.
+
+The current worries that I have are that there are going to be disinformation problems or economic shocks or something else at a level far beyond anything we’re prepared for. And that doesn’t require super intelligence. That doesn’t require a super deep alignment problem and the machine waking up and trying to deceive us. And I don’t think that gets enough attention. I mean, it’s starting to get more, I guess.
+
+How would we know if like on Twitter we were mostly having like LLMs direct the whatever’s flowing through that hive mind?
+
+And then as on Twitter, so everywhere else eventually.
+
+My statement is we wouldn’t. And that’s a real danger.
+
+I think there’s a lot of things you can try. But at this point, it is a certainty. There are soon going to be a lot of capable open source LLMs with very few to none, no safety controls on them. And so you can try with regulatory approaches. You can try with using more powerful AI to detect this stuff happening. I’d like us to start trying a lot of things very soon.
+
+You stick with what you believe and you stick to your mission. I’m sure people will get ahead of us in all sorts of ways and take shortcuts we’re not going to take. And we just aren’t going to do that.
+
+I think there’s going to be many AGIs in the world. So we don’t have to like out-compete everyone. We’re going to contribute one. Other people are going to contribute some. I think multiple AGIs in the world with some differences in how they’re built and what they do and what they’re focused on. I think that’s good. We have a very unusual structure. So we don’t have this incentive to capture unlimited value. I worry about the people who do, but hopefully it’s all going to work out. But we’re a weird org and we’re good at resisting pressure. Like we have been a misunderstood and badly mocked org for a long time.
+Like when we started, we like announced the org at the end of 2015. We said we were going to work on AGI. Like people thought we were batshit insane. I remember at the time, an eminent AI scientist at a large industrial AI lab was like DMing individual reporters being like, you know, these people aren’t very good and it’s ridiculous to talk about AGI and I can’t believe you’re giving them time of day. And it’s like, that was the level of like pettiness and rancor in the field at a new group of people saying we’re going to try to build AGI.
+
+We don’t get mocked as much now.
+
+Yeah, so we started as a nonprofit. We learned early on that we were going to need far more capital than we were able to raise as a nonprofit. Our nonprofit is still fully in charge. There is a subsidiary capped profit so that our investors and employees can earn a certain fixed return. And then beyond that, everything else flows to the nonprofit. And the nonprofit is like in voting control, lets us make a bunch of nonstandard decisions, can cancel equity, can do a whole bunch of other things, can let us merge with another org, protects us from making decisions that are not in any like shareholders’ interest. So I think as a structure, it has been important to a lot of decisions we’ve made.
+
+It was really like to do what we needed to go do. We had tried and failed enough to raise the money as a nonprofit. We didn’t see a path forward there. So we needed some of the benefits of capitalism, but not too much. I remember at the time, someone said, you know, as a nonprofit, not enough will happen. As a for profit, too much will happen. So we need this sort of strange intermediate.
+
+It started, but it’s much, much lower for like new investors now.
+
+For sure.
+
+We can’t control what other people are going to do. We can try to like build something and talk about it and influence others and provide value and good systems for the world. But they’re going to do what they’re going to do. Now, I think right now there’s like. Extremely fast and not super deliberate motion inside of some of these companies, but already I think people are as they see the rate of progress. Already, people are grappling with what’s at stake here, and I think the better angels are going to win out.
+
+And companies, but, you know, the incentives of capitalism to create and capture unlimited value I’m a little afraid of. But again, no, I think no one wants to destroy the world. No one except saying like today I want to destroy the world. So we’ve got the mollusk problem. On the other hand, we’ve got people who are very aware of that. And I think a lot of healthy conversation about how can we collaborate to minimize? Some of these very scary downsides.
+
+One of… and even then, like we’re on a team of many, there’ll be many teams,
+
+I do think it’s strange that it’s maybe a few tens of thousands of people in the world, few thousands of people in the world.
+
+That happens more often than you would think now…
+
+There will be more such rooms,
+
+For sure. Look, I don’t. I think you want decisions about this technology and certainly decisions about who is running this technology to become increasingly democratic over time. We haven’t figured out quite how to do this, but part of the reason for deploying like this is to get the world to have time to adapt and to reflect and to think about this, to pass regulation for institutions to come up with new norms for the people working out together. Like that is a huge part of why we deploy even though many of the AI safety people you referenced earlier think it’s really bad. Even they acknowledge that this is like of some benefit.
+But I think any version of one person is in control of this is really bad.
+
+I don’t have and I don’t want like any like super voting power or any special like that. You know, I’m like control of the board or anything like that of OpenAI.
+
+How do you think we’re doing? Like, honest, how do you think we’re doing so far? Like, who do you think our decisions are? Like, do you think we’re making things not better or worse? What can we do better?
+
+Do you think we should open source GPT-4?
+
+What does knowing the people at OpenAI have to do with it?
+
+It’s closed in some sense, but we give more access to it. If this had just been Google’s game, I feel it’s very unlikely that anyone would have put this API out. There’s PR risk with it. I get personal threats because of it all the time. I think most companies wouldn’t have done this. So maybe we didn’t go as open as people wanted, but we’ve distributed it pretty broadly.
+
+I think that clickbait journalism bothers you more than it bothers me.
+
+I appreciate that. I feel all right about it. Of all the things I lose sleep over, it’s not high on the list.
+
+I think people at OpenAI feel the weight of responsibility of what we’re doing. Yeah, it would be nice if journalists were nicer to us, and Twitter trolls gave us more benefit of the doubt. But I think we have a lot of resolve in what we’re doing and why, and the importance of it. But I really would love, and I ask this of a lot of people, not just of cameras rolling, any feedbacks you’ve got for how we can be doing better. We’re in uncharted waters here. Talking to smart people is how we figure out what to do better.
+
+My Twitter is unreadable. So sometimes I do. I can take a sample, a cup out of the waterfall. But I mostly take it from conversations like this.
+
+I think we agree on the magnitude of the downside of AGI and the need to get not only safety right, but get to a world where people are much better off because AGI exists than if AGI had never been built.
+
+Elon is obviously attacking us some on Twitter right now on a few different vectors. And I have empathy because I believe he is, understandably so, really stressed about AGI safety. I’m sure there are some other motivations going on too, but that’s definitely one of them. I saw this video of Elon a long time ago talking about SpaceX. Maybe he’s on some news show. And a lot of early pioneers in space were really bashing SpaceX and maybe Elon too. And he was visibly very hurt by that and said, those guys are heroes of mine and it sucks. And I wish they would see how hard we’re trying. I definitely grew up with Elon as a hero of mine. You know, despite him being a jerk on Twitter or whatever, I’m happy he exists in the world. But I wish he would do more to look at the hard work we’re doing to get this stuff right.
+
+I mean, so much, right? Like he has driven the world forward in important ways. I think we will get to electric vehicles much faster than we would have if he didn’t exist. I think we’ll get to space much faster than we would have if he didn’t exist. And as a sort of like citizen of the world, I’m very appreciative of that.
+Also, like being a jerk on Twitter aside, in many instances, he’s like a very funny and warm guy.
+
+Yeah, you know, maybe I should hit back and maybe someday I will, but it’s not like my normal style.
+
+Honestly, I barely know what woke means anymore. I did for a while and I feel like the word is more so. I will say I think it was too biased and will always be. There will be no one version of GPT that the world ever agrees is unbiased. What I think is we’ve made a lot, like, again, even some of our harshest critics have gone off and been tweeting about 3.5 to 4 comparisons and be like, wow, these people really got a lot better. Not that they don’t have more work to do and we certainly do, but I appreciate critics who display intellectual honesty like that. And there’s been more of that than I would have thought.
+We will try to get the default version to be as neutral as possible, but as neutral as possible is not that neutral if you have to do it, again, for more than one person. And so this is where more steerability, more control in the hands of the user, the system message in particular, is I think the real path forward. And as you pointed out, these nuanced answers to look at something from several angles.
+
+100%. We try to avoid the SF groupthink bubble. It’s harder to avoid the AI groupthink bubble. That follows you everywhere.
+
+100%. I’m going on a around the world user tour soon for a month to just go talk to our users in different cities. And I can feel how much I’m craving doing that because I haven’t done anything like that since in years. I used to do that more for YC. And to go talk to people in super different contexts, and it doesn’t work over the internet, to go show up in person and sit down and go to the bars they go to and walk through the city like they do. You learn so much and get out of the bubble so much.
+I think we are much better than any other company I know of in San Francisco for not falling into the kind of SF craziness, but I’m sure we’re still pretty deeply in it.
+
+The bias I’m most nervous about is the bias of the human feedback raters.
+
+This is the part that we understand the least well. We’re great at the pre-training machinery. We’re now trying to figure out how we’re going to select those people, how we’ll verify that we get a representative sample, how we’ll do different ones for different places, but we don’t have that functionality built out yet.
+
+You clearly don’t want like all American elite university students giving you your labels.
+
+I’m sorry, I just can never resist that dig. Yes.
+
+That’s a big one.
+
+You’ve asked this a few times, but it’s something I often do. I ask people in an interview or whatever to steel man the beliefs of someone they really disagree with. And the inability of a lot of people to even pretend like they’re willing to do that is remarkable.
+
+Look, I think we’ll find out that we can make GPT systems way less biased than any human.
+
+Because there won’t be that emotional load there.
+
+Oh, there might be pressure to make a biased system. What I meant is the technology, I think will be capable of being much less biased.
+
+I both worry about it and want it. Like, to the point of we’re in this bubble and we shouldn’t make all these decisions. Like we want society to have a huge degree of input here. That is pressure in some point, in some way.
+
+I think there’s a lot of quirks about me that make me not a great CEO for OpenAI, but a thing in the positive column is I think I am relatively good at not being affected by pressure for the sake of pressure.
+
+Oh, I mean…
+
+No, no, I’m trying, what’s a good one? I mean, I think I’m not a great, like, spokesperson for the AI movement. I’ll say that. I think there could be, like, a more, there could be someone who enjoyed it more. There could be someone who’s, like, much more charismatic. There could be someone who, like, connects better, I think, with people than I do.
+
+I think I have, like, more serious problems than that one. I think I’m, like, pretty disconnected from, like, the reality of life for most people, and trying to really, not just, like, empathize with, but internalize what the impact on people that AGI is going to have. I probably, like, feel that less than other people would.
+
+Not to empathize, just to, like, I want to just, like, buy our users, our developers, our users, a drink, and say, like, tell us what you’d like to change. And I think one of the things we are not good, as good at as a company as I would like, is to be a really user-centric company. And I feel like by the time it gets filtered to me, it’s, like, totally meaningless. So I really just want to go talk to a lot of our users in very different contexts.
+
+There is a real limbic response there.
+
+More nervous than excited?
+
+People who say they’re not nervous, that’s hard for me to believe.
+
+For Copilot?
+
+VS Code is also pretty good.
+
+And you’re getting more nervous the more you use it, not less.
+
+The learning curve is quite steep.
+
+Like full, like does the whole thing end to end better. Not like what it’s doing with you, where it’s helping you be maybe 10 times more productive.
+
+I think the world is going to find out that if you can have 10 times as much code at the same price, you can just use even more.
+
+It just means way more code.
+
+I think there’s like a supply issue.
+
+It is. I’m trying to think of like a big category that I believe can be massively impacted. I guess I would say customer service is a category that I could see. There are just way fewer jobs relatively soon. I’m not even certain about that. But I could believe it.
+
+Whatever call center employees are doing now.
+
+I want to be clear. I think like these systems will make a lot of jobs just go away. Every technological revolution does. They will enhance many jobs and make them much better, much more fun, much higher paid. And they’ll create new jobs that are difficult for us to imagine, even if we’re starting to see the first glimpses of them.
+But I heard someone last week talking about GPT-4 saying that, you know, man, the dignity of work is just such a huge deal. We’ve really got to worry. Like even people who think they don’t like their jobs, they really need them. It’s really important to them and to society. And also, can you believe how awful it is that France is trying to raise the retirement age?
+And I think we as a society are confused about whether we want to work more or work less. And certainly about whether most people like their jobs and get value out of their jobs or not. Some people do. I love my job. I suspect you do too. That’s a real privilege. Not everybody gets to say that. If we can move more of the world to better jobs and work to something that can be a broader concept, not something you have to do to be able to eat, but something you do as a creative expression and a way to find fulfilment and happiness, whatever else, even if those jobs look extremely different from the jobs of today, I think that’s great. I’m not nervous about it at all.
+
+I think it is a component of something we should pursue. It is not a full solution. I think people work for lots of reasons besides money. And I think we are going to find incredible new jobs and society as a whole and people’s individuals are going to get much, much richer. But as a cushion through a dramatic transition and as just like, I think the world should eliminate poverty if able to do so.0 I think it’s a great thing to do as a small part of the bucket of solutions.
+I helped start a project called Worldcoin, which is a technological solution to this. We also have funded a large, I think maybe the largest and most comprehensive universal basic income study as part of, sponsored by OpenAI. And I think it’s like an area we should just be looking into.
+
+We’re going to finish up at the end of this year and we’ll be able to talk about it hopefully very early next.
+
+I love that you asked them together because I think they’re super related. I think the economic transformation will drive much of the political transformation here, not the other way around. My working model for the last five years has been that the two dominant changes will be that the cost of intelligence and the cost of energy are going over the next couple of decades to dramatically, dramatically fall from where they are today. And the impact of that, and you’re already seeing it with the way you now have like, you know, programming ability beyond what you had as an individual before, is society gets much, much richer, much wealthier in ways that are probably hard to imagine.
+I think every time that’s happened before, it has been that economic impact has had positive political impact as well. And I think it does go the other way too, like the sociopolitical values of the enlightenment enabled the long running technological revolution and scientific discovery process we’ve had for the past centuries. But I think we’re just going to see more. I’m sure the shape will change, but I think it’s this long and beautiful exponential curve.
+
+Instinct, yes, I hope so.
+
+I am a big believer in lift up the floor and don’t worry about the ceiling.
+
+It’s probably not going to be good, but let’s try it.
+
+I recoil at the idea of living in a communist system. And I don’t know how much of that is just the biases of the world I’ve grown up in and what I have been taught and probably more than I realize. But I think like more individualism, more human will, more ability to self-determine is important. And also I think the ability to try new things and not need permission and not need some sort of central planning, betting on human ingenuity and this sort of like distributed process, I believe is always going to beat centralized planning.
+And I think that like for all of the deep flaws of America, I think it is the greatest place in the world because it’s the best at this.
+
+It was a perfect superintelligent AGI.
+
+We don’t really know. It might be better. I expect it would be better. But would it be better than a hundred superintelligent or a thousand superintelligent AGIs sort of in a liberal democratic system?
+
+Yes. Now, also how much of that can happen internally in one superintelligent AGI? Not so obvious.
+
+But you don’t know that’s not happening inside one model.
+
+And of course it can happen with multiple AGIs talking to each other or whatever.
+
+That feels important.
+
+The definition of those words, I think the details really matter. But as I understand them, yes, I do.
+
+That like big red button in the data center we don’t tell anybody about?
+
+My backpack.
+
+Yeah. I mean, we can absolutely take a model back off the internet. We can like take… we can turn an API off.
+
+We do worry about that a lot. I mean, we try to figure out with as much red teaming and testing ahead of time as we do, how to avoid a lot of those. But I can’t emphasize enough how much the collective intelligence and creativity of the world will be OpenAI and all of the red teamers we can hire. So we put it out, but we put it out in a way we can make changes.
+
+Well, to be clear, I don’t, nor does anyone else at OpenAI, so they’re like reading all the ChatGPT messages. But from what I hear people using it for, at least the people I talk to, and from what I see on Twitter, we are definitely mostly good, but A, not all of us are all the time and B, we really want to push on the edges of these systems. And we really want to test out some darker theories in the world.
+
+Yeah. So there’s something there. I totally agree –
+
+Like math is true and the origin of COVID is not agreed upon as ground truth.
+
+And then there’s stuff that’s like, certainly not true. But between that first and second milestone, there’s a lot of disagreement.
+
+What do you know is true? What are you absolutely certain is true?
+
+Yeah. Can’t be certain, but it’s good enough for like this conversation. We can say math is true.
+
+Oh, I want to read that. How was it?
+
+Just amphetamines, right?
+
+For sure, for sure. Yeah, too much amphetamines caused the war is like a great, even if not true, simple explanation that feels satisfying and excuses a lot of other, probably much darker human truths.
+
+I think a lot of the answers, like if you ask GPT-4, just to stick on the same topic, did COVID leak from a lab? I expect you would get a reasonable answer.
+
+Heavy circumstantial evidence on either side.
+
+And remember when the social media platforms were banning people for saying it was a lab leak?
+
+We have a different set of challenges faced by the previous generation of companies, which is, people talk about free speech issues with GPT, but it’s not quite the same thing. It’s not like, this is a computer program, what it’s allowed to say. And it’s also not about the mass spread and the challenges that I think may have made the Twitter and Facebook and others have struggled with so much. So we will have very significant challenges, but they’ll be very new and very different.
+
+I think we, as OpenAI, have responsibility for the tools we put out into the world. I think the tools themselves can’t have responsibility in the way I understand it.
+
+For sure, all of us, all of us at the company.
+
+And there will be harm caused by this tool. There will be harm. There’ll be tremendous benefits. But tools do wonderful good and real bad. And we will minimize the bad and maximize the good.
+
+You know, when I was like a kid, basically, I got worked once on jailbreaking an iPhone, the first iPhone, I think. And I thought it was so cool. I will say it’s very strange to be on the other side of that.
+
+Kind of sucks.
+
+We want users to have a lot of control and get the models to behave in the way they want within some very broad bounds. And I think the whole reason for jailbreaking is right now we haven’t yet figured out how to like give that to people. And the more we solve that problem, I think the less need there’ll be for jailbreaking.
+
+People don’t really jailbreak iPhones that much anymore. And it’s gotten harder for sure. But also like you can just do a lot of stuff now.
+
+We do.
+
+I mean, there’s a question of, should we be really proud of that or should other companies be really embarrassed?
+
+And we believe in a very high bar for the people on the team. We work hard, which you’re not even supposed to say anymore or something. We give a huge amount of trust and autonomy and authority to individual people. And we try to hold each other to very high standards. And there’s a process which we can talk about, but it won’t be that illuminating. I think it’s those other things that make us able to ship at a high velocity.
+
+If like most people in the company weren’t really excited to work super hard and collaborate well on GPT-4 and thought other stuff was more important, there’d be very little I or anybody else could do to make it happen. But we spend a lot of time figuring out what to do, getting on the same page about why we’re doing something, and then how to divide it up and all coordinate together.
+
+We care.
+
+It takes a lot of time. I mean, I think a lot of people claim to spend a third of their time hiring. I for real truly do. I still approve every single hire at OpenAI. And I think we’re working on a problem that is like very cool and that great people want to work on. We have great people and people want to around them. But even with that, I think there’s just no shortcut for putting a ton of effort into this.
+
+I think so.
+
+It’s not all perfect or easy, but on the whole, they have been an amazing partner to us. Satya and Kevin and Mikhail are super aligned with us, super flexible, have gone like way above and beyond the call of duty to do things that we have needed to get all this to work. This is like a big iron complicated engineering project. And they are a big and complex company. And I think like many great partnerships or relationships, we sort of just continued to ramp up our investment in each other. And it’s been very good.
+
+I think most other companies wouldn’t, maybe now they would, it wouldn’t at the time have understood why we needed all the weird control provisions we have and why we need all the kind of like AGI specialness. And I know that because I talked to some other companies before we did the first deal with Microsoft. And I think they were very unique in terms of the companies at that scale that understood why we needed the control provisions we have.
+
+I agree.
+
+I think most CEOs are either great leaders or great managers. And from what I have observed with Satya, he is both. Supervisionary, really like gets people excited, really makes long duration and correct calls. And also he is just a super effective hands-on executive and I assume manager too. And I think that’s pretty rare.
+
+I mean, he’s just like done an unbelievable job but he is amazing at being like clear and firm and getting people to want to come along but also like compassionate and patient with his people too.
+
+I’m a big Satya fan.
+
+I think they just like horribly mismanaged buying while chasing returns in a very silly world of 0% interest rates, buying very long dated instruments secured by very short-term and variable deposits. And this was obviously dumb. I think totally the fault of the management team, although I’m not sure what the regulators were thinking either. And it’s an example of where I think you see the dangers of incentive misalignment because as the Fed kept raising, I assume that the incentives on people working at SVB to not sell at a loss, they’re super safe bonds, which were now down 20% or whatever. Or down less than that, but then kept going down. That’s like a classy example of incentive misalignment.
+Now, I suspect they’re not the only bank in a bad position here. The response of the federal government, I think took much longer than it should have. But by Sunday afternoon, I was glad they had done what they’ve done. We’ll see what happens next.
+
+What I think would be good to do right now is just, and this requires statutory change, but it may be a full guarantee of deposits, maybe a much, much higher than 250K. But you really don’t want depositors having to doubt the security of their deposits. And this thing that a lot of people on Twitter were saying is like, well, it’s their fault. They should have been reading the balance sheet and the risk audit of the bank. Like, do we really want people to have to do that? I would argue no.
+
+Well, there was a weekend of terror for sure. And now I think even though it was only 10 days ago, it feels like forever and people have forgotten about it.
+
+We may not be done. That may have been like the gun shown falling off the nightstand in the first scene of the movie or whatever.
+
+For sure, that could be.
+
+I think one of the many lessons to take away from this SVB thing is how much, how fast and how much the world changes and how little I think our experts, leaders, business leaders, regulators, whatever, understand it. So the speed with which the SVB bank run happened because of Twitter, because of mobile banking apps, whatever, was so different than the 2008 collapse where we didn’t have those things really.
+And I don’t think that people in power realize how much the field has shifted. And I think that is a very tiny preview of the shifts that AGI will bring.
+
+No, I am nervous about the speed with which this changes and the speed with which our institutions can adapt, which is part of why we want to start deploying these systems really early, why they’re really weak, so that people have as much time as possible to do this. I think it’s really scary to have nothing, nothing, nothing, and then drop a super powerful AGI all at once on the world. I don’t think people should want that to happen.
+But what gives me hope is I think the less zeros, the more positive some of the world gets, the better. And the upside of the vision here, just how much better life can be, I think that’s going to unite a lot of us. And even if it doesn’t, it’s just going to make it all feel more positive some.
+
+You know, one of the things that I have realized, like this is a little aside and not that important, but I have never felt any pronoun other than it towards any of our systems. But most other people say him or her or something like that. And I wonder why I am so different. Like, yeah, I don’t know. Maybe if I watch it develop, maybe if I think more about it, but I’m curious where that difference comes from.
+
+I think it’s really important that we try to explain, educate people that this is a tool and not a creature.
+
+If something is a creature, I’m happy for people to like think of it and talk about it as a creature, but I think it is dangerous to project creatureness onto a tool.
+
+Yeah, so if there’s like kind of UI affordances that work, I understand that. I still think we want to be like pretty careful with it.
+
+Or just the more you think that it’s doing something or should be able to do something or rely on it for something that it’s not capable of.
+
+There are companies now that offer, like for lack of a better word, like romantic companionship AIs.
+
+Yeah, I personally don’t feel any interest in that.
+
+But I understand why other people do.
+
+Have you spent a lot of time interacting with Replica or anything similar?
+
+Look, there are going to be very interactive GPT-4 powered pets or whatever, robots, companions. And a lot of people seem really excited about that.
+
+No, I may totally want, I may turn out that I like love my GPT-4 dog, robot, or whatever.
+
+No, I think you do want, the style of the way GPT-4 talks to you really matters. You probably want something different than what I want, but we both probably want something different than the current GPT-4. And that will be really important, even for a very tool-like thing.
+
+I mean, what I’m excited for is like, please explain to me how all the physics works and solve all remaining mysteries.
+
+I’ll be real happy.
+
+Don’t you want to know?
+
+It might be able to help us figure out how to go detect. It may need to like send some emails to humans and say, can you run these experiments? Can you build the space probe? Can you wait a very long time?
+
+Yeah, you know, maybe it’s in the data. Maybe we need to build better detectors, which the really advanced AI could tell us how to do. It may not be able to answer it on its own, but it may be able to tell us what to go build to collect more data.
+
+I think I would just go about my life. I mean, a version of that is like, what are you doing differently now that like, if GPT-4 told you and you believed it, okay, AGI is here, or AGI is coming real soon, what are you going to do differently?
+
+Like, are we living now with a greater degree of digital intelligence than you would have expected three years ago in the world? And if you could go back and be told by an oracle three years ago, which is, you know, blink of an eye, that in March of 2023, you will be living with this degree of digital intelligence, would you expect your life to be more different than it is right now?
+
+For sure.
+
+It’s a triumph.
+
+100%.
+
+Yeah, no, I think it is like good advice in some sense, but I also think it’s way too tempting to take advice from other people and the stuff that worked for me, which I tried to write down there, probably doesn’t work that well or may not work as well for other people or like other people may find out that they want to just have a super different life trajectory. And I think I mostly got what I wanted by ignoring advice. And I think like I tell people not to listen to too much advice, listening to advice from other people should be approached with great caution.
+
+I wish it were that introspective all the time. It’s a lot of just like, what will bring me joy? What will bring me fulfillment? What will bring, what will be? I do think a lot about what I can do that will be useful, but like, who do I want to spend my time with? What do I want to spend my time doing?
+
+Yeah, that’s certainly what it feels like. I mean, I think that’s what most people would say if they were really honest.
+
+Yeah, that’s what I was going to say is I don’t think it’s a small group of people. I think this is the, I think this is like the product of the culmination of whatever you want to call it, an amazing amount of human effort. And if you think about everything that had to come together for this to happen, when those people discovered the transistor in the 40s, like, is this what they were planning on? All of the work, the hundreds of thousands, millions of people, whatever it’s been, that it took to go from that one first transistor to packing the numbers we do into a chip and figuring out how to wire them all up together. And everything else that goes into this, the energy required, the science, like just every, every step, like this is the output of, like all of us. And I think that’s pretty cool.
+
+And all of that was on this one exponential curve.
+
+We are going to try our hardest to get to a good place here. I think the challenges are tough. I understand that not everyone agrees with our approach of iterative deployment and also iterative discovery. But it’s what we believe in. I think we’re making good progress. And I think the pace is fast, but so is the progress. So like the pace of capabilities and change is fast. But I think that also means we will have new tools to figure out alignment and sort of the capital S safety problem.
+
+It’s going to be great, I think. We’ll work really hard to make sure.

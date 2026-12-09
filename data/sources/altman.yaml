@@ -47,22 +47,6 @@ docs:
   venue: blog.samaltman.com
   parser: posthaven
   ghostwriting_risk: low
-- doc_id: altman_blog_sora-update-number-1
-  url: https://blog.samaltman.com/sora-update-number-1
-  stratum: secondary
-  genre: blog
-  venue: blog.samaltman.com
-  parser: posthaven
-  ghostwriting_risk: low
-  notes: 'BORDERLINE: product/company/recruiting announcement on personal blog (possible corporate PR) - Lucas to decide'
-- doc_id: altman_blog_sora-2
-  url: https://blog.samaltman.com/sora-2
-  stratum: secondary
-  genre: blog
-  venue: blog.samaltman.com
-  parser: posthaven
-  ghostwriting_risk: low
-  notes: 'BORDERLINE: product/company/recruiting announcement on personal blog (possible corporate PR) - Lucas to decide'
 - doc_id: altman_blog_abundant-intelligence
   url: https://blog.samaltman.com/abundant-intelligence
   stratum: secondary
@@ -98,14 +82,6 @@ docs:
   venue: blog.samaltman.com
   parser: posthaven
   ghostwriting_risk: low
-- doc_id: altman_blog_gpt-4o
-  url: https://blog.samaltman.com/gpt-4o
-  stratum: secondary
-  genre: blog
-  venue: blog.samaltman.com
-  parser: posthaven
-  ghostwriting_risk: low
-  notes: 'BORDERLINE: product/company/recruiting announcement on personal blog (possible corporate PR) - Lucas to decide'
 - doc_id: altman_blog_what-i-wish-someone-had-told-me
   url: https://blog.samaltman.com/what-i-wish-someone-had-told-me
   stratum: secondary
@@ -113,30 +89,6 @@ docs:
   venue: blog.samaltman.com
   parser: posthaven
   ghostwriting_risk: low
-- doc_id: altman_blog_helion-needs-you
-  url: https://blog.samaltman.com/helion-needs-you
-  stratum: secondary
-  genre: blog
-  venue: blog.samaltman.com
-  parser: posthaven
-  ghostwriting_risk: low
-  notes: 'BORDERLINE: product/company/recruiting announcement on personal blog (possible corporate PR) - Lucas to decide'
-- doc_id: altman_blog_dall-star-e-2
-  url: https://blog.samaltman.com/dall-star-e-2
-  stratum: secondary
-  genre: blog
-  venue: blog.samaltman.com
-  parser: posthaven
-  ghostwriting_risk: low
-  notes: 'BORDERLINE: product/company/recruiting announcement on personal blog (possible corporate PR) - Lucas to decide'
-- doc_id: altman_blog_helion
-  url: https://blog.samaltman.com/helion
-  stratum: secondary
-  genre: blog
-  venue: blog.samaltman.com
-  parser: posthaven
-  ghostwriting_risk: low
-  notes: 'BORDERLINE: product/company/recruiting announcement on personal blog (possible corporate PR) - Lucas to decide'
 - doc_id: altman_blog_the-strength-of-being-misunderstood
   url: https://blog.samaltman.com/the-strength-of-being-misunderstood
   stratum: secondary
@@ -270,14 +222,6 @@ docs:
   venue: blog.samaltman.com
   parser: posthaven
   ghostwriting_risk: low
-- doc_id: altman_blog_join-the-yc-software-team
-  url: https://blog.samaltman.com/join-the-yc-software-team
-  stratum: secondary
-  genre: blog
-  venue: blog.samaltman.com
-  parser: posthaven
-  ghostwriting_risk: low
-  notes: 'BORDERLINE: product/company/recruiting announcement on personal blog (possible corporate PR) - Lucas to decide'
 - doc_id: altman_blog_quora
   url: https://blog.samaltman.com/quora
   stratum: secondary
@@ -932,7 +876,7 @@ docs:
   - Sam Altman
   transcript_quality: published
   notes: raw is the publisher's WebVTT caption file linked from https://stripe.com/sessions/2026/a-conversation-with-sam-altman ; captions carry anonymous voice IDs <v 0>/<v 1>; mapping 1=Altman set by
-    hand (voice 0 opens the event as host, voice 1 replies 'It's a busy week, but I'm happy to be here') - Lucas to confirm; date = uploadDate in the session page VideoObject JSON-LD
+    hand (voice 0 opens the event as host, voice 1 replies 'It's a busy week, but I'm happy to be here') (confirmed by Lucas 2026-12-09); date = uploadDate in the session page VideoObject JSON-LD
 - doc_id: altman_essay_startup_playbook
   url: https://playbook.samaltman.com/
   stratum: secondary
@@ -957,3 +901,146 @@ docs:
   venue: ia.samaltman.com
   parser: trafilatura
   ghostwriting_risk: low
+- doc_id: altman_sj_openai_podcast_ep1
+  url: https://singjupost.com/transcript-sam-altman-on-agi-gpt-5-and-whats-next-the-openai-podcast-ep-1/
+  stratum: core
+  genre: interview
+  venue: OpenAI Podcast ep. 1 (Andrew Mayne)
+  parser: singjupost
+  target: &id001
+  - Sam Altman
+  - SAM ALTMAN
+  - Altman
+  - ALTMAN
+  transcript_quality: auto
+  notes: company-produced podcast
+- doc_id: altman_sj_huge_conversations
+  url: https://singjupost.com/transcript-openai-ceo-sam-altmans-interview-on-huge-conversations-podcast/
+  stratum: core
+  genre: interview
+  venue: Huge Conversations (Cleo Abram)
+  parser: singjupost
+  target: *id001
+  transcript_quality: auto
+- doc_id: altman_sj_berman_rsi
+  url: https://singjupost.com/sam-altman-on-rsi-ai-consciousness-openais-new-hardware-transcript/
+  stratum: core
+  genre: interview
+  venue: Matthew Berman interview
+  parser: singjupost
+  target: *id001
+  transcript_quality: auto
+- doc_id: altman_sj_g20
+  url: https://singjupost.com/transcript-sam-altman-interview-on-openai-new-ai-model-and-global-growth-g20-innovation-summit/
+  stratum: core
+  genre: interview
+  venue: G20 Innovation Summit interview
+  parser: singjupost
+  target: *id001
+  transcript_quality: auto
+- doc_id: altman_sj_tucker_carlson
+  url: https://singjupost.com/transcript-openai-ceo-sam-altmans-interview-on-tucker-carlson-show/
+  stratum: core
+  genre: interview
+  venue: The Tucker Carlson Show
+  parser: singjupost
+  target: *id001
+  transcript_quality: auto
+- doc_id: altman_sj_raj_shamani
+  url: https://singjupost.com/fo583-raj-shamani-w-sam-altman-ai-revolution-superintelligence-future-of-humanity-transcript/
+  stratum: core
+  genre: interview
+  venue: 'Figuring Out (Raj Shamani) #583'
+  parser: singjupost
+  target: *id001
+  transcript_quality: auto
+- doc_id: altman_sj_dreamforce2026
+  url: https://singjupost.com/transcript-marc-benioff-interviews-sam-altman-at-dreamforce-2026/
+  stratum: core
+  genre: interview
+  venue: Dreamforce 2026 (Marc Benioff)
+  parser: singjupost
+  target: *id001
+  transcript_quality: auto
+  notes: on-stage at a corporate conference
+- doc_id: altman_sj_fed_bowman
+  url: https://singjupost.com/feds-michelle-bowman-interviews-openai-ceo-sam-altman-transcript/
+  stratum: core
+  genre: interview
+  venue: Federal Reserve conference (Michelle Bowman)
+  parser: singjupost
+  target: *id001
+  transcript_quality: auto
+- doc_id: altman_sj_ted2025_live
+  url: https://singjupost.com/transcript-of-openais-sam-altman-on-the-future-of-ai-safety-and-power-live-at-ted2025/
+  stratum: core
+  genre: interview
+  venue: TED2025 live interview (Chris Anderson)
+  parser: singjupost
+  target: *id001
+  transcript_quality: auto
+- doc_id: altman_sj_future_harder_to_predict
+  url: https://singjupost.com/transcript-openais-sam-altman-on-why-the-future-is-getting-harder-to-predict/
+  stratum: core
+  genre: interview
+  venue: 'interview: why the future is getting harder to predict'
+  parser: singjupost
+  target: *id001
+  transcript_quality: auto
+- doc_id: altman_sj_how_to_win
+  url: https://singjupost.com/sam-altman-how-to-win-when-ai-changes-everything-transcript/
+  stratum: core
+  genre: interview
+  venue: 'interview: how to win when AI changes everything'
+  parser: singjupost
+  target: *id001
+  transcript_quality: auto
+- doc_id: altman_sj_openai_origins_hardware
+  url: https://singjupost.com/sam-altman-the-future-of-openai-chatgpts-origins-and-building-ai-hardware-transcript/
+  stratum: core
+  genre: interview
+  venue: 'interview: future of OpenAI, ChatGPT origins, AI hardware'
+  parser: singjupost
+  target: *id001
+  transcript_quality: auto
+- doc_id: altman_sj_lex367_thirdparty
+  url: https://singjupost.com/sam-altman-gpt-4-chatgpt-and-the-future-of-ai-transcript/
+  stratum: core
+  genre: interview
+  venue: 'Lex Fridman Podcast #367 (third-party transcript)'
+  parser: singjupost
+  target: *id001
+  transcript_quality: auto
+  start_regex: The following is a conversation with
+  date: '2023-03-25'
+  notes: 'episode date from lexfridman.com/sam-altman/ (posted March 25, 2023); lexfridman.com publishes no transcript for #367'
+- doc_id: altman_sj_talks_at_google
+  url: https://singjupost.com/sam-altman-the-winding-path-of-progress-talks-at-google-full-transcript/
+  stratum: core
+  genre: interview
+  venue: 'Talks at Google: The Winding Path of Progress'
+  parser: singjupost
+  target: *id001
+  transcript_quality: auto
+dropped:
+- doc_id: altman_blog_sora-update-number-1
+  url: https://blog.samaltman.com/sora-update-number-1
+  reason: product/company/recruiting announcement (corporate PR); dropped by Lucas 2026-12-09
+- doc_id: altman_blog_sora-2
+  url: https://blog.samaltman.com/sora-2
+  reason: product/company/recruiting announcement (corporate PR); dropped by Lucas 2026-12-09
+- doc_id: altman_blog_gpt-4o
+  url: https://blog.samaltman.com/gpt-4o
+  reason: product/company/recruiting announcement (corporate PR); dropped by Lucas 2026-12-09
+- doc_id: altman_blog_helion-needs-you
+  url: https://blog.samaltman.com/helion-needs-you
+  reason: product/company/recruiting announcement (corporate PR); dropped by Lucas 2026-12-09
+- doc_id: altman_blog_dall-star-e-2
+  url: https://blog.samaltman.com/dall-star-e-2
+  reason: product/company/recruiting announcement (corporate PR); dropped by Lucas 2026-12-09
+- doc_id: altman_blog_helion
+  url: https://blog.samaltman.com/helion
+  reason: product/company/recruiting announcement (corporate PR); dropped by Lucas 2026-12-09
+- doc_id: altman_blog_join-the-yc-software-team
+  url: https://blog.samaltman.com/join-the-yc-software-team
+  reason: product/company/recruiting announcement (corporate PR); dropped by Lucas 2026-12-09

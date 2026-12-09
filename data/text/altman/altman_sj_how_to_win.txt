@@ -1,0 +1,140 @@
+Hey, Nikhil, how are you?
+
+Sorry I’m late. I got caught up in getting ready for the launch tomorrow and lost track of time and excitement with the final results.
+
+It is a very hectic day.
+
+So, yeah, there’s all these ways we can talk about, you know, it’s better at this metric or it can do this amazing coding demo that GPT-4 couldn’t. But the thing that has been most striking for me is in ways that are both big and small, going back from GPT-5 to our previous generation model is just so painful. It’s just worse at everything.
+And I’ve taken for granted that there is a fluency and a depth of intelligence with GPT-5 that we haven’t had in any previous model. It’s an integrated model, so you don’t have to pick in our model switcher and know if you should use GPT-4o or o3 or o4 mini or any of the complicated things. It’s just one thing that works and it is like having PhD level experts in every field available to you 24/7 for whatever you need, not only to ask anything, but also to do anything for you.
+So if you need a piece of software created, it can kind of do it from scratch all at once. If you need a research report on some complicated topic, it can do that for you. If you needed to plan an event for you, it could do that too.
+
+It’s much better at things like that. The robustness and reliability has greatly increased and that’s very helpful for agentic workflows. So I’m very impressed by how long and complex of a task it can carry out.
+
+First of all, I think this is probably the most exciting time to be starting out one’s career maybe ever. I think that 25-year-old in Mumbai can probably do more than any previous 25-year-old in history could. It’s really amazing what you can do with a tool like this.
+I felt the same way when I was 25 and the tools then were not as amazing as tools we have now, but we had the computer revolution and we could do things. A 25-year-old then could do things that no 25-year-old in history before would have been able to and now that’s happening in a huge way.
+So whether you want to start a company or be a programmer or go work in any other industry, you know, create new media, whatever it is. The ability for one person to use these tools and have great ideas and implement them with what would have taken decades of experience or teams of people is really quite remarkable.
+In terms of particular industries, I am very excited about what AI is going to mean for science and the amount of science that one person will be able to discover and the rate at which they can do that. Clearly it’s transforming what it means to program computers in a huge way and people will be able to create completely new kinds of software and at huge new scale.
+Definitely for startups, you know, if you have an idea for a new business, the ability for a very tiny team to do a huge amount of work is great. But it feels like this is just now a very open canvas. People are limited to a degree that they’ve never been before only by the quality and creativity of their ideas. And you have these incredible tools to help you realize them.
+
+GPT-5 does feel to us like it’s going to be another big step forward in how people use these systems. The level of capability, the level of robustness, the reliability and the ability to use this just for a lot of tasks in life to create software, to answer questions, to learn to work more efficiently.
+Each time we’ve had one of these, we have been amazed by the human potential it unlocks. And in particular India is now our second largest market in the world. It may become our largest. We’ve taken a lot of feedback from users in India about what they’d like from us. Better support for languages, more affordable access, much more. And we’ve been able to put that into this model and upgrades to ChatGPT. So we’re committed to continuing to work on that.
+But every time we’ve had a major leap forward in how the capability we can bring to users, we’ve been amazed by what those 25-year-olds go off and do in terms of creating new companies or learning better, getting better medical advice or whatever else.
+
+I think you could build an entire startup way more efficiently than you ever could before. Now this is obviously I’m biased because this is near and dear to my heart but the fact that as a 25-year-old in India or anywhere else, maybe with a couple of friends, maybe just by yourself, you could use GPT-5 to help you write the software for a product much more efficiently, help you handle customer support, help you write marketing and communications plans, help you review legal documents, all of these things that would have taken a lot of people and a lot of expertise. And you now have GPT-5 to help you do all of this, that’s pretty amazing.
+
+I think the most important specific thing to study is just getting really good at using the new AI tools. I think learning is valuable for its own sake. And learning to learn is this meta skill that will serve you throughout life. And whether you’re learning computer engineering or biology or any other field, if you get good at learning things, you can learn new things quickly.
+But fluency with the tools is really important. When I was in college or in high school, it seemed to me that the obvious thing to do was learn to program. And I didn’t know exactly what I was going to use that for, but there was this new frontier that seemed very high leverage and important to get good at. And right now, learning how to use AI tools is probably the most important specific hard skill to learn.
+And the difference between people who are really good at really AI native and think of everything in terms of those tools and don’t is huge. There’s other general skills learning, to be adaptable and resilient, which I think is something really learnable that’s quite valuable. In a world that’s changing so fast, learning how to figure out what people want is really quite important.
+Before this, I used to be a startup investor and people would ask me what the most important thing for startup founders to figure out was. And my predecessor, Paul Graham, had this answer that has always stuck with me for people and it became the motto for Y Combinator, which is “make something people want.” And that sounds like such an easy instruction. I have watched so many people try so hard to learn how to figure that out and fail. And then I’ve watched many people work really hard to learn how to do that and get great at it over a career. So that’s something as well.
+But in terms of the specifics, are you supposed to take the biology class or the physics class? I don’t think it matters right now.
+
+Well, one great thing to do, GPT-5 is quite good at helping to create small pieces of software very quickly and much better than any model that I’ve used. And in the last few weeks I have surprised myself how much I’ve used it to create a piece of software to solve some little problem that I have in my life.
+And it’s been an interesting creative process because I’ll ask it for a first draft, I’ll start using that, and then I’ll say, “Hey, with this feature it would be better,” or “with this other thing I’d be able to do something differently” or “I have started using it and realized that with my workflow I really needed this.” And by putting more and more of the things that I have to do in this kind of a workflow, that’s been a very interesting way for me to learn how to use this.
+
+That was very nice of him. I remember that. I certainly remember the time feeling that it was very deeply undeserved, but grateful that he said that. I mean, there’s a lot of people who are starting great companies. We got lucky here in many ways. We’ve also worked super hard.
+Maybe the one thing that I think we have done here well is to take a very long time horizon and think very independently. When we started, it was four and a half years before we had our first product and it was very uncertain. We were just doing research, trying to figure out how to get AI to work. And we had very different ideas than the rest of the world. But I think that ability to sort of trust our own conviction over a long time horizon without a lot of external feedback was very helpful.
+
+Oh, sorry, I thought you were asking about OpenAI me when I was 19. I barely remember that. I don’t know, I was a naive 19-year-old that didn’t really know what he was doing. And this is not false modesty. My own self, I think I’ve done impressive things now, but my own self conception at 19 was deeply unsure of myself and very unimpressive.
+
+I’m not sure it’s apt for either one, but when I was 19, to go back to what you said, I assumed that the people running these big tech companies really had it all figured out. And there were adults in the room, and somebody had a plan, and there were these people that were way different than me that understood how to do things and had this. The companies were running very well, and there was not much drama, and everything was being handled by the adults.
+And now that I’m supposed to be the adult in the room, I will tell you, I think no one has a plan. No one really has it all working smoothly. Everyone, or at least I am figuring out as they go.
+
+You know, you have things you want to build, and then things go wrong and you bet on the wrong people or the right people, and you get a technological breakthrough here or you don’t there, and you just keep putting one foot in front of another and you put your head down and work.
+And you have these tactics that some of them become great strategies. Some of them don’t. You try something and the market reacts in some way, or your competitors react in some way, and you do something else. And now my conception is everybody is kind of figuring it out as they go. Everybody is learning on the job. And I don’t think that’s false humility. I think that’s just the way the world works. And it’s a little strange to be on this side of it, but that is what it seems like.
+
+You mean, should someone project that image? I mean, I certainly have a very negative reaction to people who are projecting certainty and confidence when they don’t really know what’s going to happen. And the reason is not just because it’s annoying, which it is, but also because I think if you have that kind of a mindset, it is harder to have the culture of intellectual openness and to sort of listen to other viewpoints and make good decisions.
+A thing I say all the time to people is no one knows what happens next. And the more you forget that and the more you’re like, “I am smarter than everybody else. I have a master plan. I’m not going to pay attention to what my users are saying or where the technology takes us or how the world is reacting. But I know better and the world doesn’t know as much.” I think you just make worse decisions.
+So having that kind of open mindset and the sort of curiosity and willingness to adapt to new data and change your mind, I think that’s super important. The number of times we have thought we knew something to get smacked in the face by reality here has been a lot. And one of our strengths as a company is when that happens, we change what we’re going to do. That’s been really great and a big part of what’s helped us succeed.
+So maybe there are other ways to succeed and maybe projecting a ton of bravado into the world works. But the best founders that I have watched up close throughout my career have all been more like the sort of quick learning and adapting style.
+
+I have a lot of data points on it, at least. Yeah.
+
+We did.
+
+It is my favorite thing ever. But I mean, I know that I have nothing that is not a cliche to say here. But it is the coolest, most amazing, most emotionally overwhelming in the best ways and hard ways to experience every. Everything everyone said about how great it is, how intense it is, how it’s a kind of love you didn’t know you could feel. It’s all true. I have nothing to add other than I strongly recommend it and I think it’s been really wonderful. It’s amazing.
+
+Family has always been an incredibly important thing to me. And it just felt like the most and I didn’t even know how much I underestimated what it was actually going to be like. But it felt like the most important and meaningful and fulfilling thing I could imagine doing. And it has so far, so early, exceeded all expectations.
+
+I don’t know. There’s this seems like a thing that is so deep it’s difficult to put into words. But I feel confident, everyone I know, looking back on their life, who has had a great career and had a family, has either said, “I’m so glad I took the time to have kids. That was one of the most important things I’ve ever done, the best things I’ve ever done,” or they’ve said, “That was by far the best thing I’ve ever done. That was way more important than any of the work I ever did.”
+And I was willing to take the leap of faith that that would be true for me too. And it certainly seems like it will be. It’s yeah, it is. And if it is just a biological hack, I don’t care. I’m so happy. But it, there’s a sense of responsibility and kind of family is the word that keeps coming to mind. That is just really great.
+
+Yeah. I hope that creating family, creating community, whatever you want to call it, will become far more important in a sort of post AGI world. I think it’s a real problem for society that those things have been in retreat. I think that that just feels strictly bad to me. I have, I don’t. I’m obviously not sure why that’s been happening, but I hope we’ll really reverse course on that.
+And in a world where people have more abundance, more time, more sort of resources and potential and ability, I think it’s pretty clear that family and community are two of the things that make us the happiest. And I hope we will turn back to that.
+
+I do sort of think that human demand, desire, ability to play status games, whatever is, is it seems pretty limitless. I don’t think that’s necessarily bad or not all bad. But yeah, I think we will figure out new things to want and new things to compete over.
+
+I would bet not. I don’t think that will happen. I think this will be a much more distributed thing. But if for some reason that did happen, I think society would say we don’t think so. Like let’s figure out, let’s figure out something to do here.
+My the analogy I like most for AI is the transistor, which was this really important scientific discovery that for a while looked like it was going to capture a ton of the value and then turned out to be something that just gets built into tons of products and services. And you don’t really think about the fact that you’re using transistors all day long. It’s just kind of in everything. And all these companies make incredible products and profits from it in this very distributed way.
+So I would guess that’s what happens. And it’s not like one company is ever half of global GDP. I, at one point I did worry that that might happen, but I think that was a naive take.
+
+I don’t know if something will get nationalized. I don’t know if the world will officially turn towards socialism, but I expect that, I expect that social support or redistribution or whatever you want to call it will increase over time as society gets richer and as sort of the technological landscape shifts.
+I don’t know what way it’s going to happen and I expect in different countries it’ll happen in different ways. I think you’ll see experimentation of new kinds of sovereign wealth funds, new kinds of Universal Basic Income ideas, redistribution of AI compute. I don’t know exactly what, but I suspect we’ll see a lot of experimentation.
+
+The idea was could we, we have all this AI coming. We really want to care about humans is special. Can we find a way to a privacy preserving way to identify unique humans and then create a new network and a new currency around that? So it’s a very interesting experiment. Still early, but growing quite fast.
+
+I feel confused about this. I think if you look at the basic economic principles, it’s supposed to be hugely deflationary. And yet if the world decides that building out AI computer today is super important to things tomorrow, maybe something very strange happens with the economy and maybe capital is really, really important because every piece of compute is so valuable.
+I was asking someone at dinner the other night if they thought that interest rates should be minus 2% or 25%. And he kind of laughed. He’s like, “Well, that’s a ridiculous question. It has to be.” And then he stopped and said, “Actually, I’m not sure.” So I think it’s yeah, it should be deflationary eventually, but I could see it being weird in the short term.
+
+Eventually? But I’m not sure. And maybe it’s just we’re in this massive expansionary time where you’re trying to build the Dyson sphere in the solar system and you’re borrowing money at crazy rates to do that, and then there’s more expansion beyond and more and more and I don’t know. I find it very hard to see more than a few years in the future at this point.
+
+Yeah.
+
+Maybe not. I mean, deflate. In a deflationary world, some things can face huge deflationary pressure and others can be the sink for all of the extra capital. So I’m actually not sure they do go down in a deflationary world. I would bet they go up, actually.
+
+Because the extra, the excess capital has to flow somewhere.
+
+Yeah. So 20 kettles doesn’t help you. But even if you’re only going to spend two hours a day playing video games or whatever and that amount of time is fixed and so you don’t need 20 hours worth of video games, if that two hours of games gets better and more entertaining forever and ever and ever and just keeps getting more and more compelling, that still has value to you.
+And I think there are a lot of categories where we will find that people can just get much better stuff even if they don’t necessarily get more of them. I think we’ll see this in a really big way.
+
+Some of them yes and some of them no. And it’s like sometimes you can obviously predict when one is going to go one way or the other and sometimes it really depends on the choices the company makes down the line.
+The main thing I would say is using AI itself does not create a defensible business. You see this with every technology boom where people are like, “Well, I must startup doing X and because I’m using the latest technology trend, the normal rules of business don’t apply to me.” And that’s never true.
+You’ve always got to parlay that advantage that comes from using the new technology into a durable business with real value that gets created. And it’s kind of a race against the clock to do that. So you can definitely build an amazing thing with AI, but then you have to go build a real defensible layer around it.
+
+I’d come back to that example of the transistor. We are building this general purpose technology that you can integrate into something in a lot of ways, but we keep following our equivalent of Moore’s Law. And the general capability keeps going up.
+If you build a business that gets better when the model gets better, then you should keep doing well if we continue to make progress. If you build a business where, when the model gets better, your business gets worse because the wrapper was too thin or whatever, then that’s probably bad in the same way that it’s been bad in other technology revolutions.
+So there are clearly companies building on top of AI models that are creating huge value and very deep relationships with their customers for themselves. Cursor is like a recent example of a company that is just exploding in popularity and I think really durable relationships with their customers. And then there’s many others that don’t. And that’s always the case.
+It does seem to me like there are more companies getting created now than in previous technological revolutions that feel like they have a chance at real durability. Maybe an example we could use to ground this is when the iPhone first came out and the app store first came out, the first set of apps were pretty light and a lot of them ended up being features that kind of made it into future versions of iOS.
+You could sell a flashlight for a dollar that turn on the flash on your phone, and you made a lot of dollars doing that. But it wasn’t sticky because eventually Apple just added that into the operating system where it belonged. But if you started something that was complicated and the iPhone was just an enabler for it, like Uber, that was a very valuable long term thing to do.
+And in the early days, like the GPT-3 days, I think you had a lot of kind of toy applications, as you should, many of which didn’t need to be standalone companies or products. But now as the market’s matured, you’re really seeing some of these more durable businesses form.
+
+Yeah, generally I agree with that.
+
+Yeah, that’s a good point. I think so. I think the thing I’m thinking is how much will the models learn to do that? You want to be contrarian and right. Most of the time you’re contrarian, you’re contrarian and wrong, and that’s not that helpful.
+But yeah, I bet the ability to come up with the kind of contrarian right idea that the models today just can’t do it all and maybe they’ll get better at at some point. That value of that should go up over time. Getting good at doing things models can’t do seems like an obvious increase in value.
+
+Look, the models are going to be much smarter than we are, but there’s a lot of things that people care about that have nothing to do with intelligence. Maybe there can be an AI podcast host that is much better than you at asking interesting questions and engaging, whatever. And I personally don’t think that podcast host, that AI podcast host is likely to be more popular than you.
+People really care about other humans. This is very deep. People want to know a little bit about your life story, what got you here. They want to be able to talk to other people about this shared sense of who you are. And there’s some cultural and social value in that. We are obsessed with other people.
+
+I think that’s also deep in our biology. And again, earlier comment, you don’t fight things that are deep in biology. I mean, I think it makes a ton of sense of why we would evolve that way. But here we are, so we’re going to keep caring about real people. And even if the AI podcast host is much smarter than you, I think it’s very unlikely he’ll be more popular than you.
+
+I don’t know if it’s stupider or smarter that has the novelty, but I think being a real person in a world of unlimited AI content will increase in value.
+
+I mean certainly real people do screw up. So maybe that’s part of what we associate with a real person. I’m not sure, but I do think we just knowing that it’s a real person or not, we really extremely care about.
+
+So with GPT-5, you have something that is incredibly smart in a lot of domains. At tasks that take seconds to a few minutes, it’s very superhuman at knowledge, at pattern recognition, at recall on these shorter term tasks. But in terms of figuring out what questions to ask or to work on something over a very long period of time, we are definitely not close to human performance.
+And an interesting example that one of our researchers gave me recently is if you look at our performance in math, a couple of years ago we could solve math problems that would take an expert human a few minutes to solve. Recently we got gold level performance on the International Math Olympiad. Each of those problems takes about an hour and a half. So we’ve gone from a thinking horizon of a few minutes to an hour and a half.
+To prove an important new mathematical theorem maybe takes a thousand hours. And you can predict when we can do a thousand hour problem, but certainly in the world today we cannot at all. And so that’s another dimension where AI can’t do it.
+
+I think it will be incredibly important in a couple of years. I think one of the things that is going to feel most AGI like is seeing robots just walk by you on the street doing kind of normal day to day tasks.
+
+Well, you can certainly have non humanoid forms, but the world is really built for humans. Door handles, steering wheels and cars, factories. A lot of this is built for we built it for our own kind of morphology. So there will of course be other specialized robots too. But the world is built and I hope stays built for us. So robots that match that form factor seems like a good idea.
+
+Well, eventually, once you build enough robots, they can make more copies of themselves. But in the short term, I think you probably have to find some really good partners that know a lot about manufacturing and we’re interested in robots, so we’re thinking about this and it’s definitely a new skill for us to learn.
+
+One of the things that I think will be defining about the difference of AI versus the sort of previous way we’ve been using computers and technology is you really want AI to have as much context as possible, do stuff for you and be proactive.
+So a computer or a phone, it’s kind of either on or off. It’s in your pocket or it’s in your hand and you’re using it. But you might want AI to just be a companion with you throughout your day and alerting you in different ways when it can do something to help you or when there’s something really important you need to know or reminding you of something that you said you needed to do earlier in the day.
+And the current form factors of computers are, I think, not quite right for that. They do have this either on or off binary that I think isn’t quite what we want for the sort of sci-fi dream of the AI companion. So the form factor that enables that you could imagine a lot of things. There’s people talking about glasses and wearables and little things that sit on your table and I think the world will experiment with a lot of those.
+But this idea of sort of ambiently aware physical hardware that feels like it’s going to be important.
+
+So we’ll try multiple products, but I think this idea of trying to build hardware that an AI companion can sort of embody itself in will be an important thread.
+
+It certainly helps a lot. I suspect that we’ve already done sufficient damage to the climate. We’re going to have to undo some damage, too, even if we got to switch to fusion right away. But it would certainly be a great step forward.
+
+As I mentioned earlier, I think India may be our largest market in the world at some point in the not very distant future. The excitement, the embrace of AI in India and the ability for Indian people to use AI to just sort of leapfrog into the future and invent a totally new and better way of doing things, and the economic benefits that come from that, the societal benefits.
+If there is one large society in the world that seems most enthusiastic to transform with AI right now, it’s India. And the energy is incredible. I’m looking forward to coming soon. And it’s really quite amazing to watch. The momentum is unmatched anywhere in the world.
+
+That was what I meant. There’s lots of things happening there already. But that was the thing I meant. I think that’s really happening already in a big way. The entrepreneurial energy around building with AI in India is quite amazing, and we hope to see much more of it.
+
+Great for doing this. Thank you for having me.
+
+Appreciate it.

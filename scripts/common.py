@@ -30,7 +30,6 @@ SPEAKERS = {
     "sacks": ("David Sacks", "comparison", "P4"),
     "hughes": ("Chris Hughes", "gay", "P5"),
     "moskovitz": ("Dustin Moskovitz", "comparison", "P5"),
-    "musk": ("Elon Musk", "case_study", ""),
 }
 
 

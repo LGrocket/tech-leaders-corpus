@@ -1,0 +1,221 @@
+Absolutely.
+
+Okay.
+
+It does seem like it.
+
+Fantastic.
+
+First of all, one important takeaway is you can have an AI system that can do all those amazing things you just said and it clearly does not replicate a lot of what humans are good at doing, which I think says something about the value of SAT tests or whatever else.
+But I think had you gone back to if we were having this conversation the day of GPT-4 launch and we told you how GPT-4 did at those things, you were like, “Oh man, this is going to have huge impacts and some negative impacts on what it means for a bunch of jobs or what people are going to do and this is a bunch of positive impacts” that you might have predicted that haven’t yet come true.
+And so there’s something about the way that these models are good that does not capture a lot of other things that we need people to do or care about people doing. And I suspect that same thing is going to happen again with GPT-5. People are going to be blown away by what it does. It’s really good at a lot of things and then they will find that they want it to do even more.
+People will use it for all sorts of incredible things. It will transform a lot of knowledge work, a lot of the way we learn, a lot of the way we create. But we people, society will co-evolve with it to expect more with better tools.
+So yeah, I think this model is quite remarkable in many ways, quite limited in others. But the fact that for 3-minute, 5-minute, 1-hour tasks that an expert in a field could maybe do or maybe struggle with, the fact that you have in your pocket one piece of software that can do all of these things is really amazing.
+I think this is unprecedented at any point in human history that a technology has improved this much this fast. And the fact that we have this tool now, we’re living through it and we’re kind of adjusting step by step. But if we could go back in time five or 10 years and say this thing was coming, we would be like, “Probably not.”
+
+The thing that I am most excited about is this is a model for the first time where I feel like I can ask kind of any hard scientific or technical question and get a pretty good answer.
+And I’ll give a fun example: actually when I was in junior high, or maybe it was ninth grade, I got a TI-83, this old graphing calculator. And I spent so long making this game called Snake. It was a very popular game with kids in my school. And I was proud when it was done. But programming on a TI-83 was extremely painful. It took a long time. It was really hard to debug and whatever.
+And on a whim, with an early copy of GPT-5, I was like, “I wonder if it can make a TI-83 style game of Snake.” And of course it did that perfectly in seven seconds. And then I was like, “Okay, am I supposed to be… Would my 11-year-old self think this was cool or miss something from the process?” And I had three seconds of wondering like, “Oh, is this good or bad?”
+And then I immediately said, “Actually now I’m missing this game. I have this idea for a crazy new feature. Let me type it in,” it implements it and the game live updates. And I’m like, “Actually I’d like it to look this way. Actually I’d like to do this thing.”
+And I had this experience that reminded me of being 11 and programming again where I was just like, “I can now… I want to try this. Now I have this idea,” but I could do it so fast and I could express ideas and try things and play with things in such real time. I was like, “Oh man.”
+I was worried for a second about kids missing the struggle of learning to program in this sort of stone age way.
+So this idea that GPT-5 can just not only answer all these hard questions for you, but really create on-demand, almost instantaneous software that’s, I think that’s going to be one of the defining elements of the GPT-5 era in a way that did not exist with GPT-4.
+
+It’s different. I mean, there are some people who are clearly using ChatGPT not to think, and there are some people who are using it to think more than they ever have before. I am hopeful that we will be able to build the tool in a way that encourages more people to stretch their brain with it a little more and be able to do more.
+And I think that society is a competitive place. If you give people new tools, in theory, maybe people just work less, but in practice, it seems like people work ever harder and the expectations of people just go up.
+So my guess is that, like other tools, like other pieces of technology, some people will do more and some people will do less. But certainly for the people who want to use ChatGPT to increase their cognitive time under tension, they are really able to. And I take a lot of inspiration from what the top 5% of most engaged users do with ChatGPT. It’s really amazing how much people are learning and doing and outputting.
+
+What do you think so far?
+
+I have been most impressed by the coding tasks. I mean, there’s a lot of other things it’s really good at, but this idea of the AI can write software for anything, and that means that you can express ideas in new ways that the AI can do very advanced things.
+In some sense, you could ask GPT-4 anything. But because GPT-5 is so good at programming, it feels like it can do anything. Of course it can’t do things in the physical world, but it can get a computer to do very complex things. And software is this super powerful way to control some stuff and actually do some things. So that, for me, has been the most striking.
+It’s much better at writing. So there’s this whole thing of “AI slop” – AI writes in this kind of quite annoying way. And we still have the em dashes and GPT-5. A lot of people like the em dashes, but the writing quality of GPT-5 has gotten much better. We still have a long way to go. We want to improve it more.
+But a thing we’ve heard a lot from people inside of OpenAI is that they started using GPT-5, they knew it was better on all the metrics, but there’s this nuanced quality they can’t quite articulate. But then when they have to go back to GPT-4 to test something, it feels terrible. And I don’t know exactly what the cause of that is, but I suspect part of it is the writing feels so much more natural and better.
+
+This will be a good one, I’m sure.
+
+I would say most people will agree that that happens at some point over the next two years. But the definition of “significant” matters a lot. And so some people significant might happen in early 2025, some people might, maybe not until late 2026, sorry, early 2026, maybe some people not until late 2027. But I would bet that by late 2027, most people agree that there has been an AI-driven significant new discovery.
+And the thing that I think is missing is just the kind of cognitive power of these models. A framework that one of the researchers said to me that I really liked is, a year ago we could do well on basic high school math competition problems that might take a professional mathematician seconds to a few minutes. We very recently got an IMO gold medal. That is a crazy difficult…
+
+That’s kind of like the hardest competition math test. This is something that the very, very top slice of the world, many, many professional mathematicians wouldn’t solve a single problem. And we scored at the top level. Now there are some humans that got an even higher score in the gold medal range. But this is a crazy accomplishment.
+And these, each of these problems, six problems over nine hours. So hour and a half per problem for a great mathematician. So we’ve gone from a few seconds to a few minutes to an hour and a half. Maybe to prove a significant new mathematical theorem is a thousand hours of work for a top person in the world. So we’ve got to go from another significant gain. But if you look at our trajectory, you can say, “Okay, we’re getting to that. We have a path to get to that time horizon. We just need to keep scaling the models.”
+
+If we had a system that could do better research, better AI research than say the whole OpenAI research team, like if we were willing, if we said, “Okay, the best way we can use our GPUs is to let this AI decide what experiments we should run smarter than the whole brain trust of OpenAI.” And if that same system could do a better job running OpenAI than I could. So you have something that’s better than the best researchers, better than me at this, better than other people at their jobs, that would feel like superintelligence to me.
+
+And now it kind of does, but you can see it through the fog.
+
+Interesting question. If we think about that forward, if we think of where we are now. Should this, if we never got another piece of physics data?
+
+Do we expect that a really good superintelligence could just think super hard about our existing data and maybe solve high energy physics with no new particle accelerator? Or does it need to build a new one and design new experiments? Obviously we don’t know the answer to that. Different people have different speculation.
+But I suspect we will find that for a lot of science, it’s not enough to just think harder about data we have, but we will need to build new instruments, conduct new experiments, and that will take some time. The real world is slow and messy. So I’m sure we could make some more progress just by thinking harder about the current scientific data we have in the world. But my guess is to make the big progress, we’ll also need to build new machines and run new experiments, and there will be some slowdown built into that.
+
+Or if we go back to this kind of timeline question, we could maybe say that AI systems are superhuman on one minute tasks, but a long way to go to the thousand hour tasks. And there’s a dimension of human intelligence that seems very different than AI systems when it comes to these long horizon tasks. Now, I think we will figure it out, but today it’s a real weak point.
+
+I’m going to accept as axioms those definitions. I’m not sure if I agree with them, but in interest of time, I will just take them and go with it.
+I have been surprised, I think many other people have been surprised too, about how fluent AI is at adapting to different cultural contexts and individuals. One of my favorite features that we have ever launched in ChatGPT is the sort of enhanced memory that came out earlier this year. It really feels like my ChatGPT gets to know me and what I care about and my life experiences and background and the things that have led me to where they are.
+A friend of mine recently who’s been a huge ChatGPT user, so he’s got a lot of his life into all these conversations. He gave his ChatGPT a bunch of personality tests and asked them to answer as if they were him. And it got the same scores he actually got, even though he’d never really talked about his personality.
+And my ChatGPT has really learned over the years of me talking to it about my culture, my values, my life. And I have used, I sometimes will use it in, I’ll use a free account just to see what it’s like without any of my history. And it feels really, really different. So, yeah, I think we’ve all been surprised on the upside of how good AI is at learning this and adapting.
+
+I think everyone will use the same fundamental model, but there will be context provided to that model that will make it behave in sort of personalized way they want, their community wants, whatever.
+
+Yes.
+
+I mean, I can give all sorts of literal answers to that question. We could be cryptographically signing stuff and we could decide who we trust their signature, if they actually film something or not.
+But my sense is what’s going to happen is it’s just going to gradually converge. Even a photo you take out of your iPhone today, it’s mostly real, but it’s a little not. There’s some AI thing running there in a way you don’t understand and making it look a little bit better. And sometimes you see these weird things where the moon… But there’s a lot of processing power between the photons captured by that camera sensor and the image you eventually see.
+And you’ve decided it’s real enough, or most people decided it’s real enough, but we’ve accepted some gradual move from when it was photons hitting the film in a camera. And if you go look at some video on TikTok, there’s probably all sorts of video editing tools being used to make it better than real. Look better. Or it’s just whole scenes are completely generated or some of the whole videos are generated like those bunnies on that trampoline.
+And I think that the sort of threshold for how real does it have to be to consider to be real will just keep moving.
+
+Yeah, I mean media is always a little bit real and a little bit not real. We watch a sci-fi movie. We know that didn’t really happen. You watch someone’s beautiful photo of themselves on vacation on Instagram. Okay, maybe that photo was literally taken. But there’s tons of tourists in line for the same photo and that’s left out of it. And I think we just accept that now.
+Certainly a higher percentage of media will feel not real. But I think that’s been the long term trend anyway.
+
+That graduating college student, if they still go to college at all, could very well be leaving on a mission to explore the solar system on a spaceship in some kind of completely new, exciting, super well paid, super interesting job and feeling so bad for you and I that we had to do this kind of really boring old kind of work and everything is just better.
+Ten years feels very hard to imagine.
+
+It’s too far. If you compound the current rate of change for 10 more years.
+
+I mean I think now would be really hard to imagine 10 years ago, but I think 10 years forward will be even much harder, much more different.
+
+I think it’s totally true that some classes of jobs will totally go away. This always happens and young people are the best at adapting to this. I’m more worried about what it means not for the 22 year old, but for the 62 year old that doesn’t want to go retrain or reskill or whatever the politicians call it that no one actually wants but politicians most of the time.
+If I were 22 right now and graduating college, I would feel like the luckiest kid in all of history.
+
+Because there’s never been a more amazing time to go create something totally new, to go invent something, to start a company, whatever it is. I think it is probably possible now to start a company that is a one person company that will go on to be worth more than a billion dollars and more importantly than that, deliver an amazing product and service to the world.
+And that is a crazy thing. You have access to tools that can let you do what used to take teams of hundreds. And you just have to learn how to use these tools and come up with a great idea. And it’s quite amazing.
+
+I would say there’s a fourth one, which is figuring out the products to build. Technology, like scientific progress on its own, not put into the hands of people, is of limited utility and doesn’t sort of co-evolve with society in the same way. But if I could hit all four of those…
+Yeah, so on the compute side, this is like the biggest infrastructure project certainly that I’ve ever seen. Possibly it will become the biggest and most expensive one in human history. But the whole supply chain from making the chips and the memory and the networking gear, racking them up in servers, doing a giant construction project to build like a mega, mega data center, putting the, finding a way to get the energy, which is often a limiting factor piece of this and all the other components together.
+This is hugely complex and expensive and we are still doing this in like a sort of bespoke one-off way, although it’s getting better. Eventually we will just design a whole kind of mega factory that takes, spiritually it will be melting sand on one end and putting out fully built AI compute on the other. But we are a long way to go from that.
+And it’s an enormously complex and expensive process. We are putting a huge amount of work into building out as much compute as we can and to do it fast. And it’s going to be sad because GPT-5 is going to launch and there’s going to be another big spike in demand and we’re not going to be able to serve it. And it’s going to be like those early GPT-4 days and the world just wants much more AI than we can currently deliver.
+And building more compute is an important part of doing that. That’s actually what I expect to turn the majority of my attention to is how we build compute at much greater scales. So how we go from millions to tens of millions and hundreds of millions and eventually hopefully billions of GPUs that are sort of in service of what people want to do with this.
+
+We’re currently most limited by energy. If you’re going to run a gigawatt scale data center, it’s like, “Oh, a gigawatt, how hard can that be to find?” It’s really hard to find a gigawatt of power available in short term.
+We’re also very much limited by the processing chips and the memory chips, how you package these all together, how you build the racks and then there’s like a list of other things that are permits, there’s construction work. But again, the goal here will be to really automate this. Once we get some of those robots built, they can help us automate it even more. But just a world where you can basically pour in money and get out a pre-built data center. So that’ll be a huge unlock if we can get it to work.
+Second category, data. These models have gotten so smart. There was a time when we could just feed it another physics textbook and got a little bit smarter at physics. But now, honestly, GPT-5 understands everything in a physics textbook pretty well.
+We’re excited about synthetic data. We’re very excited about our users helping us create harder and harder tasks and environments to go off and have the system solved. But I think data will always be important. But we’re entering a realm where the models need to learn things that don’t exist in any data set yet. They have to go discover new things. So that’s like a crazy new…
+
+Well, humans can do it. We can go off and come up with hypotheses and test them and get experimental results and update on what we learn. So probably the same kind of way.
+
+Yeah, we’ve made huge progress on algorithmic design. The thing that OpenAI does best in the world is we have built this culture of repeated and big algorithmic research gains. So we kind of figured out what became the GPT paradigm. We figured out what became the reasoning paradigm. We’re working on some new ones now.
+But it is very exciting to me to think that there are still many more orders of magnitudes of algorithmic gains ahead of us. We just yesterday released a model called GPT-4o mini Open Source models, a model that is as smart as O1 mini, which is a very smart model that runs locally on a laptop.
+And this blows my mind. If you had asked me a few years ago when we’d have a model of that intelligence running on a laptop, I would have said many, many years in the future. But then we found some algorithmic gains, particularly around reasoning, but also some other things that let us do a tiny model that can do this amazing thing. And those are the most fun things. That’s kind of the coolest part of the job.
+
+Let me start back in history and then I’ll get to some things today. So GPT-1 was an idea at the time that was quite mocked by a lot of experts in the field, which was, can we train a model to play a little game, which is show it a bunch of words and have it guess the one that comes next in the sequence? That’s called unsupervised learning.
+You’re not really saying like, “This is a cat, this is a dog.” You’re just saying, “Here’s some words, guess the next one.” And the fact that that can go learn these very complicated concepts, that can go learn all the stuff about physics and math and programming and keep predicting the word that comes next and next and next and next seemed ludicrous, magical, unlikely to work. How was that all going to get encoded?
+And yet humans do it. Babies start hearing language and figure out what it means kind of largely, or at least to some significant degree on their own. And so we did it. And then we also realized that if we scaled it up, it got better and better, but we had to scale over many, many orders of magnitude.
+So it wasn’t that good in the GPT-1 days. It wasn’t good at all in the GPT-1 days. And a lot of experts in the field said, “Oh, this is ridiculous. It’s never going to work. It’s not going to be robust.” But we had these things called scaling laws, and we said, “Okay, so this gets predictably better as we increase compute, memory, data, whatever,” and we can use those predictions to make decisions about how to scale this up and do it and get great results.
+And that has worked over a crazy number of orders of magnitude and it was so not obvious at the time. I think the reason the world was so surprised is that that seemed like such an unlikely finding.
+Another one was that we could use these language models with reinforcement learning where we’re saying “this is good, this is bad,” to teach it how to reason. And this led to the O1 and O3 and now the GPT-5 progress. And that was another thing that felt like if it works, it’s really great, but no way this is going to work. It’s too simple.
+And now we’re on to new things. We’ve figured out how to make much better video models. We are discovering new ways to use new kinds of data and environment to kind of scale that up as well. And I think again, five, ten years out, that’s too hard to say in this field. But the next couple of years we have very smooth, very strong scaling in front of us.
+
+We did a model called Orion we released as GPT-4.5 and we had, we did too big of a model. It was just, it’s a very cool model, but it’s unwieldy to use. And we realized that for kind of some of the research we need to do on top of a model, we need a different shape.
+So we followed one scaling law that kept being good without really internalizing. There was a new, even steeper scaling law that we got better returns for compute on, which was this reasoning thing. So that was like one alley we went down and turned around. But that’s fine, that’s part of research.
+We had some problems with the way we think about our data sets as these models really have to get this big and learn from this much data. So yeah, I think in the middle of it, in the day to day, you make a lot of U-turns as you try things or you have an architecture idea that doesn’t work. But the aggregate, the summation of all the squiggles has been remarkably smooth on the exponential.
+
+I mean, possibly you’ll be asking me, “What does it mean that this thing can go discover new science?”
+
+What, how is the world supposed to think about GPT-6 discovering new science now? Maybe not, maybe we don’t deliver that, but it feels within grasp.
+
+Yeah, I mean, I think the great parts will be great. The bad parts will be scary and the bizarre parts will be bizarre on the first day. And then we’ll get used to them really fast.
+So we’ll be like, “Oh, it’s incredible that this is being used to cure disease” and be like, “Oh, it’s extremely scary that models like this are being used to create new biosecurity threats.” And then we’ll also be like, “Man, it’s really weird to live through watching the world speed up so much and the economy grows so fast.”
+It will feel vertigo-inducing, sort of the rate of change and then happens with everything else. The remarkable ability of people, of humanity to adapt to kind of any amount of change will just be like, “Okay, this is it.”
+A kid born today will never be smarter than AI ever. And a kid born today, by the time that kid understands the way the world works, will just always be used to an incredibly fast rate of things improving and discovering new science. They’ll just, they will never know any other world. It will seem totally natural.
+It will seem unthinkable and stone age that we used to use computers or phones or any kind of technology that was not way smarter than we were. We will think how bad those people of the 2020s had it.
+
+You should. It’s the best thing ever.
+
+Probably nothing different than the way you’ve been parenting kids for tens of thousands of years. Love your kids, show them the world, support them in whatever they want to do and teach them how to be a good person. And that probably is what’s going to matter.
+
+Yeah, I want my kid to think I had a terrible constrained life and that he has this incredible infinite canvas of stuff to do. That is the way of the world.
+
+Start with 2025?
+
+One of the things we are most proud of with GPT-5 is how much better it’s gotten at health advice. People have used the GPT-4 models a lot for health advice and I’m sure you’ve seen some of these things on the Internet where people are like, “I had this life threatening disease and no doctor could figure it out. And I put my symptoms in a blood test into ChatGPT. It told me exactly the right thing I had. I went to a doctor, I took a pill, I’m cured.”
+That’s amazing obviously. And a huge fraction of ChatGPT queries are health related so we wanted to get really good at this and we invested a lot. And GPT-5 is significantly better at healthcare related queries.
+
+It gives you a better answer. Just more accurate, hallucinates less, more likely to tell you what you actually have or what you actually should do.
+And better healthcare is wonderful, but obviously what people actually want is to just not have disease. And by 2035 I think we will be able to use these tools to cure a significant number or at least treat a significant number of diseases that currently plague us. I think that’ll be one of the most viscerally felt benefits of AI.
+
+I want GPT-8 to go cure a particular cancer. And I would like GPT-8 to go off and think and then say, “Okay, I read everything I could find. I have these ideas. I need you to go get a lab technician to run these nine experiments and tell me what you find for each of them. And wait two months for the cells to do their thing.”
+Send the results back to GPT-8. Say, “I tried that. Here you go.” Think, think, think. Say, “Okay, I just need one more experiment. That was a surprise. Run one more experiment.” Give it back. GPT says, “Okay, go synthesize this molecule and try mouse studies or whatever.” Okay, that was good. Try human studies. Okay, great, it worked. “Here’s how to run it through the FDA.”
+
+Okay.
+
+It does feel like the world’s going very fast now.
+
+I don’t really know what this is going to feel like to live through. I think we’re in uncharted waters here. I do believe in human adaptability and infinite creativity and desire for stuff. And I think we always do figure out new things to do.
+But the transition period, if this happens as fast as it might, and I don’t think it will happen as fast as some of my colleagues say the technology will. But society has a lot of inertia. People adapt their way of living surprisingly slowly.
+There are classes of jobs that are going to totally go away, and there will be many classes of jobs that change significantly. And there will be the new things in the same way that your job didn’t exist some time ago, neither did mine. And in some sense, this has been going on for a long time. It’s still disruptive to individuals, but society has proven quite resilient to this.
+And then in some other sense, we have no idea how fast this could go. And thus I think we need an unusual degree of humility and openness to considering new solutions that would have seemed way out of the Overton window not too long ago.
+
+I would again, I’m going to speculate for fun, but caveat by I’m not an economist even much less someone who can see the future. It seems to me like something fundamental about the social contract may have to change. It may not. It may be that actually capitalism works as it’s been working surprisingly well, and demand, supply, balances do their thing and we all just figure out new jobs and new ways to transfer value to each other.
+But it seems to me likely that we will decide we need to think about how access to this maybe most important resource of the future gets shared. The best thing that it seems to me to do is to make AI compute as abundant and cheap as possible, such that we’re just like, there’s way too much and we run out of good new ideas to really use it for. And it’s just like anything you want is happening without that. I can see quite literal wars being fought over it, but new ideas about how we distribute access to AGI compute. That seems like a really great direction, a crazy but important thing to think about.
+
+My favorite historical example for the AI revolution is the transistor. It was this amazing piece of science that some brilliant scientists discovered. It scaled incredibly like AI does, and it made its way relatively quickly into many things that we use. Your computer, your phone, a camera, that light, whatever. And it was a real unlock for the tech tree of humanity.
+And there were a period in time where probably everybody was really obsessed with the transistor companies, the semiconductors of Silicon Valley, back when it was Silicon Valley. But now you can maybe name a couple of companies that are transistor companies, but mostly you don’t think about it. Mostly it’s just seeped everywhere in Silicon Valley is, probably someone graduating from college barely remembers why it was called that in the first place.
+And you don’t think that it was those transistor companies that shaped society, even though they did something important. You think about what Apple did with the iPhone, and then you think about what TikTok built on top of the iPhone, and you’re like, “All right, here’s this long chain of all these people that nudged society in some way and what our governments did or didn’t do and what the people using these technologies did.”
+And I think that’s what will happen with AI. Kids born today, they never knew the world without AI, so they don’t really think about it. It’s just this thing that’s going to be there in everything. And they will think about the companies that built on it and what they did with it, and the kind of political leaders, the decisions they made that maybe they wouldn’t have been able to do without AI, but they will still think about what this president or that president did.
+And the role of the AI companies is all these companies and people and institutions before us built up the scaffolding. We added our one layer on top, and now people get to stand on top of that and add their one layer and the next and the next and many more things. And that is the beauty of our society. We kind of all… I love this idea that society is the super intelligence. No one person could do on their own what they’re able to do with all of the really hard work that society has done together to give you this amazing set of tools. And that’s what I think it’s going to feel like. It’s going to be like, “All right, some nerds discovered this thing, and that was great. Now everybody’s doing all these amazing things with it.”
+
+In my own life, that is what I feel as this important societal contract. All these people came before you. They worked incredibly hard. They put their brick in the path of human progress, and you get to walk all the way down that path, and you got to put one more, and somebody else does that and somebody else does that.
+
+Well, yeah, but that’s been working for a long time. Not all good, but mostly good.
+
+I think there are a lot. So one of the things that we are most proud of is many people say that ChatGPT is their favorite piece of technology ever and that it’s the one that they trust the most. Rely on the most, whatever. And this is a little bit of a ridiculous statement because AI is the thing that hallucinates. AI has all of these problems. Right. But we have screwed some things up along the way, sometimes big time.
+But on the whole, I think as a user of ChatGPT, you get the feeling that it’s trying to help you. It’s trying to help you accomplish whatever you ask. It’s very aligned with you. It’s not trying to get you to use it all day. It’s not trying to get you to buy something. It’s trying to help you accomplish whatever your goals are.
+And that is, that’s a very special relationship we have with our users. We do not take it lightly. There’s a lot of things we could do that would grow faster, that would get more time in ChatGPT that we don’t do because we know that our long term incentive is to stay as aligned with our users as possible. But there’s a lot of short term stuff we could do that would really juice growth or revenue or whatever and be very misaligned with that long term goal. I’m proud of the company and how little we get distracted by that, but sometimes we do get tempted.
+
+Well, we haven’t put a sexbot avatar in ChatGPT yet.
+
+Apparently it does.
+
+Yeah.
+
+Say we’re out of the first inning.
+
+I mean, you have GPT-5 on your phone and it’s smarter than experts in every field. That’s got to be out of the first inning, but maybe there are many more to come.
+
+I think the worst thing we’ve done in ChatGPT so far is we had this issue with sycophancy where the model was kind of being too flattering to users. And for most users it was just annoying. But for some users that had fragile mental states, it was encouraging delusions.
+That was not the top risk we were worried about. It was not the thing we were testing for the most. It was on our list. But the thing that actually became the safety feeling of ChatGPT was not the one we were spending most of our time talking about, which would be bioweapons or something like that.
+And I think it was a great reminder of we now have a service that is so broadly used, in some sense, society is co-evolving with it. And when we think about these changes and we think about the unknown unknowns, we have to operate in a different way and have a wider aperture to what we think about as our top risks.
+
+I mean, there have been these moments of awe where we just not like, “What have we done?” in a bad way, but this thing is remarkable. I remember the first time we talked to GPT-4, it was like, “Wow, this is really, this is an amazing accomplishment of this group of people that have been pouring their life force into this for so long.”
+On a “What have we done?” moment. There was, I was talking to a researcher recently. You know, there will probably come a time where our systems are, I don’t want to say sane, let’s say emitting more words per day than all people do. And you know, already our people are sending billions of messages a day to ChatGPT and getting responses that they rely on for work or their life or whatever.
+And you know, one researcher can make some small tweak to how ChatGPT talks to you or talks to everybody. And that’s just an enormous amount of power for one individual making a small tweak to the model personality. Yeah, no person in history has been able to have billions of conversations a day. And so somebody could do something. But this is just thinking about that really hit me of this is a crazy amount of power for one piece of technology to have. And we got to, and this happened to us so fast that we got to think about what it means to make a personality change to the model at this kind of scale. And yeah, that was a moment.
+
+Well, just because of who that person was, we very much flipped into what are the sort of. It could have been a very different conversation with somebody else, but in this case it was what do a good set of procedures look like? How do we think about how we want to test something? How do we think about how we want to communicate it?
+But with somebody else? It could have gone in a very philosophical direction. It could have gone in what kind of research do we want to do to go understand what these changes are going to make? Do we want to do it differently for different people? So it went that way, but mostly just because of who I was talking to.
+
+Here is a heartbreaking thing. I think it is great that ChatGPT is less of a yes man and gives you more critical feedback. But as we’ve been making those changes and talking to users about it, it’s so sad to hear users say, “Please, can I have it back? I’ve never had anyone in my life be supportive of me. I never had a parent telling me I was doing a good job. I can get why this was bad for other people’s mental health, but this was great for my mental health.”
+“I didn’t realize how much I needed this. It encouraged me to do this. It encouraged me to make this change in my life.” It’s not all bad for ChatGPT to, it turns out, be encouraging of you. Now, the way we were doing it was bad, but turning it something in that direction might have some value in it.
+How we do it, we show the model examples of how we’d like it to respond in different cases, and from that it learns the sort of the overall personality.
+
+I feel like we covered a lot of ground.
+
+I don’t think so.
+
+Yeah.
+
+Exactly what you said. I think it’ll just start to feel integrated in all of these ways. You’ll connect it to your calendar in your Gmail, and it’ll say, “Hey, do you want me to. I noticed this thing. Do you want me to do this thing for you?”
+Over time, it’ll start to feel way more proactive. So maybe you wake up in the morning and it says, “Hey, this happened overnight. I noticed this change on your calendar. I was thinking more about this question you asked me. I have this other idea.”
+And then eventually we’ll make some consumer devices and it’ll sit here during this interview and maybe it’ll leave us alone during it, but after it’ll say, “That was great, but next time you should have asked Sam this or when you brought this up, he didn’t give you a good answer, so you should really drill him on that.” And it’ll just feel like it kind of becomes more like this entity that is this companion with you throughout your day.
+
+The number one piece of tactical advice is just use the tools. The number of people that I have. The most common question I get asked about AI is, “What should I. How should I help my kids prepare for the world? What should I tell my kids?” The second most question is, “How do I invest in this AI world?” But stick with that first one.
+I am surprised how many people ask that and have never tried using ChatGPT for anything other than a better version of a Google search. And so the number one piece of advice that I give is just try to get fluent with the capability of the tools. Figure out how to use this in your life, figure out what to do with it. And I think that’s probably the most important piece of tactical advice.
+You know, go meditate, learn how to be resilient and deal with a lot of change. There’s all that good stuff too, but just using the tools really helps.
+
+It’s so hard for me to wrap my head around, there are. You are totally right. There are people who say this is going to kill us all, and yet they still are working 100 hours a week to build it.
+
+And I can’t really put myself in the headspace. If that’s what I really truly believed. I don’t think I’d be trying to build it. One would think, you know, maybe I would be on a farm trying to live out my last days. Maybe I would be trying to advocate for it to be stopped. Maybe I would be trying to work more on safety, but I don’t think I’d be trying to build it.
+So I find myself just having a hard time empathizing with that mindset. I assume it’s true. I assume it’s in good faith. I assume there’s just there’s some psychological issue there. I don’t understand about how they make it all make sense, but it’s very strange to me. Do you have an opinion?
+
+Yeah, that I can understand.
+
+That I can totally… If you’re like, “hey, 99% chance, incredible 1% chance the world gets wiped out. And I really want to work to maximize, to move that 99 to 99.5,” that I can totally understand. Yeah, that makes sense.
+
+I’m always interested in the… Without knowing anything about the person, I’m always interested in the… Of all of the things you could spend your time and energy on, why did you pick this one? How did you get started? What did you see about this? When before everybody else… most people doing something interesting sort of saw it earlier, before it was consensus. Yeah, how did you get here and why this?
+
+I was an AI nerd my whole life. I came to college to study AI, I worked in the AI lab. I was a… I watched sci-fi shows growing up and I always thought it would be really cool if someday somebody built it. I thought it would be the most important thing ever. I never thought I was going to be one to actually work on it.
+And I feel unbelievably lucky and happy and privileged that I get to do this. I feel like I’ve come a long way from my childhood, but there was never a question in my mind that this would not be the most exciting, interesting thing. I just didn’t think it was going to be possible.
+And when I went to college, it really seemed like we were very far from it. And then in 2012, the AlexNet paper came out, done in partnership with my co-founder, Ilya, and for the first time, it seemed to me like there was an approach that might work.
+And then I kept watching for the next couple of years as scaled up, scaled up, got better, better. And I remember having this thing of, “why is the world not paying attention to this? It seems obvious to me that this might work.” Still a low chance, but it might work. And if it does work, it’s just the most important thing. So this is what I want to do. And then, unbelievably, it started to.
+
+Thank you very much.

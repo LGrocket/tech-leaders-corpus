@@ -13,6 +13,7 @@ Usage:
 from __future__ import annotations
 
 import json
+import re
 import sys
 from collections import Counter
 from pathlib import Path
@@ -33,7 +34,33 @@ def kept_turns(slug: str, src: dict) -> tuple[list[dict], dict]:
     if not targets:
         raise ValueError(f"{src['doc_id']}: no target aliases in sources file")
     keep = [t for t in data["turns"] if _key(t["speaker"]) in targets]
+    keep, data["teaser_paras_dropped"] = drop_teasers(keep)
     return keep, data
+
+
+def drop_teasers(turns: list[dict]) -> tuple[list[dict], int]:
+    """Cold-open teasers repeat passages that occur later in the conversation, often cut mid-sentence.
+    A kept paragraph is dropped as a teaser if at least half of its words belong to sentences
+    (>= 6 words) that occur verbatim (whitespace- and case-normalised) in the LATER kept text."""
+    flat = [(i, j, " ".join(p.split()).lower()) for i, t in enumerate(turns) for j, p in enumerate(t["paras"])]
+    later = [""] * (len(flat) + 1)
+    for a in range(len(flat) - 1, -1, -1):
+        later[a] = flat[a][2] + " \n " + later[a + 1]
+    drop = set()
+    for a, (i, j, p) in enumerate(flat):
+        n = len(p.split())
+        if n < 10:
+            continue
+        sents = [x.strip() for x in re.split(r"(?<=[.?!…])\s+", p) if len(x.split()) >= 6]
+        hit = sum(len(x.split()) for x in sents if x in later[a + 1])
+        if hit / n >= 0.5:
+            drop.add((i, j))
+    out = []
+    for i, t in enumerate(turns):
+        paras = [p for j, p in enumerate(t["paras"]) if (i, j) not in drop]
+        if paras:
+            out.append({**t, "paras": paras})
+    return out, len(drop)
 
 
 def diarize_doc(slug: str, src: dict) -> dict:
@@ -66,7 +93,7 @@ def check(slug: str, src: dict, n: int = 3, width: int = 220) -> str:
              f"labels (turns): {dict(labels)}",
              f"kept turns: {len(keep)} / {len(data['turns'])}; unmatched labels dropped: "
              f"{sorted(l for l in labels if _key(l) not in targets)}"]
-    for k in ("dropped_cold_open_segments", "chapter_headings_skipped"):
+    for k in ("dropped_cold_open_segments", "chapter_headings_skipped", "embedded_labels_split", "teaser_paras_dropped"):
         if k in data:
             lines.append(f"{k}: {data[k]}")
 

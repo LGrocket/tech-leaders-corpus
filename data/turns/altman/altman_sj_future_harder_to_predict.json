@@ -1,0 +1,1029 @@
+{
+ "title": "Transcript: OpenAI’s Sam Altman on Why The Future is Getting Harder to Predict – The Singju Post",
+ "date": "2026-12-08",
+ "turns": [
+  {
+   "speaker": "ERIK TORENBERG",
+   "paras": [
+    "Sam, welcome back to the podcast."
+   ]
+  },
+  {
+   "speaker": "SAM ALTMAN",
+   "paras": [
+    "Thank you."
+   ]
+  },
+  {
+   "speaker": "ERIK TORENBERG",
+   "paras": [
+    "So OpenAI just joined 7 other companies in calling for a faster shift to post-quantum encryption. Why now? And what do you want people to take away from that statement?"
+   ]
+  },
+  {
+   "speaker": "BEN HOROWITZ",
+   "paras": [
+    "Other than panic and jump out the window? Not panic and jump out the window."
+   ]
+  },
+  {
+   "speaker": "SAM ALTMAN",
+   "paras": [
+    "Because that’s what I was going to do. Not panic and jump out the window. Clearly the models have been getting better at math very rapidly, and I expect that to continue. And I expect lots of models around the world to get very good at math, and I expect models that are very good at math to find serious flaws in current cryptographic systems.",
+    "I don’t know of an impending immediate crisis. I don’t know of something where it’s like the whole world needs to jump out the window or whatever. But I do think that this is going to be a hard move and doing it starting now with urgency is great. I also think people with very advanced AI mathematics models should be using those models, working with the government to develop new forms of encryption that we think will be more robust for even longer."
+   ]
+  },
+  {
+   "speaker": "BEN HOROWITZ",
+   "paras": [
+    "That would be great. And kind of what does it take to get all the big labs to do that? Because this has kind of been an open question about, okay, now we’re talking about the singularity is here and we’re kind of moving into this world that we’re not familiar with, but how do we get there in an orderly way? How do we stop the big labs from cracking encryption until they give us some nice new protocols and algorithms to use?"
+   ]
+  },
+  {
+   "speaker": "SAM ALTMAN",
+   "paras": [
+    "Yeah. Encryption is a little bit of a special case just because the government has such a strong interest here."
+   ]
+  },
+  {
+   "speaker": "BEN HOROWITZ",
+   "paras": [
+    "They do a lot of stuff."
+   ]
+  },
+  {
+   "speaker": "SAM ALTMAN",
+   "paras": [
+    "So we can maybe talk about encryption first and then the more general thing. On encryption, I think the government is going to have strong opinions about where the work is done, how it’s done. And even when you’re developing new algorithms, part of the way you make those resistant is you still need to figure out where attacks are and those attacks can probably be applied to older algorithms in many ways.",
+    "But it will require a new level of closeness in partnership between the government and the companies because the order that this happens and how this is rolled out and how the algorithms get verified and who sees what, when, I think this is the kind of decision that the government correctly has decided they get to make."
+   ]
+  },
+  {
+   "speaker": "BEN HOROWITZ",
+   "paras": [
+    "Yeah."
+   ]
+  },
+  {
+   "speaker": "SAM ALTMAN",
+   "paras": [
+    "So cryptography is one of the, it’s such a huge national security issue that I believe they’re going to drive this one and they will sort of set the plan and the rules of engagement. But this points to something much broader, which is how are we supposed to live through the singularity?"
+   ]
+  },
+  {
+   "speaker": "BEN HOROWITZ",
+   "paras": [
+    "Yes."
+   ]
+  },
+  {
+   "speaker": "SAM ALTMAN",
+   "paras": [
+    "Yes, because— Not literally, how do we stop disaster? I mean, even if things go well, how do we, what is our day-to-day life going to be like? What is our experience going to be now that AI can do discovery at this incredible rate? Even the current models are obviously capable of net new discovery.",
+    "The upcoming generation of models, I think one of their defining things, characteristics, is going to be that you can use these models with a ton of compute and a data loop of some sort, to invent things that were just impossible to invent or discover before."
+   ]
+  },
+  {
+   "speaker": "BEN HOROWITZ",
+   "paras": [
+    "Yeah."
+   ]
+  },
+  {
+   "speaker": "SAM ALTMAN",
+   "paras": [
+    "Is all of a sudden possible. And maybe the order will probably be very unpredictable, but the trend seems certain at this point."
+   ]
+  },
+  {
+   "speaker": "BEN HOROWITZ",
+   "paras": [
+    "Yeah, and the speed is the thing that’s new, that’s very new in that when we were relying on human intelligence, we could at least expect a pace. And all these new technologies have an upside and a downside, but how do you think about, okay, we’re going to compress 1,000 years of invention into a year or whatever that’s going to be. How do we— What is the process of adoption so that we don’t blow ourselves to bits?"
+   ]
+  },
+  {
+   "speaker": "SAM ALTMAN",
+   "paras": [
+    "Before answering the question, you touched on something that has really hit me recently, which is that the strangest experiential part so far of living through the singularity is how weird time has gotten."
+   ]
+  },
+  {
+   "speaker": "BEN HOROWITZ",
+   "paras": [
+    "Yes. Very weird."
+   ]
+  },
+  {
+   "speaker": "SAM ALTMAN",
+   "paras": [
+    "That is, that I really, I feel that much more than I feel any other single change to life from this so far."
+   ]
+  },
+  {
+   "speaker": "BEN HOROWITZ",
+   "paras": [
+    "Yeah, because history is no longer a guide, right? Nothing that happened before actually is indicative of what’s going to happen now because the speed time is so different."
+   ]
+  },
+  {
+   "speaker": "SAM ALTMAN",
+   "paras": [
+    "In terms of how we do it, first of all, we’ve started talking about how, we started sharing the perplexity of our models. So people have a sense for just how quickly these models are getting smarter. And I think that is helpful. But it’s mostly helpful as in terms of trying to predict what, well, it’s good to know how smart the models are getting. As the models get much smarter than people, it’s hard to have a strong intuition about what they’ll be capable of doing and how quickly. Is it that 1,000 years or 100 years or something else?"
+   ]
+  },
+  {
+   "speaker": "BEN HOROWITZ",
+   "paras": [
+    "Yeah."
+   ]
+  },
+  {
+   "speaker": "SAM ALTMAN",
+   "paras": [
+    "And the reason we’ve started talking about, we may, I think we will want a limit for society about how smart models can be relative to people is so that we can still understand what’s happening and make good predictions about the future. Things that we can’t fully understand may also be harder for us to control.",
+    "I don’t think this has to be a forever limit because I think people will get smarter, either in the obvious ways of, the machines can explain things better to us and we’re incredible at understanding things, or we’ll make great biological discoveries or neural interfaces or whatever. But so I think it’s not a fixed cap forever, but this delta does seem important.",
+    "And in a world where space probes are launching and who knows what other crazy things are happening, this principle that people always need to be in control of the future and we don’t want an accidental or intentional handover to AI, I think is going to imply something about a sort of common limits for AI as we get smarter."
+   ]
+  },
+  {
+   "speaker": "ERIK TORENBERG",
+   "paras": [
+    "Do you see open source as a check against this potential concentration of power? How do you think about the role of open source?"
+   ]
+  },
+  {
+   "speaker": "SAM ALTMAN",
+   "paras": [
+    "Yeah, so kind of the 2 principles I would say really matter are people staying in control of the future firmly, and that power does not get too concentrated in a single model or company or person. In some sense, both of these are about not letting power get too imbalanced either between people and AI or people in one company.",
+    "So I think you want the spirit of pluralism and the magic of society operating with a roughly understandable power balance and all the good things that have come from that to continue. I think that looks like multiple frontier companies. I think that open source is a part of that. But I think kind of more than anything, it’s going to say something about who gets access to compute and models and how we agree that we’re not just going to have a single entity, an AI or a company making all the decisions."
+   ]
+  },
+  {
+   "speaker": "ERIK TORENBERG",
+   "paras": [
+    "Yeah. I’m curious what you think about, Dwarkesh just released a proposal yesterday, asking for the labs to release their models to the public before they’re training on them for RSI. And more broadly, I’m just curious what you’re hoping for from a policy perspective that could help achieve the goals that you just sort of laid out?"
+   ]
+  },
+  {
+   "speaker": "SAM ALTMAN",
+   "paras": [
+    "I’m not sure about this method. I certainly agree with the goal. The reason that we publish our perplexity numbers was to try to get people to wake up to what’s happening here. And I think more than that, it’s going to feel like the scientific advancements week by week, month by month, where people will really feel that. And then in terms of the RSI dangers, having people use the models and kind of test them and see what they’re capable of would help.",
+    "But this is a point, I am a natural born tech accelerationist. So this is not an easy position for me to take, saying we don’t want it to go as fast as possible, or we want some cap and we don’t want to go beyond it. That is a regretful conclusion for me. But I much more care about people continuing to thrive and be in control of the future.",
+    "And I don’t know what you guys think, but my confidence interval on we push the button on full RSI and nothing goes wrong for people is not super high. And so I think we are going to need common limits about how fast and how far that is allowed to go. That seems more important to me than just saying everybody gets to use the models before we use them for automated research, but I’m open-minded here to a better idea."
+   ]
+  },
+  {
+   "speaker": "BEN HOROWITZ",
+   "paras": [
+    "Yeah, no, it’s interesting. I’ve been thinking about this a lot lately because we are also natural accelerationists, but this time thing is different. So if you think back, every technology starting with fire had an upside and a downside, but because we had time on our side, we could mitigate the downside and make the best use of it every time. And now we don’t. And so it is a new world."
+   ]
+  },
+  {
+   "speaker": "SAM ALTMAN",
+   "paras": [
+    "Would you like things to move more slowly than they are or are about to move at least?"
+   ]
+  },
+  {
+   "speaker": "BEN HOROWITZ",
+   "paras": [
+    "Well, I mean, I am a little worried about how fast they’re moving and particularly because— Well, even with, I think the kind of encryption thing is a little bit of a canary in the coal mine on it in that it’s going so, given time, it’s fine. Let’s get to better encryption algorithms. Let’s be able to deal with quantum. Let’s get, right?",
+    "Currently, encryption is based on the limits of human intelligence. So we didn’t prove these work. We just haven’t figured out how to crack them. That’s kind of the state of the art. And so getting to something that’s actually mathematically strong would be much better, or provably strong. But if we first wreck the current system and don’t have time to put the new system in place, that seems bad. And I just wonder if there are many such cases. Yeah."
+   ]
+  },
+  {
+   "speaker": "SAM ALTMAN",
+   "paras": [
+    "I think that issue of time compression and— The machines get to work at machine time and people still have to work at people time."
+   ]
+  },
+  {
+   "speaker": "BEN HOROWITZ",
+   "paras": [
+    "Yeah."
+   ]
+  },
+  {
+   "speaker": "SAM ALTMAN",
+   "paras": [
+    "And the mismatch there feels tricky across a lot of dimensions. A handful of times in the last couple of decades, a small handful, I’ve come to ask you for advice about some difficult strategic or management thing. If I can do it one more, if you were me, how would you make the decision and what would you want to see before saying, okay, we can pursue RSI now?"
+   ]
+  },
+  {
+   "speaker": "BEN HOROWITZ",
+   "paras": [
+    "So I think that’s a good question. I had this conversation with Demis, who, and he was saying, “We kind of invented that idea and then we backed off of it because there was so much good stuff you could get without going down that path. Why go down that path now?” Which a little bit surprised me because he’s obviously been a huge, he’s been the accelerationist in some ways of the whole field. But it definitely made me think.",
+    "And his thing is, which you’ve said as well, is look, “First we’ll solve intelligence and then we can solve everything else using intelligence.” And I think that’s a great way to think about it. Kind of pushing intelligence way, way further before we’ve solved the current set of things with the current intelligence increasingly seems a little worrisome to me. I would just say so.",
+    "But the challenge is you can’t just stop. Right. It would have to be you and Anthropic and all the labs all around the world, I would guess. And so how do you think about, that’s the tricky bit."
+   ]
+  },
+  {
+   "speaker": "SAM ALTMAN",
+   "paras": [
+    "So I guess a couple of weeks ago we put out this proposal. Well, we started, we shared our perplexity metrics and we talked about why that’s good. Earlier this week, we put out something saying that a perplexity cap gated relative to safety concerns, and then also these questions about the sort of human-AI differential, we think makes sense. We are now talking about that with other labs. We’re also working on formulating a more specific proposal.",
+    "I kind of think this is something, there have been many floated proposals, and this won’t be the only thing that works. I mean, you’ll also— There are a lot of other accidents that can happen with human-level intelligence and they’re very bad and you’ll need people to be responsible in other ways. But on this one of the whole thing we’re doing here, I am reasonably optimistic that we can get to agreement. I think a lot of people feel the thing you’re saying here."
+   ]
+  },
+  {
+   "speaker": "BEN HOROWITZ",
+   "paras": [
+    "Yeah, I think that would be good. And I also think one of the things that’s been difficult in the conversation is a lot of the panic predictions have been kind of off the track of what’s happening. So the common person is most worried about sentience and the AI having a will, but the AI doesn’t have to have a will of its own to have some person take this super intelligent thing and have it do something really f***ing stupid."
+   ]
+  },
+  {
+   "speaker": "SAM ALTMAN",
+   "paras": [
+    "Yes. I think the public discourse has mostly been too sci-fi and not enough boring."
+   ]
+  },
+  {
+   "speaker": "BEN HOROWITZ",
+   "paras": [
+    "Yeah. And the boring stuff is actually much more real."
+   ]
+  },
+  {
+   "speaker": "SAM ALTMAN",
+   "paras": [
+    "It could do real damage. Yeah."
+   ]
+  },
+  {
+   "speaker": "BEN HOROWITZ",
+   "paras": [
+    "Yeah. And very, very serious right now. Well, that would, I mean, I think if—"
+   ]
+  },
+  {
+   "speaker": "SAM ALTMAN",
+   "paras": [
+    "I think we could get that one thing done. People should feel a lot, I would feel a lot better."
+   ]
+  },
+  {
+   "speaker": "BEN HOROWITZ",
+   "paras": [
+    "Yeah. No, I think so. Because, and then, to roadmap it, and it’s also the order of events. It’s like, okay, what are we researching? Are we researching— Cryptography is such a beautiful example in a way. I mean, in a way it’s an edge case, but in a way, if we all agreed we’re going to build something more secure and then we’re going to research cracking stuff, that would be way better. And I think there’s probably many such cases like that."
+   ]
+  },
+  {
+   "speaker": "SAM ALTMAN",
+   "paras": [
+    "I think there are, but to make something really secure, you also need to know what breaks and what to avoid. So they do run together somewhat."
+   ]
+  },
+  {
+   "speaker": "BEN HOROWITZ",
+   "paras": [
+    "Yes. Yes, you do have to try and crack all this stuff to know if it’s secure. Although—"
+   ]
+  },
+  {
+   "speaker": "SAM ALTMAN",
+   "paras": [
+    "I mean, not all of it. If you’re like, “Hey, we know that we don’t want to depend on this whole class of ideas. So we’re only going to go look for things that are completely new.” Then we don’t have to worry about cracking those because we’re not going to do them anyway. Yeah, a little, it’s not a perfect overlap."
+   ]
+  },
+  {
+   "speaker": "BEN HOROWITZ",
+   "paras": [
+    "Yeah, but it’s kind of, can you, super intelligent model, can you build a protocol that you can prove is not crackable with computers or quantum computers? And maybe it can’t, but it would be really nice if we could get some results around that first."
+   ]
+  },
+  {
+   "speaker": "SAM ALTMAN",
+   "paras": [
+    "Yeah. One of the things that we are feeling playing with the latest internal models is that our intuitions about what is possible and not possible for these models to do is just kind of wrong. So I would have said a year ago, “No, no computer is going to prove to you that a thing cannot be cracked with any kind of computation.” And now I’m just, on all these things, I’m sort of agnostic."
+   ]
+  },
+  {
+   "speaker": "BEN HOROWITZ",
+   "paras": [
+    "Yeah. Because who would have thought, I mean, as far as humans were concerned, cryptography is pretty strong."
+   ]
+  },
+  {
+   "speaker": "SAM ALTMAN",
+   "paras": [
+    "If we take math as the example of maybe where we’ve had the most progress this year, already people have been like, “Well, of course the models were going to do this.” But find one expert in AI or math, either one, that thought the models were going to do this by the end of this year."
+   ]
+  },
+  {
+   "speaker": "BEN HOROWITZ",
+   "paras": [
+    "Nope. Yeah. Well, I mean, talking to math professors, they definitely didn’t think this was— Yeah."
+   ]
+  },
+  {
+   "speaker": "ERIK TORENBERG",
+   "paras": [
+    "They were saying that they couldn’t make breakthroughs, that they had no creativity."
+   ]
+  },
+  {
+   "speaker": "BEN HOROWITZ",
+   "paras": [
+    "Yep. Yeah. Well, and it’s kind of a, because it’s a different kind of intelligence, no human was going to write a 250,000-page proof, right?"
+   ]
+  },
+  {
+   "speaker": "SAM ALTMAN",
+   "paras": [
+    "Yes."
+   ]
+  },
+  {
+   "speaker": "BEN HOROWITZ",
+   "paras": [
+    "That was never, ever going to happen."
+   ]
+  },
+  {
+   "speaker": "SAM ALTMAN",
+   "paras": [
+    "There are a lot of these categories, watching these 10+ million lines of Lean formal verifications that the machines can just spit out in a few hours or whatever. It’s like, oh, there is just a different thing here."
+   ]
+  },
+  {
+   "speaker": "BEN HOROWITZ",
+   "paras": [
+    "Yeah. Well, elegance, I mean, the big striking thing for me is any human solution on math had to be elegant. And for machines, that’s not a thing. Our math guys, we have a couple of math professors here, are so excited about the applied math part of it because, okay, now these things are proved. What can we do with them is opened up bigger than— We haven’t had theoretical math breakthroughs that were important in a very, very— and really in decades in a way. So all of a sudden the field is wide open again."
+   ]
+  },
+  {
+   "speaker": "SAM ALTMAN",
+   "paras": [
+    "Yeah."
+   ]
+  },
+  {
+   "speaker": "BEN HOROWITZ",
+   "paras": [
+    "So I think that’s been super positive. Our entire online society potentially at risk, that’s not as fun."
+   ]
+  },
+  {
+   "speaker": "ERIK TORENBERG",
+   "paras": [
+    "So if this was the year of math breakthroughs, do you think next year, biology, medicine, science, what could that look like in a world?"
+   ]
+  },
+  {
+   "speaker": "SAM ALTMAN",
+   "paras": [
+    "Yeah, I would expect big progress there. How much slower will it be when we have to have a physical data loop? I don’t have a strong intuition on. I’ve heard experts in these fields give wildly different predictions for how much more progress AI can make than people with limited amounts of data. So we’ll see.",
+    "I think a promising thing is, as I watch the, it’s amazing what’s happening with AI and startups in general, but particularly what’s happening for startups that are trying to do difficult things that require scientific progress, that just were, they never would have taken it on and now they can. They seem pretty optimistic about applying these same techniques to most of science."
+   ]
+  },
+  {
+   "speaker": "BEN HOROWITZ",
+   "paras": [
+    "Yeah. No, I mean, that’s going to be so amazing. Who knows what’s possible? Maybe time travel."
+   ]
+  },
+  {
+   "speaker": "SAM ALTMAN",
+   "paras": [
+    "Someone at OpenAI recently said, “I think we’re going to find out that most things that are not prevented by the laws of physics are possible.” And also the laws of physics might be much more expansive than we thought. So there might be a lot of stuff possible."
+   ]
+  },
+  {
+   "speaker": "BEN HOROWITZ",
+   "paras": [
+    "Yeah. Wow. I mean, it’s extremely exciting. I’ve been reading a lot about the Industrial Revolution because it’s kind of the best analogy in terms of what’s going to happen with humans. And they had the same political issues that we have, almost identical. But one of the things that’s really interesting is the way they lived then kind of pre-Industrial Revolution was much, much rougher than I think we give it credit for.",
+    "First of all, we know, oh yeah, the average lifespan was whatever, 35 years old. But what does that mean? It means that everybody, no matter how rich or successful you are, half your family’s going to die. And then I was reading about J.P. Morgan’s first wife and she gets very, very sick and they prescribe her dark beer. And then she dies and it’s like, wow, that’s hard living. We’re so much better off now. And I feel like people are going to look back at us and go, provided we all survive, “You guys died of cancer. That’s ridiculous. That’s insane.”"
+   ]
+  },
+  {
+   "speaker": "SAM ALTMAN",
+   "paras": [
+    "First of all, I would suggest to read some about the Renaissance as well. I think this is going to feel more like the Renaissance than the Industrial Revolution."
+   ]
+  },
+  {
+   "speaker": "ERIK TORENBERG",
+   "paras": [
+    "Say more about that."
+   ]
+  },
+  {
+   "speaker": "SAM ALTMAN",
+   "paras": [
+    "At least if things go well. Well, I think the Industrial Revolution was—"
+   ]
+  },
+  {
+   "speaker": "BEN HOROWITZ",
+   "paras": [
+    "Is there any sense it was more a reorganizing of society than technological breakthroughs?"
+   ]
+  },
+  {
+   "speaker": "SAM ALTMAN",
+   "paras": [
+    "There was a lot of science. I mean, it was a reorganizing of society, a lot of scientific progress, a lot of sort of new knowledge, people that were bringing together old ideas and new ones in new ways, explosions of creativity in new directions in many fields all at once."
+   ]
+  },
+  {
+   "speaker": "BEN HOROWITZ",
+   "paras": [
+    "Yeah."
+   ]
+  },
+  {
+   "speaker": "SAM ALTMAN",
+   "paras": [
+    "And kind of what people felt capable of and what we understood by the end of that and how much the world changed, but in a direction where it was very much, I think a lot of people who lived through industrial revolution found it interesting and strange and terrifying and were very happy to have the material abundance and quality of life improvements you talked about."
+   ]
+  },
+  {
+   "speaker": "BEN HOROWITZ",
+   "paras": [
+    "Yeah."
+   ]
+  },
+  {
+   "speaker": "SAM ALTMAN",
+   "paras": [
+    "But maybe their day-to-day and working in the factory in the kind of crazy shift doing the mindless thing felt less human, not more."
+   ]
+  },
+  {
+   "speaker": "BEN HOROWITZ",
+   "paras": [
+    "But we’re going to have some of that shifting here too. I mean, so I really agree with you that we’ve gotten so specialized. The Industrial Revolution massively specialized us. And now with AI, everybody can do everything. So everybody’s a Renaissance person, which is amazing. But people who are, say my age, reorienting to that new thing, I think is going to be a little bit like coming off the farm and working at Ford. Not that farm work was easy, 7 days a week, 12 hours a day."
+   ]
+  },
+  {
+   "speaker": "SAM ALTMAN",
+   "paras": [
+    "I was going to make a comment about that. I don’t think working on the farm was easy. I don’t think working in the factory was easy. I don’t think modern life is easy. I don’t think life is meant to be easy. I don’t think most people are super happy if life is easy. Yeah."
+   ]
+  },
+  {
+   "speaker": "BEN HOROWITZ",
+   "paras": [
+    "Yeah, that’s true."
+   ]
+  },
+  {
+   "speaker": "SAM ALTMAN",
+   "paras": [
+    "But I do think people want it to get better and to have more option space and to be able to contribute at a higher and higher level. And yes, I think retraining people is always hard.",
+    "I also think one thing that is different about this technology than other things is, one of the great joys for me of watching people use AI for the first time is everybody can do it. Everybody, you put a kid that has never used AI before, or an 85-year-old who’s never used AI before in front of ChatGPT and turn voice mode on, they start doing pretty amazing things. So I think a lot of people really do amazing things quickly and that this is going to feel easier for people to learn how to use and get value out of and create value with than any earlier technology."
+   ]
+  },
+  {
+   "speaker": "BEN HOROWITZ",
+   "paras": [
+    "Yes. Already. Already it does. Yeah. No, it’s been amazing how many people have been able to create things with code. I mean, just that kind of thing has been shocking to me. People who I know who would never, ever, in the old world, been able to build applications and do things like that are doing it and very excited about it."
+   ]
+  },
+  {
+   "speaker": "SAM ALTMAN",
+   "paras": [
+    "Yeah. I mean, my kind of rough picture is that AI is massively deflationary. So society is going to feel way richer. Yeah. GDP may go down and GDP may be a terrible metric, but the effective quality of life of people is going to go up a lot. People will look back even in 20 or 30 years to say nothing of 200 or 300 years from now. And they will not believe how bad we have it. It’ll seem to them much worse than being prescribed dark beer."
+   ]
+  },
+  {
+   "speaker": "BEN HOROWITZ",
+   "paras": [
+    "Yeah."
+   ]
+  },
+  {
+   "speaker": "SAM ALTMAN",
+   "paras": [
+    "It’ll be like, “Wow, we cannot believe you lived this way. That is so horrible.” And I— that’s true. That’s—"
+   ]
+  },
+  {
+   "speaker": "ERIK TORENBERG",
+   "paras": [
+    "Say more about what do you think your children will find hardest to believe that we accepted as normal in 2026?"
+   ]
+  },
+  {
+   "speaker": "SAM ALTMAN",
+   "paras": [
+    "I mean, it’ll be from little things like you actually got colds and the flu. Sometimes you just, because you went, you locked—"
+   ]
+  },
+  {
+   "speaker": "BEN HOROWITZ",
+   "paras": [
+    "Yourself in the house."
+   ]
+  },
+  {
+   "speaker": "SAM ALTMAN",
+   "paras": [
+    "Yeah. You would go to a party and then you would just feel horrible for 5 days. That was a, and it did a bunch of damage to your body. That will feel unimaginable. I think that stuff will just be over. There will be none of that.",
+    "To, you’ve spent a lot of your life doing stuff that you didn’t find fulfilling and you had to just do it and you had to do these things you didn’t want to do. And it was not the good kind of struggle. It was just dumb and it was toil and you were, probably people that sit commuting an hour and a half each way every day. That’s probably not the good kind of struggle. And that will seem crazy to people that we did stuff like that.",
+    "And then there’ll be a whole category of other things, which is that, I really do believe people want to create and contribute, but I also think when we talk about the value of work, it is easy to forget how much most people don’t love their jobs."
+   ]
+  },
+  {
+   "speaker": "BEN HOROWITZ",
+   "paras": [
+    "Yep. And I did, I probably the majority, although people, I would say you have to counterbalance that in the thing that you said earlier, which is even if you don’t like your job, you like having a job better than not having a job."
+   ]
+  },
+  {
+   "speaker": "SAM ALTMAN",
+   "paras": [
+    "I agree with that for sure. But everybody has a job that they really like. Yeah. I really believe in that. Even if you hate your job, you probably are somehow—"
+   ]
+  },
+  {
+   "speaker": "BEN HOROWITZ",
+   "paras": [
+    "Yes. Yeah. I mean, this is—"
+   ]
+  },
+  {
+   "speaker": "SAM ALTMAN",
+   "paras": [
+    "But it would be better for everybody to like their job and really feel like they’re kind of expanding their potential and contributing to society."
+   ]
+  },
+  {
+   "speaker": "BEN HOROWITZ",
+   "paras": [
+    "Oh yeah. That would be amazing. And by the way, just getting mapped into something that they’re good at and can make a contribution in would be a huge boon."
+   ]
+  },
+  {
+   "speaker": "ERIK TORENBERG",
+   "paras": [
+    "And say more about, I mean, if AI can eventually do more things better than humans can, particularly around white-collar work, what do you think people will spend more time specializing in or being unique in, in ways that give them meaning?"
+   ]
+  },
+  {
+   "speaker": "SAM ALTMAN",
+   "paras": [
+    "I believe in not being too prescriptive here and that the kind of crazy creative spirit and dynamism is just going to blow our minds."
+   ]
+  },
+  {
+   "speaker": "ERIK TORENBERG",
+   "paras": [
+    "Yeah."
+   ]
+  },
+  {
+   "speaker": "SAM ALTMAN",
+   "paras": [
+    "The general thing I would say is if the only thing is, I am very confident that people really care about other people and value other people. And so there are many cases where you really want a person and not a machine to do something for you. There are many cases you value the person’s taste and judgment that went into something. There are many cases where you value the uniqueness or specialness or whatever that goes into that. I don’t think the world wants to watch AI influencers, for example. And I don’t think YouTubers are going to lose their job to AI versions of themselves."
+   ]
+  },
+  {
+   "speaker": "BEN HOROWITZ",
+   "paras": [
+    "Basketball playing robots."
+   ]
+  },
+  {
+   "speaker": "SAM ALTMAN",
+   "paras": [
+    "Exactly. No interest. None. But if the only jobs for people are sort of the things where we care about it being a person for care and companionship or entertainment or whatever, that would be sad to me. I really hope, and this is somewhat of a question, but I really hope there are kind of the utility value still to create by people in some form."
+   ]
+  },
+  {
+   "speaker": "BEN HOROWITZ",
+   "paras": [
+    "Yeah. And I think, I mean, it’s so hard to imagine, if you think about, okay, I’m a farmer in 1880 and I’ve never traveled 20 miles from my house in my whole life. How am I going to imagine being a nightclub owner? It’s just so ridiculously another world."
+   ]
+  },
+  {
+   "speaker": "SAM ALTMAN",
+   "paras": [
+    "The second thing besides the time compression and heavily related, that is weirdest to me about living through this period is the ability to see past a time horizon in the future has come in so much."
+   ]
+  },
+  {
+   "speaker": "BEN HOROWITZ",
+   "paras": [
+    "Right. Maybe you can’t see 3 years out."
+   ]
+  },
+  {
+   "speaker": "SAM ALTMAN",
+   "paras": [
+    "Yeah, you’re right."
+   ]
+  },
+  {
+   "speaker": "BEN HOROWITZ",
+   "paras": [
+    "It felt like it sucks to be a futurist."
+   ]
+  },
+  {
+   "speaker": "SAM ALTMAN",
+   "paras": [
+    "It felt like in 2000, you could have predicted 2020 very accurately. Felt like in 2020, you could still predict 2025 pretty accurately. And now I don’t feel like I can make a super confident prediction about 2029."
+   ]
+  },
+  {
+   "speaker": "BEN HOROWITZ",
+   "paras": [
+    "Yeah. That’s when we get data center capacity again. Interesting."
+   ]
+  },
+  {
+   "speaker": "SAM ALTMAN",
+   "paras": [
+    "I think that’s going to get better. I think data center capacity is not, I think the world has built a lot and gotten, I think that’s going to ease."
+   ]
+  },
+  {
+   "speaker": "BEN HOROWITZ",
+   "paras": [
+    "I hope so."
+   ]
+  },
+  {
+   "speaker": "ERIK TORENBERG",
+   "paras": [
+    "Even still post-midterms, it’ll be figured out whether it’s here or whether it’s somewhere else?"
+   ]
+  },
+  {
+   "speaker": "SAM ALTMAN",
+   "paras": [
+    "I think so. I mean, I’ve been wrong about many things in my life, but I think so."
+   ]
+  },
+  {
+   "speaker": "ERIK TORENBERG",
+   "paras": [
+    "Yeah. Was there a moment where you became sort of super aware of RSI or sort of transition where you’d be like, oh, more sympathetic to the pacing discussion or was it just kind of incremental?"
+   ]
+  },
+  {
+   "speaker": "SAM ALTMAN",
+   "paras": [
+    "We started our company almost 11 years ago. And back then, this is what we were talking about. So kind of been, had a long time to think about this. It is still very strange to feel it and have it be in front of you rather than the theoretical thing."
+   ]
+  },
+  {
+   "speaker": "ERIK TORENBERG",
+   "paras": [
+    "Yeah."
+   ]
+  },
+  {
+   "speaker": "BEN HOROWITZ",
+   "paras": [
+    "Yeah. We’re here. It’s upon us. It’s quite an amazing thing."
+   ]
+  },
+  {
+   "speaker": "ERIK TORENBERG",
+   "paras": [
+    "Talk about swarms. And of course it was one of the main reasons for a lot of the math breakthroughs. What do you find so interesting about what we figured out regarding swarms? Where do you think it goes next? Do you think we’ll see predictable scaling laws as it relates to it?"
+   ]
+  },
+  {
+   "speaker": "SAM ALTMAN",
+   "paras": [
+    "This idea of large teams of agents working on the same problem and kind of coordinating in a fairly decentralized way is, I think it is a fundamental new and additional vector of scaling laws. And there’s a bunch of interesting properties. It has a bunch of good alignment properties maybe also. But fundamentally, we can now put way more compute at a valuable problem and do it productively.",
+    "In fact, a chart that I’ve been wanting to make is in each year since 2020, what was the most amount of compute we could productively spend in dollars on any given problem? And it has gone up unbelievably fast and we can solve way harder problems, but we can also now just put so much compute into one problem.",
+    "So it was amazing to see this for math. You could have a fleet of 10,000 agents coordinating, working together, and they can do something that you can’t really imagine 10,000 people doing and coordinating without a leader. No ego in the way, full dispassionate willingness to abandon one idea for a more promising one or pick up another, no pride of authorship, just trying to solve the problem."
+   ]
+  },
+  {
+   "speaker": "ERIK TORENBERG",
+   "paras": [
+    "Yeah, it seems like there’s a very strong power law in terms of a small percentage of super users. We have some at our company who are getting so much value on it and spending so much. And it seems like, well, there are a billion ChatGPT users, et cetera. It still isn’t diffused through the enterprise, through the economy. I think Stripe is spending like 1%. I think the average corporation is spending like 0.1%. And the labs spending double digit increasing on tokens. Do you expect the power law to remain in that a lot of the business model is going to be driven by these sort of super empowered builders? Do you expect it to become more diffused?"
+   ]
+  },
+  {
+   "speaker": "SAM ALTMAN",
+   "paras": [
+    "I mean, I expect it kind of to increase a lot for everybody. So companies that aren’t using it much are going to use it much more. The companies that are using it for the frontier of scientific discovery are going to use crazy more amounts. I kind of think that we still are not being that creative in the scale of our ambition with what we can do with these models. And until we see that happen, it’s hard to know how power law shaped it’s going to be or not.",
+    "But one of the things I am most excited about is this 1,000 years of science or 100 years of science in a year. And that is going to require a huge amount of compute, I think. So in that sense, probably it stays power law-ish."
+   ]
+  },
+  {
+   "speaker": "ERIK TORENBERG",
+   "paras": [
+    "Going back to your discussion about how it’s so hard to predict, the variance of predictions is so wide in the sense that Wall Street is pricing things as if it’s about to"
+   ]
+  },
+  {
+   "speaker": "SAM ALTMAN",
+   "paras": [
+    "collapse."
+   ]
+  },
+  {
+   "speaker": "ERIK TORENBERG",
+   "paras": [
+    "Yeah, exactly. It’s over. Just decoding’s diminishing returns, et cetera. In San Francisco, we’re talking about the eve of RSI and sort of, and then some people are saying, “Hey, the labs are going to be commodities and they can’t finance these runs forever. There’s going to be equilibrium.” And others are saying, “Hey, the labs are going to be the last companies left and everything else.” Going into the variance of these predictions."
+   ]
+  },
+  {
+   "speaker": "SAM ALTMAN",
+   "paras": [
+    "Yeah."
+   ]
+  },
+  {
+   "speaker": "ERIK TORENBERG",
+   "paras": [
+    "It’s just so extreme."
+   ]
+  },
+  {
+   "speaker": "SAM ALTMAN",
+   "paras": [
+    "I mean, I think there’s some element of truth in everything you just said that I can point to. I think the SF crowd is right that we are on the eve of the singularity."
+   ]
+  },
+  {
+   "speaker": "ERIK TORENBERG",
+   "paras": [
+    "Yeah."
+   ]
+  },
+  {
+   "speaker": "SAM ALTMAN",
+   "paras": [
+    "And that there’s a whole bunch of things one can say about that, but one of the obvious ones is it’s hard to continue to price things in the traditional way. Maybe existing chips are more valuable or maybe they’re less valuable because the superintelligence invents a better kind of compute substrate. But I think the thing I have the hardest time with is people who have both a very strong prediction that superintelligence arrives next year and can tell me exactly what’s going to happen with the economy."
+   ]
+  },
+  {
+   "speaker": "ERIK TORENBERG",
+   "paras": [
+    "Yeah."
+   ]
+  },
+  {
+   "speaker": "SAM ALTMAN",
+   "paras": [
+    "That feels difficult. These startups that are kind of the mega users of AI, 3 founders and a gigantic fleet of agents. I think there’s something very interesting to study about the future shape of the economy by studying them. And even a year ago, even the most AI-pilled startups weren’t quite there. And now some of them really are."
+   ]
+  },
+  {
+   "speaker": "BEN HOROWITZ",
+   "paras": [
+    "Yeah."
+   ]
+  },
+  {
+   "speaker": "SAM ALTMAN",
+   "paras": [
+    "So I think we could learn something more about what the shape of companies might look like from them. But I think there’s elements of truth in all of this."
+   ]
+  },
+  {
+   "speaker": "BEN HOROWITZ",
+   "paras": [
+    "Yeah, no, it is going to be. And there’s also kind of the short-term and the slightly longer-term. There is no long-term anymore as far as I can tell, which is, the Industrial Revolution had these huge panic depressions because basically the same thing, the supply of debt ran out and then all the railroads went bankrupt and all that kind of thing happened. But that didn’t change the long term at all."
+   ]
+  },
+  {
+   "speaker": "SAM ALTMAN",
+   "paras": [
+    "I have a question for you about short versus long term. As an investor, I always said I want to hold stock for the longest period of time. I love the illiquidity premium. I think that works on my side. I think that’s great. And now if I were still investing, I would be like, I feel very uncomfortable about having my capital locked up for 10 years because I can’t make these long-term predictions anymore. So how do you think about that?"
+   ]
+  },
+  {
+   "speaker": "BEN HOROWITZ",
+   "paras": [
+    "Yeah, so yes, I think that’s a good characterization of it. So the challenge is fields today that are extremely interesting and generate a ton of customers and cash do feel like they can disappear rather quickly. I would say what’s happened so far though is the entrepreneurs seem to recognize if they’re one of those and kind of pull off— The M&A is way, way up and they can pull off a merger and merge themselves into an entity that can get them kind of across the board."
+   ]
+  },
+  {
+   "speaker": "SAM ALTMAN",
+   "paras": [
+    "Got it."
+   ]
+  },
+  {
+   "speaker": "BEN HOROWITZ",
+   "paras": [
+    "And that’s been the dynamic. I mean, there’s— And even when it’s going away, with the SaaS-pocalypse, there’s a little bit longer runway than is perceived. So I think in general, the investing returns and the exits and the everything has been better over the last couple of years. Who knows if that persists, but it’s definitely different. You’re onto the right thing. It used to be, “Don’t f***ing tell me if you have something good, do not sell it.”"
+   ]
+  },
+  {
+   "speaker": "SAM ALTMAN",
+   "paras": [
+    "Don’t sell it."
+   ]
+  },
+  {
+   "speaker": "BEN HOROWITZ",
+   "paras": [
+    "Yeah, no, no, no. The world’s not going to change that fast where you’re going to get obsoleted if you’re winning the market. You’re going to be there. Now, well, it’s kind of, do you know how many robot models we saw? And then all of a sudden, Astro, oh, Astro’s better at robotics than all those guys."
+   ]
+  },
+  {
+   "speaker": "SAM ALTMAN",
+   "paras": [
+    "That was a real surprise even to us."
+   ]
+  },
+  {
+   "speaker": "BEN HOROWITZ",
+   "paras": [
+    "Yeah, that was like, whoa."
+   ]
+  },
+  {
+   "speaker": "SAM ALTMAN",
+   "paras": [
+    "Yeah."
+   ]
+  },
+  {
+   "speaker": "BEN HOROWITZ",
+   "paras": [
+    "Yeah. I mean, that kind of gave us real pause. Now we hadn’t done many of those. We did World Labs, which ended up selling to AMD. But that was shocking."
+   ]
+  },
+  {
+   "speaker": "ERIK TORENBERG",
+   "paras": [
+    "Let’s talk about that. Do you have an idea of what the ChatGPT moment for robotics could be? Do you think we’re getting closer to it? What can you say about robotics?"
+   ]
+  },
+  {
+   "speaker": "SAM ALTMAN",
+   "paras": [
+    "Look, the Astro robotics capability was a surprise."
+   ]
+  },
+  {
+   "speaker": "ERIK TORENBERG",
+   "paras": [
+    "Yeah."
+   ]
+  },
+  {
+   "speaker": "SAM ALTMAN",
+   "paras": [
+    "The next model will be another surprise. People have seen robots do crazy things, videos of these amazing Boston Dynamics videos. So one of the things that made the ChatGPT moment work was that people could actually interact with it, and they trusted that it was real and not some sort of faked or very carefully, tightly scripted demo.",
+    "I think the robotics demo that feels ChatGPT-like will be that somehow you can give a task to a robot and watch it happen. It may not have to happen in person. Maybe you can do it over a livestream, but I think it’s going to have to feel impressive and interactive and real because we’ve been kind of desensitized to robots dancing or whatever."
+   ]
+  },
+  {
+   "speaker": "BEN HOROWITZ",
+   "paras": [
+    "Yeah."
+   ]
+  },
+  {
+   "speaker": "ERIK TORENBERG",
+   "paras": [
+    "Yeah. In terms of managing the psychology of it all, given the unpredictability of it, given the panic that people are going to try to instill, and it seems like it’s only going to be increasing, we both worked with the same coach, Joe Hudson. How do you think about it for yourself or for your company? Ben, of course, wrote the book on it, The Hard Thing About Hard Things, but just sort of the managing the psychology around managing uncertainty, not panicking."
+   ]
+  },
+  {
+   "speaker": "SAM ALTMAN",
+   "paras": [
+    "One thing is we try to sort of stay as reasonably pragmatic centrists. I think if you are on any of the extremes here, it’s easy to go crazy or do some damage. And also if you oscillate too wildly, I think that’s hard as well. One of the people I’m closest to said at one point, “Hey, this is going well. I’ve observed a lot of people working on AI companies. The thing you need to succeed is you just need to not go crazy. And most people that work on AI seem to go crazy."
+   ]
+  },
+  {
+   "speaker": "ERIK TORENBERG",
+   "paras": [
+    "Yeah."
+   ]
+  },
+  {
+   "speaker": "SAM ALTMAN",
+   "paras": [
+    "So just don’t do that one thing.” And I kind of laughed at the time, but now having watched more AI companies and more of the industry, I think it’s actually more important advice than it seems. It’s not so easy to do because it is incredibly stressful."
+   ]
+  },
+  {
+   "speaker": "BEN HOROWITZ",
+   "paras": [
+    "Yeah, I was going to say, how do you keep people from going crazy?"
+   ]
+  },
+  {
+   "speaker": "SAM ALTMAN",
+   "paras": [
+    "I think even the way that we talk about what we’re doing and why and how we plan to adjust at different levels of capability rather than just say, “This is gonna be the scariest thing in the world. And so we have to either do X or do Y or some extreme thing.” I think even that’s been helpful."
+   ]
+  },
+  {
+   "speaker": "ERIK TORENBERG",
+   "paras": [
+    "And then there’s the macro version of that question, which is AI sentiment and something we’ve talked about all of us offline together. US is uniquely low on AI sentiment relative to China and some other countries. If you have some thoughts why that might be, and more importantly, what can we do to help there?"
+   ]
+  },
+  {
+   "speaker": "SAM ALTMAN",
+   "paras": [
+    "I saw this chart. I haven’t verified that it’s true at all, but it was basically on one axis, it was the wealth of a country. And on the other, it was where it was on the sort of individualist versus collectivist axis. And the richer you are and the more individualistic you are, the less you like AI as you rank all the different countries. And that struck me as interesting and believable."
+   ]
+  },
+  {
+   "speaker": "BEN HOROWITZ",
+   "paras": [
+    "Is it a perfect thing? Because I sometimes feel like the U.S. is a weird anomaly."
+   ]
+  },
+  {
+   "speaker": "SAM ALTMAN",
+   "paras": [
+    "It was not a perfect correlation. And again, it could have been one of these random things where people just put their guesses."
+   ]
+  },
+  {
+   "speaker": "BEN HOROWITZ",
+   "paras": [
+    "There are too many such cases right now."
+   ]
+  },
+  {
+   "speaker": "SAM ALTMAN",
+   "paras": [
+    "But I think that people in the US feel like they have a lot to lose to AI. Many people feel like they have to, relative to people in maybe poorer countries where they have much more to gain."
+   ]
+  },
+  {
+   "speaker": "BEN HOROWITZ",
+   "paras": [
+    "Right. If you don’t have freedom and you don’t have wealth, then AI probably sounds very good. Yeah."
+   ]
+  },
+  {
+   "speaker": "SAM ALTMAN",
+   "paras": [
+    "Even if you’re like, “Hey, I can’t afford access to any medical care whatsoever."
+   ]
+  },
+  {
+   "speaker": "BEN HOROWITZ",
+   "paras": [
+    "Yeah."
+   ]
+  },
+  {
+   "speaker": "SAM ALTMAN",
+   "paras": [
+    "I’ll take it. That sounds good.” I think there’s a lot of—"
+   ]
+  },
+  {
+   "speaker": "BEN HOROWITZ",
+   "paras": [
+    "By the way, that’s most countries. One of the things, we work a lot with Mexico and they spend 2.5% of GDP on healthcare and their GDP is a quarter of ours. And so they’re like 1/40th the spend that we do. So they have universal healthcare, which we would consider no healthcare. And they’re working on an AI doctor now. And that’s a miracle."
+   ]
+  },
+  {
+   "speaker": "SAM ALTMAN",
+   "paras": [
+    "It totally is a miracle. Another version of this for the US is, I think the fundamental sales pitch from the AI industry has been something like, “We will give you material wealth in exchange for your freedom and agency and ability to author the future.” American people are already pretty rich on the whole, but they really love their freedom and their ability to self-determine the future.",
+    "And so when the implication from the AI companies is anything like “you can be a happy pet,” that sounds horrible to me. I think that sounds horrible to most Americans. I think this is unbelievably unsettling."
+   ]
+  },
+  {
+   "speaker": "BEN HOROWITZ",
+   "paras": [
+    "Bad messaging. Well, and bad direction, I think."
+   ]
+  },
+  {
+   "speaker": "SAM ALTMAN",
+   "paras": [
+    "I was going to say, it’s not just messaging. It is a bad direction to push things in. So I think the more that we can show people a world where people will be able to use all the AI they need to go actually contribute and create value and live in a positive sum society, but one where people are able to still push it in big directions with their own work. I hope, I like to think that that would make people feel better about it. Yeah."
+   ]
+  },
+  {
+   "speaker": "ERIK TORENBERG",
+   "paras": [
+    "I think that’s a good place to wrap."
+   ]
+  },
+  {
+   "speaker": "SAM ALTMAN",
+   "paras": [
+    "Thank you. Yeah."
+   ]
+  },
+  {
+   "speaker": "ERIK TORENBERG",
+   "paras": [
+    "Thank you."
+   ]
+  },
+  {
+   "speaker": "BEN HOROWITZ",
+   "paras": [
+    "Yeah."
+   ]
+  }
+ ],
+ "method": "bs4:singjupost_labels",
+ "dropped_cold_open_segments": 0,
+ "embedded_labels_split": 0,
+ "note": "THIRD-PARTY transcript (singjupost.com), accuracy unverified",
+ "date_note": "date = singjupost page publication date (event date not stated; event may be earlier)"
+}

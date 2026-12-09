@@ -25,7 +25,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from common import MANIFEST, ROOT, count_tokens, raw_path, read_rows, sha256, text_path  # noqa: E402
 
 ENUMS = {
-    "group": {"gay", "comparison", "case_study"},
+    "group": {"gay", "comparison"},
     "stratum": {"core", "secondary"},
     "genre": {"podcast", "interview", "essay", "blog", "oped", "speech", "letter"},
     "speaker_turns_only": {"true", "false"},
@@ -42,7 +42,16 @@ def raw_visible_text(raw: bytes) -> str:
                  if "-->" not in l and not re.fullmatch(r"\s*\d*\s*", l) and l.strip() != "WEBVTT"]
         return html.unescape(re.sub(r"<[^>]+>", "", " ".join(lines)))
     from bs4 import BeautifulSoup
-    return BeautifulSoup(raw, "lxml").get_text(" ")
+    soup = BeautifulSoup(raw, "lxml")
+    # Mirror extract.py's two documented non-content removals: hidden tooltips and footnote-reference
+    # markers (their text is kept once, in the footnote list). Nothing else is normalised.
+    for t in soup.find_all(attrs={"aria-hidden": "true"}):
+        t.decompose()
+    for sup in soup.find_all("sup"):
+        if not sup.decomposed and (str(sup.get("id", "")).startswith("fnref")
+                                   or sup.find("a", attrs={"data-footnote-ref": True})):
+            sup.decompose()
+    return soup.get_text(" ")
 
 
 def squash(s: str) -> str:

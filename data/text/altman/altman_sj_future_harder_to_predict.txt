@@ -1,0 +1,171 @@
+Thank you.
+
+Because that’s what I was going to do. Not panic and jump out the window. Clearly the models have been getting better at math very rapidly, and I expect that to continue. And I expect lots of models around the world to get very good at math, and I expect models that are very good at math to find serious flaws in current cryptographic systems.
+I don’t know of an impending immediate crisis. I don’t know of something where it’s like the whole world needs to jump out the window or whatever. But I do think that this is going to be a hard move and doing it starting now with urgency is great. I also think people with very advanced AI mathematics models should be using those models, working with the government to develop new forms of encryption that we think will be more robust for even longer.
+
+Yeah. Encryption is a little bit of a special case just because the government has such a strong interest here.
+
+So we can maybe talk about encryption first and then the more general thing. On encryption, I think the government is going to have strong opinions about where the work is done, how it’s done. And even when you’re developing new algorithms, part of the way you make those resistant is you still need to figure out where attacks are and those attacks can probably be applied to older algorithms in many ways.
+But it will require a new level of closeness in partnership between the government and the companies because the order that this happens and how this is rolled out and how the algorithms get verified and who sees what, when, I think this is the kind of decision that the government correctly has decided they get to make.
+
+So cryptography is one of the, it’s such a huge national security issue that I believe they’re going to drive this one and they will sort of set the plan and the rules of engagement. But this points to something much broader, which is how are we supposed to live through the singularity?
+
+Yes, because— Not literally, how do we stop disaster? I mean, even if things go well, how do we, what is our day-to-day life going to be like? What is our experience going to be now that AI can do discovery at this incredible rate? Even the current models are obviously capable of net new discovery.
+The upcoming generation of models, I think one of their defining things, characteristics, is going to be that you can use these models with a ton of compute and a data loop of some sort, to invent things that were just impossible to invent or discover before.
+
+Is all of a sudden possible. And maybe the order will probably be very unpredictable, but the trend seems certain at this point.
+
+Before answering the question, you touched on something that has really hit me recently, which is that the strangest experiential part so far of living through the singularity is how weird time has gotten.
+
+That is, that I really, I feel that much more than I feel any other single change to life from this so far.
+
+In terms of how we do it, first of all, we’ve started talking about how, we started sharing the perplexity of our models. So people have a sense for just how quickly these models are getting smarter. And I think that is helpful. But it’s mostly helpful as in terms of trying to predict what, well, it’s good to know how smart the models are getting. As the models get much smarter than people, it’s hard to have a strong intuition about what they’ll be capable of doing and how quickly. Is it that 1,000 years or 100 years or something else?
+
+And the reason we’ve started talking about, we may, I think we will want a limit for society about how smart models can be relative to people is so that we can still understand what’s happening and make good predictions about the future. Things that we can’t fully understand may also be harder for us to control.
+I don’t think this has to be a forever limit because I think people will get smarter, either in the obvious ways of, the machines can explain things better to us and we’re incredible at understanding things, or we’ll make great biological discoveries or neural interfaces or whatever. But so I think it’s not a fixed cap forever, but this delta does seem important.
+And in a world where space probes are launching and who knows what other crazy things are happening, this principle that people always need to be in control of the future and we don’t want an accidental or intentional handover to AI, I think is going to imply something about a sort of common limits for AI as we get smarter.
+
+Yeah, so kind of the 2 principles I would say really matter are people staying in control of the future firmly, and that power does not get too concentrated in a single model or company or person. In some sense, both of these are about not letting power get too imbalanced either between people and AI or people in one company.
+So I think you want the spirit of pluralism and the magic of society operating with a roughly understandable power balance and all the good things that have come from that to continue. I think that looks like multiple frontier companies. I think that open source is a part of that. But I think kind of more than anything, it’s going to say something about who gets access to compute and models and how we agree that we’re not just going to have a single entity, an AI or a company making all the decisions.
+
+I’m not sure about this method. I certainly agree with the goal. The reason that we publish our perplexity numbers was to try to get people to wake up to what’s happening here. And I think more than that, it’s going to feel like the scientific advancements week by week, month by month, where people will really feel that. And then in terms of the RSI dangers, having people use the models and kind of test them and see what they’re capable of would help.
+But this is a point, I am a natural born tech accelerationist. So this is not an easy position for me to take, saying we don’t want it to go as fast as possible, or we want some cap and we don’t want to go beyond it. That is a regretful conclusion for me. But I much more care about people continuing to thrive and be in control of the future.
+And I don’t know what you guys think, but my confidence interval on we push the button on full RSI and nothing goes wrong for people is not super high. And so I think we are going to need common limits about how fast and how far that is allowed to go. That seems more important to me than just saying everybody gets to use the models before we use them for automated research, but I’m open-minded here to a better idea.
+
+Would you like things to move more slowly than they are or are about to move at least?
+
+I think that issue of time compression and— The machines get to work at machine time and people still have to work at people time.
+
+And the mismatch there feels tricky across a lot of dimensions. A handful of times in the last couple of decades, a small handful, I’ve come to ask you for advice about some difficult strategic or management thing. If I can do it one more, if you were me, how would you make the decision and what would you want to see before saying, okay, we can pursue RSI now?
+
+So I guess a couple of weeks ago we put out this proposal. Well, we started, we shared our perplexity metrics and we talked about why that’s good. Earlier this week, we put out something saying that a perplexity cap gated relative to safety concerns, and then also these questions about the sort of human-AI differential, we think makes sense. We are now talking about that with other labs. We’re also working on formulating a more specific proposal.
+I kind of think this is something, there have been many floated proposals, and this won’t be the only thing that works. I mean, you’ll also— There are a lot of other accidents that can happen with human-level intelligence and they’re very bad and you’ll need people to be responsible in other ways. But on this one of the whole thing we’re doing here, I am reasonably optimistic that we can get to agreement. I think a lot of people feel the thing you’re saying here.
+
+Yes. I think the public discourse has mostly been too sci-fi and not enough boring.
+
+It could do real damage. Yeah.
+
+I think we could get that one thing done. People should feel a lot, I would feel a lot better.
+
+I think there are, but to make something really secure, you also need to know what breaks and what to avoid. So they do run together somewhat.
+
+I mean, not all of it. If you’re like, “Hey, we know that we don’t want to depend on this whole class of ideas. So we’re only going to go look for things that are completely new.” Then we don’t have to worry about cracking those because we’re not going to do them anyway. Yeah, a little, it’s not a perfect overlap.
+
+Yeah. One of the things that we are feeling playing with the latest internal models is that our intuitions about what is possible and not possible for these models to do is just kind of wrong. So I would have said a year ago, “No, no computer is going to prove to you that a thing cannot be cracked with any kind of computation.” And now I’m just, on all these things, I’m sort of agnostic.
+
+If we take math as the example of maybe where we’ve had the most progress this year, already people have been like, “Well, of course the models were going to do this.” But find one expert in AI or math, either one, that thought the models were going to do this by the end of this year.
+
+Yes.
+
+There are a lot of these categories, watching these 10+ million lines of Lean formal verifications that the machines can just spit out in a few hours or whatever. It’s like, oh, there is just a different thing here.
+
+Yeah.
+
+Yeah, I would expect big progress there. How much slower will it be when we have to have a physical data loop? I don’t have a strong intuition on. I’ve heard experts in these fields give wildly different predictions for how much more progress AI can make than people with limited amounts of data. So we’ll see.
+I think a promising thing is, as I watch the, it’s amazing what’s happening with AI and startups in general, but particularly what’s happening for startups that are trying to do difficult things that require scientific progress, that just were, they never would have taken it on and now they can. They seem pretty optimistic about applying these same techniques to most of science.
+
+Someone at OpenAI recently said, “I think we’re going to find out that most things that are not prevented by the laws of physics are possible.” And also the laws of physics might be much more expansive than we thought. So there might be a lot of stuff possible.
+
+First of all, I would suggest to read some about the Renaissance as well. I think this is going to feel more like the Renaissance than the Industrial Revolution.
+
+At least if things go well. Well, I think the Industrial Revolution was—
+
+There was a lot of science. I mean, it was a reorganizing of society, a lot of scientific progress, a lot of sort of new knowledge, people that were bringing together old ideas and new ones in new ways, explosions of creativity in new directions in many fields all at once.
+
+And kind of what people felt capable of and what we understood by the end of that and how much the world changed, but in a direction where it was very much, I think a lot of people who lived through industrial revolution found it interesting and strange and terrifying and were very happy to have the material abundance and quality of life improvements you talked about.
+
+But maybe their day-to-day and working in the factory in the kind of crazy shift doing the mindless thing felt less human, not more.
+
+I was going to make a comment about that. I don’t think working on the farm was easy. I don’t think working in the factory was easy. I don’t think modern life is easy. I don’t think life is meant to be easy. I don’t think most people are super happy if life is easy. Yeah.
+
+But I do think people want it to get better and to have more option space and to be able to contribute at a higher and higher level. And yes, I think retraining people is always hard.
+I also think one thing that is different about this technology than other things is, one of the great joys for me of watching people use AI for the first time is everybody can do it. Everybody, you put a kid that has never used AI before, or an 85-year-old who’s never used AI before in front of ChatGPT and turn voice mode on, they start doing pretty amazing things. So I think a lot of people really do amazing things quickly and that this is going to feel easier for people to learn how to use and get value out of and create value with than any earlier technology.
+
+Yeah. I mean, my kind of rough picture is that AI is massively deflationary. So society is going to feel way richer. Yeah. GDP may go down and GDP may be a terrible metric, but the effective quality of life of people is going to go up a lot. People will look back even in 20 or 30 years to say nothing of 200 or 300 years from now. And they will not believe how bad we have it. It’ll seem to them much worse than being prescribed dark beer.
+
+It’ll be like, “Wow, we cannot believe you lived this way. That is so horrible.” And I— that’s true. That’s—
+
+I mean, it’ll be from little things like you actually got colds and the flu. Sometimes you just, because you went, you locked—
+
+Yeah. You would go to a party and then you would just feel horrible for 5 days. That was a, and it did a bunch of damage to your body. That will feel unimaginable. I think that stuff will just be over. There will be none of that.
+To, you’ve spent a lot of your life doing stuff that you didn’t find fulfilling and you had to just do it and you had to do these things you didn’t want to do. And it was not the good kind of struggle. It was just dumb and it was toil and you were, probably people that sit commuting an hour and a half each way every day. That’s probably not the good kind of struggle. And that will seem crazy to people that we did stuff like that.
+And then there’ll be a whole category of other things, which is that, I really do believe people want to create and contribute, but I also think when we talk about the value of work, it is easy to forget how much most people don’t love their jobs.
+
+I agree with that for sure. But everybody has a job that they really like. Yeah. I really believe in that. Even if you hate your job, you probably are somehow—
+
+But it would be better for everybody to like their job and really feel like they’re kind of expanding their potential and contributing to society.
+
+I believe in not being too prescriptive here and that the kind of crazy creative spirit and dynamism is just going to blow our minds.
+
+The general thing I would say is if the only thing is, I am very confident that people really care about other people and value other people. And so there are many cases where you really want a person and not a machine to do something for you. There are many cases you value the person’s taste and judgment that went into something. There are many cases where you value the uniqueness or specialness or whatever that goes into that. I don’t think the world wants to watch AI influencers, for example. And I don’t think YouTubers are going to lose their job to AI versions of themselves.
+
+Exactly. No interest. None. But if the only jobs for people are sort of the things where we care about it being a person for care and companionship or entertainment or whatever, that would be sad to me. I really hope, and this is somewhat of a question, but I really hope there are kind of the utility value still to create by people in some form.
+
+The second thing besides the time compression and heavily related, that is weirdest to me about living through this period is the ability to see past a time horizon in the future has come in so much.
+
+Yeah, you’re right.
+
+It felt like in 2000, you could have predicted 2020 very accurately. Felt like in 2020, you could still predict 2025 pretty accurately. And now I don’t feel like I can make a super confident prediction about 2029.
+
+I think that’s going to get better. I think data center capacity is not, I think the world has built a lot and gotten, I think that’s going to ease.
+
+I think so. I mean, I’ve been wrong about many things in my life, but I think so.
+
+We started our company almost 11 years ago. And back then, this is what we were talking about. So kind of been, had a long time to think about this. It is still very strange to feel it and have it be in front of you rather than the theoretical thing.
+
+This idea of large teams of agents working on the same problem and kind of coordinating in a fairly decentralized way is, I think it is a fundamental new and additional vector of scaling laws. And there’s a bunch of interesting properties. It has a bunch of good alignment properties maybe also. But fundamentally, we can now put way more compute at a valuable problem and do it productively.
+In fact, a chart that I’ve been wanting to make is in each year since 2020, what was the most amount of compute we could productively spend in dollars on any given problem? And it has gone up unbelievably fast and we can solve way harder problems, but we can also now just put so much compute into one problem.
+So it was amazing to see this for math. You could have a fleet of 10,000 agents coordinating, working together, and they can do something that you can’t really imagine 10,000 people doing and coordinating without a leader. No ego in the way, full dispassionate willingness to abandon one idea for a more promising one or pick up another, no pride of authorship, just trying to solve the problem.
+
+I mean, I expect it kind of to increase a lot for everybody. So companies that aren’t using it much are going to use it much more. The companies that are using it for the frontier of scientific discovery are going to use crazy more amounts. I kind of think that we still are not being that creative in the scale of our ambition with what we can do with these models. And until we see that happen, it’s hard to know how power law shaped it’s going to be or not.
+But one of the things I am most excited about is this 1,000 years of science or 100 years of science in a year. And that is going to require a huge amount of compute, I think. So in that sense, probably it stays power law-ish.
+
+collapse.
+
+Yeah.
+
+I mean, I think there’s some element of truth in everything you just said that I can point to. I think the SF crowd is right that we are on the eve of the singularity.
+
+And that there’s a whole bunch of things one can say about that, but one of the obvious ones is it’s hard to continue to price things in the traditional way. Maybe existing chips are more valuable or maybe they’re less valuable because the superintelligence invents a better kind of compute substrate. But I think the thing I have the hardest time with is people who have both a very strong prediction that superintelligence arrives next year and can tell me exactly what’s going to happen with the economy.
+
+That feels difficult. These startups that are kind of the mega users of AI, 3 founders and a gigantic fleet of agents. I think there’s something very interesting to study about the future shape of the economy by studying them. And even a year ago, even the most AI-pilled startups weren’t quite there. And now some of them really are.
+
+So I think we could learn something more about what the shape of companies might look like from them. But I think there’s elements of truth in all of this.
+
+I have a question for you about short versus long term. As an investor, I always said I want to hold stock for the longest period of time. I love the illiquidity premium. I think that works on my side. I think that’s great. And now if I were still investing, I would be like, I feel very uncomfortable about having my capital locked up for 10 years because I can’t make these long-term predictions anymore. So how do you think about that?
+
+Got it.
+
+Don’t sell it.
+
+That was a real surprise even to us.
+
+Yeah.
+
+Look, the Astro robotics capability was a surprise.
+
+The next model will be another surprise. People have seen robots do crazy things, videos of these amazing Boston Dynamics videos. So one of the things that made the ChatGPT moment work was that people could actually interact with it, and they trusted that it was real and not some sort of faked or very carefully, tightly scripted demo.
+I think the robotics demo that feels ChatGPT-like will be that somehow you can give a task to a robot and watch it happen. It may not have to happen in person. Maybe you can do it over a livestream, but I think it’s going to have to feel impressive and interactive and real because we’ve been kind of desensitized to robots dancing or whatever.
+
+One thing is we try to sort of stay as reasonably pragmatic centrists. I think if you are on any of the extremes here, it’s easy to go crazy or do some damage. And also if you oscillate too wildly, I think that’s hard as well. One of the people I’m closest to said at one point, “Hey, this is going well. I’ve observed a lot of people working on AI companies. The thing you need to succeed is you just need to not go crazy. And most people that work on AI seem to go crazy.
+
+So just don’t do that one thing.” And I kind of laughed at the time, but now having watched more AI companies and more of the industry, I think it’s actually more important advice than it seems. It’s not so easy to do because it is incredibly stressful.
+
+I think even the way that we talk about what we’re doing and why and how we plan to adjust at different levels of capability rather than just say, “This is gonna be the scariest thing in the world. And so we have to either do X or do Y or some extreme thing.” I think even that’s been helpful.
+
+I saw this chart. I haven’t verified that it’s true at all, but it was basically on one axis, it was the wealth of a country. And on the other, it was where it was on the sort of individualist versus collectivist axis. And the richer you are and the more individualistic you are, the less you like AI as you rank all the different countries. And that struck me as interesting and believable.
+
+It was not a perfect correlation. And again, it could have been one of these random things where people just put their guesses.
+
+But I think that people in the US feel like they have a lot to lose to AI. Many people feel like they have to, relative to people in maybe poorer countries where they have much more to gain.
+
+Even if you’re like, “Hey, I can’t afford access to any medical care whatsoever.
+
+I’ll take it. That sounds good.” I think there’s a lot of—
+
+It totally is a miracle. Another version of this for the US is, I think the fundamental sales pitch from the AI industry has been something like, “We will give you material wealth in exchange for your freedom and agency and ability to author the future.” American people are already pretty rich on the whole, but they really love their freedom and their ability to self-determine the future.
+And so when the implication from the AI companies is anything like “you can be a happy pet,” that sounds horrible to me. I think that sounds horrible to most Americans. I think this is unbelievably unsettling.
+
+I was going to say, it’s not just messaging. It is a bad direction to push things in. So I think the more that we can show people a world where people will be able to use all the AI they need to go actually contribute and create value and live in a positive sum society, but one where people are able to still push it in big directions with their own work. I hope, I like to think that that would make people feel better about it. Yeah.
+
+Thank you. Yeah.

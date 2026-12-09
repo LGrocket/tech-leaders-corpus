@@ -44,8 +44,14 @@ def el_text(el: Tag) -> str:
     el = BeautifulSoup(str(el), "lxml")  # work on a copy
     for br in el.find_all("br"):
         br.replace_with(" ")
+    for tip in el.find_all(attrs={"aria-hidden": "true"}):
+        tip.decompose()  # hidden tooltips (e.g. footnote pop-ups duplicating the footnote list)
     for sup in el.find_all("sup"):
-        if re.fullmatch(r"\[?\d{1,3}\]?", sup.get_text(strip=True) or "x"):
+        if sup.decomposed:
+            continue
+        is_ref = (str(sup.get("id", "")).startswith("fnref") or sup.find("a", attrs={"data-footnote-ref": True})
+                  or re.fullmatch(r"\[?\d{1,3}\]?", sup.get_text(strip=True) or "x"))
+        if is_ref:
             sup.decompose()
     for a in el.find_all("a", class_=re.compile("footnote-anchor")):
         a.decompose()
@@ -137,6 +143,83 @@ def p_cwt(soup, src):
     tm = soup.find("time", class_="meta")
     date = parse_date(tm.get_text())  # the datetime attribute is a template default; use visible date
     return {"title": title, "date": date, "turns": turns, "method": "bs4:cwt_strong_labels"}
+
+
+TS_LEAD = re.compile(r"^\(\d{1,2}:\d{2}(?::\d{2})?\s*[–-]\s*\d{1,2}:\d{2}(?::\d{2})?\)\s*:?\s*")
+LABEL_SJ2 = re.compile(r"^([A-Z][A-Za-z .\-’']{1,40}?)\s*(?:\([\d:.\s–\-]+\))?\s*:\s*")
+MONTHS = r"(?:January|February|March|April|May|June|July|August|September|October|November|December)"
+
+
+def p_singjupost(soup, src):
+    """singjupost.com (third-party transcripts): inside div.entry-content, <p><strong>Name:</strong> text</p>;
+    unlabelled <p> continue the turn.
+    Section headings added by the transcriber are skipped. Date: the event date stated in the intro ('premiered on', 'recorded',
+    'aired', ...) if present, else the page's publication date (noted)."""
+    # The page splits the transcript with a "show more" toggle (<div class=content-hidden style=display:none>,
+    # served to every visitor - not a paywall), often mid-paragraph. Re-join the two halves before parsing.
+    html_str = re.sub(r'</div>\s*<div id="show-more-\d+" class="content-hidden"[^>]*>', "", str(soup))
+    soup = BeautifulSoup(html_str, "lxml")
+    body = soup.select_one("div.entry-content")
+    if body is None:
+        raise ParseError("no div.entry-content")
+    ps = [e for e in body.find_all("p") if el_text(e)]
+
+    def label_of(e, t):
+        m = LABEL_SJ2.match(t)
+        if not m:
+            return None
+        name = m.group(1).strip()
+        strong = e.find(["strong", "b"])
+        bold_name = strong is not None and el_text(strong).rstrip(": ").strip() == name
+        if (name.upper() == name and any(c.isalpha() for c in name)) or bold_name:
+            return name, m.end()
+        return None
+
+    labels = {}
+    for e in ps:
+        t = el_text(e)
+        lab = label_of(e, t)
+        if lab:
+            labels[lab[0]] = labels.get(lab[0], 0) + 1
+    known = [l for l, n in labels.items() if n >= 2]
+    embedded = re.compile(r"^(.{1,25}?)\s+(" + "|".join(map(re.escape, known)) + r")\s*:\s+") if known else None
+    turns, cur, intro, n_embedded = [], None, [], 0
+    for e in ps:
+        t = el_text(e)
+        lab = label_of(e, t)
+        if lab:
+            cur, t = lab[0], norm(t[lab[1]:])
+        elif cur is not None and embedded and embedded.match(t):
+            m = embedded.match(t)  # garbled label inside a paragraph, e.g. "Sure AUDIENCE: ..."
+            add_turn(turns, cur, m.group(1))
+            cur, t, n_embedded = m.group(2), norm(t[m.end():]), n_embedded + 1
+        elif cur is None:
+            intro.append(t)
+            continue
+        add_turn(turns, cur, TS_LEAD.sub("", t))  # leading "(00:01:06 – 00:01:58)" is not speech
+    start_re = re.compile(src["start_regex"]) if src.get("start_regex") else None
+    dropped = 0
+    if start_re:
+        k = next((i for i, t in enumerate(turns) if start_re.search(" ".join(t["paras"]))), None)
+        if k is None:
+            raise ParseError("start marker not found")
+        dropped, turns = k, turns[k:]
+    if not turns:
+        raise ParseError("no labelled paragraphs")
+    title = norm(meta(soup, "og:title") or soup.title.get_text())
+    date, basis = None, None
+    m = re.search(rf"{MONTHS} \d{{1,2}}, \d{{4}}", " ".join(el_text(e) for e in ps[:3]))
+    if m:
+        date, basis = parse_date(m.group(0)), f"date = event date stated in transcript intro ('{m.group(0)}')"
+    else:
+        tm = (soup.find("time", class_=re.compile("published|entry-date")) or soup.find("time"))
+        pt = meta(soup, "article:published_time") or (tm.get("datetime") if tm else None)
+        if pt:
+            date, basis = pt[:10], "date = singjupost page publication date (event date not stated; event may be earlier)"
+    return {"title": title, "date": date, "turns": turns, "method": "bs4:singjupost_labels",
+            "dropped_cold_open_segments": dropped, "embedded_labels_split": n_embedded,
+            "note": "THIRD-PARTY transcript (singjupost.com), accuracy unverified",
+            "date_note": basis or "no date found"}
 
 
 LABEL_TED = re.compile(r"^\[(\d{1,2}:\d{2}:\d{2})\]\s*([A-Z][\w .’'\-]{1,40}?):\s*")
@@ -386,7 +469,7 @@ def p_vtt(soup, src, raw):
 
 PARSERS = {
     "lex": p_lex, "cwt": p_cwt, "ted": p_ted, "substack_transcript": p_substack_transcript,
-    "posthaven": p_posthaven, "yc": p_yc, "vtt": p_vtt, "darioamodei": p_darioamodei, "trafilatura": p_trafilatura, "selector": p_selector,
+    "posthaven": p_posthaven, "singjupost": p_singjupost, "yc": p_yc, "vtt": p_vtt, "darioamodei": p_darioamodei, "trafilatura": p_trafilatura, "selector": p_selector,
 }
 
 
@@ -410,7 +493,7 @@ def extract_doc(slug: str, src: dict) -> dict:
             row[k] = src[k]
     if not src.get("ghostwriting_risk") and src.get("stratum") == "core":
         row["ghostwriting_risk"] = "low"  # unscripted spoken turns
-    notes = [n for n in (src.get("notes"), res.get("note")) if n]
+    notes = [n for n in (src.get("notes"), res.get("note"), None if src.get("date") else res.get("date_note")) if n]
     if notes:
         row["notes"] = " | ".join(notes)
     if "turns" in res:

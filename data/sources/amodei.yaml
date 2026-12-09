@@ -77,3 +77,42 @@ docs:
   venue: darioamodei.com
   parser: darioamodei
   ghostwriting_risk: low
+- doc_id: amodei_sj_dealbook2025
+  url: https://singjupost.com/transcript-andrew-ross-sorkin-interviews-dario-amodei-at-dealbook-summit-2025/
+  stratum: core
+  genre: interview
+  venue: DealBook Summit 2025 (Andrew Ross Sorkin)
+  parser: singjupost
+  target: &id001
+  - Dario Amodei
+  - DARIO AMODEI
+  - Amodei
+  - AMODEI
+  - Dario
+  - DARIO
+  transcript_quality: auto
+  notes: 'CHECK DATE: title says DealBook Summit 2025 (held Dec 2025) but singjupost page is dated 2026-11-23'
+- doc_id: amodei_sj_people_by_wtf
+  url: https://singjupost.com/people-by-wtf-w-dario-amodei-the-ai-tsunami-is-here-transcript/
+  stratum: core
+  genre: interview
+  venue: People by WTF (Nikhil Kamath)
+  parser: singjupost
+  target: *id001
+  transcript_quality: auto
+- doc_id: amodei_sj_big_technology
+  url: https://singjupost.com/transcript-anthropic-ceo-dario-amodeis-interview-on-big-technology-podcast/
+  stratum: core
+  genre: interview
+  venue: Big Technology Podcast (Alex Kantrowitz)
+  parser: singjupost
+  target: *id001
+  transcript_quality: auto
+- doc_id: amodei_sj_cfr_froman
+  url: https://singjupost.com/transcript-the-future-of-u-s-ai-leadership-with-dario-amodei-of-anthropic/
+  stratum: core
+  genre: interview
+  venue: Council on Foreign Relations (Michael Froman)
+  parser: singjupost
+  target: *id001
+  transcript_quality: auto
