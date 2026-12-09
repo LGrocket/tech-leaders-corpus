@@ -1,0 +1,1826 @@
+{
+ "title": "Facebook (Charlie Rose, 2012-11-21)",
+ "date": "2012-11-21",
+ "turns": [
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "Sandberg when we continue."
+   ]
+  },
+  {
+   "speaker": "UNATTRIBUTED (caption label debris)",
+   "paras": [
+    "From our studios in New York City, this is CHARLIE ROSE."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "We want to talk about Facebook, social media and the digital revolution this evening. Ken Auletta is here, he writes for \"The New Yorker\" magazine. His column \"The Annals of Communication\" extensively covers the tech giants of Silicon Valley. In July he wrote a profile of Sheryl Sandberg. It was called \"A Woman's Place: Can Sheryl Sandberg Upend Silicon Valley's Male-Dominated Culture?\" Tonight we will take a look at where Facebook stands, the recovery from the highly disappointing IPO, the move towards mobile technology, the enduring concerns about privacy and the competition with Google. I am pleased to have Ken Auletta back at this table to talk about that before we show you an interview I did with Sheryl Sandberg and Marc Andreessen who's on the board of Facebook. We begin with this question, though. Where is Facebook today after all the controversy about that IPO?"
+   ]
+  },
+  {
+   "speaker": "Ken Auletta",
+   "paras": [
+    "They're in a very strong position. They've got over a billion users in the world. That -- two months ago it was 900 million users in the world. So they are growing. And they're not yet in China and other parts of Asia. So they -- they are in a nice growth trajectory. Their ad -- their revenues are rising. Not as fast as some people would expect them to and there are real questions about that. As the world moves to smart phones and away from desktops and people access social networks like Facebook on their mobile devices, will you be able to monetize it? Will you be able to create ads? You can't do a display ad, yo know to take up the whole screen. You can't interrupt a phone call or an e-mail message."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "Right."
+   ]
+  },
+  {
+   "speaker": "Ken Auletta",
+   "paras": [
+    "So what is the form of advertising that you will have for Facebook that will allow them to generate income. That is a big question that looms out there and we don't yet -- and they would acknowledge they don't know the answer to that. They would -- they would spend and say we are very confident, we will be able to do this. It's a question mark."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "Yes."
+   ]
+  },
+  {
+   "speaker": "Ken Auletta",
+   "paras": [
+    "But is there revenue growing? Yes. Is there user growing? Yes. Is their stock lower than it was when they did the IPO coming in at roughly $38 --"
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "$38 now down to about $23 and it got lowest to $16 or $17."
+   ]
+  },
+  {
+   "speaker": "Ken Auletta",
+   "paras": [
+    "Yes and now it's inching up. But I always think that Wall Street is a very poor barometer of how a company is really doing. It is very preoccupied with short term considerations and if they see the growth has slowed or someone is taking money away to invest in the future they tend to punish the stock. And that always doesn't make sense. And Mark Zuckerberg like Steve Jobs, like Jeff Bezos, like the Google guys is someone who believes in investing in the future."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "They're also founders who are still running the companies they founded as Steve Jobs having to see."
+   ]
+  },
+  {
+   "speaker": "Ken Auletta",
+   "paras": [
+    "Yes and of -- and one of the questions is -- is the founder always the best person to run a company? Steve Jobs was not and he was replaced and then he came back. He was a very different CEO when he came back, much more able. But the Google guys had to bring in Eric Schmidt and Mark Zuckerberg had to bring in Sheryl Sandberg and that is a very normal thing that happens in these companies. The founders have to -- sometimes they have division they have the passion, they have the brilliance but they don't always have the managerial skills."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "What happened in the IPO?"
+   ]
+  },
+  {
+   "speaker": "Ken Auletta",
+   "paras": [
+    "I think they let it get out ahead of them. I think they were too bullish, too optimistic about how well it was going to go and let Wall Street persuade them that, oh, we can do it at this price and -- and they couldn't. And -- and people say -- and then there were glitches in the way --"
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "But no one doubts the leadership of Zuckerberg and Sandberg?"
+   ]
+  },
+  {
+   "speaker": "Ken Auletta",
+   "paras": [
+    "No, I think they are solid. They are -- he is a guy who acknowledged mistakes in the IPO he is a man -- he's brilliant. I mean, he knows what he's doing. He's got the passion, he stays behind it. He understood that he was not a manager and he brought her in and she's a really good manager and very good with people which is not always his skill and not always a skill with a lot of these founders, including all the names we just mentioned. So there I think they are a nice team. If you watch them together they are literally -- this table apart from each other, you know, side by side in an office and they talk all day long."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "Many people look at Silicon Valley and beyond and they say this is great competition, this race going on between Google, Facebook, Apple and Amazon and sometimes Microsoft because they've got so much money."
+   ]
+  },
+  {
+   "speaker": "Ken Auletta",
+   "paras": [
+    "And you've got to throw in Samsung."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "And Samsung now clearly because of consumer products and everything and they're having some success and we've also seen the -- the increasing prevalence of the Android model. Tell me where that race is and what are they racing for?"
+   ]
+  },
+  {
+   "speaker": "Ken Auletta",
+   "paras": [
+    "Well, everyone is racing for dominance. I mean if you look at Google --"
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "Dominance in what?"
+   ]
+  },
+  {
+   "speaker": "Ken Auletta",
+   "paras": [
+    "They want to dominate your screen. If your platform is -- is th mobile phone, the smart phone, if it's a tablet, if it's a desktop, whatever your platform is, they want to do be the dominant force on it. So then the question becomes do you have to own the system in order to dominate the way Apple was? The way Microsoft does? The way Google with Android does. I mean, Google has a much bigger market share than -- than the iPhone does in terms of both you know what -- in terms of powering both iPad and iPhone."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "Right, right."
+   ]
+  },
+  {
+   "speaker": "Ken Auletta",
+   "paras": [
+    "Mobile phones and tablets. But Google made a different decision than Apple. They said we're going to give it away -- we're going to get market share by giving it away."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "We gain market share by giving it away."
+   ]
+  },
+  {
+   "speaker": "Ken Auletta",
+   "paras": [
+    "Yes, right. And we're going to give it away. So -- so you - - Samsung, you want to have an operating system for your smart phones? Use the Android. And it's a very good operating system. So they have it. And Google says what are we going to get out of that? They said in the short term we're obviously, our Google search is going to be prominent on those smart phones and our search growth will rise and it has, by the way, they've grown because mobile --"
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "And they've got a huge lead."
+   ]
+  },
+  {
+   "speaker": "Ken Auletta",
+   "paras": [
+    "I mean 70 percent almost."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "Right."
+   ]
+  },
+  {
+   "speaker": "Ken Auletta",
+   "paras": [
+    "A; B -- they say at some point as they did to figure out how to make money in 2001, at some point we'll come up with a way to monetize this. That is the same view that Mark Zuckerberg has at Facebook. We're going to put it out. We've got a billion people, a billion users on Facebook, we'll figure out a way, just as Google did in 2001 with ad words and ad sense, those little ads on the right-hand side that generate over $40 billion a year."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "Yes."
+   ]
+  },
+  {
+   "speaker": "Ken Auletta",
+   "paras": [
+    "And we'll figure out a way to do it. And you know, will they? You know, maybe and -- and maybe not. But -- but with that -- with that mass audience there's a good chance they will."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "Ok here's what's interesting to me. They're getting in each other's businesses. Totally."
+   ]
+  },
+  {
+   "speaker": "Ken Auletta",
+   "paras": [
+    "And sometimes they cooperate. I mean, Samsung -- take Google and Samsung. They cooperate. Android is providing the operating system for Samsung. Android helps with Amazon's operating system."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "Right."
+   ]
+  },
+  {
+   "speaker": "Ken Auletta",
+   "paras": [
+    "And yet, you know, they're competing. Facebook you say, well, they're a social network, they don't compete with search but what is a \"like\" button on Facebook?"
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "Steve Jobs died about a year ago. Tim Cook is running the company. Some say that they're operating on the ideas that Steve Jobs has in the pipeline. But are people confident that Apple will continue to be the great company it was? Because there's been some decline in their stock price, although I accept your idea Wall Street knows nothing about technology."
+   ]
+  },
+  {
+   "speaker": "Ken Auletta",
+   "paras": [
+    "I mean, they're still a great company and -- and think about they introduce the product and how quickly they get it to market and they meet the consumer demand for that. So I -- I would not -- I mean is -- is Tim Cook, Steve Jobs? No, who is Steve Jobs? Steve Jobs was this rare creature. But does that mean because he's gone and Apple is gone? A lot of people that Steve Jobs recruited still run that that company including Tim Cook."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "Including Eddy Cue."
+   ]
+  },
+  {
+   "speaker": "Ken Auletta",
+   "paras": [
+    "Including Eddy Cue."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "Including the design genius that we love."
+   ]
+  },
+  {
+   "speaker": "Ken Auletta",
+   "paras": [
+    "No it's a great company. And who's gaining more responsibility, by the way. But you know they all are people -- they wake up every morning whether you're Jeff Bezos or Mark Zuckerberg or Tim Cook at Apple or Steve Ballmer at Microsoft or Larry Page at Google, they wake up every morning and they say \"What is Samsung doing? What is Microsoft doing? What is Google doing, what is Facebook doing?\" Because -- and even though they cooperate with some of these -- I mean, think about here -- Google and -- is a major partner of Samsung and a major reason for Samsung's success. Yet if you're Samsung and you say \"Why did Google buy Motorola?"
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "Yes."
+   ]
+  },
+  {
+   "speaker": "Ken Auletta",
+   "paras": [
+    "\"That's a competitor of mine. What are they doing with that?\" And then Goggle -- Google says look, \"I have a great relationship with Jeff Bezos, he was one of our few early investors.\""
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "Right, right."
+   ]
+  },
+  {
+   "speaker": "Ken Auletta",
+   "paras": [
+    "But then they watch your show and they say \"Oh, my God, he's going to create a cell phone.\""
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "And he also has a different attitude about tablets or at least he pronounced it that way. He's not so much interested in how many Kindles you buy as much as he's interested in you having a Kindle so you can access all of these other things that he sells."
+   ]
+  },
+  {
+   "speaker": "Ken Auletta",
+   "paras": [
+    "He's done two things. That's one thing that that was in retrospect brilliant and -- and again, goes against the grain of Wall Street. Why aren't you concerned about your margin? Apple has this great big fat profit margin on each --"
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "I know."
+   ]
+  },
+  {
+   "speaker": "Ken Auletta",
+   "paras": [
+    "-- on each iPad."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "High price items -- high price items comparatively."
+   ]
+  },
+  {
+   "speaker": "Ken Auletta",
+   "paras": [
+    "Yes high price and -- and Bezos says no, no, what I'm not interested in I want to get people to buy -- I'm not interested in just buying books, I want them to buy clothing and barbecues."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "Yes, right."
+   ]
+  },
+  {
+   "speaker": "Ken Auletta",
+   "paras": [
+    "A. B, the second thing he does, which is really unbelievable, when he introduced the new round of Kindles, not the last round, the one before that and he did it at a price point several hundred dollars below Apple's iPad. People said \"Oh no, no it won't work.\" Well, he proved he was right. I mean, in fact, price did matter. And -- and Kindle sales rose because he was offering it for $200 bucks or a $100 bucks -- different models."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "Yes."
+   ]
+  },
+  {
+   "speaker": "Ken Auletta",
+   "paras": [
+    "So he understood that. Give him credit."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "What interests you most out there today? I mean, you've been there early and often."
+   ]
+  },
+  {
+   "speaker": "Ken Auletta",
+   "paras": [
+    "I'm interested in a number of things. Peaked my interest -- I' interested -- and I discovered this doing the Google book in 2009. Engineers are content creators and -- and a lot of people in media capitals like New York don't understand that, the importance of the engineer. And in the interview you do it with Mark Andreessen, who will say software is eating the world. But the flip side of that is also true. There's an arrogance to those engineers; a belief that -- the software is eating the world and that we don't need your professional content, we can create it ourselves. Well, YouTube discovered they need a professional content in order to take off and so they started buying professional content. That's what Amazon is doing -- or making their own."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "Also yes, and in fact, they had some concerns about all of this sort of local created content on YouTube and they are now creating channels for everybody."
+   ]
+  },
+  {
+   "speaker": "Ken Auletta",
+   "paras": [
+    "I'm als interested, Charlie, the other thing that -- and it's a subtheme of what we've talked about here. When you go out here and spend time with a -- be it a Mark Zuckerberg or Steve Jobs or --"
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "Larry Page."
+   ]
+  },
+  {
+   "speaker": "Ken Auletta",
+   "paras": [
+    "-- or Larry Page, there is a palpable passion that these people have, almost a religious belief in what they are doing. And it's very hard to prove. It's very hard to prove that that Mark Zuckerberg will have the kind of monetization success that he heralds. But he believes he will and that passion that drives these companies, it's quite extraordinary to watch it."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "All right, let me introduce the two characters we'll see in this interview that I did several months ago here in New York. Sheryl Sandberg we mentioned -- very bright, former chief of staff to Larry Summers at Treasury. I guess maybe even worked at the World Bank, I don't know that."
+   ]
+  },
+  {
+   "speaker": "Ken Auletta",
+   "paras": [
+    "She did."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "And then went to Google and then went over to Facebook, hired by Mark Zuckerberg in a famous courting that took place to get her on board."
+   ]
+  },
+  {
+   "speaker": "Ken Auletta",
+   "paras": [
+    "Right."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "And then she began to steal some of the people from Google, didn't make her much loved at Google."
+   ]
+  },
+  {
+   "speaker": "Ken Auletta",
+   "paras": [
+    "Correct."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "And then there's this great Silicon character named Marc Andreessen who developed, originally, Netscape's software. Who is he?"
+   ]
+  },
+  {
+   "speaker": "Ken Auletta",
+   "paras": [
+    "Well, Marc -- the browser --"
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "Yes."
+   ]
+  },
+  {
+   "speaker": "Ken Auletta",
+   "paras": [
+    "-- which is the essential tool to navigate the Internet --"
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "Search the net, right, right."
+   ]
+  },
+  {
+   "speaker": "Ken Auletta",
+   "paras": [
+    "Was invented by a couple of students in Illinois."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "University of Illinois."
+   ]
+  },
+  {
+   "speaker": "Ken Auletta",
+   "paras": [
+    "Yes and so he was recruited by Jim Clark to work at Netscape and create the browser for Netscape which it did. And then Microsoft saw that, oh, my God, this browser could replace our operating system."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "Yes."
+   ]
+  },
+  {
+   "speaker": "Ken Auletta",
+   "paras": [
+    "And we've got to put them out of business which led to the antitrust --"
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "Which you wrote about. Ok."
+   ]
+  },
+  {
+   "speaker": "Ken Auletta",
+   "paras": [
+    "But -- so Andreessen leaves Netscape several hundred million dollars richer, maybe a billion dollars richer and goes to work for AOL for a period of time which -- which bought Netscape and then created a company that does very well."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "Right."
+   ]
+  },
+  {
+   "speaker": "Ken Auletta",
+   "paras": [
+    "And then created a series of companies that does very well. He becomes a kind of a fixture in Silicon Valley. He joins the board of Hewlett-Packard. He joins the board of eBay and now he's also on the board and a major mentor to Mark Zuckerberg and Facebook."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "Right."
+   ]
+  },
+  {
+   "speaker": "Ken Auletta",
+   "paras": [
+    "So he is -- and now he's created this venture capital firm that unlike some other venture capital firms, actually rolls up its sleeves and gets involved in helping the CEOs, the founders manage their companies. So he's a big figure in Silicon Valley."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "So here is the conference in which I moderated in which the two guests were Sheryl Sandberg and Marc Andreessen. Take a look at this and when we come back Ken and I will take a look at some of the things they said. I want to begin with Marc and have him sort of lay the ground work in terms of where advertising meets social media."
+   ]
+  },
+  {
+   "speaker": "Marc Andreessen",
+   "paras": [
+    "Sure. So the big thing I think that's happening in the industry, we're 35 years into the PC, we're 20 years into the Internet, we're you know five years into the smart phone. And you know for the first time we have past we're now over two billion people on the Internet. We have a billion smart phones worldwide. We're on our way I think to five billion smart phones worldwide. You know we've got just tremendous enthusiasm for from users who are using all these services, people love the Internet. At one point that was seriously in question. It turns out people actually do like the Internet. And there's -- there's just -- there's such a powerful global phenomenon going on right now basically wiring up the world and putting the Internet in everybody's hands. And it's just -- you know it a lot of ways I feel like it's the culmination of the payoff of all the works that all of us in the industry have been doing for you know for decades. In a lot of cases going back to the -- you know going back to the 1950s and 1960s with the creation of the computer. And so there is a tremendous number of things that are working and it's just -- it's fantastic to see what's happening all around the world. We have the sort of fundamental sort of challenge, questions still in sort of advertising land, media land which is, of course, most of the marketing money is still trapped, in my view, trapped on the wrong side of the analog-to-digital transition so we have consumer adoption, radical consumer adoption of the Internet and all of the new forms of media and of online video and everything else. We still don't have most of the money. Most of the advertisers moved over -- moved online, we have most of the money online. And we have both a big I think challenge and opportunity as an industry to have that transition now actually happen you know which has been promised for a long time over the next five years."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "Ok."
+   ]
+  },
+  {
+   "speaker": "Marc Andreessen",
+   "paras": [
+    "And I think it's a very exciting time for that."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "Before we talk about mobile, move first in terms of this evolution of advertising to platforms that you're familiar with. I mean even Google and what they did with search when you were there and pioneered that but how you see the future as advertising does complete this transition."
+   ]
+  },
+  {
+   "speaker": "Sheryl Sandberg",
+   "paras": [
+    "Yes, when -- as users move to platforms, so did do advertisers right? And so you know you have -- went from radio to TV and obviously the print generation and then online. We think Facebook and social media represents the next phase of online media advertising opportunity and very much in its infancy. When you think about the fact that most marketers have been marketing for a long time and they're good at it but most of the marketing is to large anonymous groups of people. It is a relationship which is one business to many consumers all at once. Those consumers are anonymous. Those advertisements are one time and one way. I pay to show you an ad, I have to pay to show you an ad the next time and I don't know who you are nor do I establish an ongoing relationship. What is -- what we are at is the very beginning of really changing that. We are the largest and most engaged community of people anywhere in the world and that gives businesses an opportunity to transform their relationship rather than just talk at the large groups of anonymous people, businesses can relate to a consumer and establish an ongoing relationship and importantly that consumer has an average of 130 friends there. So when they're talking to that consumer that person brings their friends along. Marketers have talked about word of mouth for a very long time. This is word of mouth at scale and it's made possible by real identity on line and on mobile devices in a way we haven't seen before."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "And the -- and the transfer and the evolution to mobile devices, what are the impediments and the challenges for Facebook and how are you measuring where we are today?"
+   ]
+  },
+  {
+   "speaker": "Sheryl Sandberg",
+   "paras": [
+    "Mobile is a huge opportunity for Facebook. As Marc said, there are about to be five billion phones. And when you think about what Facebook is, Facebook is an opportunity for users to share something or marketers to reach users. If those opportunities only happen on your desktop, they can only happen so many times per day. If five, you know, people are carrying around -- billions of people wind up carrying around social devices in their phones; the engagement opportunities for us are obviously much, much, much higher. Already we find that the average user on Facebook, you compare mobile users to a desktop user, the average mobile user is 20 percent more likely to come back on a given day. So what we find is that our mobile users are much more engaged and that forms the basis for modernization. But then the next question is, what format should the ads take? If you look at most ads online, they have the property that they're kind of on the right-hand side, not just on our site but on lots of sites, most sites around the Web."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "Right."
+   ]
+  },
+  {
+   "speaker": "Sheryl Sandberg",
+   "paras": [
+    "They also fit the form factor of what that site is and when those columns get collapsed and all of the phone users have a mobile screen, that creates a really big challenge -- challenge for that modernization."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "Right."
+   ]
+  },
+  {
+   "speaker": "Sheryl Sandberg",
+   "paras": [
+    "And Facebook -- we are very focused on putting ads into news feeds in a way that gives marketers a great return and continues to drive user engagement."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "But -- but -- but does it in any way make the user unhappy?"
+   ]
+  },
+  {
+   "speaker": "Sheryl Sandberg",
+   "paras": [
+    "So we'r measuring this really carefully. What we're looking at is user engagements with news feed. We measure it with and without ads. We also measure using engagement with advertising content in news feed and non-advertising content and we've been very pleased with the results. You know we get real time feedback from our users. They can let us know what they're doing and how engaged they are with news feeds. The nice thing is while we haven't seen a degradation on the user side we've seen a real improvement for marketers. So compared to ads on the right-hand side, our ads are eight times more engaging when they're in news feeds and the ad recall is ten times. So that means that for us we have a mobile product which quite -- a mobile ads product which naturally fits into the mobile ecosystem and the mobile format and enables us to deliver ads on mobile I think in a unique way."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "Has the monetization been slower than you expected?"
+   ]
+  },
+  {
+   "speaker": "Sheryl Sandberg",
+   "paras": [
+    "Monetization you know is an evolution. I think we see ourselves at different points of view -- points along the curve with different marketers. We have marketers who have been working with us from the beginning or very aggressively in the last couple of years. They understand that they can't just do the same ad campaigns like they do for a mass audience when they're reaching real people and they are really seeing and we're increasingly able to prove that to them. Then you have other people that are later adapters; that either haven't tried it or maybe haven't tried it as effectively or hasn't worked as well and with those people we're working to help them understand that social advertising is different."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "How do you prove it them? How do you prove it?"
+   ]
+  },
+  {
+   "speaker": "Sheryl Sandberg",
+   "paras": [
+    "So we prove it with data. It's the only way to prove things. It's been an interesting metamorphosis for us. So the first question people ask about Facebook was \"Does anyone even see the ads?\" This goes back a couple of years. You know the Facebook ads are small and they fit into our UI versus other ads you know have home page takeovers and people were worried no one even saw them. So we've done over 500 studies with Nielsen and we've proven now that people see them. Our ad recall is about two times greater than anything else online and our brand awareness is about 30 percent higher. So we know people see the ads. Over this year we're really working on showing marketers the value they get. But it's not just that people see the ads it's that we ring the cash register. Brad Smallwood, our director of analytics spoke at Ad Week just yesterday and he talked about we've done about 60 studies looking at how people have seen ads, people that have seen Facebook ads and what happens to sales and the returns are great -- 70 percent of the ad campaigns have a 3x or better and 49 percent have 5x or better."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "What do you tell companies who want to make the transition? What's your advice?"
+   ]
+  },
+  {
+   "speaker": "Marc Andreessen",
+   "paras": [
+    "So I think the -- I think there's actually -- yes I think there's a bigger opportunity. I think -- I mean, one way of looking at the question is how do you go from desktop to mobile, and how do you adapt? I think there's a different question at least that I think about a lot which is there are going to be opportunities in mobile that have never existed before and it's going take time to discover what -- what they are. But for the first time with smart phones we have a computer -- we're going to have a computer in everybody's pocket. We're going to know -- we're going to know where people are. We're going to know a tremendous amount about people. We're going to know about where they move. We're going to know where they've been; whether they've had lunch that day. We're going to know where they like to eat. We're going to know where their friends are. I think it's a very powerful concept."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "Is all this good?"
+   ]
+  },
+  {
+   "speaker": "Marc Andreessen",
+   "paras": [
+    "I think it's very good. Let me explain to you why I think it's good. Let me explain to you why I think it's good. There's a very powerful concept I think in media and marketing which is the -- the best advertising comes as content. The best advertising is actually added to the user experience, not neutral and certainly not negative. And I think that --"
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "Slow up on that. I mean, the best advertising is counted as content?"
+   ]
+  },
+  {
+   "speaker": "Marc Andreessen",
+   "paras": [
+    "Counted as content."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "Meaning they don't know difference between an advertisement and news or --"
+   ]
+  },
+  {
+   "speaker": "Marc Andreessen",
+   "paras": [
+    "When you buy -- when you buy -- when you buy \"Vogue\" --"
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "Or entertainment."
+   ]
+  },
+  {
+   "speaker": "Marc Andreessen",
+   "paras": [
+    "A very large number of people who buy \"Vogue\" are buying it in large part for the ads."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "Right, right."
+   ]
+  },
+  {
+   "speaker": "Marc Andreessen",
+   "paras": [
+    "Like if you like fashion, you read the ads. People watch the Super Bowl, watch the Super Bowl in part now for the commercials --"
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "Right, right."
+   ]
+  },
+  {
+   "speaker": "Marc Andreessen",
+   "paras": [
+    "Because the commercials are so entertaining. Google --"
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "But is that actually happening in this --"
+   ]
+  },
+  {
+   "speaker": "Marc Andreessen",
+   "paras": [
+    "Let me -- I'm coming to it. I'm coming to it. I'm coming to it. Google -- Google, Google has always had the property that the ads -- if you're shopping for something, the ads are content on Google. If you intend to buy a digital camera and you go online and search a digital camera it is value added to your experience -- to your search experience that you're getting the ad because you've got an indication of who is willing to pay to get you as a customer which means they're selling the products. And by the way there's some implication there they're probably a credible vendor if they're willing to go on Google and spend the money to get you. There is the opportunity on mobile. I mean, social ads are very exciting already from the standpoint that they can be how useful, but there's a bigger opportunity on mobile to really intersect a lot more with what a person is actually doing in their day to day life. So the idea that I like to play around with a lot is sort of the experiment of you know I'm walking down the street and you know you're having lunch at whatever --"
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "Right, right."
+   ]
+  },
+  {
+   "speaker": "Marc Andreessen",
+   "paras": [
+    "-- whatever fancy media place you hang out at -- Michael's. And you're sitting by yourself --"
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "That's likely, too."
+   ]
+  },
+  {
+   "speaker": "Marc Andreessen",
+   "paras": [
+    "You know if CBS just let you go for the day, its 1:30 in the afternoon."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "Yes."
+   ]
+  },
+  {
+   "speaker": "Marc Andreessen",
+   "paras": [
+    "And you're sitting there eating by yourself and I'm walking by and you and I let's say I'm lucky enough or you want to be my Facebook friend. Then I get a Bing and it's like, oh, your friend Charlie is having lunch right 10 feet away inside this restaurant."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "Oh yes."
+   ]
+  },
+  {
+   "speaker": "Marc Andreessen",
+   "paras": [
+    "Come in and sit down and join him and you'll get 30 percent off your meal. And that would make total sense to the restaurant because it's a seat like the Southwest Airlines that hasn't been filled they might as well fill it. And so -- and so there you have like -- you have like a triple win scenario, right. You have somebody to come and have lunch with you, I'm able to get something to eat, the restaurant gets to fill the empty seat. And so these kinds of things are only possible when you actually have the situational awareness of what have the user is doing, when you have to mobile form factor, you have to computer in your pocket, you have the merchants connected in and then you think creatively about how to apply all that."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "Is the argument that it's better to have recommendations from friends than from the crowd a selling argument for you?"
+   ]
+  },
+  {
+   "speaker": "Marc Andreessen",
+   "paras": [
+    "Oh yes absolutely. I mean it's sort of have been the hallmark --"
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "Has it been proven?"
+   ]
+  },
+  {
+   "speaker": "Marc Andreessen",
+   "paras": [
+    "It's been proven."
+   ]
+  },
+  {
+   "speaker": "Sheryl Sandberg",
+   "paras": [
+    "Yes, I mean, I think it has. I think you ask people -- first of all, they do surveys all the time of who do you trust."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "Right."
+   ]
+  },
+  {
+   "speaker": "Sheryl Sandberg",
+   "paras": [
+    "And people always answer \"their friends\". How do you make purchasing decisions? With most products people answer \"their friends\". Then the question is can you make that part of people's daily lives? Can you take the opportunity for people to share information from their friends? And it works. Another recent example, best question, they run a spring ad promotion every year advertising for people to, you know, take vacations the weather is nice. They did one this year and they did a Facebook app and the Facebook app allows you to create your dream vacation and then your friends and family on Facebook could see it."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "Yes."
+   ]
+  },
+  {
+   "speaker": "Sheryl Sandberg",
+   "paras": [
+    "Their sales went up 20 percent year over year and they attribute that to Facebook because that's the only thing that was different about that campaign and that makes sense because vacations are better with your friends, right? It makes sense if you're going to think about going on vacation that you would invite other people and that they would get the idea to go, too."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "Project mobile forward. Where are we going?"
+   ]
+  },
+  {
+   "speaker": "Marc Andreessen",
+   "paras": [
+    "Sure. So we're going to a level of ubiquity that we've just -- we've never -- we've never had before. It's never been possible to have these technologies with us all the time and have them (inaudible) our fingertips. The smart phone itself has decades to play out. This is going to be one of the most important things our industry has ever done and there's a huge amount that's going to happen."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "Like what?"
+   ]
+  },
+  {
+   "speaker": "Marc Andreessen",
+   "paras": [
+    "All right, I mean just the -- the power -- ultimately the power of a fully connected supercomputer in your pocket. I mean, I think you know smart phones are going to replace basically -- you know, video -- like video games are going to move entirely online, videos are going to move entirely online. A lot of that is going to come in through the smart phone so these are going to be the central devices in our lives. And then there's another couple of I think really powerful concepts to build on top. One is these are going to become the control devices for a lot of other things in our life, including all I think the big screens. So I think Apple's air play sort of indicates the future of where this is all going which is if you want to watch TV you call up a show on your phone and you project it on to whatever screen happens to be nearby. And it's just a completely different way of -- your phone is not only your remote control, your phone is actually the origin point for -- for -- for the show. So I think all the big screens in our lives are going to be controlled from these devices. The other thing that's going to happen is there's a new wave -- a new generation of device and stuff, wearable computing. And there's early example of this with Jawbone, our company has the Health up, Nike has their Fuel band and Google has their Google glasses that they're working on. And I think that there's going to be an assortment of consumer products that we're literally going to wear and that are going to feed us information and react to us and do things for us and I think the smart phone is the hub for those devices as well which is very exciting because as it becomes socially unacceptable to check your e-mail during a meeting on your smart phone, instead you'll be able to look at your wristwatch or your --"
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "That's why he's in venture capital."
+   ]
+  },
+  {
+   "speaker": "Marc Andreessen",
+   "paras": [
+    "I for one can't wait. Exactly."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "What new products should we expect from Facebook beyond what you have said after the IPO, \"Our focus is on mobile and monetization\"? What new products especially in e-commerce?"
+   ]
+  },
+  {
+   "speaker": "Sheryl Sandberg",
+   "paras": [
+    "As you said, we're increasing our investment in monetization and that takes the form of a number of things. Our primary focus is on advertising in mobile so you're seeing, I think, pretty rapid innovation from us. Since the IPO we've rolled out mobile app install ads already which means that you can advertise to get a user to install a mobile app and they can do it from their phone. I think that goes to Marc's point of something you wouldn't have thought about. There weren't mobile apps a few years ago and now we think there's going to be a huge ecosystem, an advertising ecosystem that we think we're very positioned to really be central to around mobile apps. You've seen from us already things that help advertisers and marketers connect to the right customer at the right time from the Facebook ad exchange to custom audiences. I think that's just the beginning. As businesses are able to build real relationships with customers, as they're able to give customers what is they want at the right time and let them invite their friends you can see the possibilities. And we're also thinking about broader categories. Last week we rolled out Facebook gifts. Has anyone sent you a gift yet?"
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "No."
+   ]
+  },
+  {
+   "speaker": "Sheryl Sandberg",
+   "paras": [
+    "No. Ok. Well, someone -- we have a whole audience here. Let's send Charlie a gift."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "Oh, yes. Please."
+   ]
+  },
+  {
+   "speaker": "Sheryl Sandberg",
+   "paras": [
+    "There was a (inaudible) during my birthday."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "I'm lonely that's reason I was having lunch alone."
+   ]
+  },
+  {
+   "speaker": "Sheryl Sandberg",
+   "paras": [
+    "He's eating lunch alone. He has no gifts. Charlie we can solve your problems."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "So tell me this. When Facebook -- looking at marketing and looking at the way you saw the world evolving have you guys made assumptions that did not significantly -- that did not turn out right? Did you make bets that surprise you because they were not what you expected?"
+   ]
+  },
+  {
+   "speaker": "Sheryl Sandberg",
+   "paras": [
+    "The big one Mark just spoke about recently during his tech crunch interview which was betting on html 5 and spending a lot of energy building a product called Face Web where we were hoping that we could deliver our products to the mobile world really with one platform and that's the mobile web and that was the wrong bet. As he said, at least for now we think it still may happen."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "He's talking results (ph) and applications --"
+   ]
+  },
+  {
+   "speaker": "Sheryl Sandberg",
+   "paras": [
+    "We sort of -- we've now moved to native apps because we can get the performance and that's a good example of one."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "You're on the board. What else?"
+   ]
+  },
+  {
+   "speaker": "Marc Andreessen",
+   "paras": [
+    "Oh, I don't know. I mean look, these companies -- at least my standpoint being an investor in these companies, being a Facebook shareholder like you want these companies taking risks. It's really hard. When tech companies turn conservative and they stop making bets because they're afraid somebody is going to say what did you screw up? That's when they go completely sideways. So, you know, if the hit rate on new ideas in any tech company is greater than 50-50 they're probably not taking enough risk."
+   ]
+  },
+  {
+   "speaker": "Sheryl Sandberg",
+   "paras": [
+    "Mark Zuckerberg has a great phrase -- a great phrase which we talk internally a lot which is there's two ways to fail. One way to fail is that you don't hit your plan. The second way to fail is that you hit your plan and your plan wasn't big enough. And if you actually look at it, most companies fail the second way. They fail the second way their plans are too conservative and they hit it. They hit it quarter after quarter as they slide out. And you know, what we want to do is make sure that our plans are big, bold, aggressive enough and risk taking enough that when we hit them, you know the times we hit them they're big enough to achieve the kind of growth that we want to achieve for our company."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "What did you mean -- I'm not sure I got this quote right but something like this. Software is eating marketing."
+   ]
+  },
+  {
+   "speaker": "Marc Andreessen",
+   "paras": [
+    "Yes."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "What does that mean?"
+   ]
+  },
+  {
+   "speaker": "Marc Andreessen",
+   "paras": [
+    "The bigger one is software is eating the world."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "Yes."
+   ]
+  },
+  {
+   "speaker": "Sheryl Sandberg",
+   "paras": [
+    "Forget marketing. Eating the whole world."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "Well, I was thinking of the audience."
+   ]
+  },
+  {
+   "speaker": "Marc Andreessen",
+   "paras": [
+    "Marketing is a --"
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "So software is eating the world and therefore will leave what kind of world behind?"
+   ]
+  },
+  {
+   "speaker": "Marc Andreessen",
+   "paras": [
+    "A software world -- a very, very exciting world with lots of code and, lots of programmers."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "So everybody should --"
+   ]
+  },
+  {
+   "speaker": "Sheryl Sandberg",
+   "paras": [
+    "Where everybody can take their risks all day."
+   ]
+  },
+  {
+   "speaker": "Marc Andreessen",
+   "paras": [
+    "Exactly everybody can redeem all their risks all day."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "So would you want your children to grow up and be software programmers?"
+   ]
+  },
+  {
+   "speaker": "Marc Andreessen",
+   "paras": [
+    "Absolutely."
+   ]
+  },
+  {
+   "speaker": "Sheryl Sandberg",
+   "paras": [
+    "Oh, yes."
+   ]
+  },
+  {
+   "speaker": "Marc Andreessen",
+   "paras": [
+    "No question."
+   ]
+  },
+  {
+   "speaker": "Sheryl Sandberg",
+   "paras": [
+    "I've set my son."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "You did."
+   ]
+  },
+  {
+   "speaker": "Sheryl Sandberg",
+   "paras": [
+    "Yes, it's a little --"
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "First they learn Chinese and then they will learn software programming."
+   ]
+  },
+  {
+   "speaker": "Sheryl Sandberg",
+   "paras": [
+    "Yes, I think he's actually a little bit of a (inaudible) but I sent my son, he's seven, to"
+   ]
+  },
+  {
+   "speaker": "UNATTRIBUTED (caption label debris)",
+   "paras": [
+    "Ok. So tell me how software is eating industry."
+   ]
+  },
+  {
+   "speaker": "Marc Andreessen",
+   "paras": [
+    "It's the result of the fact that we've put computers now in so many places. It's the result of the fact that all businesses -- effectively all businesses now run on computers. It's just the fact that we now all have -- are going to have computers in our pockets. And so we can finally start to imagine in every business in every industry and every sector what would it be like. I mean the thought experiment I like to run is what if the team at Facebook or the team at Google actually said \"I'm now going to go transform education. I'm going to go transform health care. I'm going to go transform government. I'm going to go transform law. Or in this case I'm going to go transform marketing.\" So we have the chance of performing the kind of innovation and the kind software development that I think we've gotten pretty good at in the computer industry for computer applications and applying those concepts much more broadly. This is a very big change actually in the computer industry itself and this is a very big change in many other industries that are being -- essentially affected or transformed by digital technology in a way that's never happened before. Retail is a really big one. Right now software is in the process of eating retail in a number of respects and marketing is aptly right for it. And there's a huge progress in software base marketing in the last 20 years. But there's another big step (inaudible) that is about to happen right now --"
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "Which is?"
+   ]
+  },
+  {
+   "speaker": "Marc Andreessen",
+   "paras": [
+    "-- which is marketing literally becoming a software exercise; marketing becoming enabled and powered and measured and tracked and optimized through applications."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "So what would you most like Marc? I'll begin with you. People in this audience who come here marketing and advertising geniuses to understand about the revolution that you know a whole lot about? What is your take away from what you have to say?"
+   ]
+  },
+  {
+   "speaker": "Marc Andreessen",
+   "paras": [
+    "I think it's -- we're on the tipping point, the convergence of smart phones, the convergence of social networks, the convergence of online video like these are the things -- these things are happening right now. And most marketing -- most marketers, most companies, most agencies are not yet taken advantage of, are not yet all over the opportunities that currently exist. And the next three years, I mean, it's sort of a cliche but it's actually true. The next three years are going to see more transformation and change than we've probably seen in the last ten or 15. And that was a very, very, very good time for experimentation and for innovation."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "You're selling user information, correct?"
+   ]
+  },
+  {
+   "speaker": "Sheryl Sandberg",
+   "paras": [
+    "Absolutely not true. We won't sell it to you; we won't sell it to anyone; we won't even sell it to Marc and he's on our board."
+   ]
+  },
+  {
+   "speaker": "Marc Andreessen",
+   "paras": [
+    "I hate you Sassy."
+   ]
+  },
+  {
+   "speaker": "Sheryl Sandberg",
+   "paras": [
+    "I'm glad you said that because I really do want --"
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "Ok, go ahead."
+   ]
+  },
+  {
+   "speaker": "Sheryl Sandberg",
+   "paras": [
+    "-- I want to talk about that."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "Notice I put that after misconception?"
+   ]
+  },
+  {
+   "speaker": "Sheryl Sandberg",
+   "paras": [
+    "Yes. I appreciate it but we never sell user information. We don't make more money when you share more and we do not give your information to marketers. We do have systems that enable marketers to serve the right ad to people at the right time. And as Mark said, when ads ar good users want them better -- want them more. They're a good experience. I'm getting an offer or opportunity for something I want to go to. When ads are bad people don't want them. I think when people see an ad that's targeted sometimes they're nervous like how do they know?"
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "Yes."
+   ]
+  },
+  {
+   "speaker": "Sheryl Sandberg",
+   "paras": [
+    "Are they giving away my information? Are they selling information?"
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "Or is it an invasion of my privacy."
+   ]
+  },
+  {
+   "speaker": "Sheryl Sandberg",
+   "paras": [
+    "Is it invasion -- and all of those are fair questions and our answer to that is no."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "So it's not an issue that you have not had to be concerned about."
+   ]
+  },
+  {
+   "speaker": "Sheryl Sandberg",
+   "paras": [
+    "Every new technology brings fears and actually a lot of those fears are around the invasion of privacy. My favorite example is that when caller ID came out, when caller ID came out, it was considered a ginormous invasion of the caller's privacy that you would know who I am when I'm calling you. States -- California and others -- tried to pass legislation banning caller ID. You know, how many people in this audience answer a call when you don't see the number? Hands? I see no hands."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "That's true. See, I know -- this is true."
+   ]
+  },
+  {
+   "speaker": "Sheryl Sandberg",
+   "paras": [
+    "That which was originally considered an invasion of privacy is now considered your basic right to have information."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "Marc, people often talk about this competition. Sometimes it's the big four -- Apple, Google, Facebook, Amazon. Sometimes it's Apple, Google, Facebook, Amazon and Microsoft. One central fact to me is that they seem to be getting in each other's business. Is that the future?"
+   ]
+  },
+  {
+   "speaker": "Marc Andreessen",
+   "paras": [
+    "Yes. So there's actually -- a lot of this has to do with software. A lot of this has to do with software -- software programmers, which the software programmers tend to assume that they can write any software."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "Right."
+   ]
+  },
+  {
+   "speaker": "Marc Andreessen",
+   "paras": [
+    "And so every -- the hardest company to ever sell a piece of software to is the software company. And software companies tend to be the most aggressive about invading each other's spaces and it's because software is fundamentally -- the great thing about software is it morphs, it's mutable."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "So what will determine the winners?"
+   ]
+  },
+  {
+   "speaker": "Marc Andreessen",
+   "paras": [
+    "I think the best --"
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "The best software?"
+   ]
+  },
+  {
+   "speaker": "Marc Andreessen",
+   "paras": [
+    "The bes software. The best products."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "Yes."
+   ]
+  },
+  {
+   "speaker": "Marc Andreessen",
+   "paras": [
+    "Bill has had software (ph)."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "And is it the history that whoever got there first, social media will prevail because they will constantly make better software we believe they have? Witness Google, witness Facebook, witness --"
+   ]
+  },
+  {
+   "speaker": "Sheryl Sandberg",
+   "paras": [
+    "I don't think any of us were first."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "Is that right?"
+   ]
+  },
+  {
+   "speaker": "Sheryl Sandberg",
+   "paras": [
+    "Yes."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "So the first never wins."
+   ]
+  },
+  {
+   "speaker": "Sheryl Sandberg",
+   "paras": [
+    "I don't know if the first never wins but Google wasn't the first to search for sure, you know. And we weren't first --"
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "So what's the secret to success here? That if it's not being first with good software, what's the secret to success?"
+   ]
+  },
+  {
+   "speaker": "Sheryl Sandberg",
+   "paras": [
+    "Execution and innovation, being willing to continually iterate. So you know, you look at what is social networking, Friendster was long before Facebook. Another -- MySpace was before Facebook, right."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "Oh, yes. It's true. That's true, right."
+   ]
+  },
+  {
+   "speaker": "Sheryl Sandberg",
+   "paras": [
+    "But what we did and I think, you know, did well and it's really to Mark's credit and our engineering teams is we continually innovate our product so that we continually stay ahead."
+   ]
+  },
+  {
+   "speaker": "Marc Andreessen",
+   "paras": [
+    "I think a really important thing with a successful company is actually having a common -- a willingness to defer gratification. So I mean sometimes we get criticized. Facebook, many of these other companies that actually become very successful businesses, they're up against -- it's the cliche, right. And you read about a lot in what used to be called the newspaper that these companies are run by a bunch of kids and they don't know how to make money and they're not ever going to make money and nobody is ever going to be able to -- you know Facebook will never be able to monetize and Searches will never be able to monetize and this whole Internet thing."
+   ]
+  },
+  {
+   "speaker": "Sheryl Sandberg",
+   "paras": [
+    "And it's all falling apart."
+   ]
+  },
+  {
+   "speaker": "Marc Andreessen",
+   "paras": [
+    "It's al falling apart and it's all -- you know, it's all -- like don't these guys know they have to -- like don't these people know they have to run their own business, they have to have real customers. And it's this sort of -- and then when these things are like big successful businesses it's like, oh, wow, like that was a fluke. Like it's sort of the way the narrative gets told and it's actually something very different that happens behind the scenes which is the deferral of gratification, getting the product right, getting the user experience right, getting the R&D engine right, getting the software right. And then expanding out and building the business and building the company and extending into new areas. And so -- you know, this is the -- I mean, you know, why did Facebook win. Why didn't (inaudible) go for MySpace. Part of it was MySpace overmonetized? They underinvested in R&D and they overinvested in advertising too quickly. And it was simply like it was not deferral of gratification. Mark, from the very start was very focused on user value first and then we'll figure out everything else around that."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "And so Bezos is a perfect exam?"
+   ]
+  },
+  {
+   "speaker": "Marc Andreessen",
+   "paras": [
+    "Exactly. In fact Jeff takes it a step further. Jeff actually -- Jeff takes it a step further, Jeff actually says Amazon is not in business to have a profit margin. It's very interesting. Amazon is only in business to have profit. So he cares about dollars and profit not margin of profit and so he's willing to go basically eat businesses, including his own in pursuit of the right user experience with the full intention of having profitability out the other side but not near-term optimization in every case. That's a big deal."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "Google owns Motorola. Do you want a phone? Do you want to own a phone? A smart phone? The hardware?"
+   ]
+  },
+  {
+   "speaker": "Sheryl Sandberg",
+   "paras": [
+    "We're not building a phone. Mark said that recently. The important thing for us is that we want to be on every mobile device, on every operating system carried in everyone's pocket in the world. And we're pretty far along towards that vision. We're the number one free downloaded app on IOS and Android. For us it's the horizontal layer that matters. You know, the vertical depth is important but what really matters is that any phone in the world runs Facebook. And we work really hard at that. We are partnered with enormous number of people around the world and it's been integrated into nine million Web sites and mobile apps. We want to be integrated everywhere and that's super important for people to be able to connect to each other."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "Looking at the industry as a whole and looking at what's happened in IPOs, you guys had an IPO, didn't you?"
+   ]
+  },
+  {
+   "speaker": "Sheryl Sandberg",
+   "paras": [
+    "Did we?"
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "I think so. We'll come to that in a moment. Do you worry about any kind of what's going on here in terms of value and in terms of the way the market looks at what's happening? I'm thinking of Groupon and other things. And we'll get to Facebook in a moment."
+   ]
+  },
+  {
+   "speaker": "Marc Andreessen",
+   "paras": [
+    "I'll probably dodge all the questions about individual companies?"
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "Why because you invested in them or because you don't want to offend them?"
+   ]
+  },
+  {
+   "speaker": "Marc Andreessen",
+   "paras": [
+    "People will get mad at me."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "That's never worried you before."
+   ]
+  },
+  {
+   "speaker": "Marc Andreessen",
+   "paras": [
+    "And then I have to eat lunch by myself. So --"
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "Because of you I may not have that situation ever again."
+   ]
+  },
+  {
+   "speaker": "Marc Andreessen",
+   "paras": [
+    "I hope not. There's a couple of facts -- there's a couple of facts to light. So first is, we're in an era right now tech stocks have not traded this low relative to industrial companies in the last 30 years. So in general we're just in an era right now where Wall Street --"
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "There's no bubble, you're saying?"
+   ]
+  },
+  {
+   "speaker": "Marc Andreessen",
+   "paras": [
+    "There's no bubble. There's not -- not a little tiny even little trace of a bubble. It's the opposite of a bubble. We had the bubble it was in 2000."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "Yes, but I mean there have been worries about that. Go on. You know they've been worried about that. They've been worried about how do you make valuations?"
+   ]
+  },
+  {
+   "speaker": "Marc Andreessen",
+   "paras": [
+    "But this is what's funny. Everybody worries about the bubble when there's no bubble. When there's a bubble they stop worrying about the bubble which is what makes the bubble."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "Because of the cycle going on."
+   ]
+  },
+  {
+   "speaker": "Marc Andreessen",
+   "paras": [
+    "Right."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "A new cycle, yes."
+   ]
+  },
+  {
+   "speaker": "Marc Andreessen",
+   "paras": [
+    "The whole theory -- the whole theory of a bubble is that everybody becomes completely convinced that it's all rational. Nobody in 1990 -- very few people -- everybody says they were saying oh bubble, bubble in 1999. I can tell you, they weren't. Everybody was completely panicked they were getting left behind. And so we're just in that era. And then the other thing is it's just become harder to be a public company. There's a lot more regulation --"
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "Hello."
+   ]
+  },
+  {
+   "speaker": "Marc Andreessen",
+   "paras": [
+    "Yes, exactly. You need to be a strong company to be a public company which is why I think it's just a waste."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "Speak to the experience of the IPO."
+   ]
+  },
+  {
+   "speaker": "Sheryl Sandberg",
+   "paras": [
+    "So, I mean Mark talked about it, I talked about it. It didn't go as we expected. We were obviously surprised and disappointed."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "But do you know why?"
+   ]
+  },
+  {
+   "speaker": "Sheryl Sandberg",
+   "paras": [
+    "There are so many people who are willing to talk about this. I'm going to leave it to them, so many people. I haven't met anyone or seen anyone without an opinion on this. But I think one thing that's interesting is I think people think oh, my God, all of Facebook must be just, you know, in tatters because this has been so hard in the press. And while certainly people were disappointed, you know, Silicon Valley companies, we cycle quickly. What is a short period to the rest of the world to us feels like an eternity because we iterate so quickly. So, you know, we're pretty good at moving forward. We launch products, some of them work, we launch the next product. If you look at our innovation which is really what the company looks at in the last four months it's as strong or maybe stronger than any period."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "So you can say that the loss of market value, whatever it is, $30 billion (ph) or more, does not affect the operation of the business one bit?"
+   ]
+  },
+  {
+   "speaker": "Sheryl Sandberg",
+   "paras": [
+    "It hasn't affected our operation or the innovation. Look at what we've launched, you know. Since that time we've launched a large number of new ad products that are really increasing our life for ads. We've launched a new mobile application which is we were just talking about it. It's great."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "Right, right."
+   ]
+  },
+  {
+   "speaker": "Sheryl Sandberg",
+   "paras": [
+    "People are using and engagement is up -- engagement is up all around, all around, all around. All around the new mobile app and so we're really happy with the progress we're making and we're really happy that people who work in our company believe in our future. You now, valuation for people who are working in a company is very much what they believe will happen in the future not what happened in the past."
+   ]
+  },
+  {
+   "speaker": "Marc Andreessen",
+   "paras": [
+    "One quick story. Mark Zuckerberg had me as a guest speaker at the all hands about a month ago. And I've been to a lot of all- hands meeting for a lot of companies. This one was the first one I've ever seen that opened with a standing ovation for the CEO of a company. I can tell you, I never got a standing ovation like a lot of CEOs go through their entire careers and never get standing ovations. So there's tremendous enthusiasm at the company for what the company's done."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "So what excites you most about the future? Because there are always rumors about you. I mean you are one of the sort of people who get a lot of attention in Silicon Valley. Of course, Mark does, too. But you -- are you going to be there? Are you going to stay there or are you going to be enticed to go other places? Like Washington."
+   ]
+  },
+  {
+   "speaker": "Sheryl Sandberg",
+   "paras": [
+    "I love my job and I'm staying. You know, I love what we do. What excites me is, you know, we have 950 million people on Facebook. Those people share and Facebook changes your life."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "If we come back five years from now what we will be talking about? What will we be talking about?"
+   ]
+  },
+  {
+   "speaker": "Marc Andreessen",
+   "paras": [
+    "Hopefully not the crash of the great tech bubble of 2012 because that would be --"
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "That makes you wrong."
+   ]
+  },
+  {
+   "speaker": "Marc Andreessen",
+   "paras": [
+    "-- that would be extremely embarrassing, which wouldn't be the first time. My motto is \"Often wrong, never in doubt.\""
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "I know a lot of people like you."
+   ]
+  },
+  {
+   "speaker": "Marc Andreessen",
+   "paras": [
+    "It could be the title of your show. So I think it's going to be the unanticipated consequences of all these changes happening at the same time."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "I agree. I agree."
+   ]
+  },
+  {
+   "speaker": "Marc Andreessen",
+   "paras": [
+    "All industries will get (inaudible). Our kids are different. It's going to be exciting."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "You? Just look to the future and fantasize about it."
+   ]
+  },
+  {
+   "speaker": "Sheryl Sandberg",
+   "paras": [
+    "I think it's going to be about real people connected. You know, we've never had this kind of connectivity and we've never had this kind of connectivity with it being real people. Things are better when they're social. Meaning I enjoy things more with my friends and people are more authentic with real names. You look at a Web site that before had anonymous comments. Look at Web sites with anonymous comments compared to comments where people are logging in with Facebook or real names. A lot of categories, people are higher quality, better engagement because it's who they are. I think we are at the very beginning of what will be I think a really different type of ability to communicate and I'm sure that's exciting. We're very social beings. People want to share."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "So there it is -- this conference in which we talked to Sheryl Sandberg and Marc Andreessen. Take me back to what they said about me having dinner at Michael's at their suggestion and people would know I was there. What are the issues that raises?"
+   ]
+  },
+  {
+   "speaker": "Ken Auletta",
+   "paras": [
+    "Well, first of all, the assumption that they made in discussing that is that Marc Andreessen is walking by Michael's Restaurant, you're having lunch there alone and that someone from Michael's would call him on his cell phone and say \"Your friend Charlie Rose is having lunch, would you like to join him?\" And he says \"Great idea. I'll join him.\" But what did no one think to ask? Did you want to be joined? Did anyone ask your permission?"
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "Is it an invasion of my privacy?"
+   ]
+  },
+  {
+   "speaker": "Ken Auletta",
+   "paras": [
+    "And then from there they go on to talk about ideal vacations and Sheryl is talking about oh, my God, you can go on this vacation and create your own ideal vacation and you can share it with your friends and they can come along. Well, what if you don't want your friends to come along?"
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "Andreessen and Sheryl raised a big question which is when will digital advertising reach the levels of analog advertising?"
+   ]
+  },
+  {
+   "speaker": "Ken Auletta",
+   "paras": [
+    "It's a really big issue. One of the things you encounter all the time in Silicon Valley is this frustration that they have such a large audience of people who are on Facebook or Google or whatever --"
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "Right."
+   ]
+  },
+  {
+   "speaker": "Ken Auletta",
+   "paras": [
+    "-- yet they don't get a comparable share -- let's say to what TV gets -- of advertising dollars."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "Right."
+   ]
+  },
+  {
+   "speaker": "Ken Auletta",
+   "paras": [
+    "And when is that going to change? And some point it will. For instance, I was at a conference last week where Tom Rogers, the head of TIVO --"
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "Right, right."
+   ]
+  },
+  {
+   "speaker": "Ken Auletta",
+   "paras": [
+    "-- is talking about TIVO use and one of the things he said that was stunning is that 65 percent of the people who watch prime time shows on TIVO -- you know, they record them, skip to the end. Yet the advertiser is paying for an audience that watches it on TIVO or on television. At some point the advertising community is going to start asking harder questions. And at that point there might be -- and I suspect there will be -- a major shift of ad dollars away from traditional media to digital media."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "Everybody -- everybody agrees that the smart phone is the device of the future."
+   ]
+  },
+  {
+   "speaker": "Ken Auletta",
+   "paras": [
+    "Yes, I agree. They talk about in the interview with the five billion smart phones. I was in India recently --"
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "There's only 7.3 billion people in the world."
+   ]
+  },
+  {
+   "speaker": "Ken Auletta",
+   "paras": [
+    "We're so dependent on it and it's so easy. Think about how it changes everything. I mean it's always in your hand. And as Marc Andreessen said to you, it's a computer in your pocket. And so wherever you are if you want to search the Internet, you want to do e-mail, you want to make a phone call, you want to look up something -- whatever it is you want to watch a video, you want to play a game, it's all in your hand. And your hand could be a smart phone, it could a tablet, but it's portable and it follows you everywhere. It's great. I mean it just changes everything. Then the questions become how to monetize that. Can you -- we know how to do a TV ad in television, right? We know how to do an ad in a movie theater when you go in and you sit there and when's the movie going to start. But it's primitive how you're going to do an ad yet on mobile. And that's something that everyone is experimenting with."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "You know what else is exciting about all of this? It's how the digital revolution is changing our world beyond miniaturization. It's just how it's changing our world. And all the questions that gives expression to about cyber terrorism, about hacking, about privacy, about e- mails, all the stuff that came out of the Petraeus story."
+   ]
+  },
+  {
+   "speaker": "Ken Auletta",
+   "paras": [
+    "Charlie, we're -- we're -- the thing -- we are experiencing more change than at any time in our history and the Internet is a big driver of that. I mean I've had delicious arguments with people in the Valley over the years where they say has there ever been a more disruptive technology than the Internet? I say what about electricity? I said you wouldn't have Internet without electricity."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "But that's exactly what they say. It's becoming electricity."
+   ]
+  },
+  {
+   "speaker": "Ken Auletta",
+   "paras": [
+    "It is. And what's different from electricity -- electricity took a long time to reach 50 percent of the American people and the world. The Internet, 20 years; and it's a dominant technology. And from that technology everything is happening so fast. Five years ago we didn't have a smart phone. Just think of it. Now they've got five billion."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "And the amount of power in a smart phone --"
+   ]
+  },
+  {
+   "speaker": "Ken Auletta",
+   "paras": [
+    "Compared to what your desktop."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "It's just amazing. And a whole world of applications which are presenting themselves. So --"
+   ]
+  },
+  {
+   "speaker": "Ken Auletta",
+   "paras": [
+    "So --"
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "Making life easier but also more complexes, the choices you have to --"
+   ]
+  },
+  {
+   "speaker": "Ken Auletta",
+   "paras": [
+    "And one of the things that -- one of the difference between people in the Valley is the difference between the truly arrogant who believe they have the answers and the people who only pretend to be arrogant but don't have the answers, but know they don't have the answers. And if you talk -- scratch the surface of Mark Zuckerberg, if you scratch the surface -- with Marc Andreessen you have to scratch a little harder -- he's a brilliant guy. But he tends to be certain of -- or seemingly certain."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "He's always been, yes."
+   ]
+  },
+  {
+   "speaker": "Ken Auletta",
+   "paras": [
+    "But when you scratch deep with these people, they're all scared. The ones who are not (inaudible) -- they're scared of change; they're scared of how -- what new technology is going to come along that's going to disrupt their current business model. I mean, think about Google. Google has this great search engine. They've been challenged by Yahoo! , by Microsoft, none of it has worked. Well, along comes two things that you see that are out there now potentially. One is the \"like\" button on Facebook. Oh, my god. It's -- how much more effective is a search for one of my friends."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "They've got to get a billion users right there."
+   ]
+  },
+  {
+   "speaker": "Ken Auletta",
+   "paras": [
+    "And then you look at Apple's Siri. Siri, tell me what restaurant I should go to that has good Italian food or Indian food in the neighborhood? And I don't have to get a thousand answers from Google. I get one or two answers by voice from Siri. So these are all things that they sit there and they're nervous about. And if they're good they should be nervous."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "It's a good job you have sort of following this stuff in the annals of communication."
+   ]
+  },
+  {
+   "speaker": "Ken Auletta",
+   "paras": [
+    "It's work."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "Every couple of years writing some big book. I mean this is a nice life."
+   ]
+  },
+  {
+   "speaker": "Ken Auletta",
+   "paras": [
+    "It's a life. It's good life. But you meet interesting people, too."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "Thank you for coming. Thank you for joining us."
+   ]
+  }
+ ],
+ "method": "bs4:charlierose_dl_transcript",
+ "note": "2 caption-debris label segments unattributed and dropped"
+}

@@ -90,7 +90,7 @@ def p_freakonomics(soup, src):
 
 
 LABEL_TEDX = re.compile(r"^\[(\d{1,2}:\d{2}:\d{2})\]\s*([A-Z][\w .’'\-]{0,40}?)?\s*:\s*")
-INLINE_TS = re.compile(r"\s*\[\d{1,2}:\d{2}:\d{2}\]\s*")
+INLINE_TS = re.compile(r"\s*\[(?:\d{1,2}:\d{2}:\d{2}|Theme Music)\]\s*")  # timestamps and music cues are not speech
 
 
 def p_ted_inline(soup, src):

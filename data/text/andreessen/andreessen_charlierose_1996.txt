@@ -1,0 +1,397 @@
+Thanks.
+
+Sure. What this is about is that, as it turns out, that in '96 and '97, the market for software like this is in businesses and businesses are using this now to solve real business problems, using this to manage their sales force, to provide customer service or get information on competitors-- really mainstream business activities. So this is a set of software products we're just launching this week that competes with products like Lotus Notes (unintelligible) from IBM, as well as Microsoft, so (unintelligible) exchange products. It's a great area for us to be in because the market is just exploding for the software and every company on the planet is going to be building an ''Intranet'' over the next few years.
+
+Sure. They need an Intranet-- they need an Intranet, specifically, for two reasons. One is because every company now needs to have an internal network that ties together its people--
+
+--its sales force with its marketing department, with its product development organization and so on.
+
+Right.
+
+Right. So it's got to be a private network that ties together the company. Now, a lot of companies have built these networks over the last 15 years. The networks frequently have been proprietary and they typically have a lot of problems tying themselves together. So in a lot of companies, you'll find that the marketing department can't really exchange e-mail with the sales force, strange things like that. So companies are building Intranets to solve that problem and then they're taking their Intranets and extending them out to their partners, their suppliers, their customers directly over the Internet or over so-called private-- sort of private-public hybrid networks that are now called ''Extranets,'' which is the other new term.
+
+An Extranet-- the easiest was to think about it, I think, is, you know, when WalMart first came on the scene, the real business innovation WalMart made is that they had such tight links with their suppliers that they essentially owned no inventory.
+
+So it was the fact that they had this link and that they were instantly able to order any new product they needed for any store electronically.
+
+The new product came in and they--
+
+They did this with a network that interconnected all their suppliers.
+
+That was very expensive, took a lot of money to build, took a lot of time to build, and so WalMart was the only company for a long time that could really do that in that space. Internet technology, if you apply it inside a business and then you use it to connect yourselves to your customers or your partners or your suppliers or your distributors, you can do that much more cheaply. It costs a lot less. It works a lot more seamlessly and you can reach a lot more people. So it's this technology that was created on the Internet that's now coming inside companies and it's being reapplied to go back out to--
+
+Right. The Netscape Communicator sits on the users' desktops.
+
+It sits on a P.C. or a Mac and it's used for communicating with people and resources that are on the network. So it's used for communicating with e-mail. It's used for so-called ''groupware applications,'' where you're actually involved in a collaborative sort of team project, like designing a product, and you have a space where you can communicate with people over time. It's also used to access applications on the network, so it might be used by a sales manager to find out how all of his sales reps are doing in a territory. He can make that query into a database and it's really easy to do. And then it's used to access resources that may be out on the Internet, access them with public web site to find out competitive information. And now it might tie into some other company, so one of Netscape's suppliers might use it to find out how much of a specific product we need by tying it to our systems.
+
+Right. Exactly.
+
+Right. Our customers are primarily businesses-- over 80 percent.
+
+Right. Exactly. That market is projected by most of the market research firms to be in the $10 billion magnitude by the year 2000.
+
+That's what people are currently saying. This year it's a couple of billion dollars total market. So our main challenge-- the way we look at it as a company, our main challenge is to grow to be able to capture a significant share of that market.
+
+Sure.
+
+Absolutely.
+
+Right.
+
+Right.
+
+Right. Companies today with these internal networks can do that because they have the bandwidth going to everyone's desktop. It's sort of like companies are building private networks that are so fast they can deliver video streams in real time, so you'll find companies on Wall Street and elsewhere that are doing that. To homes, we're limited right now by the so-called ''last mile''--
+
+--into the home, so it's either the phone company or the cable company that has to address that. TCI, one of the big cable companies, has a new service called ''At Home,'' which is now live in eight to twelve cities right now, including Sunnyvale, California, where you can buy a cable modem and you can get multi-megabit access -- you get this very high-speed access -- over the cable system. Hughes just launched their new direct P.C. service--
+
+Exactly. So you're getting these-- you're getting the equivalent of one of these very high-speed networks, except it's coming right into your home.
+
+It depends entirely on the amount of bandwidth you have. If you have several megabits of bandwidth, megabits per second, you can get a T.V.-quality picture. It can be either-- it could be rebroadcasted T.V. picture. It could be a movie being played from a VCR. It could be a digitally generated picture, live or playback.
+
+Right. Exactly. The existing copper wire from the phone company or the existing coax wire from the cable company hasn't yet been upgraded to the point where it can support that. There are a lot of new technologies coming out of start-up companies that will hopefully try to take the existing infrastructure of the plant that's already in the ground and be able to push more data over it, but this is going to be a multi-year process for all these systems to be upgraded for all this technology (unintelligible)
+
+Yes. Absolutely. Well, Hughes just launched service called ''Direct P.C.,'' which uses the direct broadcast satellite--
+
+--infrastructure, so you get a little 18-inch pizza disk--
+
+Exactly. It's wonderful for T.V. and it's going to be wonderful for networking. You put it on your roof. You aim it up there. It costs 600 bucks to get set up and you're getting--
+
+--high-speed-- you're getting high speed down and (unintelligible) back up.
+
+Different people, especially entrepreneurs and start-ups, are experimenting with high-speed cellular, although that's somewhat more difficult.
+
+Everybody believes so, but it's unclear. There are so-called experiments right now in wireless cable, which is essentially data transmission in the 18-gigahertz range, which would be very high speed and which some companies are working with. A lot of this is up in the air right now, though.
+
+Right. Absolutely.
+
+That's the wireless cable option--
+
+--where you might, for example, actually use satellites to get down to these-- to get down to these wireless--
+
+--cable substations, which then go over a cellular dish and get to your--
+
+Sure. Well, the future of the Internet-- the Internet-- the Internet is everywhere.
+
+I mean, in 10 years, we probably won't even be talking about the Internet. You'll just assume it's there. So the future of the Internet over the long term is everyone connected to everyone else over a very high-speed network, able to do basically anything-- learn, play, trade, correspond-- anything like that.
+
+Hypothetically, over the long term, everyone. It's-- you're able to deliver access over ordinary phone lines, be able to deliver access over cable systems or wireless or over cellular. Any data communications medium, any of these existing voice (? ) networks can accommodate it. A lot of developing countries are going to jump straight to fiberoptic backbones. You know, in a lot of developing countries it's an economic issue, obviously, rather than technology issue, but if they put that new infrastructure in, they're going go be able to have very high-speed connectivity.
+
+Jump over the technology of some of the industrialized countries. So it's purely a matter of economics to see how broadly it gets deployed. The capital costs of deploying it are, you know, some number of hundreds of dollars per person.
+
+Sure.
+
+Well--
+
+Not really. We'll do, you know, in the range, in the ballpark of, I don't know, $300 million or so this year in revenue, of which only $20 million, $30 million, $40 million, somewhere in that ballpark, will be advertising.
+
+Yeah.
+
+About 10 percent. And we basically do advertising at our site in order to cover the costs. Our site's growing so rapidly, so many people access it every day, we need lot of hardware and a lot of networks to keep it up. But the way we make money is by selling the software. The way that our customers make money is primarily, actually, right now by saving money. By implementing these systems in their businesses, they're finding they're able to save a lot of money very rapidly. The classic example for this is Federal Express, in their case with an Internet application. Because they have people now coming to their Internet site to check the status of packages, they're able to save $5 to $10 on every single one of those requests because it's somebody who didn't have to answer the phone who works for Federal Express.
+
+All right? And you save money for every phone call. Inside companies, businesses like Cadence Design and Silicon Graphics and Booz-Allen, who have built Intranets based on our software, are seeing return on investment numbers of over 1,000 percent payback in a period of three months. So that means they're getting a 10X return on their investment for the-- for the cost of the Intranet.
+
+The software's relatively inexpensive. It's typically in the range of $50 per seat--
+
+--for the client's software, and then it's some number of thousands of dollars for the server software.
+
+Sure.
+
+Sure.
+
+You bet because the secret is they're not giving it away.
+
+Because what they sell, when they go into a business, what they sell is a product called Back Office and Back Office includes their e-mail product, their database and a lot of other technology, as well as Internet Explorer.
+
+Which is all wrapped into our $49. We're coming in with a competitor to Microsoft's Back Office and to Lotus's Notes. We're coming in with a full-fledged competitor to that, that significantly undercuts them on price. So we're, on average, two to three times cheaper than either of those competitors.
+
+Sure.
+
+Well, they're certainly a very strong company. They're a very strong competitor. They're probably the, you know, most significant competitor in the industry right now for anyone. But you know, Andy Grove, in his new book, one of the things I think he says--
+
+Only the Paranoid Survive. He said, you know, one of the things you need, especially for young companies, you need to go out and find yourself a big, strong competitor, right, because then you have something to aim at.
+
+Right? So--
+
+Sure.
+
+Right.
+
+Actually, it's not--
+
+Well, I don't know. Most of the market share numbers are still showing Netscape at about 80 percent in that comparison, so--
+
+So far, they've consolidated the non-Netscape users, so they've consolidated the other 20 percent. We'll see what happens. But what we're doing--
+
+No, I just think, to date, there's been very little market-- there's been, like, one or two points of market share impact on us. But what's happening now is the battle is shifting and the battle is shifting to these Intranets--
+
+--and the battle is shifting to the systems businesses are using and then extending outwards to their customers. That's where all the investment is. That's where all the money is. Another one of Jim Barksdale's stories-- (crosstalk) --why Willie Sutton robs the bank is because the money's there, right?
+
+That's where the money is.
+
+So this huge amount of investment that every company in the world's forced to research says 96 percent of the Fortune 1000 are building Intranets. We're selling into a lot of those. Hambrecht and Quist (unintelligible) service-- Hambrecht and Quist did a survey that showed that of the Fortune 200, of the 90 or so percent who were already building Intranets, 59 percent had already committed to Netscape on both the client and the server side for software, 20 percent for Microsoft and 7 percent for Lotus, so--
+
+Our ambition-- well, first of all, our ambition is not to drive Microsoft out of business, right? Our ambition is to build a big company.
+
+Microsoft's ambition is to drive everyone out of business. Those of us in the computer industry just assume that, right?
+
+That says Only the Paranoid Survive.
+
+And just because you're paranoid doesn't mean they're not out to get you.
+
+Sure. But on the other hand, we run really well on Windows. In fact, we're one of Microsoft's biggest independent software vendors who creates applications for Windows, both on the server side and on the desktop side. For example, one of the great things that Microsoft is doing for the industry is with Windows NT. They're going to be expanding the number of servers, the computers that sit on the network and provide resources to people--
+
+They're going go be expanding the number of those by the millions, right, compared to what's been the case in the past. So it's a huge market for us to sell software into. We're just concentrating on providing an offering that's different than what they have and that is competitive in ways that appeal to customers. Microsoft is incented to do what they're doing by the fact they have to maintain the $6 billion Windows-- Jim Barksdale calls them ''the bulldog they have to feed,'' right? They have to keep those revenues from going. They have to keep building in more and more things into Windows to get people to upgrade. We don't have to do that. We can come into the installed base of 250 million P.C.'s that are already out there and we can just run seamlessly on top of all those. And then, in the future, we can run on all the non-P.C. devices that are coming out.
+
+Sure.
+
+Sure. I think that's true. I think that's certainly true over the long term, so it's certainly true over the next three to five years. I won't say it'll happen yet in '96. I think it'll probably happen in '97. It may take till '98.
+
+Here's the thing. They'll probably be free. And the reason they'll be free is the same reasons that cellular phones these days are probably free. They'll be subsidized by the service providers, right? So the issue's probably not $500. The issue is zero dollars.
+
+Okay.
+
+The Internet service provider-- AT&T.
+
+AT&T--
+
+--UUNet, Netcom, American Online.
+
+Right.
+
+Right.
+
+Exactly.
+
+''You agree to pay us 20 bucks a month for the service.''
+
+It's the exact same thing that happens in the cellular industry and it works very well in the cellular industry and everybody wins, including the consumer, because he gets it cheaper, but also the manufacturer wins because far more of these devices are distributed, right, so the-- especially a lot of the Japanese manufacturers in consumer electronics, for example, love this idea. A good example, a good way to think about this is that the new Nintendo video game--
+
+--box, new Nintendo 64--
+
+--just came out in the U.S., a $200 box. That's already being subsidized by the software. Nintendo already subsidizes the cost of the hardware down to $200. That's a 100-mips computer. It's got 100 mips of processing power.
+
+It's more powerful than any P.C. two years ago, okay? That box for $200 could-- the remaining $200 could easily be subsidized by a company like America Online, whose cost for an acquired subscriber is about right now about $220 to $240. So they could easily subsidize that, if that Nintendo box could be used to connect to the Internet, which by next year it will be able to.
+
+Sure.
+
+Yeah. I mean, Ellison's goal is not to sell a lot of N.C.'s. Ellison's goal is to get the N.C. established as a very high-volume--
+
+As his device, so--
+
+--his database and applications software can be out there. Right. I mean, for him, the N.C. is a way to put something on people's desktops that's not a Windows P.C. because it's no more in his interest to have Microsoft control this than it is ours, right? But the huge idea here-- well, the idea is actually two-fold. One is cost-- specifically, cost going down to zero. And also there's also this issue of cost of ownership in businesses. P.C.'s typically take up to $12,000 per P.C. per year to support and maintain, totally separate from the cost of the hardware. The other issue is just ease of use. P.C.'s have gotten too complicated for ordinary consumers to deal with. I've got a Windows P.C. at home I got about six months ago. I can no longer deal with it. It's far too complicated.
+
+I can't get it--
+
+I'm serious.
+
+It's a Dell.
+
+It's a Dell Pentium running Windows '95.
+
+It doesn't print reliably, right? It prints two or three times and then it stops printing. I don't know why.
+
+I don't know. I got a new CD-ROM the other day. I put it in. It didn't work.
+
+I don't know why it didn't work.
+
+--works really, really slowly.
+
+No. No, not at all. I'm running word processors. I'm running-- (crosstalk)
+
+Right. You know, I'm doing the typical things-- (crosstalk) It's a typical experience. Most-- actually, it's interesting. Most computer industry executives aren't familiar with this phenomenon, at this point, because they have large support staffs.
+
+Right? If you're a Microsoft executive, you've got a huge support staff backing you up. You never see any of this stuff. But these things have gotten incredibly complicated for consumers, I believe. And there's-- you know, there's all these stories that Disney-- remember the Disney--
+
+--the Lion King CD--
+
+--and all the complaints, people calling up on Christmas day with, you know, crying 4-year-olds in the background because they couldn't get the CD to work?
+
+This is not atypical. In a business, all those problems, the problems of just greatly increased complexity and sophistication and an overall very low quality of engineering in the software have resulted in these huge costs of ownership, right? So the idea of an appliance or a terminal that you plug it in the network and you turn it on and it works just eliminates all of those problems. Now that the Internet is taking off to the rate that it is, all of these-- all of these content applications, everything that's out there from, you know, the Wall Street Journal to Wired magazine to everything that's out there will be instantly accessible over these devices. You don't have to have a new whole set of content or a whole new set of software developed for-- (crosstalk)
+
+Barely.
+
+At this point. I knew-- (crosstalk) I knew how to manually program it. I no longer know how to use those new automated guys with the bar codes.
+
+I can't figure that out.
+
+I went through the trauma when I was young of learning how to do the automated thing.
+
+Oh, sure.
+
+No, I think that-- I think that I understand a lot of what goes on just because I'm in the business. What I do assume is that if I don't understand, for example, how to get my computer to stop crashing every three days, or every hour, there's probably a lot of people who also--
+
+It's sort of the theory that I'm probably fairly typical, in that respect, right?
+
+That's it. You call them up and you say, ''Help!'' (crosstalk) Scott McNealy tells a story. It took four of his best engineers, like, three hours to get his Windows P.C. up on the network two years ago, right? That was one of his stories at the time. Things like, you know, this incredibly high-powered--
+
+--high-paid people are sitting there, going--
+
+--''What's going on?' '
+
+In 1990?
+
+Oh, jeez! In school?
+
+Oh, I don't know. Sophomore?
+
+Let's see-- no, not yet. No.
+
+Oh, sure.
+
+Right. In 1990, I was actually working at
+
+Oh, absolutely! Oh, he has to.
+
+Sure.
+
+All the stuff that's out there.
+
+At the time-- it's actually interesting. At the time, you know, all the major universities, a lot of research organizations, a lot of defense contractors, a lot of big companies had access to the Internet, so there were a lot of people on it-- you know, probably a few million then. And it was really exciting to everyone who was on it. The phenomenon that puzzled me was that everyone just sort of assumed it was there and assumed that you had to be a real hacker or a real expert to know how to use it, right? And no one had any real interest in making it easy. So we sort of thought, you know, it would be really nice to have an easier way to deal with this. In particular, the thing that turned out to be the case was the arrival of Mosaic inspired a lot of people to start creating all these pages, right, because when there was no way for people to view the pages, there was no reason for anyone to create them.
+
+Right.
+
+Could connect to, right. Exactly. It's like books. Right before anyone knew how to read, you wouldn't-- you know, there wouldn't have been very many books written. It was the same thing. So it was-- it was just sort of that explosion, with Mosaic out there, available, that people started to create lots of content and everyone started to experiment. And then once everyone-- you know, you have thousands of really smart people starting to experiment and that's when the whole thing took off.
+
+Yeah. Sure.
+
+Yeah.
+
+Silicon Graphics.
+
+Sure. I had already moved out to California because I'd graduated.
+
+And so I was working in a small company in Palo Alto. Jim was leading--
+
+I was already-- yeah. I was there. And Jim was leaving Silicon Graphics, wanted to start a new company. He knew he wanted it to be a software company and he didn't want to take people out of Silicon Graphics because he had built Silicon Graphics and it was sort of his baby and he didn't want to pull people out of it. So he'd agreed with the board that he wouldn't recruit out of there, so he needed to find new technical people. Most of the contacts he had were in Silicon Graphics, so he began talking to me and a series of other people in the region.
+
+Basically, we sat down one night and decided to go recruit the team that had developed Mosaic and--
+
+--we went and hired them and then we set up shop in April of '94 in Mountainview.
+
+Right. Exactly. So then the name became Netscape.
+
+Why Netscape? I don't know. One of those-- one of those marketing things. (crosstalk) We were sitting around, trying to think of Netscape. We actually first-- we first came up with the name of our mascot, Mozilla. Mozilla's the-- we call him that because it's the killer ap.
+
+But someone came up with the name Netscape. We came up with a bunch of names like that.
+
+Sure.
+
+Sure. Well, you know, all of our net worths are pretty much tied up in the company, so what we do is basically, you know, spend every day doing whatever we can for Netscape. In Jim Clark's case, that means giving a lot of talks, being on the road a lot, especially overseas.
+
+He's the evangelist for the idea and he also spends time at Netscape and comes up with new ideas and contributes concepts and thoughts and-- Jim Barksdale runs the company on a day-to-day basis, coordinates all the development, engineering, sales--
+
+Absolutely. Yeah, a superb manager.
+
+And then there's me and what I do-- I'm actually lucky. I'm lucky-- this is something Jim Clark taught me, that I'm really grateful to Jim for teaching me. I don't actually run anything.
+
+And it turns out that that's a really good thing because it means I don't have to worry about anything, right?
+
+If something goes wrong, someone else is going to fix it. I don't have to fix it. So what I do is-- my official title is Chief Technical Officer, so I try to work with all the different product teams and the marketing teams and the product development teams and try to just sort of help guide which way the products go, what they do. So I spend a lot of time with customers, with analysts. I spend a lot of time on the road. I'll be in Washington, D.C., next week. I'll be in Atlanta the week after that, meeting with customers.
+
+It's exciting because it creates the opportunity, right? It's because of this pace of change in the industry that I think that small companies have the ability to come in and unseat larger competitors. But it's speeding up. Most of the people in the industry, I think, would say that it's definitely sped up, maybe by a factor of-- (crosstalk)
+
+Yeah. Exactly. There's this-- some people call it, you know, ''Web Weeks.'' Or one Web Week is the equivalent of, like, you know, 10 normal weeks. And so the pace of change has gotten to the point where it's very hard even for people in the industry to track everything that's happening. That's really exciting because that means a whole bunch is happening and it's happening really quickly. But it also-- it certainly requires a lot of work.
+
+Worry about? Most of our concerns are related to-- I mean, most of the strains on Netscape have to do with growth. We went from roughly-- roughly-- well, we started about-- with three people in April of '94.
+
+We went public in August of '95. We were at about 300, 350 people. We're about 1,500 people now. So that level of growth, both from zero to 300 and then 300 to 1,500, means we've got to hire and recruit a lot of people. We've had to assimilate a lot of people. We have to. And it's a major management challenge. We need to, to grow the business-- you know, we're growing our sales force. We're growing our marketing organization. We're developing more and more products. It's getting more complicated. So a lot of it's just the stress and strain of ordinary growth. And then, of course, the other part we worry about is competitors.
+
+So--
+
+It's not even the game.
+
+Right. There's just-- there's such a tremendous amount of investment. There's such a tremendous amount of money being spent to build Intranets right now. We're coming into something that's fundamentally different from what Microsoft has to offer in that market. There are a lot of people who have not paid a lot of attention to what it is we actually do, right? And there's a lot of people coming out with a very superficial analysis of-- (crosstalk)
+
+Exactly. A lot of them write magazine articles. Actually, what really cracks me up is when someone writes a magazine article and then some financial analyst, you know, out somewhere reads that magazine article and then writes a research report, right--
+
+--and has-- and doesn't know anything else. But, you know, our business has been very strong. We've-- we have been and continue to be the fastest growing software company ever, the fastest growing company ever, except probably for Compaq, in overall revenues. We did $80 million in our first year, which is second only to Compaq. We did-- actually, we did-- was it 75? We did $75 million last quarter alone in Q-2, which is almost as we did in the entire previous year, so-- (crosstalk)
+
+Revenue.
+
+Yes.
+
+Three hundred million dollar run rate. (? ) Right.
+
+So we're going to report quarterly results for last quarter next week, but--
+
+No. Not a bit. No. But it's just-- the reason I bring this up is because the growth rate of the company, from a revenue standpoint, has been just unparalleled. The reason that is is not because of us. The reason that is is because of the demand that exists in the market for what we do. So--
+
+Sure.
+
+Jeez, I don't know. Some new approach to networking that wasn't the Internet, some breakthrough technology, for example, for high-speed access that had nothing to do with the Internet, companies fundamentally stop believing that computer technology was the route to increased efficiency and make their people more productive.
+
+Sure. Well, actually, this week we have the developers conference here in New York--
+
+--which is actually our second one. Our first one was in March. What we're saying here is that the next big thing is taking these Internet and Intranet concepts and applying them to e-mail and to groupware and to these ways for people to actually communicate across companies and that this is a fundamentally new thing for most businesses. So we think that that's the next big thing. Now, that will last for six months or twelve months and then we'll be on to the next big thing, right?
+
+These days, there's--
+
+Exactly. Something else, right.
+
+It'll be I don't know what, but--
+
+Sure.
+
+Oh, I just think that's a really short-sighted view. You know, the view I hear that most often from is people who never saw this coming in the first place. And, you know, I respect their opinion and, you know, we'll take that into account, but--
+
+No, it's just, you know--
+
+--there's a lot of instant experts in this business. So, you know, I-- what people should judge us on, what people have to continue to judge us on is can we build a successful, viable business, right? This market's changing so fast, the technology's changing fast. No one has the same strategy they had last year. No one has the same strategy they had the year before that.
+
+That's a good question.
+
+That's a great question. Let's see. Professionals, people who do serious-- people who do intellectually demanding work -- designers, professionals, writers and so on -- will use P.C.s in much the way they do now, except they'll be radically enhanced and extended because they'll be on networks. They'll be on the Internet and the Internet will be wildly enhanced. People who are not engaged in one of those professions, people who are using it for fun or people who are using it for-- to get a job done are going to be-- are going to certainly have the opportunity to use something that is not a P.C.
+
+Whether they will or not, I don't know. These are, you know, economic questions. These are-- a lot of this has very little to do with technology. It has to do with what people are comfortable with.
+
+Who's your provider? You want to talk about that?
+
+And it just works.
+
+Right.
+
+Sure.
+
+Right.
+
+Right.
+
+No, it's not very far off. There's a new thing-- actually, this gives me an opportunity to talk about something else--
+
+One of the things that Navigator and now Communicator can do is when it receives e-mail, the e-mail can look just like a Web page, so you can have--
+
+--all the graphics and links and text and it can all be laid out like a newspaper or magazine article. So there's a program now we have called Inbox Direct and what it is, content providers sign up for that and then they get to mail people individualized content that comes right into your mailbox. So you get up in the morning, you go in and you look at your-- you look at your mailbox and The New York Times will be there. The Wall Street Journal will be there. The latest sports information will be there, the latest stock quotes, the latest weather. That works today, so I get up every morning and The New York Times is in my inbox. And it's filtered according to what I like.
+
+Sure. Well, you fire up Netscape Navigator.
+
+You go to the Netscape home page.
+
+There's program called Inbox Direct.
+
+So just look for that or search for that. Click on that and sign up and it'll give you a whole list of content providers. There's a bunch in the U.S. There's a bunch in Europe now. To give you an idea of what the Internet means for content providers and for this business, we started that program two weeks ago. Two weeks ago it went live, about 30, 40 content providers now. There are already 500,000 people who signed up for it and who are already getting that customized information live in their mailboxes. So this stuff just has explosive reach. So every new innovation that's introduced like that now is just going to ripple out and reach everyone.
+
+Well, I don't know.
+
+I did sell a little stock to diversify but, you know, by and large, the opportunity for the company is just so compelling that it would be hard to justify. You know, I don't know. For me, I know that I can affect what Netscape does in the future and I know that the harder I work, you know, the pay-offs will be there, so--
+
+No way to tell.
+
+Uh-huh. I mean, anything could happen. Anything's for sale. This industry is moving so fast, I mean, no company can say that, right?
+
+Frankly, I don't think Microsoft can say that. I don't think any company can say--
+
+No. I don't think so. Things could be radically different in five years. Five years ago, someone could have easily bought Microsoft. In five years, somebody may well be able to, also. There's no company, at this point, I don't think, that can say that, so-- but I don't have any particular reason to suspect that someone's going to buy us, so--
+
+You bet. Thank you.
+
+Oh, God. Oh, jeez.
+
+Oh, God.
+
+Oh!
+
+What kind of (unintelligible)
+
+I know! Hey, they set that up. They brought the chair. They did everything.
+
+You bet. Thank you.

@@ -175,3 +175,4 @@ sacred_apocalyptic: [god, gods, divine, salvation, apocalypse, antichrist, armag
 | 2026-12-09 | Storage: private repo github.com/LGrocket/tech-leaders-corpus. Push after every commit; never make it public. |
 | 2026-12-09 | No self-made transcriptions: do not download or transcribe YouTube/podcast audio. Use only existing text transcripts (publisher or third-party). |
 | 2026-12-09 | **No within-speaker splits** (Cook 2014, Thiel 2007 dropped): homosexuality is read as a lifelong sexual orientation rather than a public social state. |
+| 2026-12-09 | Moskovitz: Lacy interview dated 2012-05-01 (placeholder, pre-IPO May 2012) accepted; SaaStr 2017 dated to first conference day accepted; 37.6k-token shortfall accepted (Colossus transcript is login-gated, not pursued). |

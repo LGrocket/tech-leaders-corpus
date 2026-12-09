@@ -8,9 +8,11 @@ docs:
   title: Marc Andreessen (Charlie Rose, 1996-10-16)
   date: '1996-10-16'
   parser: andreessen_charlierose
-  target: [Marc Andreessen]
+  target:
+  - Marc Andreessen
   transcript_quality: published
-  notes: 'publisher''s transcript endpoint for https://charlierose.com/videos/11983 (caption-derived); date = air date on charlierose.com guest page (/guests/1577); caption label debris (non-speaker labels such as ''Ok:'', ''Aol:'') attributed to nobody and dropped'
+  notes: publisher's transcript endpoint for https://charlierose.com/videos/11983 (caption-derived); date = air date on charlierose.com guest page (/guests/1577); caption label debris (non-speaker labels
+    such as 'Ok:', 'Aol:') attributed to nobody and dropped
 - doc_id: andreessen_charlierose_2000
   url: https://charlierose.com/video/transcripts/5018
   stratum: core
@@ -19,9 +21,11 @@ docs:
   title: Marc Andreessen (Charlie Rose, 2000-02-10)
   date: '2000-02-10'
   parser: andreessen_charlierose
-  target: [Marc Andreessen]
+  target:
+  - Marc Andreessen
   transcript_quality: published
-  notes: 'publisher''s transcript endpoint for https://charlierose.com/videos/5018 (caption-derived); date = air date on charlierose.com guest page (/guests/1577); caption label debris attributed to nobody and dropped'
+  notes: publisher's transcript endpoint for https://charlierose.com/videos/5018 (caption-derived); date = air date on charlierose.com guest page (/guests/1577); caption label debris attributed to nobody
+    and dropped
 - doc_id: andreessen_charlierose_2009
   url: https://charlierose.com/video/transcripts/12907
   stratum: core
@@ -30,9 +34,11 @@ docs:
   title: Marc Andreessen (Charlie Rose, 2009-02-19)
   date: '2009-02-19'
   parser: andreessen_charlierose
-  target: [Marc Andreessen]
+  target:
+  - Marc Andreessen
   transcript_quality: published
-  notes: 'publisher''s transcript endpoint for https://charlierose.com/videos/12907 (caption-derived); date = air date on charlierose.com guest page (/guests/1577); caption label debris attributed to nobody and dropped'
+  notes: publisher's transcript endpoint for https://charlierose.com/videos/12907 (caption-derived); date = air date on charlierose.com guest page (/guests/1577); caption label debris attributed to nobody
+    and dropped
 - doc_id: andreessen_charlierose_2012
   url: https://charlierose.com/video/transcripts/16990
   stratum: core
@@ -41,9 +47,11 @@ docs:
   title: Marc Andreessen (Charlie Rose, 2012-06-27)
   date: '2012-06-27'
   parser: andreessen_charlierose
-  target: [Marc Andreessen]
+  target:
+  - Marc Andreessen
   transcript_quality: published
-  notes: 'publisher''s transcript endpoint for https://charlierose.com/videos/16990 (caption-derived); date = air date on charlierose.com guest page (/guests/1577); caption label debris attributed to nobody and dropped'
+  notes: publisher's transcript endpoint for https://charlierose.com/videos/16990 (caption-derived); date = air date on charlierose.com guest page (/guests/1577); caption label debris attributed to nobody
+    and dropped
 - doc_id: andreessen_charlierose_2012b
   url: https://charlierose.com/video/transcripts/17420
   stratum: core
@@ -52,18 +60,23 @@ docs:
   title: Facebook (Charlie Rose, 2012-11-21)
   date: '2012-11-21'
   parser: andreessen_charlierose
-  target: [Marc Andreessen]
+  target:
+  - Marc Andreessen
   transcript_quality: published
-  notes: 'publisher''s transcript endpoint for https://charlierose.com/videos/17420 (caption-derived); date = air date on charlierose.com guest page; multi-segment episode, only Andreessen turns kept; checked: no 8-gram overlap with the 2012-06 interview'
+  notes: 'publisher''s transcript endpoint for https://charlierose.com/videos/17420 (caption-derived); date = air date on charlierose.com guest page; multi-segment episode, only Andreessen turns kept; checked:
+    no 8-gram overlap with the 2012-06 interview'
 - doc_id: andreessen_a16z_2014_explain1
   url: https://a16z.com/2014/08/25/a16z-podcast-ben-and-marc-explain-practically-everything-part-1
   stratum: core
   genre: podcast
   venue: a16z Podcast (with Ben Horowitz, host Michael Copeland)
   parser: andreessen_plain
-  label_regex: '^(?P<name>Marc|Ben|Michael):\s*'
-  target: [Marc]
+  label_regex: ^(?P<name>Marc|Ben|Michael):\s*
+  target:
+  - Marc
   transcript_quality: published
+  date: '2014-08-25'
+  notes: date = a16z.com publication date (URL and datePublished)
 - doc_id: andreessen_ferriss163
   url: https://tim.blog/2018/01/01/the-tim-ferriss-show-transcripts-marc-andreessen/
   stratum: core
@@ -71,8 +84,11 @@ docs:
   venue: 'The Tim Ferriss Show #163'
   parser: labels
   selector: div.entry-content
-  target: [Marc Andreessen]
+  target:
+  - Marc Andreessen
   transcript_quality: published
+  date: '2016-05-29'
+  notes: date = episode release (tim.blog episode post /2016/05/29/marc-andreessen/; listings say 28 May 2016); the transcript page itself is dated 2018-01-02
 - doc_id: andreessen_hanania_cspi
   url: https://www.richardhanania.com/p/flying-x-wings-into-the-death-star
   stratum: core
@@ -80,46 +96,61 @@ docs:
   venue: CSPI Podcast (Richard Hanania)
   parser: labels
   selector: div.body.markup
-  target: [Marc]
+  target:
+  - Marc
   transcript_quality: published
+  date: '2021-08-16'
+  notes: date = publication date of the transcript post (episode released the same day per listings); lightly edited transcript published by the host
 - doc_id: andreessen_cwt152
   url: https://conversationswithtyler.com/episodes/marc-andreessen/
   stratum: core
   genre: podcast
   venue: Conversations with Tyler ep. 152
   parser: cwt
-  target: [ANDREESSEN, MARC ANDREESSEN]
+  target:
+  - ANDREESSEN
+  - MARC ANDREESSEN
   transcript_quality: published
+  date: '2022-04-14'
+  notes: date = recording date stated on page ('Recorded April 14th, 2022')
 - doc_id: andreessen_dwarkesh
   url: https://www.dwarkesh.com/p/marc-andreessen
   stratum: core
   genre: podcast
   venue: Dwarkesh Podcast
   parser: substack_transcript
-  target: [Marc Andreessen]
+  target:
+  - Marc Andreessen
   transcript_quality: published
+  date: '2023-02-01'
+  notes: date = publication date (datePublished); recording date not stated
 - doc_id: andreessen_cwt206
   url: https://conversationswithtyler.com/episodes/marc-andreessen-2/
   stratum: core
   genre: podcast
   venue: Conversations with Tyler ep. 206 (bonus)
   parser: cwt
-  target: [ANDREESSEN, MARC ANDREESSEN]
+  target:
+  - ANDREESSEN
+  - MARC ANDREESSEN
   transcript_quality: published
-- doc_id: andreessen_lex458
-  url: https://lexfridman.com/marc-andreessen-2-transcript/
-  stratum: core
-  genre: podcast
-  venue: 'Lex Fridman Podcast #458'
-  parser: lex
-  target: [Marc Andreessen]
-  transcript_quality: published
+  date: '2024-01-30'
+  notes: date = recording date stated on page ('Recorded January 30th, 2024'), live at a16z American Dynamism Summit
 - doc_id: andreessen_hoover_uk
   url: https://www.hoover.org/research/marc-andreessen-its-morning-again-america
   stratum: core
   genre: interview
   venue: Uncommon Knowledge (Hoover Institution, Peter Robinson)
   parser: andreessen_plain
-  label_regex: '^>>\s*(?P<name>[A-Z][A-Za-z .]{1,40}?):\s*'
-  target: [Marc Andreessen]
+  label_regex: ^>>\s*(?P<name>[A-Z][A-Za-z .]{1,40}?):\s*
+  target:
+  - Marc Andreessen
   transcript_quality: published
+  date: '2025-01-09'
+  notes: 'date = recording date stated on page as ''January 9, 2024'', corrected to 2025: the conversation refers to the November 2024 election and Andreessen advising the incoming Trump administration;
+    podcast feed publication 2025-01-14'
+dropped:
+- doc_id: andreessen_lex458
+  url: https://lexfridman.com/marc-andreessen-2-transcript/
+  reason: 'token cap: 38,792 Andreessen tokens (would take the total to ~144k, above the ~110k stop, and be 27% of his corpus from one document); 2025 is covered by Uncommon Knowledge. Published, parses
+    cleanly with parser lex (target Marc Andreessen); available as a reserve if Lucas wants it.'

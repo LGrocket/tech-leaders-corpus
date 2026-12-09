@@ -1,0 +1,143 @@
+Well, it seems like it's another step in the evolution of the Internet from sort of a-- a-- a playground for academics and scientists to a real business environment. We've seen a series of these over the last several years. And every time they happen it sparks industry to kind of come in and say, ''
+
+Right.
+
+Yeah, well, it's sort of the Internet equivalent of sort-of driving by a storefront and throwing a brick through the window.
+
+It seems like it's pure vandalism. It could be anybody. It could be a kid in a suburb of Chicago. It could be anywhere. And they're taking over a series of computers and then launching attacks from all over the network to basically overwhelm Internet sites. And there doesn't seem to be any particular driving motivation behind it other than-- other than just sheer vandalism.
+
+Well, at least so far those kinds of people tend to live in shacks in Montana, and not use running water. So, that doesn't seem to--
+
+Usually that doesn't seem to be the case. Usually it's somebody who's-- usually it's somebody who's in a -- say -- an ''experimental frame of mind,'' who doesn't see anything wrong with causing damage and, you know, maybe a little bit malicious. But it's not necessarily any sort of organized effort. It's not necessarily any sort of, you know, tradition criminal effort or real commercial gain.
+
+Yeah. I think so. I think, in-- in-- in theory that could certainly be the case. You can take-- if you can take over multiple computers on the 'Net from one location, you could launch an attack simultaneously. It could be organized. It's really hard to tell. We may never actually find out. The key is gonna be making sure that these kind of attacks can be protected against in the future.
+
+Yeah.
+
+I probably couldn't have done it at this point, but I think that--
+
+Yeah, I'm too far away from the software. But, you know, I would say there's probably, you know, several hundred or several thousand people in Silicon in theory who could have done this. You now, most of whom are working for dot-coms and have far more sort of, I guess, important things to do with their time.
+
+Well, it's sort of good and bad. I mean, it's-- In fact, it's actually good and bad for the companies involved because I tell you these companies don't mind being on the front page of all the major newspapers and discussed on all these TV shows. That's actually just fine. It's not good in that it doesn't cause people to, you know, have a whole lot of faith in this. But, you know, it's kinda like, you know, banks get robbed from time to time, but yet at the end of the day most of us don't keep money under the mattress. You have to, at the end of the day, have some level of trade-off between security and access. The only way to have a totally secure system is to lock it down and not let anyone use it. And, in fact, the Internet has obviously benefited so much from the openness and the fact that anybody can connect, and--
+
+Yeah, that is the whole idea. And the Internet would never exist, would never have existed if it hadn't been this kind of open model. So, the key is to really go in and understand the nature of these attacks. There have always been denial-of-service attacks. Typically they've been launched from one source. Now, they're being launched from multiple sources and so the trick is to be able to go in and filter out what the real traffic versus what's the fake traffic, what's the attack traffic, and be able to just screen that. So, it's a more complex attack and it needs a more complex defense, but--
+
+Oh, I mean, they're certainly working on it now. And a lot of commercial software vendors and networking-systems vendors will be working on this over the next few months. So, you know, I would-- I would expect-- The other thing is this is a moving target, right? You know? It's just like-- you know, people are constantly inventing new locks and then other people are learning how to break them and how to crack them. And so it's going to be sort of a continued game of cat-and-mouse or sort of a-- It's almost like an arms race in a sense. You know? Attackers and defenders. And so it'll be constantly a moving target.
+
+Right.
+
+Oh, yeah. You have to definitely stay one step ahead of them. And, of course, industry has to respond to this. The computer industry has to respond to this and provide products and services that help with this. But, you know, what's happening here is these sites are being shut down, but they're not being broken into in this particular case. It's not like money's being stolen. It's not like stuff's being transferred in and out of people's bank accounts. So, it's a specific kind of attack that shuts a site down for a short period of time until we figure out how to defend against it.
+
+It's vandalism.
+
+It's graffiti. It graffiti essentially. It's just a particularly malicious form of graffiti that has the effect of shutting a business down temporarily. But there's nothing here that should be permanent. And there should absolutely-- we should be absolutely able to provide countermeasures that make it possible to defend against these kinds of attacks.
+
+Yeah, I think it's just gonna-- like I say, it's gonna be a moving game. It's gonna be moving-- It's a constantly shifting game, constantly new defenses and then new attacks and then new defenses and new attacks. But, you know, it's a question of alternatives. The alternative of shutting down the Internet to avoid these attacks isn't a good one. The question of, you know, making the Internet harder to access or harder to get onto is not a good one. Additional regulation is not a good alternative. And so in practice there's only one thing we can do, which is to develop new defenses. And I think in practice it'll work just fine over time.
+
+Yeah, yeah.
+
+Yeah, well, you know, day traders hate to hold a stock for more than about two minutes. That's a shame.
+
+Yeah. Yeah, it seems like the antitrust-- the process that it's going down and the sort of-- you know, every step of the way it seems like it's been run very well. It seems like the whole thing has been executed very well. The defense had their opportunity. The prosecution had their opportunity. The judge seems like he really understands the issues. And, if you read the findings of fact, it reads like a textbook on how the software industry has worked over the last five or 10 years.
+
+Almost categorically. You know, it's just step-by-step. He very clearly understands the issues in a-- in a very deep way -- in a much deeper way than I think a lot of people expected.
+
+I testified on videotape.
+
+Which was terrific experience.
+
+Yes, I know. Unfortunately they didn't play nearly as much of my videotape as they did--
+
+Barksdale was on the stand. And I was on videotape.
+
+The judge only allowed each side to call a few witnesses. And so the government carefully picked their witnesses. And I think they got the value out of me they needed.
+
+Yeah.
+
+Yes, he is.
+
+Yeah, well. You know, it's interesting. People change. Times change. Jim is very happy serving on a series of boards -- on the Sun board, the FedEx board, and so on. You know, Bill seems to think that he can spend a lot time focusing on software, which he really likes. In my case, you know, it's a whole new venture with a whole new team of people and a whole new opportunity to change the world with a little luck. So, you know, just new opportunities, just popping up all over the place.
+
+Yeah, it's-- it's-- it's a breakthrough. And, you know, the AOL teams is-- is-- is incredibly strong. And it was-- I had a lot of fun working there because they are so sophisticated when it comes to understanding consumer behavior, consumer marketing, consumer branding, media. And, frankly, AOL is much more like Time Warner. The companies are much more similar than AOL was with Netscape. And so I think that--
+
+AOL's--
+
+Yeah, AOL is not in the least a technology company. It does not claim to be, does not want to be, and believes that all of this consumer use of the Internet at this point, according to
+
+You know, time will tell.
+
+As an
+
+Yeah, well, you know-- The stock market seems concerned that this is strapping a big slow-growth media company onto the back of a really high-growth Internet company.
+
+But, on the other hand, if anyone can figure out how to take a media company into the Internet age and really turbocharger its businesses on the Internet, it's definitely AOL. They're by far the best Internet company in the world sort of just--
+
+Oh, the best Internet company in the world clearly. With (crosstalk)--
+
+Oh--
+
+Yeah, or Microsoft and Netscape and Oracle. And then you just go down--
+
+They're a better-- they're a better--
+
+No, no, no. They're a better-- They're a better consumer Internet company. They understand how consumers use the Internet and they're able to build businesses around how consumers use the Internet better than anybody else. They've been far more successful at that.
+
+Oh, it's marketing. It's branding. But it's also understanding the consumer mind. And it's understanding how these technologies actually fit into the consumer's life. And so a bit part of this was making it accessible to consumers in the same way that Coke made soft drinks assessable to consumers or, you know, Sony made audio equipment accessible to consumers. And so, you know-- and so it's really fitting it into the consumers life. It's looking at how consumers spend their time, day to day. Understanding how this compares to television or the telephone or other things that consumers do. And, you know, literally it's a matter of how do you go get time. How do you go get minutes per day away from television? And towards the Internet. And that's the kind of thing that AOL understands better than anybody, I think by far. And so they take the AOL-- they take the Time Warner properties and brands and CNN and all these things. And, if they can turbocharge those on the 'Net, the way they've been able to turbocharge their own business on the 'Net, it's going to be a huge success.
+
+Oh, I think both. I think it puts AOL in a great position in the-- in the cable age, in the broadband age. It puts AOL in a great position on the content. It puts AOL in a great position to be able to continue to build out the total on-line experience to include all the things that consumers are gonna want and expect, to be able to put that in a package, wrap in a bow, put it under the tree, and there it is for every consumer in the country. And that's--
+
+They know how to do that.
+
+If you had to make one bet today, it would be cable. If you had to make one bet, it would be cable. But what I think-- I think, what you'll
+
+AOL.
+
+Is they'll make multiple bets, is they'll do some with cable. They'll do some with the phone lines with the phone companies with DSL.
+
+And they'll do some with satellite, which they've done with Hughes and DirecTV.
+
+And they'll do some with wireless.
+
+Yeah, with fixed wireless and mobile wireless also.
+
+And--
+
+Mobile wireless will work -- initially for low-bandwidth connections, but eventually for broadband connections, wireless. And, you know, AOL really believes that this is an issue of providing integrated experience for the consumer. And, if the consumer has to really try to puzzle through, ''Well, should I get cable or should I get DSL or what are the issues here?'' If you force the consumer to comparison shop, you're stopping the option. You're really radically slowing it down. And so the key is to be able to provide sort of a tapestry of connections, so that wherever you are in the country, whether you're mobile, whether you're fixed, wherever you happen to be and however much you're willing to pay, that you should be able to get the right connection for you and really put it together. And, again, since they're not a technology company, since they think back from the consumer experience, they should be able to do that better than anybody else.
+
+Yep.
+
+Well,
+
+It's, in large, correct. There is not a whole lot of opportunity at AOL for technology innovation. And there doesn't need to be. And so it's just-- It's a-- it's a different kind of culture, different kind of environment. I'm definitely a technologist, at least at this point in my life. And I love to work with a team of very sharp technologists on ambitious new technology projects, which is what we're doing at Loudcloud. So, you know, at least right now, the sort of just sheer level of enjoyment, sheer level of fun, that I can have by being involved in technology venture sort-of outstrips almost anything else I could think of doing.
+
+Yeah, sure.
+
+We did-- W did-- we did put our own skin in the game. We did put some of our own money in. But I tell you-- we did-- we did two things. One is we brought in the folks from Benchmark--
+
+--which is a very successful venture capital firm in Silicon Valley. And they're able to provide us a tremendous amount of help in terms of how we build the company and how we recruit executives and connections in the valley and into the broader world. That's part of it. And with Morgan Stanley we actually raised money through debt--
+
+--which is something that traditionally only telecomm companies, for example, have been able to do--
+
+--at an early stage. And that lets us raise a lot more money with a lot less dilution, giving away a lot less equity.
+
+Short-term debt, sort of over three-, four- or five-year horizon.
+
+In theory, yes. If it works then you go public and you pay it back and you give away a lot less of the company, so we're optimizing for speed, first and foremost, and then after that we're optimizing for holding onto as much of the company as we can for the employees, for the people who are making the company work. So, it seems like a really good set of trade-offs, at least so far.
+
+Oh, it was-- >>AOL was a fine place to work. It was a fine team of people. It was a fine job. It was a fine job: What was your job? You work.
+
+You evaluate technologies. You make investments. You look at these things. You do-- The acquisitions. You work on projects. It was a fine job. It was a fine job. And I was working for-- You know Steve Case. I was working for a fine boss.
+
+I was-- I was-- I was learning a lot, you know, had fine people on my team and all the rest of it. But, you know, I think I just reached the point where I didn't really want a job per se. I wanted to go do something, you know, new. I wanted to go--
+
+Start-ups are fun.
+
+Start-ups are an incredible amount of fun.
+
+At some point.
+
+Yeah, although I tend to get into things really deeply. So, if Netscape were still independent, I would definitely still be at Netscape. And so this one could go for years and years and years and years, I think, if we really pull it off.
+
+It's not a motivation really. It's a kind of a way of keeping score. And it's-- it's-- it's a-- it's a-- it's a nice side effect. But the way I look at it is the more money I make, the more money I can eventually give away. And what I enjoy doing is-- is-- is starting companies and creating things and building businesses. And so I think it's the ultimate moral defense of capitalism that the capitalist system takes people like me and, you know, Bill Gates and Jim Barksdale and these people. And instead of us having to be politicians or us having to be military leaders or whatever we would have been 100 years ago, we can-- we can do this. We can build companies and then hopefully give it all away.
+
+Good-- good to--

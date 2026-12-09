@@ -9,6 +9,8 @@ docs:
   selector: div.entry-content
   target: [SATYA NADELLA]
   transcript_quality: published
+  date: '2014-12-09'
+  notes: date = news.microsoft.com publication date (December 9, 2014); event date not stated, may be slightly earlier
 - doc_id: nadella_freakonomics2017
   url: https://freakonomics.com/podcast/extra-satya-nadella-full-interview/
   stratum: core
@@ -17,6 +19,8 @@ docs:
   parser: nadella_freakonomics
   target: [NADELLA, Satya NADELLA]
   transcript_quality: published
+  date: '2017-09-01'
+  notes: 'date = recording month stated on page ("recorded in September, 2017"; day unknown, set to 1st); page published 2018-03-11'
 - doc_id: nadella_decoder2021
   url: https://www.theverge.com/22549385/microsoft-satya-nadella-interview-windows-11-decoder
   stratum: core
@@ -59,7 +63,8 @@ docs:
   parser: nadella_freakonomics
   target: [NADELLA, Satya NADELLA]
   transcript_quality: published
-  notes: narrated episode; only interview tape (blockquotes) parsed, narration skipped
+  date: '2023-06-22'
+  notes: narrated episode; only interview tape (blockquotes) parsed, narration skipped | date = page publication date (ld+json datePublished); recording date not stated
 - doc_id: nadella_axelspringer2023
   url: https://ca.news.yahoo.com/microsoft-ceo-satya-nadella-talks-083001602.html
   stratum: core
@@ -81,6 +86,7 @@ docs:
   parser: nadella_boldname
   selector: div.available-content
   start_regex: '^Transcript:?$'
+  stop_regex: '^MY BOOK'
   target: [Satya Nadella]
   transcript_quality: published
 - doc_id: nadella_dwarkesh2025
@@ -107,9 +113,11 @@ docs:
   venue: Possible (Reid Hoffman, Aria Finger)
   parser: labels
   selector: div.wpb_text_column
+  start_regex: special episode of Possible
   target: [SATYA]
   transcript_quality: published
-  notes: publisher transcript "generated with the help of AI and lightly edited"
+  date: '2026-06-05'
+  notes: publisher transcript "generated with the help of AI and lightly edited"; cold-open teaser before host intro dropped | date = page publication date (ld+json datePublished); recorded shortly after Build 2026
 - doc_id: nadella_sj_dealbook2026
   url: https://singjupost.com/transcript-satya-nadella-on-new-algorithm-dealbook-summit-2026/
   stratum: core

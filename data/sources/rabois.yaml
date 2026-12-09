@@ -84,3 +84,15 @@ docs:
   date: '2021-08-05'
   start_regex: ^Health, performance, nutrition
   notes: cold-open teaser clips before the host's intro dropped (start_regex); date = episode publication date (podcast directories and page datePublished)
+- doc_id: rabois_foundersjournal_2024
+  url: https://foundersjournalpod.morningbrew.com/how-to-identify-top-1-talent-keith-rabois-investor-in-doordash-youtube-airbnb-lyft/
+  stratum: core
+  genre: podcast
+  venue: Founder's Journal (Alex Lieberman, Morning Brew)
+  parser: rabois_named_labels
+  selector: div#transcript
+  speakers: [Alex Lieberman, Keith Rabois, Alex, Keith]
+  target: [Keith Rabois, Keith]
+  transcript_quality: published
+  date: '2024-05-21'
+  notes: date = episode publication date (page JSON-LD datePublished; visible 'May 21, 2024')
