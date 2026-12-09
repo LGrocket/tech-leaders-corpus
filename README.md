@@ -15,7 +15,8 @@ python scripts/extract.py <slug>       # raw -> turns/text (site-specific parser
 python scripts/diarize.py <slug>       # keep target speaker turns (called by extract for transcripts)
 python scripts/diarize.py --check <slug>
 python scripts/merge_manifest.py
-python scripts/verify.py --verbatim 3
+python scripts/verify.py --verbatim 6
+python scripts/coverage.py             # results/coverage.xlsx + coverage.md (per-speaker and per-source table)
 ```
 - `data/sources/<slug>.yaml`: per-speaker source list (url, metadata, parser, speaker aliases) - the single source of truth for metadata.
 - `data/raw/<slug>/<doc_id>.html.gz`: raw response bytes, gzipped (for caption sources this is a WebVTT file).

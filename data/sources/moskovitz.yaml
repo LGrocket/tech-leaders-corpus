@@ -1,0 +1,38 @@
+speaker: moskovitz
+docs:
+- doc_id: moskovitz_ferriss686
+  url: https://tim.blog/2023/08/10/dustin-moskovitz-2-transcript/
+  stratum: core
+  genre: podcast
+  venue: 'The Tim Ferriss Show #686'
+  parser: labels
+  selector: div.entry-content
+  target: [Dustin Moskovitz, DUSTIN MOSKOVITZ, Dustin, Moskovitz]
+  transcript_quality: published
+- doc_id: moskovitz_ericries
+  url: https://www.ericriesshow.com/dustin-moskovitz/
+  stratum: core
+  genre: podcast
+  venue: The Eric Ries Show
+  parser: labels
+  selector: body
+  target: [Dustin Moskovitz, DUSTIN MOSKOVITZ, Dustin, Moskovitz]
+  transcript_quality: published
+- doc_id: moskovitz_saastr2017
+  url: https://www.saastr.com/dustin-moskovitz-asana-fast-growth-mindful-business-video-transcript
+  stratum: core
+  genre: interview
+  venue: SaaStr Annual 2017 (on-stage interview with Alex Konrad, Forbes)
+  parser: labels
+  selector: body
+  target: [Dustin Moskovitz, DUSTIN MOSKOVITZ, Dustin, Moskovitz]
+  transcript_quality: published
+- doc_id: moskovitz_stratechery2025
+  url: https://stratechery.com/2025/an-interview-with-asana-founder-dustin-moskovitz-about-ai-saas-and-safety/
+  stratum: core
+  genre: interview
+  venue: Stratechery (Ben Thompson)
+  parser: labels
+  selector: body
+  target: [Dustin Moskovitz, DM]
+  transcript_quality: published
