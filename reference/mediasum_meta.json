@@ -1,0 +1,10 @@
+{
+ "transcripts_read": 20000,
+ "kept_2014plus_with_guest_turns": 5885,
+ "words": 2118806,
+ "zip_sha256": {
+  "test_data.zip": "760b1efde09738c70fdb0449dbb9a4fa07f1d474cb790ddf9446650052df89d7",
+  "val_data.zip": "8f466af07260fd2fa72aff5b065ac355e9bf677931b3e84c99764e6ebf2c9215"
+ },
+ "source": "https://huggingface.co/datasets/ccdv/mediasum"
+}
