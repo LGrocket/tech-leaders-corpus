@@ -64,10 +64,15 @@ docs:
   genre: interview
   venue: Sarah Lacy interview (Startups.com library, launchrock.com mirror)
   parser: labels
-  selector: body
+  selector: div.bs-m7hpiw
   target:
   - Dustin Moskovitz
   - DUSTIN MOSKOVITZ
   - Dustin
   - Moskovitz
+  - DL
   transcript_quality: published
+  date: '2012-05-01'
+  notes: 'APPROXIMATE date: page intro says the interview was recorded ''just before Facebook''s IPO'' (IPO 18 May 2012) and he says Zuckerberg and Chan ''are going to get married now'' (wedding 19 May
+    2012); exact day unknown, 2012-05-01 used; page published 2018-11-19 by Sarah Lacy. Same conversation also at startups.com/library/founder-stories/dustin-moskovitz (HTTP 429 there; launchrock.com copy,
+    same Startups.com library, used) | one answer is labelled ''DL:'' (a transcriber typo): it sits between two Sarah Lacy questions and answers her, so it is attributed to Moskovitz'

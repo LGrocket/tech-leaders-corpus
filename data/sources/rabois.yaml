@@ -1,0 +1,83 @@
+speaker: rabois
+docs:
+- doc_id: rabois_saastr_teams_2017
+  url: https://www.saastr.com/keith-rabois-khosla-ventures-building-amazing-teams-video-transcript/
+  stratum: core
+  genre: interview
+  venue: SaaStr (on-stage conversation with Jason Lemkin, "Building Amazing Teams")
+  parser: rabois_named_labels
+  selector: div.entry-content
+  speakers: [Keith Rabois, Jason Lemkin, Keith, Jason]
+  target: [Keith Rabois, Keith]
+  transcript_quality: published
+  date: '2017-01-10'
+  notes: date = saastr.com page publication date (article:published_time); event date not stated, may be earlier
+- doc_id: rabois_saastr_teams_lobo
+  url: https://www.saastr.com/building-great-teams-khosla-ventures-2/
+  stratum: core
+  genre: interview
+  venue: SaaStr (on-stage conversation with Lloyed Lobo, "Building Great Teams")
+  parser: rabois_named_labels
+  selector: div.entry-content
+  speakers: [Keith, Lloyed]
+  target: [Keith]
+  transcript_quality: published
+  date: '2019-06-23'
+  notes: date = saastr.com page publication date; recording is earlier (host introduces him as GP at Khosla Ventures, i.e. before his Feb 2019 move to Founders Fund)
+- doc_id: rabois_floodgate_patternbreakers
+  url: https://greatness.floodgate.com/episodes/keith-rabois-key-lessons-from-peter-thiel-reid-hoffman-and-jack-dorsey/transcript
+  stratum: core
+  genre: podcast
+  venue: Starting Greatness / Pattern Breakers (Mike Maples, Floodgate) E18
+  parser: rabois_named_labels
+  speakers: [Keith Rabois, Mike Maples]
+  target: [Keith Rabois]
+  transcript_quality: published
+  date: '2020-02-03'
+- doc_id: rabois_nfx_contrarians
+  url: https://podcast.nfx.com/episodes/how-contrarians-think-keith-rabois/transcript
+  stratum: core
+  genre: podcast
+  venue: The NFX Podcast (James Currier)
+  parser: rabois_named_labels
+  speakers: [Keith Rabois, James Currier]
+  target: [Keith Rabois]
+  transcript_quality: published
+  date: '2020-06-30'
+  notes: date = episode publication date (podcast directories, e.g. metacast/podwise; the transcript page shows no date)
+- doc_id: rabois_saastr_decacorns_2020
+  url: https://www.saastr.com/decacorns-unicorns-in-2020-founders-fund-keith-rabois-and-saastrs-jason-lemkin-video-transcript/
+  stratum: core
+  genre: interview
+  venue: SaaStr (video conversation with Jason Lemkin, "Decacorns & Unicorns in 2020")
+  parser: rabois_named_labels
+  selector: div.entry-content
+  speakers: [Keith Rabois, Jasom Lemkin, Jason Lemkin]
+  target: [Keith Rabois]
+  transcript_quality: published
+  date: '2020-07-15'
+  notes: date = saastr.com page publication date (recorded during the 2020 pandemic, probably weeks earlier); label typo 'Jasom Lemkin' is the publisher's
+- doc_id: rabois_operators_ep14
+  url: https://delian.substack.com/p/operators-ep-14-transcript
+  stratum: core
+  genre: podcast
+  venue: Operators ep. 14 (Delian Asparouhov)
+  parser: rabois_named_labels
+  selector: div.body.markup
+  speakers: [Keith Rabois, Delian Asparouhov]
+  target: [Keith Rabois]
+  transcript_quality: published
+  date: '2020-11-09'
+  notes: date = Substack post publication date (<time datetime>)
+- doc_id: rabois_bengreenfield
+  url: https://bengreenfieldlife.com/transcripts/transcript-keith-rabois/
+  stratum: core
+  genre: podcast
+  venue: Ben Greenfield Fitness podcast
+  parser: rabois_named_labels
+  selector: div.elementor-widget-theme-post-content
+  speakers: [Keith, Ben]
+  target: [Keith]
+  transcript_quality: published
+  date: '2021-08-05'
+  notes: date = episode publication date (podcast directories and page datePublished)
