@@ -483,6 +483,8 @@ PARSERS = {
 # PARSERS = {"<slug>_<site>": fn}. fn(soup, src) returns the same dict shape as the parsers above
 # (use helpers from this module: el_text, norm, add_turn, meta, parse_date, ParseError, block_paras).
 def _load_plugins():
+    # plugins do `from extract import ...`; make that the same module when run as a script
+    sys.modules.setdefault("extract", sys.modules[__name__])
     import importlib.util
     d = Path(__file__).resolve().parent / "site_parsers"
     for f in sorted(d.glob("*.py")) if d.exists() else []:

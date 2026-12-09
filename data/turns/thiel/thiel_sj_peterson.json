@@ -1,0 +1,793 @@
+{
+ "title": "Transcript: Why We Stopped Progressing – Peter Thiel on Dr. Jordan B. Peterson Podcast – The Singju Post",
+ "date": "2025-04-25",
+ "turns": [
+  {
+   "speaker": "DR. JORDAN B. PETERSON",
+   "paras": [
+    "So I had the opportunity to sit down with Peter Thiel today. And Mr. Thiel is probably most famous for the role that he played in establishing PayPal. But he’s been a canny investor for a very long period of time.",
+    "And we didn’t actually talk much about practicalities on the business side. We mostly talked about the nature of cultural transformation because his thought tends in that direction. He’s a philosophically inclined person.",
+    "And our discussion really walks through one of Peter’s fundamental propositions: that progress in the material world and not the digital world, let’s say, has slowed substantively since maybe the 1960s. And that there are deep reasons for that.",
+    "Some of it is apocalyptic fear of the scientific endeavor, some of it is this hippie-like desire to look inside. Some of it is escape into a world of abstraction.",
+    "And so he outlined his theory of social transformation, which is also deeply influenced by a skepticism about what low-level mimetic envy predicated status games, which I think is a very wise target of skepticism.",
+    "We walked through his thoughts on social and technological transformation over a couple of hundred years, concentrating more on the last 60, and also began to flesh out a metaphysics that might ameliorate some of that nihilistic pathology and malaise.",
+    "And that enabled us to at least begin a discussion about what metaphysical presuppositions are necessary for a society and a psyche to remain well, not only healthy, but non-totalitarian and catastrophic. So join us for that.",
+    "So the last time we spoke was by distance at ARC, and you said a number of things there that were provocative and one in particular that I wanted to follow up on. It surprised me, although I think I understand why you said it.",
+    "You’re dubious about the rate of progress, so to speak, that we’re making now. You feel, you seem to feel—I don’t want to put words in your mouth—that the most innovative times are perhaps behind us, or at least temporarily.",
+    "And so I’m curious about this. We’ve seen these revolutionary steps forward in principle on the large language model front in the last year, and our gadgetry is becoming much more sophisticated. There’s tremendous advancements in robotics.",
+    "And so how do you conceptualize quantifying progress, scientific and technological? And why are you skeptical about the benefits or the rate?"
+   ]
+  },
+  {
+   "speaker": "PETER THIEL",
+   "paras": [
+    "Well, yeah, the variations of this that I’ve talked about for close to two decades at this point. And of course, it’s all sorts of very complicated measurement problems. So how do we compare progress in AI with, let’s say, lack of progress in dementia research, curing Alzheimer’s, and all these different complicated ways of how you weight all these different things.",
+    "But there was a sense that the west, the Western world, was in this fast era of scientific technological progress where it was advancing on many, many different fronts. And in some ways it started picking up in the renaissance, early Enlightenment, 17th, 18th centuries, and then probably in important ways accelerated in the 19th, first half of the 20th. And then in some ways, I believe it’s slowed down over the last 50 or so years. Maybe 1970 or so is an inflection point one could cite.",
+    "It doesn’t mean it’s stopped altogether. One way I’ve often summarized it is that we’ve continued to have progress in the world of bits – computers, software, Internet, mobile Internet, maybe crypto now, now AI – but there’s been much less progress in the world of atoms.",
+    "And if you think about university setting, most of the engineering and scientific subjects had to do more with this physical material world in which we are embedded. And I was an undergraduate at Stanford in the late 1980s, class of 89, and it wasn’t quite obvious at the time, but in retrospect, almost anything that was in the world of atoms would have been a bad field to go into.",
+    "Physics, chemistry, mechanical engineering, certainly aeroastro engineering, nuclear engineering people already knew was kind of outlawed and over by the 1980s. You could still maybe do electrical engineering, which was sort of the atoms that were used for semiconductors. But basically the only stem field that was really going to be a really successful field for people to go into was computer science, which was kind of this marginal, almost fake field.",
+    "I always have this riff where when people use “I’m in favor of science,” but I’m skeptical when people use the word science. So social science, political science, climate science are called science by people having inferiority complexes that deep down know they’re not really rigorous scientific fields. And something like this was true of computer science in the original day. It was people who were too dumb at math to be in mathematics or physics or electrical engineering, and they sort of flunked out into computer science.",
+    "And weirdly, this was a field that worked and it had a decent amount of impact. It worked on the scale of people building some fantastic companies. There were certainly some important cultural and social transformations that we had as we moved from sort of the industrial age to the information age.",
+    "I don’t know if it’s worked that well on, let’s say, a broad economic level of well being. So even if you measure it in terms of material well being for people, the millennial generation, the US is probably in a lot of ways not even doing as well as their baby boomer parents.",
+    "And again, the naive view would be that all this progress somehow translates into a more successful economy. It’s not the only way to measure things, but it’s a sort of straightforward way to measure things. And then when it doesn’t translate, my conclusion is maybe it hasn’t added up to as much.",
+    "One of the reasons it’s very hard, by the way, to have this debate and even figure out what’s going on is because one of the features of late modernity, unlike early modernity, is hyperspecialization. And we have ever narrower group of experts who are experts in their field. So the cancer specialists tell us they will cure cancer in five years. They’ve been telling us that for the last 50. And then the string theorists tell us they’re the smartest people in the world.",
+    "And it’s very hard to evaluate these fields on their own terms, which is like Adam Smith had this concept of the pin factory, where you had 100 different people working in a pin factory. And you can think of late modernity as the pin factory on steroids. We’re so hyper specialized, it’s extremely hard to have a picture of the whole.",
+    "And so this question of is there really progress? Is there not? It’s kind of a hard one to get at. But I think if you measure it in economic terms, there’s a slowed sense. If you measure it in this sort of intuitive thing where, okay, we’ll just look at a bunch of different fields like cancer, supersonic aviation, just all these different ways used to move faster.",
+    "You move faster every decade from 1500 on, it was faster sailing boats and faster railroads, faster cars, faster planes. We’ve stopped moving faster physically the last 50 years. So that’s one dimension. And so there’s sort of a common sense way that we have stagnation. There’s an economic way to measure it.",
+    "And then there’s probably always a political intuition I have on this too, which is that perhaps if you have ideas that are taboo that you’re not allowed to discuss, my shortcut is to suspect they’re simply correct.",
+    "And so the example I always give is Professor Bob Laughlin, who’s a Stanford physics professor, I think around 1998, he gets a Nobel Prize in physics. And he suffers from the extreme delusion that now that he has a Nobel Prize, he finally has academic freedom and can talk about whatever he would like to talk about.",
+    "And there are all sorts of areas that are very taboo in the sciences. I mean, question Darwinism or question stem cell research or question climate change, these are very dangerous areas. But he picked one of those even more dangerous than any of those three. He believed that most of the scientists, so called scientists, were basically stealing money from the government, engaging in borderline fraudulent science, or it was incrementalist, not worth much.",
+    "His area of focus was high temperature superconductivity. He told me at one point there were maybe 50,000 papers written in that area and maybe 25 out of 50,000 had actually advanced the science at all. And he started by talking about naming people and “this person has stolen money and this person is a fraud.”",
+    "And I don’t even need to tell you how that movie ended. He promptly got defunded. His students couldn’t get PhDs anymore. And so my hermeneutic of suspicion is if you have an idea like Stagnation in science, which immediately gets you de-platformed. That’s an idea we should take very seriously. So that’s a political intuition I have on this.",
+    "Now there’s a much harder question, and then the sort of our cultural transformations that one can describe that at least coincided with us and were correlated. How causal they were is always hard to say. But if we sort of think of the Apollo space program as this last great technological scientific project, there’s some sense where July of 1969, where we landed on the moon and Woodstock started three weeks later.",
+    "And with benefit of hindsight, in some sense that’s when progress, scientific, technological progress stopped and the hippies took over the country. And you can describe it in many ways, but in some ways you can describe it as a shift from outer space, from exploring the world outside of us to inner space.",
+    "And there were all these different transformations. There was yoga meditation. I would describe psychedelic drugs. I would describe, I don’t know, incels playing video games in basements. There was all this incredible, this maybe continued atomization, the navel gazing of identity politics in a way.",
+    "People often lump, for example, they often lump Marxism and cultural Marxism together. In my telling, these are opposites because Marxism at least was primarily concerned about the outside objective material economic realities. And then cultural Marxism was like the shift from Apollo to Woodstock where you just went into the sort of interior world. You no longer were thinking about this outside world. And in some ways you stopped asking these questions about economic growth and basic economic prosperity.",
+    "My standard, if you agree with me that there’s been a slowing down of progress, that in some sense the singularity was maybe more in the past than in the future. And you always have these questions, why did it happen? And my cop out answer is always that “why” questions are over determined.",
+    "And it could be sort of our society became risk averse or too feminized, or you could say that there was too much regulation and bureaucracy, which is sort of a libertarian intuition I have. But I’ve come to think that one of the bigger factors was the sense that a lot of the science and technology was quite dangerous. It had a, at least in the military context, had a dual use character.",
+    "And this was already, there was already some relentless acceleration of this stuff in the late 18th, 19th centuries – Napoleonic Wars, Colonel Colt with the revolver, Alfred Nobel inventing dynamite. World War I was sort of a break point where the sort of naive progressive narrative really got undercut.",
+    "And then somehow you can say that the sort of Baconian science project in some sense ended, were ended in the Hegelian sense as both culminated and terminated at Los Alamos with the building of nuclear weapons. And then again, it doesn’t work perfectly. But my telling would be that it took maybe a quarter century for nuclear weapons to really get internalized by society.",
+    "And then by the 1970s, the energy was “we don’t want to be doing this outside world where we’re going to build ever more thermonuclear bombs. We want to be peacing out at burning man with psychedelic drugs. We want to escape back to nature through environmentalism.” We want to be in a world not of change but of stasis because the world of change has this apocalyptic dimension. Change is change for the worse. That’s the sense that gets encapsulated the 1970s.",
+    "And so there’s a way that the sort of progressive version of science, we try to put the pause button on it. The places where it’s still allowed, you can say are the most inert. So in a way the world of bits was seen as incredibly inert because you’re not building bombs, you’re not building weapons with it.",
+    "And then of course, even there, there’s some sort of way in which the ideas on the Internet, maybe they do translate into reality every now and then. What happens on Twitter or X doesn’t always stay there. Most of the time it stays there. So it feels like it’s this extremely angry, intense conversation, but every now and then it still translates to the real world.",
+    "So the Internet, you could say, was allowed because it was sort of a safe space. It was a place where the sort of violence could be contained. And then even there, probably not totally, and even there, people felt it was like maybe too much. But yes, this sort of apocalyptic background of late modernity where every microaggression has the potential to escalate to Armageddon is in the background. And again, I don’t like the stagnation and the risk aversion and all these responses, but there’s a part of it that I think is understandable."
+   ]
+  },
+  {
+   "speaker": "DR. JORDAN B. PETERSON",
+   "paras": [
+    "Data requests last year and zero resulted in customer data exposure. They comply with authorities as required, but can’t hand over what they don’t have. Their server architecture runs on volatile memory with nothing saved to the disk. Private by design. Both our hosts and production teams here at the Daily Wire use ExpressVPN to reroute their daily activity through ExpressVPN’s secure encrypted server to hide their IP addresses each and every day. Plus, it works across all your devices as well your phones, laptops, tablets and connects with just one tap. It’s simple and easy to use. So if you want the VPN we trust to protect our privacy, get ExpressVPN. In fact, you can get four extra months of ExpressVPN for free with our special link. Head over to ExpressVPN.com Jordan that’s E-P-R-E-S-S VPN.com Jordan to get four extra months for free.",
+    "So it sounds to me, now that you’ve clarified that, it sounds to me, and correct me if I’m wrong, that what you’re grappling with is more of an attempt to account for where we are now and how it’s different from, let’s say, the post war period, or maybe even the Enlightenment to the post war period. Like things have shifted radically.",
+    "And yes, it sounds to me like what you’re outlining is an attempt to characterize the nature of that shift, perhaps even more than an attempt to deny the idea that there’s any progress. You said yourself when you were laying out your argument that it’s very difficult to measure progress, but it’s also undeniable that many, many things have shifted and we’re not where we were, let’s say, well, 10 years ago, probably, and certainly not 30 years ago."
+   ]
+  },
+  {
+   "speaker": "PETER THIEL",
+   "paras": [
+    "Well, I would say we are broadly progressing more slowly than we were 100 years ago. We are still progressing in some dimensions. There may be still too fast and too scary for people, but the big thing that has shifted vis a vis, let’s say, the world of 1913, pre World War I, is that we feel like we are in an apocalyptic age.",
+    "That there is a dimension of science and technology that has a dark dimension, and it’s a trap that humanity may be setting for itself. And I don’t like Greta, and I don’t like the full precautionary principle, but her argument that “we have just one planet” isn’t entirely wrong. And so you see this shift in."
+   ]
+  },
+  {
+   "speaker": "DR. JORDAN B. PETERSON",
+   "paras": [
+    "Part as a shift from the ethos of pro progress, that priory assumption."
+   ]
+  },
+  {
+   "speaker": "PETER THIEL",
+   "paras": [
+    "I don’t want to abstract it too much. It is actually the specific nature of the progress that happened. We got thermonuclear weapons. We are powerful enough to affect the environment. I’m not sure whether carbon dioxide is the most important dimension, but there probably a lot of dimensions where the environment can be impacted in very, very radical ways.",
+    "We can probably build very dangerous bioweapons. Maybe that’s even what was going on in the Wuhan lab. We can, there are dimensions of AI that are potentially violent and very dangerous. And you don’t have to necessarily believe all these sort of weird pictures where it’s this super intelligence that’s somehow completely disembodied and is going to kill every last human being on the planet.",
+    "But there are natural ways to combine it with weapons technology that feel unsettling. Just a simple example is that we have this drone technology that’s again a new form of technology that’s come to the fore in the conflict between Russia and the Ukraine. And you have a human in the loop. The human can get jammed. And so the natural fix is to put AI on the drones and turn these into more autonomous weapon systems. And that seems inevitable. That seems like the natural logical thing to do. And then even I as a pro tech person have to say I find that somewhat unsettling."
+   ]
+  },
+  {
+   "speaker": "DR. JORDAN B. PETERSON",
+   "paras": [
+    "Let me lay these ideas out again and summarize. So one of the threads that you were developing was that the scientific process in terms of physical reality maybe in your view peaked in the 1960s. And then you could imagine that there’s, you kind of outlined two maybe reasons for that.",
+    "One was fear of the apocalyptic consequences of that technology and an escape into various forms of abstraction. So some of those abstractions were psychological abstractions, inner journeys, but some of it also was escape into digital abstraction. And then you also made a case that the avenue for exploration in the digital realm was still open. And so maybe we could understand this."
+   ]
+  },
+  {
+   "speaker": "PETER THIEL",
+   "paras": [
+    "And then in the digital realm and then some ways even these escape sworn, full escape. So AI that seems to be just about bits, not atoms. But then if you combine it with a drone, the AI comes back to the physical."
+   ]
+  },
+  {
+   "speaker": "DR. JORDAN B. PETERSON",
+   "paras": [
+    "Yeah, well we can, we’ll get back to that, back to the overlap. But so you could imagine that the scientific approach, the method produced an explosion of technological consequences. Many of them were dramatic in the physical world. There was kickbacks against that. One of the kicks backs was the apocalyptic element. The other was the turn away from spirituality, you might say.",
+    "But then there was also the counter position that always develops in any, after ever any revolution is that things get tangled up in red tape in weird ways. Like the scientific. I was just in Uzbekistan, and they developed a pretty sophisticated industrial economy in the last five years. And part of the reason that they could do that was because there was nothing in the way. Because Uzbekistan was kind of devoid of impediments to radical entrepreneurial ship in the aftermath of the communist default.",
+    "Now you could imagine that for a good time the scientific method was so powerful that it was producing revolutions non stop and the legal and bureaucratic frameworks were lagging it. And so they caught up quite remarkably by the 1970s. And that left the digital space still open. And it is kind of a free for all space."
+   ]
+  },
+  {
+   "speaker": "PETER THIEL",
+   "paras": [
+    "Yeah, but the way you’re telling the story, this has too much this timeless and eternal character. This is just what always happens."
+   ]
+  },
+  {
+   "speaker": "DR. JORDAN B. PETERSON",
+   "paras": [
+    "Well, that is what I’m wondering you always."
+   ]
+  },
+  {
+   "speaker": "PETER THIEL",
+   "paras": [
+    "Whereas the story I want to tell has more of a one time and world historical character to it where there were lots of inventions where people figure out cures for diseases that didn’t say, “Okay, now we have to take a step back and cure fewer diseases.” That actually encourages you to double down on that and do even more.",
+    "Or we have all these machines that replace humans in factories. And yeah, there’s some downsides to it and there’s labor problems with the industrial revolution and there’s a lot of pollution. But on the whole the good way outweighs the bad. And there was no big regulatory counter movement in Victoria."
+   ]
+  },
+  {
+   "speaker": "DR. JORDAN B. PETERSON",
+   "paras": [
+    "Let me make a counter example."
+   ]
+  },
+  {
+   "speaker": "PETER THIEL",
+   "paras": [
+    "But then we get to something like thermonuclear weapons. And that specifically has a very different character. It has a really different character. Probably, I don’t know, by the 1950s and 1960s, baby boomers get, you’re a kid, you get brought up on Dr. Seuss and not on adventure stories. And it probably changes childhood education. It changes the way we form and develop human beings.",
+    "And so it leads to a society where science and technology no longer have quite a former valence. There’s always sort of an interesting big picture history question of how much science and technology, were they, how they were entangled with Christianity in the west and were they somehow entangled. But was it meant as a compliment where you’re sort of encouraged to understand God’s creation and this is sort of a way that it’s a fulfillment, furtherance of this.",
+    "Or was it meant to be a substitute where it was an alternate way to build heaven on earth without requiring God. Radical life extension was sort of an important part of the early modern project. Benjamin Franklin, Condorcet, all these people thought that you could perhaps indefinitely prolong human life.",
+    "And so I think early modernity, it wasn’t the only thing, a lot of complicated things going on, but a lot of it had sort of an anti biblical valence. And you could say that 17th and 18th century scientists, and again, I think someone like Francis Bacon needs to be interpreted as a hardcore materialist atheist. And it is, “We need to stop religion because it’s slowing down this wonderful scientific progress.”",
+    "And then I’ve had this Bacon discussion with a number of people lately and they all think, “No, no, that can’t be right. Bacon was just the somewhat heterodox Christian.” And because in late modernity, where we find ourselves again, it’s complicated to describe what’s going on culturally, but in late modernity it’s the atheist liberals that are anti science at this point."
+   ]
+  },
+  {
+   "speaker": "DR. JORDAN B. PETERSON",
+   "paras": [
+    "Rich, Richard Dawkins, despair."
+   ]
+  },
+  {
+   "speaker": "PETER THIEL",
+   "paras": [
+    "Yeah, you have to think of Richard Dawkins as a representative of early modernity. He’s like a fossil from before 1789."
+   ]
+  },
+  {
+   "speaker": "DR. JORDAN B. PETERSON",
+   "paras": [
+    "He’s the last of the enlightened."
+   ]
+  },
+  {
+   "speaker": "PETER THIEL",
+   "paras": [
+    "He’s the last, he’s a fossil from before 1789. And Greta is more representative or everything about the Hollywood atheist liberals, the movies are all about technology that doesn’t work. It’s scary.",
+    "And so the extent, the way the anti Christian argument gets made in late modernity is that, “Yeah, it’s God’s fault, but this time it’s God’s fault for putting us on this whole dangerous project in the first place.” And it’s like the lines in Genesis, “You shall have dominion over the earth.”",
+    "And so in the 17th and 18th century, the Christian God was blamed for slowing down the scientific technological project. In the 20th and 21st century, the Christian God gets blamed for speeding it up, starting it, speeding up, keeping it going. So the invariant is the Christian God always gets blamed. But the fact that it’s the exact opposite tells us something very interesting about how this is now that’s interesting."
+   ]
+  },
+  {
+   "speaker": "DR. JORDAN B. PETERSON",
+   "paras": [
+    "Well, you’re making a point that two opposite arguments are making that are both directed towards furthering Nietzsche’s Death of God, let’s say. So then that begs the question, what?"
+   ]
+  },
+  {
+   "speaker": "PETER THIEL",
+   "paras": [
+    "Well, the only point I’ll make is that we’re again in a very different place with science and technology than we were in the 17th, 18th century. 17th, 18th century, I don’t think people would have said, “Yeah, we’re going to make all this progress and then there’s going to be a lot of pushback and it’ll get regulated.”",
+    "The thought was “We’ll make a lot of progress and it’ll be so good that it will actually then accelerate and it will smash religion even more and then we can go even faster and go even better and it’s going to have this sort of unraveling, accelerating effect.”",
+    "And then in the 20th, 21st century, we make the opposite argument as there are some things in this project that have gone somewhat haywire."
+   ]
+  },
+  {
+   "speaker": "DR. JORDAN B. PETERSON",
+   "paras": [
+    "Okay, so let’s pick up on the religious thread for a moment. I’ve been trying to understand the relationship between Christian Europe, let’s say, and the dawn of the scientific age for a long time. And so let me outline something for you and then I’ll turn back to exactly what you said.",
+    "So it seems to me, I mean, much of the early science was done in the monasteries that turned into universities. And so there’s certainly a trail from Christianity through the monasteries to the universities. And so you can think about that as concrete evidence of the underpinning of much of the scientific revolution in terms of at least the offshoots of Christianity.",
+    "But I think there’s something deeper there. And so I’ve tried to make this case with Dawkins, for example, not least after he called himself a cultural Christian. So it seems to me that for science to get going as a motivational project, there are some assumptions you have to make that aren’t scientific. So there are axioms before the game gets going, and I think they’re faith based axioms.",
+    "One is that the cosmos is intelligible, that it’s intelligible to the human mind. And that diligent investigation of that intelligibility produces an increment in knowledge, both practical, both conceptual and practical, and that that increment in knowledge is good. But then there’s maybe a deeper presumption which is that increment in knowledge can be good if the point of the knowledge pursuit remains encapsulated in something like the underlying Christian ethos.",
+    "And then I would say that fractures in a way, perhaps Bacon’s a turning point where the reliance of the scientific endeavor on these metaphysical presuppositions is questioned. Or like when I presented Dawkins with that argument. He just waved his hands over and he said he doesn’t have any metaphysical assumptions underlying his brand of science. But, and I think that that is what the more radical Enlightenment, French Revolution types thought is that no, we’ve escaped from the underlying religious ethos.",
+    "Okay. The problem with that is it seems to me, and I think this might have to do with this apocalyptic kickback, is that once you unmoor yourself from the underlying ethos, which is even the ethos that defines what constitutes knowledge and progress itself, then the Luciferian element of the scientific endeavor can begin to loom extremely large."
+   ]
+  },
+  {
+   "speaker": "PETER THIEL",
+   "paras": [
+    "Well, again, let’s start with the early modern history. And I’m always a sort of hardcore Girardian, this great thinker, intellectual sort of some ways Christian polymath that I studied under Stanford in the late 80s 90s and influenced me tremendously. And these things are again, very complicated intellectual history questions.",
+    "But certainly one intuition that’s odd about your telling would be that you would say that we had sort of a law centered monotheistic tradition also in Islam, also in Judaism. And if we say there was something about Christianity that where this really came and was not in the Islamic world that you got the scientific revolution, for example, it suggests that maybe it wasn’t just the metaphysics, not just the theological metaphysics that drove it, but something like the Christian anthropology.",
+    "Girard was fond of always saying that people focus too much in the Bible on what it tells us about God, but there must also be something it tells us about man."
+   ]
+  },
+  {
+   "speaker": "DR. JORDAN B. PETERSON",
+   "paras": [
+    "Yeah. Okay."
+   ]
+  },
+  {
+   "speaker": "PETER THIEL",
+   "paras": [
+    "And certainly the Girardian intuition is that one of the things is always that there’s this really big problem of violence and scapegoating and that in some ways, some sense Judaism and then Christianity, it’s the same story, it’s the same story of sacrifice, but it’s told not from the point of view of the violent communities, told from the point of view of the innocent victim.",
+    "And there’s a certain way where it sets in process this gradual, this dynamic revelation that has, that leads to the sort of gradual unraveling. And there are, and as you stop believing in scapegoats, you’re forced to come up with other explanations. And that includes science.",
+    "So for example, you can ask why did the witchcraft trials come to an end? And the atheist scientific explanation is we got science to prove that witchcraft is impossible. And I don’t think that’s even been proven in 2025, because we don’t know everything. Maybe it’s a lost art that’s been lost. Maybe you can go to a bookstore in Berkeley, buy a book on how to be a witch."
+   ]
+  },
+  {
+   "speaker": "DR. JORDAN B. PETERSON",
+   "paras": [
+    "Placebo effect in magic."
+   ]
+  },
+  {
+   "speaker": "PETER THIEL",
+   "paras": [
+    "And so. But then the Girardian alternate story of why the witchcraft trials ended were that at some point, people realized that the sort of collective scapegoating in some ways was it was like a version of the death of Christ. The witches were not absolutely innocent like Christ, but they were relatively innocent. It was a community that went crazy.",
+    "And then once you know that the witches are innocent or are relatively innocent, then you steel yourself and force yourself to find natural explanations. If you don’t think that it was the Jews that poisoned the wells in the Middle Ages, or some devils or eventually, or during the Salem witch trials. There were these competing sermons on Sundays.",
+    "And the initial ones were sort of that, yeah, these women hadn’t made a pact with the devil. But then the way it got reconstructed, because it was right afterwards that the witchcraft trials ended, and people sort of realized pretty fast they’d kind of collectively lost their minds. And the alternate one was, no, the devil had entered the whole community and had possessed all of Salem. And those were the sermons you gave in the aftermath, the witchcraft trials.",
+    "And then in that sort of a context, maybe science was also a way to find natural explanations when you’re in an archaic, scapegoating is always an explanation. It’s a, this person did this, that person did this. It’s that person’s fault. And when you say those explanations won’t do, maybe you’re forced to do scientific explanation. So there are all these different threads one can stress."
+   ]
+  },
+  {
+   "speaker": "DR. JORDAN B. PETERSON",
+   "paras": [
+    "I wonder if that was also."
+   ]
+  },
+  {
+   "speaker": "PETER THIEL",
+   "paras": [
+    "I think you have to always ask this question, what was specific about the Christian message that really enabled this? I mean, I think there was a way. The Jewish context was extremely learned, and people, if you compare the Talmudic abilities already in the Middle Ages to understand the Bible, to read it. It was as good or better than anything that the Christian scholastics were doing. But somehow it never really got a part of society to orient in this other way. So again, it’s obviously a complicated history."
+   ]
+  },
+  {
+   "speaker": "DR. JORDAN B. PETERSON",
+   "paras": [
+    "Well, so one of the things you pointed out there that’s very interesting is that Christianity, the rise of Christianity, destroyed the pagan world. And that’s a great mystery. But one of the epistemological consequences of that was the notion that deities weren’t widespread. That idea had to disappear. The Romans had gods for their archways, right? So there was an idea that there were invisible spirits, so to speak, that were operating behind the scenes, that were could easily be interpreted as causal mechanisms.",
+    "But you can imagine then I’m also trying to integrate this with what I learned from Jung. You can imagine that as the world’s desacralized at the pagan level and the kinds of interpretations that you just described are no longer tenable, right? There are these invisible agencies, some of them personalities that are operating that isn’t working anymore, that gets all aggregated into a monotheistic deity and the magic gets pulled out of the world.",
+    "See, Jung also pointed out that as the Christian revolution transpired, the alchemical mythology started to become widespread and that there was a idea that developed that there were mysteries lurking in the material world that had redemptive capacity. And so you could imagine that as the spirits are taken out of the world, the suspicion. You already said this, the suspicion that there are other causal forces at work starts to make itself manifest in at least the imaginations of people who are on the cutting edge.",
+    "And so I wonder if that’s a. Is that an inevitable consequence of the victory of Christianity over the pagan world? Because it gets desacralized merely because everything that’s divine gets united into a single figure."
+   ]
+  },
+  {
+   "speaker": "PETER THIEL",
+   "paras": [
+    "I think it was somewhere in Karl Marx where he says that all social criticism starts with a criticism of religion. And then the Christian addendum, I would always say, was that Marx Jesus Christ was the first person to actually do that, really, and started that whole process where you can think so much of it was calling into question the social institutions, the religious institutions, in a way deconstructing them.",
+    "And there’s something about this that is, I think is true. I think there is something about it that has an unraveling character. And I don’t think you can go back. We can’t go back to these pagan institutions once they have been deconstructed. And maybe the gods get recharacterized as demons or psychosocial phenomena or."
+   ]
+  },
+  {
+   "speaker": "DR. JORDAN B. PETERSON",
+   "paras": [
+    "Yeah. Or unconscious manifestations."
+   ]
+  },
+  {
+   "speaker": "PETER THIEL",
+   "paras": [
+    "But that doesn’t sound like the way you really bring Zeus back into the way would have been understood by the average person in ancient Greece or something like that.",
+    "But, yeah, I think there’s a. One of the other dimensions that. I mean, Girard, it was sort of this combination of literature and anthropology, but also there was always a psychological dimension to Girard. And the psychological intuition in Girard is that there’s something about human beings being imitative that’s very deep, very important, very underexplored. And it is that you have something like. I believe it’s Aristotle. “Man differs from the other animals in its greater aptitude for imitation.”"
+   ]
+  },
+  {
+   "speaker": "DR. JORDAN B. PETERSON",
+   "paras": [
+    "Yeah, it’s a huge difference between us and other."
+   ]
+  },
+  {
+   "speaker": "PETER THIEL",
+   "paras": [
+    "And then you could say this is like, you know, and of course, Darwinism says our closest relatives are the apes, and the apes, they ape, they imitate. And so we differ from the apes in being more ape-like than the apes. If you sort of combine the Aristotelian and the Darwinian one, that’s kind of a very, very strange thing in a way.",
+    "And then the problem, the good thing about imitation is this is how culture gets transmitted. This is how you learn language without imitation, you know, nothing like the sort of cultural edifice that we have would work. And then the thing that’s dangerous is not just on a representational level. It’s not just on the level of ideas that people imitate. It’s also on the level of desires of things they want. And when everybody wants the same thing, this becomes incredibly violent.",
+    "And then in Girard’s understanding, the point of, or a major point of a lot of the laws, divine laws in these archaic societies was to, in some sense, stop imitation, prevent imitation. You will, the job you do will be the same job that your father did. If your father’s a baker, you will be a baker. And this creates a guild system where you don’t have this sort of free market competition between everybody. And it all goes, everybody’s at everybody else’s throats.",
+    "And then somehow what’s happened in late modernity in Girard is that as these institutions have unraveled, there has again been this freedom to imitate like we did before we had any, anything cultural at all, before we had invented, when the apes hadn’t yet invented religion or these sacred structures that somehow channeled the violence.",
+    "And so in late modernity, the mimesis is what makes our society dynamic. But there are no natural barriers. And that’s also, we can give it an apocalyptic dimension or this again, there are ways it doesn’t fully spiral into thermonuclear war all the time, but hasn’t yet. But it has this super open-ended dimension where it can go in all these different ways.",
+    "There’s probably something about the loss of the transcendent where, if you have a transcendent, some transcendent reference, you’re not in mimetic competition."
+   ]
+  },
+  {
+   "speaker": "DR. JORDAN B. PETERSON",
+   "paras": [
+    "So yeah, okay, I want to return to that."
+   ]
+  },
+  {
+   "speaker": "PETER THIEL",
+   "paras": [
+    "And so one of the intuitions Girard always had on the Ten Commandments is that the most important were the first and last on the list. The first commandment, you should only worship one God. There’s one God above you. That’s who you worship. The 10th Commandment is the one about not coveting the things that belong to your neighbor, not being too your neighbor’s ox wife or this whole set of things.",
+    "And it’s basically when you stop looking up, you start looking around. And when you look around too much, it’s not a wisdom of crowds, it’s a madness of crowds. And it’s, and then that’s the envy issue.",
+    "I would say there is something about late modernity, a society that’s not dominated by a supernatural being that sort of, it’s atheist. The liberal atheist society we live in is one where people look around a great deal. It’s a lot of very unhealthy status competition games that end up driving it, and that would be sort of a Girardian description of this world where mimesis is far more out of control than ever before.",
+    "I don’t think we can go back, but there are all these ways. It’s frustrating, unsatisfactory, it may be apocalyptic, but that’s a way to again understand this history. And it’s in some ways downstream of Christianity. It’s downstream of these things being revealed. In some ways it’s the opposite to it.",
+    "Because one of the questions Girard, if you ask Girard, you have this theory about mimesis and there are all these bad forms of mimesis where you have the wrong role models and you. And then isn’t it just okay, you should be less mimetic? And then of course Girard said no, that’s just the nature. You can maybe choose your role model and choose Christ, but you can’t choose not to be mimetic.",
+    "That’s by the way, that’s the Ayn Rand answer. Where in Atlas Shrugged, the bad people are all the people who imitate. They’re the second handers, they’re the people who don’t know what they want and just copy everybody else. And then the really great people are the unmoved movers. They’re like Aristotelian gods. They’re not influenced by anybody."
+   ]
+  },
+  {
+   "speaker": "DR. JORDAN B. PETERSON",
+   "paras": [
+    "All from within, but they’re united by the same ethos across the entrepreneurs."
+   ]
+  },
+  {
+   "speaker": "PETER THIEL",
+   "paras": [
+    "But there’s a critique of Ayn Rand would be, people like that don’t exist. We all grow up deeply in a social context. There’s a development to human developmental part, to human biology. Ayn Rand doesn’t like to talk about children because children are incredibly imitative and both good and bad. This is just the way we are. But, so, yes, Girard’s answer was never that you could get rid of mimesis or anything like this."
+   ]
+  },
+  {
+   "speaker": "DR. JORDAN B. PETERSON",
+   "paras": [
+    "Yeah."
+   ]
+  },
+  {
+   "speaker": "PETER THIEL",
+   "paras": [
+    "Or even that some kind of psychological approach would be that you talk about your mimetic stuff with your therapist that might make it worse. Right. Because you’d focus on it even more, and then you’d conclude, as in so much therapy, it gets marketed as self transformation and it crashes out as self acceptance. And then you probably just conclude, I’m just a really mimetic person degenerates into self worship, into self acceptance. Self acceptance, let’s say."
+   ]
+  },
+  {
+   "speaker": "DR. JORDAN B. PETERSON",
+   "paras": [
+    "Yeah. Or maybe I wish it stopped there, but it doesn’t."
+   ]
+  },
+  {
+   "speaker": "PETER THIEL",
+   "paras": [
+    "And, but, and then I think Girard’s answer would still be something like, you could just. You should just go to church."
+   ]
+  },
+  {
+   "speaker": "DR. JORDAN B. PETERSON",
+   "paras": [
+    "Okay, so let me pull apart. I’d like to talk to you about sacrifice and then again about imitation. I’m going to start with imitation. So the psychologist that I know best who is most conversant with the ideas that you put forward is Jean Piaget. And Piaget prioritized imitation as much as Girard. But Piaget’s view didn’t concentrate so much on the violent aspect of it. He didn’t concentrate so much on."
+   ]
+  },
+  {
+   "speaker": "PETER THIEL",
+   "paras": [
+    "Yeah, the way, I believe, was sort of this somewhat optimistic, just positive societies progressing through imitation."
+   ]
+  },
+  {
+   "speaker": "DR. JORDAN B. PETERSON",
+   "paras": [
+    "Yeah, well, he. What? He wasn’t concerned, precisely, I would say, with notions of progress from an economic perspective. Like Piaget’s notion was that it’s very much like Girard’s, is that the way that we organize ourselves socially and psychologically is through imitation. And so Piaget concentrated, for example, on games. And so his counter to Girard, but without invalidating Girard’s point, by the way."
+   ]
+  },
+  {
+   "speaker": "PETER THIEL",
+   "paras": [
+    "Is that, I mean, he was. He was before Girard, right?"
+   ]
+  },
+  {
+   "speaker": "DR. JORDAN B. PETERSON",
+   "paras": [
+    "Yes, he was. Yes, definitely. Definitely. And so Piaget’s point was that we actually organize ourselves into social hierarchies with imitation."
+   ]
+  },
+  {
+   "speaker": "PETER THIEL",
+   "paras": [
+    "Yes."
+   ]
+  },
+  {
+   "speaker": "DR. JORDAN B. PETERSON",
+   "paras": [
+    "We, we when children, for example, when."
+   ]
+  },
+  {
+   "speaker": "PETER THIEL",
+   "paras": [
+    "They’re three or four."
+   ]
+  },
+  {
+   "speaker": "DR. JORDAN B. PETERSON",
+   "paras": [
+    "So for example, you can’t do this till you’re three."
+   ]
+  },
+  {
+   "speaker": "PETER THIEL",
+   "paras": [
+    "Yes."
+   ]
+  },
+  {
+   "speaker": "DR. JORDAN B. PETERSON",
+   "paras": [
+    "This is how it works developmentally. If a little boy asks a little girl to play house, she has to agree. And then what they do is they reciprocally imitate one another in relationship to a goal."
+   ]
+  },
+  {
+   "speaker": "PETER THIEL",
+   "paras": [
+    "Okay?"
+   ]
+  },
+  {
+   "speaker": "DR. JORDAN B. PETERSON",
+   "paras": [
+    "So the goal in that situation is to abstract and model the domestic environment. But then there’s a higher order principle that regulates that, which is that in order for it to be play, both of them have to be voluntarily in accordance with the aim, and they have to be learning dynamically."
+   ]
+  },
+  {
+   "speaker": "PETER THIEL",
+   "paras": [
+    "Yes."
+   ]
+  },
+  {
+   "speaker": "DR. JORDAN B. PETERSON",
+   "paras": [
+    "Okay, so now your point, I think, was that. So now imagine a world where there’s an indefinite number of these imitate imitation predicated games, because there is an indefinite number of them. Now, what I think happened in the religious framework, particularly in the Christian framework, that that multitude of games, each of which is potentially a little Tower of Babel, is organized underneath a higher order principle.",
+    "Now you said that Girard’s answer was you implied aim up, but you also implied go back to church. Now, see, there’s. Let me just finish one thought. So imagine that there are metagames under which imitative games could be organized. Okay? One metagame would be power. Another metagame might be hedonistic self gratification. The Christian metagame is voluntary self sacrifice. Right? That’s a radical. That’s a radical reshifting of the metagame territory. And I think it is irreplaceable. And I think it has to be embodied and not propositionalized.",
+    "So the pagan world, the Roman world, the Greek world, they were essentially predicated on power and hedonism, right? If I could, then I had a right to. And if I could impose force on you, then I was the better man. And that was inverted in Christianity, but it was inverted in a way, I think, that matches maturation.",
+    "I mean, your point seemed to be that the imitative capacity can go dreadfully wrong if the games degenerate into envious status competitions. And the other point, I think was that they will degenerate into envious status composition competitions unless they’re oriented towards something transcendent. So then the question would be, what would that transcendent orientation be?"
+   ]
+  },
+  {
+   "speaker": "PETER THIEL",
+   "paras": [
+    "Well, let me see, I. There’s many, many different threads here, but I would say Girard’s. Yeah, Girard would reference people like Piaget and said that they underestimated imitation massively. They whitewash it. It’s, if you ignore this all important runaway violence dimension and things like this."
+   ]
+  },
+  {
+   "speaker": "DR. JORDAN B. PETERSON",
+   "paras": [
+    "Yeah, well, Piaget was not a psychopathologist. Right. He was a study of normative development."
+   ]
+  },
+  {
+   "speaker": "PETER THIEL",
+   "paras": [
+    "Yeah, yeah. And then I think Girard intuition was much more that, in some sense the so called normal case is the less important one. And it’s the extreme case. It’s where, it’s the madness of crowds. That’s an extremely important case."
+   ]
+  },
+  {
+   "speaker": "DR. JORDAN B. PETERSON",
+   "paras": [
+    "Fair enough."
+   ]
+  },
+  {
+   "speaker": "PETER THIEL",
+   "paras": [
+    "It’s not. And Piaget would have been like Malcolm Gladwell in the Wisdom of Crowds. The crowds are wise because they imitate each other and this is how a lot of stuff works."
+   ]
+  },
+  {
+   "speaker": "DR. JORDAN B. PETERSON",
+   "paras": [
+    "Right. But he did bind it by the necessity of voluntary play. Right. That’s an important distinction."
+   ]
+  },
+  {
+   "speaker": "PETER THIEL",
+   "paras": [
+    "Sure. That all these ways were still within some structure. But you could always say this is a basic difference between enlightenment rationalism and biblical revelation. In the Bible the crowd is always wrong, the crowd is always crazy, it is mad. It’s the Tower of Babel. It’s the unanimity, the Israelites.",
+    "And enlightenment rationality is always, democracy is good. The more people vote for something, the more rational it is. Although at some point you get 99.99% of the people who vote for something and you’re in North Korea. So it’s a very important question: When do you go from wisdom of crowds to the madness of crowds?",
+    "And I think that’s a very important Girardian and I would say Christian intuition – that it happens much sooner and in a much more representative way than you think.",
+    "And so that’s sort of one dimension. I don’t know if I would anchor it as much on sacrifice, though, as the key feature. And again, this is one of the places where Girard argued that Christianity was, in Girard’s telling, anti-sacrificial. It is a move away from sacrifice. All these theories about the substitutionary atonement of Christ’s death.",
+    "But even if we go with a sort of traditional theological movement away from the sacrifice of others – Christ’s death is supposed to be the last one. Christ made the sacrifice, so we do not have to make it. Yet you can say it as a sacrifice of others versus the sacrifice of self. You could say that, but the way Girard would put the stress would be that you refused.",
+    "It’s not that there was some virtue in Christ sacrificing himself. He’s not like some enlightened sort of silly hero saying, “Please let the lions come and eat me up” or something like that, giving some sort of dramatic announcement. Christ at Gethsemane is still praying, “Please let this cup be taken away from me.” It’s not a wonderful, necessary thing to do at all. It’s quite the opposite. But you could say it is the refusal to sacrifice others that characterizes Christ."
+   ]
+  },
+  {
+   "speaker": "DR. JORDAN B. PETERSON",
+   "paras": [
+    "Well, definitely that."
+   ]
+  },
+  {
+   "speaker": "PETER THIEL",
+   "paras": [
+    "Because we’re not willing to resort to violence. You’re not willing to use power. You aren’t willing to call down all the angels from heaven to stop the crucifixion. And so it’s the refusal to sacrifice others.",
+    "And then maybe in some context you have to lay down your life for your friends. There are things like that that happen. But I think it’s much more the anti-sacrificial intuition. And you have this already in a number of the Old Testament prophets. I think it’s Hosea, where “God desires mercy and not sacrifice.”",
+    "And then these are sort of in a way you can think of the Old Testament law as a sacrificial set of laws as centered on the temple. And we have this sort of elaborate set of sacrifices. And then in some sense Christ replaces it with “Love the Lord your God with your heart and mind, and love your neighbor as yourself.” And then pay attention to the moment.",
+    "And then we could say he says he’s not getting rid of the Old Testament law. But if you just do those two things, you don’t need any of the Old Testament law anymore."
+   ]
+  },
+  {
+   "speaker": "DR. JORDAN B. PETERSON",
+   "paras": [
+    "Okay, so you don’t need to. Let’s build this."
+   ]
+  },
+  {
+   "speaker": "PETER THIEL",
+   "paras": [
+    "You can even eat bacon and pork."
+   ]
+  },
+  {
+   "speaker": "DR. JORDAN B. PETERSON",
+   "paras": [
+    "Right, right, right."
+   ]
+  },
+  {
+   "speaker": "PETER THIEL",
+   "paras": [
+    "Which was a really, really bad thing to do under the Old Testament law."
+   ]
+  },
+  {
+   "speaker": "DR. JORDAN B. PETERSON",
+   "paras": [
+    "Okay, so let’s delve into this a little bit. I want to make this psychological and sociological as well as theological. So it strikes me that one of the radical characteristics of human beings – we talked about imitation, that’s certainly one – another radical characteristic is the willingness and ability to make sacrifices.",
+    "So let me define that for a minute and then we can see how it goes astray as well. So the more immature you are, the more your attention and behavior is under the dominion of biological systems that have narrow short-term gratification as their focus. That could be rage, it could be hunger, could be temperature regulation. A two-year-old is a collection of unruly competing short-term motivations.",
+    "It takes 18 years for the cortex to develop. And you could think of the cortex as an inhibitory structure – that’s kind of a Freudian model. Or you could think about it as an integrative structure and that’s a better model. Part of Piaget’s model is useful in that regard because we integrate within the confines of imitative games. But there’s more to it than that.",
+    "So as you become more mature, this kind of a definition of maturity, you focus more on tomorrow and next month, the next year. So your temporal span of apprehension increases and you regulate your behavior in the present in relationship to the future. That’s a sacrificial move because you’re sacrificing immediate gratification for the stability of the future. And then there’s another side."
+   ]
+  },
+  {
+   "speaker": "PETER THIEL",
+   "paras": [
+    "Let me push back on just that description. Is it a sacrificial move or is it a rational move? Because there’s some way in which I think it’s both."
+   ]
+  },
+  {
+   "speaker": "DR. JORDAN B. PETERSON",
+   "paras": [
+    "It’s rational once you can see the future, right."
+   ]
+  },
+  {
+   "speaker": "PETER THIEL",
+   "paras": [
+    "But it’s very – to the extent it’s rational, it may not be that sacrificial. You save money in order to buy a house, but…"
+   ]
+  },
+  {
+   "speaker": "DR. JORDAN B. PETERSON",
+   "paras": [
+    "But I don’t think you believe that people can regulate that with mere rationality. Like it has to be deeper. I would say part of that regulation of short-term impulse that’s so limbically driven – mere rationality won’t do the trick. And the rationality itself would have to be encapsulated within a concept of what actually constitutes rationality.",
+    "So because I could ask you what’s worth sacrificing your short-term pleasure for? Now the pleasure speaks for itself, right? There has to be something that you’re giving that up for when you work, for example, that you regard as worthwhile. And it isn’t also clear to me that that’s a purely rational move.",
+    "Now there’s one more sacrificial element. It’s like as you mature it becomes less and less about what the motivated subcomponents of you want now and more about how you find harmony and competition and cooperation in social groups. So for example, one of the things children have to learn between two and three to be social is to take turns. And that’s also a sacrifice because the default is “It’s always my turn.” That’s what it is like for non-social animals."
+   ]
+  },
+  {
+   "speaker": "PETER THIEL",
+   "paras": [
+    "This is where I want to push back a little bit. I don’t think you tell a two or three-year-old this in the language of sacrifice. You probably act it out for them. If you don’t take turns…"
+   ]
+  },
+  {
+   "speaker": "DR. JORDAN B. PETERSON",
+   "paras": [
+    "You won’t…"
+   ]
+  },
+  {
+   "speaker": "PETER THIEL",
+   "paras": [
+    "Have friends and you won’t have friends."
+   ]
+  },
+  {
+   "speaker": "DR. JORDAN B. PETERSON",
+   "paras": [
+    "And, or the kids, the other kids tell the kids."
+   ]
+  },
+  {
+   "speaker": "PETER THIEL",
+   "paras": [
+    "Yeah, there are some very pretty fast immediate consequences to it. And again you don’t say it’s rational but it’s sort of you learn evidence-based to do these things.",
+    "And then the place where I’m uncomfortable with using the sort of language of sacrifice is that the evidence-based knowledge, non-rational part of it – if that’s all we have left, I wonder whether those are the sacrifices that we should make, for example.",
+    "I’m going to give lots of examples but there’s always a question about what should be done about academia. All the conservative academics are being expelled. It’s so hard to do this right here. And there’s sort of a version of a debate I’ve had with a lot of right-of-center people over the last 20 years where it’s, “Well, we just need to train more people with PhDs and they need, and then they have to keep trying to sneak into the system and have to somehow break in.”"
+   ]
+  },
+  {
+   "speaker": "DR. JORDAN B. PETERSON",
+   "paras": [
+    "Yeah, right."
+   ]
+  },
+  {
+   "speaker": "PETER THIEL",
+   "paras": [
+    "And there’s sort of a lot of reasons to think this is hard to do or might not work. But the way I push back on it is it strikes me as an irrational kind of sacrifice. And so from the point of view of a young person who is going to be a right-wing academic with a PhD and will be completely unemployable, that’s not a rational sacrifice they made. It’s a very foolish choice that perhaps this language of sacrifice confused things.",
+    "And then the non-sacrificial move is roughly like what you yourself did with the University of Toronto, where at some point “I am not putting up with these silly sacrifices they’re making me make in academia. I’m not sacrificing my mind or I’m not playing by all their silly rules.” And I think that was the correct thing to do. I would describe it as the anti-sacrificial move. The sacrificial move would be, you have a tenured position there and you might be unhappy about it, but for the greater good you have to stay there."
+   ]
+  },
+  {
+   "speaker": "DR. JORDAN B. PETERSON",
+   "paras": [
+    "Okay, so there were things I wasn’t willing to sacrifice to stay there. There’s no doubt about that. But I would also say that, and…"
+   ]
+  },
+  {
+   "speaker": "PETER THIEL",
+   "paras": [
+    "I think those were irrational things that you should not have sacrificed. And I think you made totally the right decision."
+   ]
+  },
+  {
+   "speaker": "DR. JORDAN B. PETERSON",
+   "paras": [
+    "But I would also say, I would…"
+   ]
+  },
+  {
+   "speaker": "PETER THIEL",
+   "paras": [
+    "I would describe it as – and maybe this just shows how the language of sacrifice is confusing – but I would describe it as you refused to make the sacrifices that were demanded of you because they were silly, irrational, crazy."
+   ]
+  },
+  {
+   "speaker": "DR. JORDAN B. PETERSON",
+   "paras": [
+    "In relation to what? See, that’s the issue, because I think that’s true."
+   ]
+  },
+  {
+   "speaker": "PETER THIEL",
+   "paras": [
+    "But in relation to things that again, maybe can’t be fully rationally defined, but in relation to some of the alternatives you could do in relation to – maybe even something as stupid as what you found hedonically enjoyable, right? Did you find it enjoyable sitting on silly faculty committees as a tenured professor, or did you find it boring? And it wasn’t fun. The boredom wasn’t fun.",
+    "And it’s not the only reason to leave. Maybe it’s not a sufficient reason, but from my perspective, it’s a good partial reason. And there were probably a lot of things like this that added up."
+   ]
+  },
+  {
+   "speaker": "DR. JORDAN B. PETERSON",
+   "paras": [
+    "I was unwilling to sacrifice my tongue. And so what I sacrificed was my job and my clinical career so I could keep my tongue. But there’s a Christian element to that too, because the Christian insistence is that the truth-oriented word establishes the order that’s good.",
+    "But I don’t think we can escape the sacrificial language because I had to give up my job, both of them. I had three because I had a private business."
+   ]
+  },
+  {
+   "speaker": "PETER THIEL",
+   "paras": [
+    "I don’t want to make this too aggrandizing to you, but I think what you’re doing is far better, far more important."
+   ]
+  },
+  {
+   "speaker": "DR. JORDAN B. PETERSON",
+   "paras": [
+    "Now I’m certainly not unhappy about it."
+   ]
+  },
+  {
+   "speaker": "PETER THIEL",
+   "paras": [
+    "So if you had sacrificed your job and you were completely unemployable and had no economic prospects, you could describe it as sacrificing your job so you could express yourself, but if nobody’s listening to you, that might be a pretty irrational thing to do.",
+    "And so it was, I think it was rational for you to focus on reaching a much larger audience for you to do all these things. And I think those were good decisions. You didn’t let the moralizing left-wing people in academia get to you. You didn’t let their value system control you. Their value system is that there’s nothing more important than academia. This is the world that really matters. This is where you have to fight the battles.",
+    "You said no, you didn’t let that morality control you. So I would describe it as Christian or maybe Nietzschean, but anti-sacrificial. What you did in a very good way."
+   ]
+  },
+  {
+   "speaker": "DR. JORDAN B. PETERSON",
+   "paras": [
+    "Yeah, yeah, well, I understand what you…"
+   ]
+  },
+  {
+   "speaker": "PETER THIEL",
+   "paras": [
+    "This is where maybe just the language of sacrifice is often more confusing than helpful."
+   ]
+  },
+  {
+   "speaker": "DR. JORDAN B. PETERSON",
+   "paras": [
+    "Well, I think it also to some degree stems, it likely stems from your saturation in the Girardian view, because you’re—you can correct me again if I’m wrong—you’re likely, and especially given what you said about Christ’s sacrifice making further sacrifices in some ways unnecessary, your view is going to be to concentrate, it seems to me, on the more pathological end of the sacrificial process.",
+    "And the terminology can be confusing because I would say what I gained was far greater than what I lost. Now, that doesn’t mean that what I lost was nothing, because it wasn’t nothing. And it took a fair bit of reconstruction to make things work. And so you could say, well, if you gain more than you lose, is that truly a sacrifice?",
+    "Now, the biblical stories are replete with paradoxes like that, because the most intense one, obviously, is what happens with Abraham and Isaac, because God calls on Abraham to sacrifice his son, and Abraham is willing to do so, but the consequence of that is that he gets his son back. Right. And so that points to the ambiguity."
+   ]
+  },
+  {
+   "speaker": "PETER THIEL",
+   "paras": [
+    "I want to push back on all of these things. Yes, I will confess to being an unreconstructed Girardian. And there were probably ways Girard modified his views more than I have. And so he probably, towards the end of his life, was more open to sacrifice. And I stick with the Girard of the 70s and 80s, who is more categorically skeptical of it.",
+    "Let me do an alternate cut on one story. And there’s one of these Bible stories. And I always think one needs to interpret the Old Testament through the New Testament. This is sort of the—this is sort of, again, a Christian bias I have that it doesn’t fully make sense on its own. You need to interpret it in the light of the New.",
+    "And so there’s a passage in the New Testament—I might get the, I don’t have the verse memorized—but it’s basically where Christ says one must have faith like a child."
+   ]
+  },
+  {
+   "speaker": "DR. JORDAN B. PETERSON",
+   "paras": [
+    "It’s—"
+   ]
+  },
+  {
+   "speaker": "PETER THIEL",
+   "paras": [
+    "Again, you can think it’s an abstract thing, but maybe it’s—again, we should always think more concretely. And the concrete question I would have is, is there a faith of a child that’s being highlighted as especially noteworthy and worthy of emulation?",
+    "And I think there is, in fact, one child whose faith gets described in the Old Testament, and we never seem to talk about it. And it’s Isaac, because as they’re going up the mountain, Abraham tells Isaac this fictional story that maybe God will provide something else. And that’s what might happen. And then Isaac just believes that.",
+    "Isaac believes, Abraham believes he has to make sacrifice. That’s the delusional faith of an adult who’s read too much Kierkegaard or something. And Isaac’s is the true Christian faith that God will figure out a way where the sacrifice doesn’t need to happen. God is not a violent God. The violence doesn’t come from God. He’s a loving God. And there is a way to do this without sacrifice.",
+    "And what I find so odd about the Abraham Isaac story is that endless amounts has been written on the faith of Abraham. Abraham is seen as the iconic person with faith and it’s again linked to a certain conception of sacrifice. And yet we have the line in the New Testament where Christ tells us to look at the faith of a child. Maybe you can come up with a better example. I think the concrete one is Isaac and it is interesting."
+   ]
+  },
+  {
+   "speaker": "DR. JORDAN B. PETERSON",
+   "paras": [
+    "It’s not written from his perspective."
+   ]
+  },
+  {
+   "speaker": "PETER THIEL",
+   "paras": [
+    "We get enough of Isaac’s perspective implicitly in the story. We talk about whose faith should we emulate? Yeah, the theologians, the philosophers, they always tell us you need to emulate the faith of Abraham. The way I understand Christ, I understand him to be telling me to emulate the faith of Isaac, which I think is very different and maybe also very different on this question of sacrifice.",
+    "There always are questions how one interprets the Christian account. I believe in the physical resurrection of Christ both as an event that happened historically, but also as a promise and in some sense, following Christ. There may be all sorts of bad things that happen to you, but it’s a rational trade for saving your soul and for having eternal life. And so if you think of it in the context of saving your soul and eternal life, we can call that a sacrifice, but it has a very different character."
+   ]
+  },
+  {
+   "speaker": "DR. JORDAN B. PETERSON",
+   "paras": [
+    "That’s why he says “my yoke is light.”"
+   ]
+  },
+  {
+   "speaker": "PETER THIEL",
+   "paras": [
+    "Yeah."
+   ]
+  },
+  {
+   "speaker": "DR. JORDAN B. PETERSON",
+   "paras": [
+    "Which is a weird thing to say when it’s an invitation to the cross."
+   ]
+  },
+  {
+   "speaker": "PETER THIEL",
+   "paras": [
+    "But you have to—the non-sacrificial way I would say it is, yeah, if you believe in a literal eternal life, that’s one sort of thing. If you think these are just some sort of Jungian archetype story, then you end up with much more of sacrifice qua sacrifice as a really high value. But that’s why I would always interpret the orthodox Christian message as very anti-sacrificial, very non-sacrificial. And maybe I don’t like the word rational, but just you’re making a good choice, a wise choice."
+   ]
+  },
+  {
+   "speaker": "DR. JORDAN B. PETERSON",
+   "paras": [
+    "Okay. Okay, got it, got it. Okay, so I’m going to stop us here. And so this is what we’re going to do on the Daily Wire side. All you watching and listening know we do an extra half an hour. I want to continue our conversation about the faith of a child.",
+    "But I also want to ask you why you think, if you think it’s true, that you are temperamentally inclined to focus on the dark side. And I’d like to know what the consequence of that has been, because that’s something we actually share in common. Unlike Piaget, I’m a psychopathologist."
+   ]
+  },
+  {
+   "speaker": "PETER THIEL",
+   "paras": [
+    "Yes."
+   ]
+  },
+  {
+   "speaker": "DR. JORDAN B. PETERSON",
+   "paras": [
+    "He was a developmental psychologist. I’ve always been interested in the extreme case. And so I’d like to talk to you about this faith issue that you just described. I’d like to talk to you a bit more about Christianity and I’d like to talk to you about what it is you think that it is about you that’s focused you on the more apocalyptic and dark edge of things.",
+    "So all right, so everybody who’s watching and listening, well, this part of the conversation has come to a halt. And thank you for everybody here in Scottsdale for making this possible. And the Daily Wire, we’re going to continue for another half an hour on the Daily Wire side with the topics that I just described. Thank you very much for coming to see me today and to talk. We obviously just barely—"
+   ]
+  },
+  {
+   "speaker": "PETER THIEL",
+   "paras": [
+    "Just got started."
+   ]
+  },
+  {
+   "speaker": "DR. JORDAN B. PETERSON",
+   "paras": [
+    "Yeah, yeah. But it’s a good start. And we’ve got another half an hour and maybe some time in the future. So thank you so much."
+   ]
+  },
+  {
+   "speaker": "PETER THIEL",
+   "paras": [
+    "Thanks for having me."
+   ]
+  },
+  {
+   "speaker": "DR. JORDAN B. PETERSON",
+   "paras": [
+    "Much appreciated. Thanks everybody for your time and attention."
+   ]
+  }
+ ],
+ "method": "bs4:singjupost_labels",
+ "dropped_cold_open_segments": 0,
+ "embedded_labels_split": 0,
+ "note": "THIRD-PARTY transcript (singjupost.com), accuracy unverified",
+ "date_note": "date = event date stated in transcript intro ('April 25, 2025')"
+}

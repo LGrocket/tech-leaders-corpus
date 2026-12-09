@@ -5,7 +5,8 @@ andreessen_charlierose: charlierose.com transcript endpoint (/video/transcripts/
     Real speakers are 'Charlie Rose' and guests whose label links to /guests/<id>. The caption conversion also
     produced debris labels made of title-cased caption text ('Ok:', 'Aol Shareholder:', 'Ibm During The Summer:').
     The text under a debris label belongs to an unknown speaker (in context it is sometimes the host, sometimes
-    the guest), so it is attributed to 'UNATTRIBUTED (caption label debris)' and never kept. A debris label that
+    the guest), so it is attributed to 'UNATTRIBUTED (caption label debris)' and never kept. Likewise text after
+    an inline '>>' caption speaker-change marker inside an entry. A debris label that
     ends with a real speaker's name ('I. Marc Andreessen:') is attributed to that speaker.
 andreessen_plain: plain-text labels ('Marc: ...', '>> Marc Andreessen: ...') given by `label_regex` (named group
     `name`) in the sources file; only <p> that share a parent with labelled <p> are read; unlabelled <p> continue
@@ -38,6 +39,10 @@ def p_charlierose(soup, src):
             else:
                 name, n_debris = DEBRIS, n_debris + 1
         text = norm(" ".join(el_text(s) for s in dd.find_all("span")))
+        if ">>" in text:  # inline caption speaker change of unknown identity: rest of the entry is unattributed
+            head, tail = text.split(">>", 1)
+            add_turn(turns, name, norm(head))
+            name, text, n_debris = DEBRIS, norm(tail), n_debris + 1
         add_turn(turns, name, text)
     return {"title": src.get("title") or "Charlie Rose transcript", "date": src.get("date"), "turns": turns,
             "method": "bs4:charlierose_dl_transcript",

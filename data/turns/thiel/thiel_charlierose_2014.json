@@ -1,0 +1,968 @@
+{
+ "title": "Peter Thiel (Charlie Rose, 19 Sep 2014)",
+ "date": null,
+ "turns": [
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "Back in a moment, stay with us. Peter Thiel is here. He's one of the most successful technology entrepreneurs in the world. He cofounded PayPal and also the data mining company Palantir. He was the first outsider investor in Facebook. He continues to invest in the next generation of tech companies through his venture capital firm Founders Fund. Computer science 183 is a course he taught at Stanford in 2012. A student named Blake Masters began posting his note on his blog making Thiel's lectures an online sensation. They recently teamed up to write a book which grows out of that class it is called, \"Zero to One: Notes on Startups, or How to Build the Future\". I'm pleased to have Peter Thiel back at this table. Welcome."
+   ]
+  },
+  {
+   "speaker": "Peter Thiel",
+   "paras": [
+    "Charlie -- thanks for having me on the show."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "Yes let me read what one person have said about you this is Roger Parloff on Peter Thiel, \"Fortune\" magazine, September 4th, 2014: \"A gifted rhetorician and provocateur with a bottomless pocketbook. Thiel draws upon his wide-ranging and idiosyncratic readings in philosophy, history, economic, anthropology and culture to become perhaps America's leading public intellectual today assuming a mantel once held by the likes of Thorstein Veblon or Norman Mailer. The conspicuous difference is that Thiel a libertarian gay Christian espouses views that are far harder to anticipate and he has earned his pulpit largely through commercial rather than literary or scholarly masterworks.\" What do you think of that?"
+   ]
+  },
+  {
+   "speaker": "Peter Thiel",
+   "paras": [
+    "That's incredibly flattering. I'm always embarrassed when I hear something as hagiographic as that and so hard to live to."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "Yes."
+   ]
+  },
+  {
+   "speaker": "Peter Thiel",
+   "paras": [
+    "But my goal is really just to get people to -- when you start a company, great companies do things that are unique. They answer the questions you know want to answer question what great business is nobody building. The intellectual question you want to answer is what truth do you believe that nobody agrees with you on? And -- and part of what I tried to do with the class at Stanford and what I'm trying to do with this book is really to encourage people to think, think creatively, think a little bit outside of the box, because I think that's how the next generation of great ideas and --"
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "That's always behind these businesses?"
+   ]
+  },
+  {
+   "speaker": "Peter Thiel",
+   "paras": [
+    "I think -- I think there is always this -- I think there is always some -- some inspiration, some very heterodox idea that people don't think make sense. That people found more often are fairly extreme personalities, a little bit stubborn, they don't get distracted that easily."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "And they believe in their idea."
+   ]
+  },
+  {
+   "speaker": "Peter Thiel",
+   "paras": [
+    "They believe in their idea they believe their idea is very important. You know, it's and even -- and somehow has more traction --"
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "Yes and you have those ideas in your life or have you simply supported other people's ideas?"
+   ]
+  },
+  {
+   "speaker": "Peter Thiel",
+   "paras": [
+    "Well I was a cofounder of PayPal --"
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "PayPal right. And that was that kind of idea?"
+   ]
+  },
+  {
+   "speaker": "Peter Thiel",
+   "paras": [
+    "I think it was a big idea. It was linking e-mail and money and this was a way you could create a new online payment system. And these ideas are often -- often seem quite straightforward after the fact. So it seems like a no-brainer to buy an e-mail, the basic Internet application with money."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "Was it just -- was it just a happenstance that so many interesting people came together at one time or at another time in the life of PayPal, you, Elon Musk, Reid Hoffman I think. Who else?"
+   ]
+  },
+  {
+   "speaker": "Peter Thiel",
+   "paras": [
+    "Yes. Well, there is Jeremy Stoppelman who started Yelp."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "Right."
+   ]
+  },
+  {
+   "speaker": "Peter Thiel",
+   "paras": [
+    "David Sacks who started Yammer, Chad Hurley who started YouTube. So there's a whole set of these companies came out of PayPal. It's hard to say. I think there was this unique constellation. It was the most successful start-up since Fairchild Semiconductor, the classic 1960s company out of which all the semiconductor companies came in the late 60s and 70s in Silicon Valley and PayPal was the most successful one since then. I think one of the lessons people learned at PayPal that was very valuable is that you can succeed in business but it's hard. You have sort of a lot of ups and downs, you work at it and you can end up with a successful outcome. And that's actually not the lesson you mostly learn. Because normally you either learn that it's impossible because you're in a business that fails, and you conclude it's impossible to do anything. Or you're in a business that succeeds incredibly quickly and well which is probably true for Microsoft and Google. And so people come out of super successful companies, learn that it's too easy, and people who come out of failed companies who learn that it's impossible. And PayPal was somehow just the right in between. It was not as successful as some of these other companies but I think it was actually better for the experience for starting new businesses."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "Is creating a successful new business prose or poetry?"
+   ]
+  },
+  {
+   "speaker": "Peter Thiel",
+   "paras": [
+    "Well, it's more -- it's more poetry than prose. And it's certainly not a science. There's no formula, you know. The way I describe it in my book, you know, the next Bill Gates won't start an operating system. The next Larry Page won't start a search engine. And if you're trying to copy these guys, you're not learning from them. And there's a sense in which every great moment and in business or in technology happens only once. Because this moment when things are first discovered --"
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "But when you say that, there is this phenomenon too. There is Apple and there is Samsung. They're both in the hardware business and software business -- they have operating systems. But they're two very successful companies creating similar products."
+   ]
+  },
+  {
+   "speaker": "Peter Thiel",
+   "paras": [
+    "Yes. Well, I would argue Apple is vastly more successful than Samsung."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "Well, it has a larger market cap in the world."
+   ]
+  },
+  {
+   "speaker": "Peter Thiel",
+   "paras": [
+    "Yes. It has a product people want somewhat more -- are willing to pay a lot more for. So it has a better brand."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "But nevertheless, Samsung is a very successful company."
+   ]
+  },
+  {
+   "speaker": "Peter Thiel",
+   "paras": [
+    "Absolutely. You can have more than one company do a certain thing. The -- but in most of these sectors, I would argue, you end up with one company that sort of comes out way ahead of everybody else."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "And because of that technology and because of that software they get such a lead. When you talk about this idea of what important truths do very few people agree with you on, how many of those ideas have you had?"
+   ]
+  },
+  {
+   "speaker": "Peter Thiel",
+   "paras": [
+    "Well, I give quite a few in my -- quite a few ideas like this in my book. But it's -- and I spend a lot of time thinking about that question. But it's a hard question to answer for two reasons. First because it's not always easy to come up with new truths; but secondly, if you think of it literally in the interview context, you're telling someone something they don't want to hear. It's often uncomfortable. It's unconventional. And so it's always a little bit hard to sort of get at and motivate people around these things. But I think there are -- I think there are a lot of truths like this. I think there are a lot of great new technology companies that can be invented."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "In an -- I'm turning to sort of monopolies in competition -- you say contrary to popular belief, capitalism and competition are opposites."
+   ]
+  },
+  {
+   "speaker": "Peter Thiel",
+   "paras": [
+    "Yes, yes."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "Monopolies are not a bad thing always."
+   ]
+  },
+  {
+   "speaker": "Peter Thiel",
+   "paras": [
+    "Well, they're a bad thing if they're like the Parker Brothers board game where you just have fixed properties and they get shuffled around and you're just a rent collector. They're a good thing if you invent something new that people want. So Apple had a monopoly on the smarted phone for many, many years when it came up with the iPhone first, and consumers lined up around the block to buy it. So that was a monopoly that did not artificially create scarcity but created plenty. So I think in a dynamic world you want -- you actually these breakthrough monopoly business and they're protected by the government with intellectual property and patents and things like that."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "There's also this. In \"The Wall Street Journal\" piece you wrote, \"Tolstoy famously opens 'Anna Karenina' by observing 'all happy families are alike, each unhappy family is unhappy in its own way.' Business is the opposite. All happy companies are different, each one earns a monopoly by solving a unique problem. All failed companies are the same, they failed to escape competition.\""
+   ]
+  },
+  {
+   "speaker": "Peter Thiel",
+   "paras": [
+    "Yes. Well, it's -- it's again, this is the theme that competition is greatly exaggerated. If you want a competitive industry that's very uncapitalistic it's the restaurant business. If you open a restaurant in New York or San Francisco that's super competitive, you're not going to make any money. Google is a phenomenal one of a kind business. They've had no serious competition in search for something like 12 years. So I do think -- I do think -- I think there's something about competition where we overvalue it as a society. You know, we're tracked from the --"
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "You prefer the dominant company that owns a huge market share?"
+   ]
+  },
+  {
+   "speaker": "Peter Thiel",
+   "paras": [
+    "Yes, I think it's true in business. I think it's also true in your personal life where we track people from kindergarten to 12th grade. We tell people to compete for the same smallest of Ivy League schools to get into. We tell people to try to compete for the same short list of jobs. And I don't think that's actually the best way for our society to function. It shouldn't just be that you go to Yale or you go to jail."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "Yes -- a nice phrase. But at the same time, there's the question of you and arguing some people shouldn't go to college -- period."
+   ]
+  },
+  {
+   "speaker": "Peter Thiel",
+   "paras": [
+    "I don't think everybody should do the same thing."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "Yes."
+   ]
+  },
+  {
+   "speaker": "Peter Thiel",
+   "paras": [
+    "I think that -- I think that -- I think there are a lot of talented people who aren't necessarily that academically-suited. And who'd much rather do something in a business context. I think there are --"
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "That would be Bill Gates, I assume."
+   ]
+  },
+  {
+   "speaker": "Peter Thiel",
+   "paras": [
+    "Bill Gates or Zuckerberg or -- quite a large number of these founders --"
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "-- who should drop out of school?"
+   ]
+  },
+  {
+   "speaker": "Peter Thiel",
+   "paras": [
+    "-- who did drop out of school."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "Exactly. Well, they worried in each case that the train was -- that they had come upon an idea that had such potential, that it demanded 100 percent of their time."
+   ]
+  },
+  {
+   "speaker": "Peter Thiel",
+   "paras": [
+    "Yes."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "And that it was leaving the station and if they didn't do it somebody else would jump in to do it."
+   ]
+  },
+  {
+   "speaker": "Peter Thiel",
+   "paras": [
+    "I think if Gates had finished college he would have missed the train on Microsoft."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "Right. And Facebook?"
+   ]
+  },
+  {
+   "speaker": "Peter Thiel",
+   "paras": [
+    "Probably the same."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "When did you make your first investment in Facebook?"
+   ]
+  },
+  {
+   "speaker": "Peter Thiel",
+   "paras": [
+    "I made an investment in summer of 2004. It started February of that year."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "You do have this remarkable sense of being able to pick out people with potential."
+   ]
+  },
+  {
+   "speaker": "Peter Thiel",
+   "paras": [
+    "It's always -- you sort of know it when you see it. It's a combination of talent --"
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "You can smell it."
+   ]
+  },
+  {
+   "speaker": "Peter Thiel",
+   "paras": [
+    "-- and it's already get something traction. Facebook had 100,000 people on it. They only needed money to buy more computers, there was so much demand. That was a pretty good sign."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "What is it when you look around you? Do you worry about a tech bubble?"
+   ]
+  },
+  {
+   "speaker": "Peter Thiel",
+   "paras": [
+    "I worry that even though Silicon Valley is doing very well and there's this incredible amount of innovation around computers and Internet and mobile Internet that somehow there's a sense of stagnation in the rest of our society. There's a sense that the younger generation --"
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "That it's only Silicon Valley that's not stagnant."
+   ]
+  },
+  {
+   "speaker": "Peter Thiel",
+   "paras": [
+    "It's only Silicon Valley that's not stagnant or there's not enough progress in our society as a whole. The younger generation does not think they will be better off than their parents."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "And is this the kind off -- is this the essence of this book? Go ahead."
+   ]
+  },
+  {
+   "speaker": "Peter Thiel",
+   "paras": [
+    "Yes. I would argue that the critical thing in this country is for us to have more innovation, more technology --"
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "A start-up mentality."
+   ]
+  },
+  {
+   "speaker": "Peter Thiel",
+   "paras": [
+    "-- and in areas outside of computers, as well as in computers. You know, we need innovation in energy. We need innovation in --"
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "Health care."
+   ]
+  },
+  {
+   "speaker": "Peter Thiel",
+   "paras": [
+    "-- health care, in biomedical, in transportation -- so there are many different areas that we could be innovating. Technology used to mean all these things and today technology often just mean s computers."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "Will we lose our technology lead and our scientific lead to say China or not because they have certain inherent social limiting factors?"
+   ]
+  },
+  {
+   "speaker": "Peter Thiel",
+   "paras": [
+    "I think --"
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "Or political."
+   ]
+  },
+  {
+   "speaker": "Peter Thiel",
+   "paras": [
+    "I think it's a big mistake to underestimate China. And I wouldn't say that there's anything in the Chinese culture that means that they're uncreative or can't innovate. I do think that the kinds of problems we have are very different from China. China needs to, for the next 20 years, just copy things that work. And that's true of all the developing nations. They can skip a few steps. They don't really need to innovate in the developed world, in the U.S., Western Europe, Japan --"
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "Because there is so much room for the penetration of the things that already exist."
+   ]
+  },
+  {
+   "speaker": "Peter Thiel",
+   "paras": [
+    "Yes. If they just copy things that work they'll be able to improve things tremendously. We need to do new things in the developed world."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "You said in \"The New York Times\" last week. \"There is a strange phenomenon in Silicon Valley. Many founders seem to have some kind of Asperger's, are bad at understanding social cues. What does it say about our society when they are the innovators and normal people basically learn to conform?\""
+   ]
+  },
+  {
+   "speaker": "Peter Thiel",
+   "paras": [
+    "Well, my thesis is that we have a lot of great ideas of what we can do, and then there's always the question of why don't they get implemented? I think there are these subtle ways people get discouraged from them before they're even fully formed. And so my colleague at PayPal, David Sacks always had this line that he thought creative people were mutants, who were missing the imitation gene."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "They didn't know how to imitate. So therefore they had to create."
+   ]
+  },
+  {
+   "speaker": "Peter Thiel",
+   "paras": [
+    "They were socially awkward. They didn't pick up on all the cues of people around them. And so they were able to innovate. And so I do wonder if there is something where people are discouraged from being creative in many normal contexts."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "On Google you say, as grad students at Sanford Sergei Bryn and Larry Page wrote that advertised funding search engines -- which is exactly what made them billionaires -- will be inherently biased towards the advertisers."
+   ]
+  },
+  {
+   "speaker": "Peter Thiel",
+   "paras": [
+    "Yes. Well, it -- it has worked for all parties involved at Google. It's what's inspiring about it as a business is, you know, there's certainly parts that they iterated and changed over time. But the core founding vision I would argue has stayed there from the beginning, which was to organize all the world's information. That was the Google pitch back in 1998."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "But like so many companies, they have used that revenue stream to go into all kind of businesses. I mean a ton of different businesses that have nothing to do with search."
+   ]
+  },
+  {
+   "speaker": "Peter Thiel",
+   "paras": [
+    "Well it is -- there's self-driving cars, it's health care at this point -- many, many other things. Although I would argue search is still the dominant --"
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "-- of course, it is. But I mean they've gone on to other things because Larry -- I mean wasn't Steve Jobs, the first thing he did when he came to Apple the second time was to restrict the number of products?"
+   ]
+  },
+  {
+   "speaker": "Peter Thiel",
+   "paras": [
+    "Yes."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "Tim Cook was sitting at this very table last Friday saying you could put all Apple's products on this table."
+   ]
+  },
+  {
+   "speaker": "Peter Thiel",
+   "paras": [
+    "Yes."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "That there is a thing important to stick to your knitting, so to speak."
+   ]
+  },
+  {
+   "speaker": "Peter Thiel",
+   "paras": [
+    "You want to -- you want to be -- it's a balance you want to strike. You want to be focused, but you don't want to become complacent. This is, of course, the challenge that someone like Tim Cook has today where in a sense, there's a straightforward plan for Apple to continue iterating on its cell phone -- make a phone with bigger screens, and it will make tons of money doing that over the next few years."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "In part, that was a response to competition."
+   ]
+  },
+  {
+   "speaker": "Peter Thiel",
+   "paras": [
+    "And that was in part a response to Samsung. But then, at the same time, there's always a sense maybe you have to try some totally new products. Do you do a watch or do you do a TV?"
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "Well clearly those are two things that are on their agenda - - right."
+   ]
+  },
+  {
+   "speaker": "Peter Thiel",
+   "paras": [
+    "So it's always --"
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "The watch is done, and the TV when they can figure out how to do it."
+   ]
+  },
+  {
+   "speaker": "Peter Thiel",
+   "paras": [
+    "-- some parts sticking to their knitting and then some part trying to continue to be a very --"
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "Amazon has had the same philosophy. On the one hand they want to sell everything to everybody. On the other hand, they want to be an enterprise op and they want to be doing almost everything else, including hardware."
+   ]
+  },
+  {
+   "speaker": "Peter Thiel",
+   "paras": [
+    "Yes. Well, Amazon has been phenomenal -- sort of started selling books, and then books and CDs, and everything and then --"
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "Morphing out."
+   ]
+  },
+  {
+   "speaker": "Peter Thiel",
+   "paras": [
+    "-- morphing into cloud services and all that stuff, yes."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "Of all the new app companies, who do you admire the most?"
+   ]
+  },
+  {
+   "speaker": "Peter Thiel",
+   "paras": [
+    "I like -- of the sort of next generation consumer Internet companies, I like Airbnb the most. I think it is the --"
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "Because it's the economic model?"
+   ]
+  },
+  {
+   "speaker": "Peter Thiel",
+   "paras": [
+    "It's the economic model. It makes -- it just makes sense. It's something that's fundamentally, there's all this inventory in terms of space that's underused where people can make more money subletting rooms or their homes, and it enables people to travel far more cheaply than they otherwise would. I think it's creating a giant new market by in a sense freeing up all this inventory that didn't exist before. It's like eBay times 10."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "So when you look at Groupon, what happened there?"
+   ]
+  },
+  {
+   "speaker": "Peter Thiel",
+   "paras": [
+    "That's a tough question. I think one of the early warning signs at Groupon was that the customer satisfaction levels were really low. There were a lot of the small businesses that went on it, and they felt that they ended up losing money. They got customers in for deals, but then customers wouldn't come back. So the businesses that were using Groupon were quite unhappy with it. And even though it was growing super fast, if customers don't like you that's an early warning sign."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "Was there a way they could turn that around?"
+   ]
+  },
+  {
+   "speaker": "Peter Thiel",
+   "paras": [
+    "There probably was but they were somehow -- they were probably too focused on growth and lost sight a little bit of the quality of the product."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "You have said about Twitter, it's a fantastic communications tool but it is not enough to take our world to the next level."
+   ]
+  },
+  {
+   "speaker": "Peter Thiel",
+   "paras": [
+    "We have a tagged line on the founders fund Web site, they promised us flying cars all and all we got was 140 characters. It's not meant to be an anti-Twitter comment but there is always a sense that even though it's a great new communication platform by itself, it's not enough to take our civilization to the next level. It's all of this idea that we need to do something both in the world of computers and the world of bits but also in everything else, in the world of atoms, you know, energy, transportation."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "What do you think of bitcoin?"
+   ]
+  },
+  {
+   "speaker": "Peter Thiel",
+   "paras": [
+    "I think bitcoin is a -- you know, PayPal tried to create a new currency and all it succeeded in doing was building a new payment system. Bitcoin is the new currency that we envisioned we were going to build at PayPal but so far it's only working as a speculative currency because it doesn't have a payment system. You can't actually transact with bitcoin at least for things that are legal to buy. That's the weird thing. So I think they need to get the payment system to work better for bitcoin to really take off. But it's gone far further than I would have thought possible."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "Are they going to eliminate -- are all the potential pay systems going to eliminate credit cards?"
+   ]
+  },
+  {
+   "speaker": "Peter Thiel",
+   "paras": [
+    "I think credit cards are not going away any time soon. They work pretty well. We can envision payment systems that are seamless and work perfectly, but in many cases we have things that work, you know, pretty well. And when you have something that works pretty well, it's often really hard to go to something that's perfect because there's just too much friction to adopting something new."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "What do you look for in philanthropy?"
+   ]
+  },
+  {
+   "speaker": "Peter Thiel",
+   "paras": [
+    "I look for the same contrarian question. I look for unpopular ideas. I think popular causes get enough money. I think it's unpopular causes that are underfunded. And I look for things that don't confer status or prestige, so substance over status, and things that are somehow meritorious but unpopular."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "Does our university system and undergraduate system, K-12 as well as our university system, which is much admired around the world -- does it breed people in a conforming attitude towards life, or does it, in a sense, do that, but also, because of the power of learning, gives momentum to those who hear a different music?"
+   ]
+  },
+  {
+   "speaker": "Peter Thiel",
+   "paras": [
+    "It does different things for different people. The trick is say like one thing about the tens of millions of people who go through the U.S. college system. But it is -- it has, I think, changed in some ways from the time when you or I went to college to the way it's being experienced today where people are amassing -- students are amassing vastly more debt and so the questions that are being asked are very different. Because when I've been a critic of the education system, people in the baby boom generation think it's crazy. Colleges were great. People in the millennial generation, it resonates a lot more because they're experiencing all the student debt, and they sort of are -- they're asking some much tougher questions about exactly how does it help them in our society. How well does it really work?"
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "Palantir -- tell me about the company because Alex Karp has been here in his first big television interview."
+   ]
+  },
+  {
+   "speaker": "Peter Thiel",
+   "paras": [
+    "Yes. We were friends for 20 years."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "And it's a magical company for people who know a little bit about it."
+   ]
+  },
+  {
+   "speaker": "Peter Thiel",
+   "paras": [
+    "It was another thing that came out of the PayPal mafia. And it was basically -- it involved this computer technology where analysts could visualize patterns. We had this fraud problem at PayPal, and the solution was not to get computers to find fraud nor to get humans to do it. Humans couldn't do it because there was too much data. The computers couldn't do it because the fraud patterns constantly changed. And so what it turned out -- the solution involved getting the right division of labor, getting the computers to do part of the problem, getting human analysts to do the other part. And then we applied that sort of methodology to the national security context of terrorism, national security."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "So now they do work for the CIA and lots of other government --"
+   ]
+  },
+  {
+   "speaker": "Peter Thiel",
+   "paras": [
+    "For a lot of the three-letter agencies. It's incredibly powerful what you can do. A lot of the -- it's been used in counterintelligence. It's been used in the southern district of New York with a lot of the insider trading cases where you can basically map all kinds of relationships that would have never been possible before."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "Back to the Internet and where we are. Do you worry about a bubble?"
+   ]
+  },
+  {
+   "speaker": "Peter Thiel",
+   "paras": [
+    "Everybody worries about it some because that's --"
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "They've seen it."
+   ]
+  },
+  {
+   "speaker": "Peter Thiel",
+   "paras": [
+    "We saw it in the 90s and it was excruciatingly painful how it ended. The years afterward were really bad. I keep thinking it's certainly nothing as crazy as the 90s. The companies look more real. And I think that all these bubbles are psycho-social phenomena. And we don't have an Internet bubble today because the public is not involved. The IPOs are happening very late. There were 300, 400 IPOs a year in tech companies in the late 90s. There may be 20 to 40 a year happening now. It's a much smaller number and the public is just not involved. So I think -- I think you can't have a bubble without the public being involved."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "Edward Snowden."
+   ]
+  },
+  {
+   "speaker": "Peter Thiel",
+   "paras": [
+    "I think he's both a hero and a traitor."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "Hero because he exposed things we shouldn't be doing?"
+   ]
+  },
+  {
+   "speaker": "Peter Thiel",
+   "paras": [
+    "We need to have a debate about the NSA and it is a problem that there were no internal checks and that without Snowden we would never have had this debate."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "How do you want us to measure your impact?"
+   ]
+  },
+  {
+   "speaker": "Peter Thiel",
+   "paras": [
+    "That's hard to say."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "But I mean is it in fact your participation in the public debate as a public intellectual, or is it that you will in a sense support ideas that are transformative?"
+   ]
+  },
+  {
+   "speaker": "Peter Thiel",
+   "paras": [
+    "I want to work on as many of these breakthrough technology efforts as I can in the decade ahead. I think that's what's critical to our society. I don't have to be the person who is building these companies directly, but I want to help finance people, support the people who are doing this."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "And when you fail, why do you fail?"
+   ]
+  },
+  {
+   "speaker": "Peter Thiel",
+   "paras": [
+    "You fail because it's always -- it's always subtle things that go wrong. The technologies don't work. The people blow up internally. So it's the -- these are always teams; it's never just -- it's rarely an individual. It's always a team of people, and it's a high pressure cooker situation."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "What comes after the Internet?"
+   ]
+  },
+  {
+   "speaker": "Peter Thiel",
+   "paras": [
+    "Well, I think the Internet is going to keep going for quite a long time. We're nowhere near the end of the Internet. But I think the kind of thing I would like to see is us using these computational approaches in all kinds of more real-world context. The self-driving cars, we have computer technology embedded in day-to-day -- -- or turning biology into an information science, which is what the promise of genomics is. Can we apply some of these computer science techniques to domains as seemingly removed as biology? Can we develop personalized medicine where we can read your DNA and then prescribe the medicines --"
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "We know we can do all those things. It's just -- it's simply the question of how long it is going to take."
+   ]
+  },
+  {
+   "speaker": "Peter Thiel",
+   "paras": [
+    "It's a question of how long it's --"
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "-- and what combination of things will happen to create the best result."
+   ]
+  },
+  {
+   "speaker": "Peter Thiel",
+   "paras": [
+    "I think it's also a question of is it something we really want to do or not? You know, the example I always give is one out of three people at age 85 in this country has dementia, and this should be like a national health crisis. Yet, we do not have a war on Alzheimer's like we had a war on cancer in the 1970s. So I do think there is a question whether we have the will to do enough about these things."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "Finally, you're a libertarian, it is said."
+   ]
+  },
+  {
+   "speaker": "Peter Thiel",
+   "paras": [
+    "That's not inaccurate."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "Meaning what for you? Rand Paul is a libertarian."
+   ]
+  },
+  {
+   "speaker": "Peter Thiel",
+   "paras": [
+    "Well, meaning in -- meaning politically that I would be socially more liberal, fiscally more conservative, would be somewhat less interventionist on foreign policy --"
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "Less government."
+   ]
+  },
+  {
+   "speaker": "Peter Thiel",
+   "paras": [
+    "Less government in general. But philosophically, it means that I'm also somewhat more skeptical of how much politics can do. And so even though I think that Rand Paul will run and I think he will raise many important issues, at the end of the day, I always think technology matters more than politics, and that that's how we can really change our country for the better."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "When you like at ISIS -- you in terms of as you just suggested, a noninterventionist, is this a problem that we have to try to solve -- the threat of ISIS?"
+   ]
+  },
+  {
+   "speaker": "Peter Thiel",
+   "paras": [
+    "There are many organizations in world that are just as bad as ISIS that we don't do things about. There were three million people killed in the 1990s in the Congo in a crazy civil war. And so I think the --"
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "This one is not different from many of them, even though those were directed against gaining power in a state? This one seems to have more of a jihadist -- not only create an Islamic State, but also to expand it and in a sense to take on the Western world."
+   ]
+  },
+  {
+   "speaker": "Peter Thiel",
+   "paras": [
+    "That's -- that's -- that's the rhetoric. I would say --"
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "That's not true?"
+   ]
+  },
+  {
+   "speaker": "Peter Thiel",
+   "paras": [
+    "It's true, but the question is how -- there's so many other groups -- if you listen to the rhetoric in Iran, we should be bombing Iran. If we listen to the rhetoric from Russia, maybe we should be bombing Russia."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "So we shouldn't take them as such a large threat that it demands our own efforts to stop them?"
+   ]
+  },
+  {
+   "speaker": "Peter Thiel",
+   "paras": [
+    "I would say that if we're going to stop them, if we're going to intervene, we should win. We should only go to wars that we win. And that's -- and I think --"
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "And do we want to pay the price of winning?"
+   ]
+  },
+  {
+   "speaker": "Peter Thiel",
+   "paras": [
+    "And if we don't want to pay the price of winning, we shouldn't get started."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "So how does that calculus figure into how you feel about what the President should do?"
+   ]
+  },
+  {
+   "speaker": "Peter Thiel",
+   "paras": [
+    "If we're going to do it, let's go in and let's actually win."
+   ]
+  },
+  {
+   "speaker": "Ok",
+   "paras": [
+    "Yes. And if you held a gun to my head and said which way do you want to go, I would say I would be against doing anything because I don't think the American people really want to win."
+   ]
+  },
+  {
+   "speaker": "Charlie Rose",
+   "paras": [
+    "The book is called Zero to One: Notes on Startups, or How to Build the Future\", Peter Thiel with Blake Masters. Thank you. Back in a moment. Stay with us."
+   ]
+  }
+ ],
+ "method": "bs4:charlierose_dd",
+ "date_note": "date from sources file"
+}

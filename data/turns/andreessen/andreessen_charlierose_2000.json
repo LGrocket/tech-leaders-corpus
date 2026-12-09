@@ -767,7 +767,13 @@
   {
    "speaker": "Marc Andreessen",
    "paras": [
-    "Oh, it was-- >>AOL was a fine place to work. It was a fine team of people. It was a fine job. It was a fine job: What was your job? You work."
+    "Oh, it was--"
+   ]
+  },
+  {
+   "speaker": "UNATTRIBUTED (caption label debris)",
+   "paras": [
+    "AOL was a fine place to work. It was a fine team of people. It was a fine job. It was a fine job: What was your job? You work."
    ]
   },
   {
@@ -874,5 +880,5 @@
   }
  ],
  "method": "bs4:charlierose_dl_transcript",
- "note": "5 caption-debris label segments unattributed and dropped"
+ "note": "6 caption-debris label segments unattributed and dropped"
 }
