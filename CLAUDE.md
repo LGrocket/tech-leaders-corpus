@@ -175,4 +175,4 @@ sacred_apocalyptic: [god, gods, divine, salvation, apocalypse, antichrist, armag
 | 2026-12-09 | Between-speaker contrasts compare material from the same era (era window per pair). |
 | 2026-12-09 | **Interviews only.** No written texts or speeches are collected or analysed. |
 | 2026-12-09 | Storage: private repo github.com/LGrocket/tech-leaders-corpus. Push after every commit; never make it public. |
-
+| 2026-12-09 | No self-made transcriptions: do not download or transcribe YouTube/podcast audio. Use only existing text transcripts (publisher or third-party). |
