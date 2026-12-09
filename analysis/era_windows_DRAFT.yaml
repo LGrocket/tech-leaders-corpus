@@ -1,9 +1,12 @@
 # DRAFT - era-matched comparison windows (Lucas, 2026-12-09: "compare text from the same era").
 # Primary contrasts use only documents dated inside the pair's window; the full corpus is a robustness check.
 # A window runs from the later of the two speakers' first substantial long-form material to the present.
-# Windows for P2-P5 are set after their collection; Cook (2014) and Thiel (2007) within-speaker splits
-# are unaffected (they compare each speaker with himself).
+# Windows for P2, P3 and P5 are set after their collection.
 P1:
   start: '2023-01-01'   # Amodei's long-form public material begins 2023 (Dwarkesh, Aug 2023)
   end: null
   basis: Amodei earliest core 2023-08-08; earliest secondary 2024-10
+P4:
+  start: '2017-01-01'   # APPROVED by Lucas 2026-12-09 (option A)
+  end: null
+  basis: Rabois transcripts run 2017-01-10..2024-05-21; only 4.6k tokens post-2023, so the window opens at 2017

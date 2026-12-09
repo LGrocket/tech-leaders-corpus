@@ -118,4 +118,37 @@ def p_portalwiki(soup, src):
     return res
 
 
-PARSERS = {"thiel_portalwiki": p_portalwiki, "thiel_hoover": p_hoover, "thiel_charlierose": p_charlierose, "thiel_kristol": p_kristol}
+def p_stanfordlawyer(soup, src):
+    """law.stanford.edu Stanford Lawyer print Q&A: the interviewer's questions are <strong> at the start of a <p>
+    (only the first carries a 'Lemley:' prefix), followed by <br/> and the answer (first one prefixed 'Thiel:').
+    Paragraphs without a leading <strong> continue the answer. Reading starts at the first 'Lemley:' paragraph,
+    within that paragraph's parent container."""
+    from bs4 import Tag
+    first = next((p for p in soup.find_all("p") if el_text(p).startswith("Lemley:")), None)
+    if first is None:
+        raise ParseError("no 'Lemley:' paragraph")
+    ps = first.parent.find_all("p")
+    ps = ps[ps.index(first):]
+    q, a = src.get("interviewer", "Mark Lemley"), src.get("guest", "Peter Thiel")
+    turns = []
+    for p in ps:
+        if not el_text(p):
+            continue
+        lead = [c for c in p.contents if not (isinstance(c, str) and not c.strip())]
+        qparts = []
+        while lead and isinstance(lead[0], Tag) and lead[0].name in ("strong", "b"):
+            qparts.append(lead.pop(0))
+        qt = norm(" ".join(el_text(x) for x in qparts))
+        rest = BeautifulSoup("".join(str(x) for x in lead), "lxml")
+        at = el_text(rest)
+        if qt:
+            add_turn(turns, q, re.sub(r"^Lemley:\s*", "", qt))
+        if at:
+            add_turn(turns, a, re.sub(r"^Thiel:\s*", "", at))
+    if not turns:
+        raise ParseError("no turns")
+    return {"title": _title(soup, src), "date": None, "turns": turns, "method": "bs4:stanfordlawyer_bold_questions",
+            "date_note": "date from sources file"}
+
+
+PARSERS = {"thiel_stanfordlawyer": p_stanfordlawyer, "thiel_portalwiki": p_portalwiki, "thiel_hoover": p_hoover, "thiel_charlierose": p_charlierose, "thiel_kristol": p_kristol}
