@@ -40,805 +40,6 @@ docs:
   start_regex: does his own tech check
   notes: cold open + teaser clips interleaved with host intro dropped (teaser duplicates later passages); kept from first interview question
   transcript_quality: published
-- doc_id: altman_blog_2279512
-  url: https://blog.samaltman.com/2279512
-  stratum: secondary
-  genre: blog
-  venue: blog.samaltman.com
-  parser: posthaven
-  ghostwriting_risk: low
-- doc_id: altman_blog_abundant-intelligence
-  url: https://blog.samaltman.com/abundant-intelligence
-  stratum: secondary
-  genre: blog
-  venue: blog.samaltman.com
-  parser: posthaven
-  ghostwriting_risk: low
-- doc_id: altman_blog_jakub-and-szymon
-  url: https://blog.samaltman.com/jakub-and-szymon
-  stratum: secondary
-  genre: blog
-  venue: blog.samaltman.com
-  parser: posthaven
-  ghostwriting_risk: low
-- doc_id: altman_blog_the-gentle-singularity
-  url: https://blog.samaltman.com/the-gentle-singularity
-  stratum: secondary
-  genre: blog
-  venue: blog.samaltman.com
-  parser: posthaven
-  ghostwriting_risk: low
-- doc_id: altman_blog_three-observations
-  url: https://blog.samaltman.com/three-observations
-  stratum: secondary
-  genre: blog
-  venue: blog.samaltman.com
-  parser: posthaven
-  ghostwriting_risk: low
-- doc_id: altman_blog_reflections
-  url: https://blog.samaltman.com/reflections
-  stratum: secondary
-  genre: blog
-  venue: blog.samaltman.com
-  parser: posthaven
-  ghostwriting_risk: low
-- doc_id: altman_blog_what-i-wish-someone-had-told-me
-  url: https://blog.samaltman.com/what-i-wish-someone-had-told-me
-  stratum: secondary
-  genre: blog
-  venue: blog.samaltman.com
-  parser: posthaven
-  ghostwriting_risk: low
-- doc_id: altman_blog_the-strength-of-being-misunderstood
-  url: https://blog.samaltman.com/the-strength-of-being-misunderstood
-  stratum: secondary
-  genre: blog
-  venue: blog.samaltman.com
-  parser: posthaven
-  ghostwriting_risk: low
-- doc_id: altman_blog_pg-and-jessica
-  url: https://blog.samaltman.com/pg-and-jessica
-  stratum: secondary
-  genre: blog
-  venue: blog.samaltman.com
-  parser: posthaven
-  ghostwriting_risk: low
-- doc_id: altman_blog_researchers-and-founders
-  url: https://blog.samaltman.com/researchers-and-founders
-  stratum: secondary
-  genre: blog
-  venue: blog.samaltman.com
-  parser: posthaven
-  ghostwriting_risk: low
-- doc_id: altman_blog_project-covalence
-  url: https://blog.samaltman.com/project-covalence
-  stratum: secondary
-  genre: blog
-  venue: blog.samaltman.com
-  parser: posthaven
-  ghostwriting_risk: low
-- doc_id: altman_blog_idea-generation
-  url: https://blog.samaltman.com/idea-generation
-  stratum: secondary
-  genre: blog
-  venue: blog.samaltman.com
-  parser: posthaven
-  ghostwriting_risk: low
-- doc_id: altman_blog_please-fund-more-science
-  url: https://blog.samaltman.com/please-fund-more-science
-  stratum: secondary
-  genre: blog
-  venue: blog.samaltman.com
-  parser: posthaven
-  ghostwriting_risk: low
-- doc_id: altman_blog_funding-for-covid-19-projects
-  url: https://blog.samaltman.com/funding-for-covid-19-projects
-  stratum: secondary
-  genre: blog
-  venue: blog.samaltman.com
-  parser: posthaven
-  ghostwriting_risk: low
-- doc_id: altman_blog_the-virus
-  url: https://blog.samaltman.com/the-virus
-  stratum: secondary
-  genre: blog
-  venue: blog.samaltman.com
-  parser: posthaven
-  ghostwriting_risk: low
-- doc_id: altman_blog_hard-startups
-  url: https://blog.samaltman.com/hard-startups
-  stratum: secondary
-  genre: blog
-  venue: blog.samaltman.com
-  parser: posthaven
-  ghostwriting_risk: low
-- doc_id: altman_blog_how-to-invest-in-startups
-  url: https://blog.samaltman.com/how-to-invest-in-startups
-  stratum: secondary
-  genre: blog
-  venue: blog.samaltman.com
-  parser: posthaven
-  ghostwriting_risk: low
-- doc_id: altman_blog_how-to-be-successful
-  url: https://blog.samaltman.com/how-to-be-successful
-  stratum: secondary
-  genre: blog
-  venue: blog.samaltman.com
-  parser: posthaven
-  ghostwriting_risk: low
-- doc_id: altman_blog_reinforcement-learning-progress
-  url: https://blog.samaltman.com/reinforcement-learning-progress
-  stratum: secondary
-  genre: blog
-  venue: blog.samaltman.com
-  parser: posthaven
-  ghostwriting_risk: low
-- doc_id: altman_blog_us-digital-currency
-  url: https://blog.samaltman.com/us-digital-currency
-  stratum: secondary
-  genre: blog
-  venue: blog.samaltman.com
-  parser: posthaven
-  ghostwriting_risk: low
-- doc_id: altman_blog_productivity
-  url: https://blog.samaltman.com/productivity
-  stratum: secondary
-  genre: blog
-  venue: blog.samaltman.com
-  parser: posthaven
-  ghostwriting_risk: low
-- doc_id: altman_blog_a-clarification
-  url: https://blog.samaltman.com/a-clarification
-  stratum: secondary
-  genre: blog
-  venue: blog.samaltman.com
-  parser: posthaven
-  ghostwriting_risk: low
-- doc_id: altman_blog_e-pur-si-muove
-  url: https://blog.samaltman.com/e-pur-si-muove
-  stratum: secondary
-  genre: blog
-  venue: blog.samaltman.com
-  parser: posthaven
-  ghostwriting_risk: low
-- doc_id: altman_blog_the-merge
-  url: https://blog.samaltman.com/the-merge
-  stratum: secondary
-  genre: blog
-  venue: blog.samaltman.com
-  parser: posthaven
-  ghostwriting_risk: low
-- doc_id: altman_blog_american-equity
-  url: https://blog.samaltman.com/american-equity
-  stratum: secondary
-  genre: blog
-  venue: blog.samaltman.com
-  parser: posthaven
-  ghostwriting_risk: low
-- doc_id: altman_blog_the-united-slate
-  url: https://blog.samaltman.com/the-united-slate
-  stratum: secondary
-  genre: blog
-  venue: blog.samaltman.com
-  parser: posthaven
-  ghostwriting_risk: low
-- doc_id: altman_blog_quora
-  url: https://blog.samaltman.com/quora
-  stratum: secondary
-  genre: blog
-  venue: blog.samaltman.com
-  parser: posthaven
-  ghostwriting_risk: low
-- doc_id: altman_blog_tech-workers-values
-  url: https://blog.samaltman.com/tech-workers-values
-  stratum: secondary
-  genre: blog
-  venue: blog.samaltman.com
-  parser: posthaven
-  ghostwriting_risk: low
-- doc_id: altman_blog_keep-the-internet-open
-  url: https://blog.samaltman.com/keep-the-internet-open
-  stratum: secondary
-  genre: blog
-  venue: blog.samaltman.com
-  parser: posthaven
-  ghostwriting_risk: low
-- doc_id: altman_blog_greg
-  url: https://blog.samaltman.com/greg
-  stratum: secondary
-  genre: blog
-  venue: blog.samaltman.com
-  parser: posthaven
-  ghostwriting_risk: low
-- doc_id: altman_blog_what-i-heard-from-trump-supporters
-  url: https://blog.samaltman.com/what-i-heard-from-trump-supporters
-  stratum: secondary
-  genre: blog
-  venue: blog.samaltman.com
-  parser: posthaven
-  ghostwriting_risk: low
-- doc_id: altman_blog_2017-yc-annual-letter
-  url: https://blog.samaltman.com/2017-yc-annual-letter
-  stratum: secondary
-  genre: letter
-  venue: blog.samaltman.com
-  parser: posthaven
-  ghostwriting_risk: high
-  notes: YC annual letter (corporate letter)
-- doc_id: altman_blog_time-to-take-a-stand
-  url: https://blog.samaltman.com/time-to-take-a-stand
-  stratum: secondary
-  genre: blog
-  venue: blog.samaltman.com
-  parser: posthaven
-  ghostwriting_risk: low
-- doc_id: altman_blog_affordable-care
-  url: https://blog.samaltman.com/affordable-care
-  stratum: secondary
-  genre: blog
-  venue: blog.samaltman.com
-  parser: posthaven
-  ghostwriting_risk: low
-- doc_id: altman_blog_the-2016-election
-  url: https://blog.samaltman.com/the-2016-election
-  stratum: secondary
-  genre: blog
-  venue: blog.samaltman.com
-  parser: posthaven
-  ghostwriting_risk: low
-- doc_id: altman_blog_1-dollars-million-voteplz-sweepstakes
-  url: https://blog.samaltman.com/1-dollars-million-voteplz-sweepstakes
-  stratum: secondary
-  genre: blog
-  venue: blog.samaltman.com
-  parser: posthaven
-  ghostwriting_risk: low
-- doc_id: altman_blog_dont-read-the-comments
-  url: https://blog.samaltman.com/dont-read-the-comments
-  stratum: secondary
-  genre: blog
-  venue: blog.samaltman.com
-  parser: posthaven
-  ghostwriting_risk: low
-- doc_id: altman_blog_trump
-  url: https://blog.samaltman.com/trump
-  stratum: secondary
-  genre: blog
-  venue: blog.samaltman.com
-  parser: posthaven
-  ghostwriting_risk: low
-- doc_id: altman_blog_were-in-a-bubble
-  url: https://blog.samaltman.com/were-in-a-bubble
-  stratum: secondary
-  genre: blog
-  venue: blog.samaltman.com
-  parser: posthaven
-  ghostwriting_risk: low
-- doc_id: altman_blog_housing-in-the-bay-area
-  url: https://blog.samaltman.com/housing-in-the-bay-area
-  stratum: secondary
-  genre: blog
-  venue: blog.samaltman.com
-  parser: posthaven
-  ghostwriting_risk: low
-- doc_id: altman_blog_cruise
-  url: https://blog.samaltman.com/cruise
-  stratum: secondary
-  genre: blog
-  venue: blog.samaltman.com
-  parser: posthaven
-  ghostwriting_risk: low
-- doc_id: altman_blog_asana
-  url: https://blog.samaltman.com/asana
-  stratum: secondary
-  genre: blog
-  venue: blog.samaltman.com
-  parser: posthaven
-  ghostwriting_risk: low
-- doc_id: altman_blog_hard-tech-is-back
-  url: https://blog.samaltman.com/hard-tech-is-back
-  stratum: secondary
-  genre: blog
-  venue: blog.samaltman.com
-  parser: posthaven
-  ghostwriting_risk: low
-- doc_id: altman_blog_before-growth
-  url: https://blog.samaltman.com/before-growth
-  stratum: secondary
-  genre: blog
-  venue: blog.samaltman.com
-  parser: posthaven
-  ghostwriting_risk: low
-- doc_id: altman_blog_the-tech-bust-of-2015
-  url: https://blog.samaltman.com/the-tech-bust-of-2015
-  stratum: secondary
-  genre: blog
-  venue: blog.samaltman.com
-  parser: posthaven
-  ghostwriting_risk: low
-- doc_id: altman_blog_airbnb-and-san-francisco
-  url: https://blog.samaltman.com/airbnb-and-san-francisco
-  stratum: secondary
-  genre: blog
-  venue: blog.samaltman.com
-  parser: posthaven
-  ghostwriting_risk: low
-- doc_id: altman_blog_unit-economics
-  url: https://blog.samaltman.com/unit-economics
-  stratum: secondary
-  genre: blog
-  venue: blog.samaltman.com
-  parser: posthaven
-  ghostwriting_risk: low
-- doc_id: altman_blog_financial-misstatements
-  url: https://blog.samaltman.com/financial-misstatements
-  stratum: secondary
-  genre: blog
-  venue: blog.samaltman.com
-  parser: posthaven
-  ghostwriting_risk: low
-- doc_id: altman_blog_the-post-yc-slump
-  url: https://blog.samaltman.com/the-post-yc-slump
-  stratum: secondary
-  genre: blog
-  venue: blog.samaltman.com
-  parser: posthaven
-  ghostwriting_risk: low
-- doc_id: altman_blog_the-us-digital-service
-  url: https://blog.samaltman.com/the-us-digital-service
-  stratum: secondary
-  genre: blog
-  venue: blog.samaltman.com
-  parser: posthaven
-  ghostwriting_risk: low
-- doc_id: altman_blog_projects-and-companies
-  url: https://blog.samaltman.com/projects-and-companies
-  stratum: secondary
-  genre: blog
-  venue: blog.samaltman.com
-  parser: posthaven
-  ghostwriting_risk: low
-- doc_id: altman_blog_energy
-  url: https://blog.samaltman.com/energy
-  stratum: secondary
-  genre: blog
-  venue: blog.samaltman.com
-  parser: posthaven
-  ghostwriting_risk: low
-- doc_id: altman_blog_the-days-are-long-but-the-decades-are-short
-  url: https://blog.samaltman.com/the-days-are-long-but-the-decades-are-short
-  stratum: secondary
-  genre: blog
-  venue: blog.samaltman.com
-  parser: posthaven
-  ghostwriting_risk: low
-- doc_id: altman_blog_bubble-talk
-  url: https://blog.samaltman.com/bubble-talk
-  stratum: secondary
-  genre: blog
-  venue: blog.samaltman.com
-  parser: posthaven
-  ghostwriting_risk: low
-- doc_id: altman_blog_technology-predictions
-  url: https://blog.samaltman.com/technology-predictions
-  stratum: secondary
-  genre: blog
-  venue: blog.samaltman.com
-  parser: posthaven
-  ghostwriting_risk: low
-- doc_id: altman_blog_machine-intelligence-part-2
-  url: https://blog.samaltman.com/machine-intelligence-part-2
-  stratum: secondary
-  genre: blog
-  venue: blog.samaltman.com
-  parser: posthaven
-  ghostwriting_risk: low
-- doc_id: altman_blog_machine-intelligence-part-1
-  url: https://blog.samaltman.com/machine-intelligence-part-1
-  stratum: secondary
-  genre: blog
-  venue: blog.samaltman.com
-  parser: posthaven
-  ghostwriting_risk: low
-- doc_id: altman_blog_startup-advice-briefly
-  url: https://blog.samaltman.com/startup-advice-briefly
-  stratum: secondary
-  genre: blog
-  venue: blog.samaltman.com
-  parser: posthaven
-  ghostwriting_risk: low
-- doc_id: altman_blog_the-software-revolution
-  url: https://blog.samaltman.com/the-software-revolution
-  stratum: secondary
-  genre: blog
-  venue: blog.samaltman.com
-  parser: posthaven
-  ghostwriting_risk: low
-- doc_id: altman_blog_china
-  url: https://blog.samaltman.com/china
-  stratum: secondary
-  genre: blog
-  venue: blog.samaltman.com
-  parser: posthaven
-  ghostwriting_risk: low
-- doc_id: altman_blog_farmlogs
-  url: https://blog.samaltman.com/farmlogs
-  stratum: secondary
-  genre: blog
-  venue: blog.samaltman.com
-  parser: posthaven
-  ghostwriting_risk: low
-- doc_id: altman_blog_policy-for-growth-and-innovation
-  url: https://blog.samaltman.com/policy-for-growth-and-innovation
-  stratum: secondary
-  genre: blog
-  venue: blog.samaltman.com
-  parser: posthaven
-  ghostwriting_risk: low
-- doc_id: altman_blog_a-new-team-at-reddit
-  url: https://blog.samaltman.com/a-new-team-at-reddit
-  stratum: secondary
-  genre: blog
-  venue: blog.samaltman.com
-  parser: posthaven
-  ghostwriting_risk: low
-- doc_id: altman_blog_a-question
-  url: https://blog.samaltman.com/a-question
-  stratum: secondary
-  genre: blog
-  venue: blog.samaltman.com
-  parser: posthaven
-  ghostwriting_risk: low
-- doc_id: altman_blog_board-members
-  url: https://blog.samaltman.com/board-members
-  stratum: secondary
-  genre: blog
-  venue: blog.samaltman.com
-  parser: posthaven
-  ghostwriting_risk: low
-- doc_id: altman_blog_why-silicon-valley-works
-  url: https://blog.samaltman.com/why-silicon-valley-works
-  stratum: secondary
-  genre: blog
-  venue: blog.samaltman.com
-  parser: posthaven
-  ghostwriting_risk: low
-- doc_id: altman_blog_reddit
-  url: https://blog.samaltman.com/reddit
-  stratum: secondary
-  genre: blog
-  venue: blog.samaltman.com
-  parser: posthaven
-  ghostwriting_risk: low
-- doc_id: altman_blog_applying-to-yc
-  url: https://blog.samaltman.com/applying-to-yc
-  stratum: secondary
-  genre: blog
-  venue: blog.samaltman.com
-  parser: posthaven
-  ghostwriting_risk: low
-- doc_id: altman_blog_stupid-apps-and-changing-the-world
-  url: https://blog.samaltman.com/stupid-apps-and-changing-the-world
-  stratum: secondary
-  genre: blog
-  venue: blog.samaltman.com
-  parser: posthaven
-  ghostwriting_risk: low
-- doc_id: altman_blog_uber-vs-car-ownership
-  url: https://blog.samaltman.com/uber-vs-car-ownership
-  stratum: secondary
-  genre: blog
-  venue: blog.samaltman.com
-  parser: posthaven
-  ghostwriting_risk: low
-- doc_id: altman_blog_black-swan-seed-rounds
-  url: https://blog.samaltman.com/black-swan-seed-rounds
-  stratum: secondary
-  genre: blog
-  venue: blog.samaltman.com
-  parser: posthaven
-  ghostwriting_risk: low
-- doc_id: altman_blog_net-neutrality
-  url: https://blog.samaltman.com/net-neutrality
-  stratum: secondary
-  genre: blog
-  venue: blog.samaltman.com
-  parser: posthaven
-  ghostwriting_risk: low
-- doc_id: altman_blog_the-economy
-  url: https://blog.samaltman.com/the-economy
-  stratum: secondary
-  genre: blog
-  venue: blog.samaltman.com
-  parser: posthaven
-  ghostwriting_risk: low
-- doc_id: altman_blog_you-and-your-research
-  url: https://blog.samaltman.com/you-and-your-research
-  stratum: secondary
-  genre: blog
-  venue: blog.samaltman.com
-  parser: posthaven
-  ghostwriting_risk: low
-- doc_id: altman_blog_valuations
-  url: https://blog.samaltman.com/valuations
-  stratum: secondary
-  genre: blog
-  venue: blog.samaltman.com
-  parser: posthaven
-  ghostwriting_risk: low
-- doc_id: altman_blog_founder-depression
-  url: https://blog.samaltman.com/founder-depression
-  stratum: secondary
-  genre: blog
-  venue: blog.samaltman.com
-  parser: posthaven
-  ghostwriting_risk: low
-- doc_id: altman_blog_bitcoin-price-pressure
-  url: https://blog.samaltman.com/bitcoin-price-pressure
-  stratum: secondary
-  genre: blog
-  venue: blog.samaltman.com
-  parser: posthaven
-  ghostwriting_risk: low
-- doc_id: altman_blog_employee-equity
-  url: https://blog.samaltman.com/employee-equity
-  stratum: secondary
-  genre: blog
-  venue: blog.samaltman.com
-  parser: posthaven
-  ghostwriting_risk: low
-- doc_id: altman_blog_the-worst-part-of-yc
-  url: https://blog.samaltman.com/the-worst-part-of-yc
-  stratum: secondary
-  genre: blog
-  venue: blog.samaltman.com
-  parser: posthaven
-  ghostwriting_risk: low
-- doc_id: altman_blog_startups-role-models-risk-and-y-combinator
-  url: https://blog.samaltman.com/startups-role-models-risk-and-y-combinator
-  stratum: secondary
-  genre: blog
-  venue: blog.samaltman.com
-  parser: posthaven
-  ghostwriting_risk: low
-- doc_id: altman_blog_what-ive-learned-from-female-founders-so-far
-  url: https://blog.samaltman.com/what-ive-learned-from-female-founders-so-far
-  stratum: secondary
-  genre: blog
-  venue: blog.samaltman.com
-  parser: posthaven
-  ghostwriting_risk: low
-- doc_id: altman_blog_new-rfs-breakthrough-technologies
-  url: https://blog.samaltman.com/new-rfs-breakthrough-technologies
-  stratum: secondary
-  genre: blog
-  venue: blog.samaltman.com
-  parser: posthaven
-  ghostwriting_risk: low
-- doc_id: altman_blog_the-founder-visa-again
-  url: https://blog.samaltman.com/the-founder-visa-again
-  stratum: secondary
-  genre: blog
-  venue: blog.samaltman.com
-  parser: posthaven
-  ghostwriting_risk: low
-- doc_id: altman_blog_fundraising-mistakes-founder-make
-  url: https://blog.samaltman.com/fundraising-mistakes-founder-make
-  stratum: secondary
-  genre: blog
-  venue: blog.samaltman.com
-  parser: posthaven
-  ghostwriting_risk: low
-- doc_id: altman_blog_ai
-  url: https://blog.samaltman.com/ai
-  stratum: secondary
-  genre: blog
-  venue: blog.samaltman.com
-  parser: posthaven
-  ghostwriting_risk: low
-- doc_id: altman_blog_the-engineer-crunch
-  url: https://blog.samaltman.com/the-engineer-crunch
-  stratum: secondary
-  genre: blog
-  venue: blog.samaltman.com
-  parser: posthaven
-  ghostwriting_risk: low
-- doc_id: altman_blog_anonymity
-  url: https://blog.samaltman.com/anonymity
-  stratum: secondary
-  genre: blog
-  venue: blog.samaltman.com
-  parser: posthaven
-  ghostwriting_risk: low
-- doc_id: altman_blog_technology-and-wealth-inequality
-  url: https://blog.samaltman.com/technology-and-wealth-inequality
-  stratum: secondary
-  genre: blog
-  venue: blog.samaltman.com
-  parser: posthaven
-  ghostwriting_risk: low
-- doc_id: altman_blog_value-is-created-by-doing
-  url: https://blog.samaltman.com/value-is-created-by-doing
-  stratum: secondary
-  genre: blog
-  venue: blog.samaltman.com
-  parser: posthaven
-  ghostwriting_risk: low
-- doc_id: altman_blog_super-successful-companies
-  url: https://blog.samaltman.com/super-successful-companies
-  stratum: secondary
-  genre: blog
-  venue: blog.samaltman.com
-  parser: posthaven
-  ghostwriting_risk: low
-- doc_id: altman_blog_h5n1
-  url: https://blog.samaltman.com/h5n1
-  stratum: secondary
-  genre: blog
-  venue: blog.samaltman.com
-  parser: posthaven
-  ghostwriting_risk: low
-- doc_id: altman_blog_employee-retention
-  url: https://blog.samaltman.com/employee-retention
-  stratum: secondary
-  genre: blog
-  venue: blog.samaltman.com
-  parser: posthaven
-  ghostwriting_risk: low
-- doc_id: altman_blog_the-only-way-to-grow-huge
-  url: https://blog.samaltman.com/the-only-way-to-grow-huge
-  stratum: secondary
-  genre: blog
-  venue: blog.samaltman.com
-  parser: posthaven
-  ghostwriting_risk: low
-- doc_id: altman_blog_thoughts-on-bitcoin
-  url: https://blog.samaltman.com/thoughts-on-bitcoin
-  stratum: secondary
-  genre: blog
-  venue: blog.samaltman.com
-  parser: posthaven
-  ghostwriting_risk: low
-- doc_id: altman_blog_non-technical-founder-learn-to-hack
-  url: https://blog.samaltman.com/non-technical-founder-learn-to-hack
-  stratum: secondary
-  genre: blog
-  venue: blog.samaltman.com
-  parser: posthaven
-  ghostwriting_risk: low
-- doc_id: altman_blog_the-separation-of-advice-and-money
-  url: https://blog.samaltman.com/the-separation-of-advice-and-money
-  stratum: secondary
-  genre: blog
-  venue: blog.samaltman.com
-  parser: posthaven
-  ghostwriting_risk: low
-- doc_id: altman_blog_what-to-do-if-a-bubble-is-starting
-  url: https://blog.samaltman.com/what-to-do-if-a-bubble-is-starting
-  stratum: secondary
-  genre: blog
-  venue: blog.samaltman.com
-  parser: posthaven
-  ghostwriting_risk: low
-- doc_id: altman_blog_how-to-hire
-  url: https://blog.samaltman.com/how-to-hire
-  stratum: secondary
-  genre: blog
-  venue: blog.samaltman.com
-  parser: posthaven
-  ghostwriting_risk: low
-- doc_id: altman_blog_electrons-and-atoms
-  url: https://blog.samaltman.com/electrons-and-atoms
-  stratum: secondary
-  genre: blog
-  venue: blog.samaltman.com
-  parser: posthaven
-  ghostwriting_risk: low
-- doc_id: altman_blog_how-things-get-done
-  url: https://blog.samaltman.com/how-things-get-done
-  stratum: secondary
-  genre: blog
-  venue: blog.samaltman.com
-  parser: posthaven
-  ghostwriting_risk: low
-- doc_id: altman_blog_advice-for-ambitious-19-year-olds
-  url: https://blog.samaltman.com/advice-for-ambitious-19-year-olds
-  stratum: secondary
-  genre: blog
-  venue: blog.samaltman.com
-  parser: posthaven
-  ghostwriting_risk: low
-- doc_id: altman_blog_what-happened-to-innovation-1
-  url: https://blog.samaltman.com/what-happened-to-innovation-1
-  stratum: secondary
-  genre: blog
-  venue: blog.samaltman.com
-  parser: posthaven
-  ghostwriting_risk: low
-- doc_id: altman_blog_premature-optimization
-  url: https://blog.samaltman.com/premature-optimization
-  stratum: secondary
-  genre: blog
-  venue: blog.samaltman.com
-  parser: posthaven
-  ghostwriting_risk: low
-- doc_id: altman_blog_party-rounds
-  url: https://blog.samaltman.com/party-rounds
-  stratum: secondary
-  genre: blog
-  venue: blog.samaltman.com
-  parser: posthaven
-  ghostwriting_risk: low
-- doc_id: altman_blog_rickover
-  url: https://blog.samaltman.com/rickover
-  stratum: secondary
-  genre: blog
-  venue: blog.samaltman.com
-  parser: posthaven
-  ghostwriting_risk: low
-- doc_id: altman_blog_a-founder-friendly-term-sheet
-  url: https://blog.samaltman.com/a-founder-friendly-term-sheet
-  stratum: secondary
-  genre: blog
-  venue: blog.samaltman.com
-  parser: posthaven
-  ghostwriting_risk: low
-- doc_id: altman_blog_startup-advice
-  url: https://blog.samaltman.com/startup-advice
-  stratum: secondary
-  genre: blog
-  venue: blog.samaltman.com
-  parser: posthaven
-  ghostwriting_risk: low
-- doc_id: altman_blog_by-endurance-we-conquer
-  url: https://blog.samaltman.com/by-endurance-we-conquer
-  stratum: secondary
-  genre: blog
-  venue: blog.samaltman.com
-  parser: posthaven
-  ghostwriting_risk: low
-- doc_id: altman_blog_upside-risk
-  url: https://blog.samaltman.com/upside-risk
-  stratum: secondary
-  genre: blog
-  venue: blog.samaltman.com
-  parser: posthaven
-  ghostwriting_risk: low
-- doc_id: altman_blog_software-to-avoid-the-software-people
-  url: https://blog.samaltman.com/software-to-avoid-the-software-people
-  stratum: secondary
-  genre: blog
-  venue: blog.samaltman.com
-  parser: posthaven
-  ghostwriting_risk: low
-- doc_id: altman_blog_more-interesting-dinner-conversations
-  url: https://blog.samaltman.com/more-interesting-dinner-conversations
-  stratum: secondary
-  genre: blog
-  venue: blog.samaltman.com
-  parser: posthaven
-  ghostwriting_risk: low
-- doc_id: altman_blog_aliens
-  url: https://blog.samaltman.com/aliens
-  stratum: secondary
-  genre: blog
-  venue: blog.samaltman.com
-  parser: posthaven
-  ghostwriting_risk: low
-- doc_id: altman_blog_successful-people
-  url: https://blog.samaltman.com/successful-people
-  stratum: secondary
-  genre: blog
-  venue: blog.samaltman.com
-  parser: posthaven
-  ghostwriting_risk: low
-- doc_id: altman_blog_growth-and-government
-  url: https://blog.samaltman.com/growth-and-government
-  stratum: secondary
-  genre: blog
-  venue: blog.samaltman.com
-  parser: posthaven
-  ghostwriting_risk: low
 - doc_id: altman_yc_mastersofscale_uncut
   url: https://www.ycombinator.com/blog/uncut-interview-with-sam-altman-on-masters-of-scale/
   stratum: core
@@ -877,30 +78,6 @@ docs:
   transcript_quality: published
   notes: raw is the publisher's WebVTT caption file linked from https://stripe.com/sessions/2026/a-conversation-with-sam-altman ; captions carry anonymous voice IDs <v 0>/<v 1>; mapping 1=Altman set by
     hand (voice 0 opens the event as host, voice 1 replies 'It's a busy week, but I'm happy to be here') (confirmed by Lucas 2026-12-09); date = uploadDate in the session page VideoObject JSON-LD
-- doc_id: altman_essay_startup_playbook
-  url: https://playbook.samaltman.com/
-  stratum: secondary
-  genre: essay
-  venue: playbook.samaltman.com
-  parser: selector
-  selector: div.container-content
-  date: '2015-11-05'
-  ghostwriting_risk: low
-  notes: page undated; date = earliest dated reference (Hacker News item 10514729, 5 Nov 2015; YC blog announcement 6 Nov 2015)
-- doc_id: altman_essay_moores_law_for_everything
-  url: https://moores.samaltman.com/
-  stratum: secondary
-  genre: essay
-  venue: moores.samaltman.com
-  parser: trafilatura
-  ghostwriting_risk: low
-- doc_id: altman_essay_the_intelligence_age
-  url: https://ia.samaltman.com/
-  stratum: secondary
-  genre: essay
-  venue: ia.samaltman.com
-  parser: trafilatura
-  ghostwriting_risk: low
 - doc_id: altman_sj_openai_podcast_ep1
   url: https://singjupost.com/transcript-sam-altman-on-agi-gpt-5-and-whats-next-the-openai-podcast-ep-1/
   stratum: core
@@ -1044,3 +221,354 @@ dropped:
 - doc_id: altman_blog_join-the-yc-software-team
   url: https://blog.samaltman.com/join-the-yc-software-team
   reason: product/company/recruiting announcement (corporate PR); dropped by Lucas 2026-12-09
+- doc_id: altman_blog_2279512
+  url: https://blog.samaltman.com/2279512
+  reason: written text (essay/blog/letter); study restricted to interviews by Lucas 2026-12-09; recoverable from git commit 34ce061
+- doc_id: altman_blog_abundant-intelligence
+  url: https://blog.samaltman.com/abundant-intelligence
+  reason: written text (essay/blog/letter); study restricted to interviews by Lucas 2026-12-09; recoverable from git commit 34ce061
+- doc_id: altman_blog_jakub-and-szymon
+  url: https://blog.samaltman.com/jakub-and-szymon
+  reason: written text (essay/blog/letter); study restricted to interviews by Lucas 2026-12-09; recoverable from git commit 34ce061
+- doc_id: altman_blog_the-gentle-singularity
+  url: https://blog.samaltman.com/the-gentle-singularity
+  reason: written text (essay/blog/letter); study restricted to interviews by Lucas 2026-12-09; recoverable from git commit 34ce061
+- doc_id: altman_blog_three-observations
+  url: https://blog.samaltman.com/three-observations
+  reason: written text (essay/blog/letter); study restricted to interviews by Lucas 2026-12-09; recoverable from git commit 34ce061
+- doc_id: altman_blog_reflections
+  url: https://blog.samaltman.com/reflections
+  reason: written text (essay/blog/letter); study restricted to interviews by Lucas 2026-12-09; recoverable from git commit 34ce061
+- doc_id: altman_blog_what-i-wish-someone-had-told-me
+  url: https://blog.samaltman.com/what-i-wish-someone-had-told-me
+  reason: written text (essay/blog/letter); study restricted to interviews by Lucas 2026-12-09; recoverable from git commit 34ce061
+- doc_id: altman_blog_the-strength-of-being-misunderstood
+  url: https://blog.samaltman.com/the-strength-of-being-misunderstood
+  reason: written text (essay/blog/letter); study restricted to interviews by Lucas 2026-12-09; recoverable from git commit 34ce061
+- doc_id: altman_blog_pg-and-jessica
+  url: https://blog.samaltman.com/pg-and-jessica
+  reason: written text (essay/blog/letter); study restricted to interviews by Lucas 2026-12-09; recoverable from git commit 34ce061
+- doc_id: altman_blog_researchers-and-founders
+  url: https://blog.samaltman.com/researchers-and-founders
+  reason: written text (essay/blog/letter); study restricted to interviews by Lucas 2026-12-09; recoverable from git commit 34ce061
+- doc_id: altman_blog_project-covalence
+  url: https://blog.samaltman.com/project-covalence
+  reason: written text (essay/blog/letter); study restricted to interviews by Lucas 2026-12-09; recoverable from git commit 34ce061
+- doc_id: altman_blog_idea-generation
+  url: https://blog.samaltman.com/idea-generation
+  reason: written text (essay/blog/letter); study restricted to interviews by Lucas 2026-12-09; recoverable from git commit 34ce061
+- doc_id: altman_blog_please-fund-more-science
+  url: https://blog.samaltman.com/please-fund-more-science
+  reason: written text (essay/blog/letter); study restricted to interviews by Lucas 2026-12-09; recoverable from git commit 34ce061
+- doc_id: altman_blog_funding-for-covid-19-projects
+  url: https://blog.samaltman.com/funding-for-covid-19-projects
+  reason: written text (essay/blog/letter); study restricted to interviews by Lucas 2026-12-09; recoverable from git commit 34ce061
+- doc_id: altman_blog_the-virus
+  url: https://blog.samaltman.com/the-virus
+  reason: written text (essay/blog/letter); study restricted to interviews by Lucas 2026-12-09; recoverable from git commit 34ce061
+- doc_id: altman_blog_hard-startups
+  url: https://blog.samaltman.com/hard-startups
+  reason: written text (essay/blog/letter); study restricted to interviews by Lucas 2026-12-09; recoverable from git commit 34ce061
+- doc_id: altman_blog_how-to-invest-in-startups
+  url: https://blog.samaltman.com/how-to-invest-in-startups
+  reason: written text (essay/blog/letter); study restricted to interviews by Lucas 2026-12-09; recoverable from git commit 34ce061
+- doc_id: altman_blog_how-to-be-successful
+  url: https://blog.samaltman.com/how-to-be-successful
+  reason: written text (essay/blog/letter); study restricted to interviews by Lucas 2026-12-09; recoverable from git commit 34ce061
+- doc_id: altman_blog_reinforcement-learning-progress
+  url: https://blog.samaltman.com/reinforcement-learning-progress
+  reason: written text (essay/blog/letter); study restricted to interviews by Lucas 2026-12-09; recoverable from git commit 34ce061
+- doc_id: altman_blog_us-digital-currency
+  url: https://blog.samaltman.com/us-digital-currency
+  reason: written text (essay/blog/letter); study restricted to interviews by Lucas 2026-12-09; recoverable from git commit 34ce061
+- doc_id: altman_blog_productivity
+  url: https://blog.samaltman.com/productivity
+  reason: written text (essay/blog/letter); study restricted to interviews by Lucas 2026-12-09; recoverable from git commit 34ce061
+- doc_id: altman_blog_a-clarification
+  url: https://blog.samaltman.com/a-clarification
+  reason: written text (essay/blog/letter); study restricted to interviews by Lucas 2026-12-09; recoverable from git commit 34ce061
+- doc_id: altman_blog_e-pur-si-muove
+  url: https://blog.samaltman.com/e-pur-si-muove
+  reason: written text (essay/blog/letter); study restricted to interviews by Lucas 2026-12-09; recoverable from git commit 34ce061
+- doc_id: altman_blog_the-merge
+  url: https://blog.samaltman.com/the-merge
+  reason: written text (essay/blog/letter); study restricted to interviews by Lucas 2026-12-09; recoverable from git commit 34ce061
+- doc_id: altman_blog_american-equity
+  url: https://blog.samaltman.com/american-equity
+  reason: written text (essay/blog/letter); study restricted to interviews by Lucas 2026-12-09; recoverable from git commit 34ce061
+- doc_id: altman_blog_the-united-slate
+  url: https://blog.samaltman.com/the-united-slate
+  reason: written text (essay/blog/letter); study restricted to interviews by Lucas 2026-12-09; recoverable from git commit 34ce061
+- doc_id: altman_blog_quora
+  url: https://blog.samaltman.com/quora
+  reason: written text (essay/blog/letter); study restricted to interviews by Lucas 2026-12-09; recoverable from git commit 34ce061
+- doc_id: altman_blog_tech-workers-values
+  url: https://blog.samaltman.com/tech-workers-values
+  reason: written text (essay/blog/letter); study restricted to interviews by Lucas 2026-12-09; recoverable from git commit 34ce061
+- doc_id: altman_blog_keep-the-internet-open
+  url: https://blog.samaltman.com/keep-the-internet-open
+  reason: written text (essay/blog/letter); study restricted to interviews by Lucas 2026-12-09; recoverable from git commit 34ce061
+- doc_id: altman_blog_greg
+  url: https://blog.samaltman.com/greg
+  reason: written text (essay/blog/letter); study restricted to interviews by Lucas 2026-12-09; recoverable from git commit 34ce061
+- doc_id: altman_blog_what-i-heard-from-trump-supporters
+  url: https://blog.samaltman.com/what-i-heard-from-trump-supporters
+  reason: written text (essay/blog/letter); study restricted to interviews by Lucas 2026-12-09; recoverable from git commit 34ce061
+- doc_id: altman_blog_2017-yc-annual-letter
+  url: https://blog.samaltman.com/2017-yc-annual-letter
+  reason: written text (essay/blog/letter); study restricted to interviews by Lucas 2026-12-09; recoverable from git commit 34ce061
+- doc_id: altman_blog_time-to-take-a-stand
+  url: https://blog.samaltman.com/time-to-take-a-stand
+  reason: written text (essay/blog/letter); study restricted to interviews by Lucas 2026-12-09; recoverable from git commit 34ce061
+- doc_id: altman_blog_affordable-care
+  url: https://blog.samaltman.com/affordable-care
+  reason: written text (essay/blog/letter); study restricted to interviews by Lucas 2026-12-09; recoverable from git commit 34ce061
+- doc_id: altman_blog_the-2016-election
+  url: https://blog.samaltman.com/the-2016-election
+  reason: written text (essay/blog/letter); study restricted to interviews by Lucas 2026-12-09; recoverable from git commit 34ce061
+- doc_id: altman_blog_1-dollars-million-voteplz-sweepstakes
+  url: https://blog.samaltman.com/1-dollars-million-voteplz-sweepstakes
+  reason: written text (essay/blog/letter); study restricted to interviews by Lucas 2026-12-09; recoverable from git commit 34ce061
+- doc_id: altman_blog_dont-read-the-comments
+  url: https://blog.samaltman.com/dont-read-the-comments
+  reason: written text (essay/blog/letter); study restricted to interviews by Lucas 2026-12-09; recoverable from git commit 34ce061
+- doc_id: altman_blog_trump
+  url: https://blog.samaltman.com/trump
+  reason: written text (essay/blog/letter); study restricted to interviews by Lucas 2026-12-09; recoverable from git commit 34ce061
+- doc_id: altman_blog_were-in-a-bubble
+  url: https://blog.samaltman.com/were-in-a-bubble
+  reason: written text (essay/blog/letter); study restricted to interviews by Lucas 2026-12-09; recoverable from git commit 34ce061
+- doc_id: altman_blog_housing-in-the-bay-area
+  url: https://blog.samaltman.com/housing-in-the-bay-area
+  reason: written text (essay/blog/letter); study restricted to interviews by Lucas 2026-12-09; recoverable from git commit 34ce061
+- doc_id: altman_blog_cruise
+  url: https://blog.samaltman.com/cruise
+  reason: written text (essay/blog/letter); study restricted to interviews by Lucas 2026-12-09; recoverable from git commit 34ce061
+- doc_id: altman_blog_asana
+  url: https://blog.samaltman.com/asana
+  reason: written text (essay/blog/letter); study restricted to interviews by Lucas 2026-12-09; recoverable from git commit 34ce061
+- doc_id: altman_blog_hard-tech-is-back
+  url: https://blog.samaltman.com/hard-tech-is-back
+  reason: written text (essay/blog/letter); study restricted to interviews by Lucas 2026-12-09; recoverable from git commit 34ce061
+- doc_id: altman_blog_before-growth
+  url: https://blog.samaltman.com/before-growth
+  reason: written text (essay/blog/letter); study restricted to interviews by Lucas 2026-12-09; recoverable from git commit 34ce061
+- doc_id: altman_blog_the-tech-bust-of-2015
+  url: https://blog.samaltman.com/the-tech-bust-of-2015
+  reason: written text (essay/blog/letter); study restricted to interviews by Lucas 2026-12-09; recoverable from git commit 34ce061
+- doc_id: altman_blog_airbnb-and-san-francisco
+  url: https://blog.samaltman.com/airbnb-and-san-francisco
+  reason: written text (essay/blog/letter); study restricted to interviews by Lucas 2026-12-09; recoverable from git commit 34ce061
+- doc_id: altman_blog_unit-economics
+  url: https://blog.samaltman.com/unit-economics
+  reason: written text (essay/blog/letter); study restricted to interviews by Lucas 2026-12-09; recoverable from git commit 34ce061
+- doc_id: altman_blog_financial-misstatements
+  url: https://blog.samaltman.com/financial-misstatements
+  reason: written text (essay/blog/letter); study restricted to interviews by Lucas 2026-12-09; recoverable from git commit 34ce061
+- doc_id: altman_blog_the-post-yc-slump
+  url: https://blog.samaltman.com/the-post-yc-slump
+  reason: written text (essay/blog/letter); study restricted to interviews by Lucas 2026-12-09; recoverable from git commit 34ce061
+- doc_id: altman_blog_the-us-digital-service
+  url: https://blog.samaltman.com/the-us-digital-service
+  reason: written text (essay/blog/letter); study restricted to interviews by Lucas 2026-12-09; recoverable from git commit 34ce061
+- doc_id: altman_blog_projects-and-companies
+  url: https://blog.samaltman.com/projects-and-companies
+  reason: written text (essay/blog/letter); study restricted to interviews by Lucas 2026-12-09; recoverable from git commit 34ce061
+- doc_id: altman_blog_energy
+  url: https://blog.samaltman.com/energy
+  reason: written text (essay/blog/letter); study restricted to interviews by Lucas 2026-12-09; recoverable from git commit 34ce061
+- doc_id: altman_blog_the-days-are-long-but-the-decades-are-short
+  url: https://blog.samaltman.com/the-days-are-long-but-the-decades-are-short
+  reason: written text (essay/blog/letter); study restricted to interviews by Lucas 2026-12-09; recoverable from git commit 34ce061
+- doc_id: altman_blog_bubble-talk
+  url: https://blog.samaltman.com/bubble-talk
+  reason: written text (essay/blog/letter); study restricted to interviews by Lucas 2026-12-09; recoverable from git commit 34ce061
+- doc_id: altman_blog_technology-predictions
+  url: https://blog.samaltman.com/technology-predictions
+  reason: written text (essay/blog/letter); study restricted to interviews by Lucas 2026-12-09; recoverable from git commit 34ce061
+- doc_id: altman_blog_machine-intelligence-part-2
+  url: https://blog.samaltman.com/machine-intelligence-part-2
+  reason: written text (essay/blog/letter); study restricted to interviews by Lucas 2026-12-09; recoverable from git commit 34ce061
+- doc_id: altman_blog_machine-intelligence-part-1
+  url: https://blog.samaltman.com/machine-intelligence-part-1
+  reason: written text (essay/blog/letter); study restricted to interviews by Lucas 2026-12-09; recoverable from git commit 34ce061
+- doc_id: altman_blog_startup-advice-briefly
+  url: https://blog.samaltman.com/startup-advice-briefly
+  reason: written text (essay/blog/letter); study restricted to interviews by Lucas 2026-12-09; recoverable from git commit 34ce061
+- doc_id: altman_blog_the-software-revolution
+  url: https://blog.samaltman.com/the-software-revolution
+  reason: written text (essay/blog/letter); study restricted to interviews by Lucas 2026-12-09; recoverable from git commit 34ce061
+- doc_id: altman_blog_china
+  url: https://blog.samaltman.com/china
+  reason: written text (essay/blog/letter); study restricted to interviews by Lucas 2026-12-09; recoverable from git commit 34ce061
+- doc_id: altman_blog_farmlogs
+  url: https://blog.samaltman.com/farmlogs
+  reason: written text (essay/blog/letter); study restricted to interviews by Lucas 2026-12-09; recoverable from git commit 34ce061
+- doc_id: altman_blog_policy-for-growth-and-innovation
+  url: https://blog.samaltman.com/policy-for-growth-and-innovation
+  reason: written text (essay/blog/letter); study restricted to interviews by Lucas 2026-12-09; recoverable from git commit 34ce061
+- doc_id: altman_blog_a-new-team-at-reddit
+  url: https://blog.samaltman.com/a-new-team-at-reddit
+  reason: written text (essay/blog/letter); study restricted to interviews by Lucas 2026-12-09; recoverable from git commit 34ce061
+- doc_id: altman_blog_a-question
+  url: https://blog.samaltman.com/a-question
+  reason: written text (essay/blog/letter); study restricted to interviews by Lucas 2026-12-09; recoverable from git commit 34ce061
+- doc_id: altman_blog_board-members
+  url: https://blog.samaltman.com/board-members
+  reason: written text (essay/blog/letter); study restricted to interviews by Lucas 2026-12-09; recoverable from git commit 34ce061
+- doc_id: altman_blog_why-silicon-valley-works
+  url: https://blog.samaltman.com/why-silicon-valley-works
+  reason: written text (essay/blog/letter); study restricted to interviews by Lucas 2026-12-09; recoverable from git commit 34ce061
+- doc_id: altman_blog_reddit
+  url: https://blog.samaltman.com/reddit
+  reason: written text (essay/blog/letter); study restricted to interviews by Lucas 2026-12-09; recoverable from git commit 34ce061
+- doc_id: altman_blog_applying-to-yc
+  url: https://blog.samaltman.com/applying-to-yc
+  reason: written text (essay/blog/letter); study restricted to interviews by Lucas 2026-12-09; recoverable from git commit 34ce061
+- doc_id: altman_blog_stupid-apps-and-changing-the-world
+  url: https://blog.samaltman.com/stupid-apps-and-changing-the-world
+  reason: written text (essay/blog/letter); study restricted to interviews by Lucas 2026-12-09; recoverable from git commit 34ce061
+- doc_id: altman_blog_uber-vs-car-ownership
+  url: https://blog.samaltman.com/uber-vs-car-ownership
+  reason: written text (essay/blog/letter); study restricted to interviews by Lucas 2026-12-09; recoverable from git commit 34ce061
+- doc_id: altman_blog_black-swan-seed-rounds
+  url: https://blog.samaltman.com/black-swan-seed-rounds
+  reason: written text (essay/blog/letter); study restricted to interviews by Lucas 2026-12-09; recoverable from git commit 34ce061
+- doc_id: altman_blog_net-neutrality
+  url: https://blog.samaltman.com/net-neutrality
+  reason: written text (essay/blog/letter); study restricted to interviews by Lucas 2026-12-09; recoverable from git commit 34ce061
+- doc_id: altman_blog_the-economy
+  url: https://blog.samaltman.com/the-economy
+  reason: written text (essay/blog/letter); study restricted to interviews by Lucas 2026-12-09; recoverable from git commit 34ce061
+- doc_id: altman_blog_you-and-your-research
+  url: https://blog.samaltman.com/you-and-your-research
+  reason: written text (essay/blog/letter); study restricted to interviews by Lucas 2026-12-09; recoverable from git commit 34ce061
+- doc_id: altman_blog_valuations
+  url: https://blog.samaltman.com/valuations
+  reason: written text (essay/blog/letter); study restricted to interviews by Lucas 2026-12-09; recoverable from git commit 34ce061
+- doc_id: altman_blog_founder-depression
+  url: https://blog.samaltman.com/founder-depression
+  reason: written text (essay/blog/letter); study restricted to interviews by Lucas 2026-12-09; recoverable from git commit 34ce061
+- doc_id: altman_blog_bitcoin-price-pressure
+  url: https://blog.samaltman.com/bitcoin-price-pressure
+  reason: written text (essay/blog/letter); study restricted to interviews by Lucas 2026-12-09; recoverable from git commit 34ce061
+- doc_id: altman_blog_employee-equity
+  url: https://blog.samaltman.com/employee-equity
+  reason: written text (essay/blog/letter); study restricted to interviews by Lucas 2026-12-09; recoverable from git commit 34ce061
+- doc_id: altman_blog_the-worst-part-of-yc
+  url: https://blog.samaltman.com/the-worst-part-of-yc
+  reason: written text (essay/blog/letter); study restricted to interviews by Lucas 2026-12-09; recoverable from git commit 34ce061
+- doc_id: altman_blog_startups-role-models-risk-and-y-combinator
+  url: https://blog.samaltman.com/startups-role-models-risk-and-y-combinator
+  reason: written text (essay/blog/letter); study restricted to interviews by Lucas 2026-12-09; recoverable from git commit 34ce061
+- doc_id: altman_blog_what-ive-learned-from-female-founders-so-far
+  url: https://blog.samaltman.com/what-ive-learned-from-female-founders-so-far
+  reason: written text (essay/blog/letter); study restricted to interviews by Lucas 2026-12-09; recoverable from git commit 34ce061
+- doc_id: altman_blog_new-rfs-breakthrough-technologies
+  url: https://blog.samaltman.com/new-rfs-breakthrough-technologies
+  reason: written text (essay/blog/letter); study restricted to interviews by Lucas 2026-12-09; recoverable from git commit 34ce061
+- doc_id: altman_blog_the-founder-visa-again
+  url: https://blog.samaltman.com/the-founder-visa-again
+  reason: written text (essay/blog/letter); study restricted to interviews by Lucas 2026-12-09; recoverable from git commit 34ce061
+- doc_id: altman_blog_fundraising-mistakes-founder-make
+  url: https://blog.samaltman.com/fundraising-mistakes-founder-make
+  reason: written text (essay/blog/letter); study restricted to interviews by Lucas 2026-12-09; recoverable from git commit 34ce061
+- doc_id: altman_blog_ai
+  url: https://blog.samaltman.com/ai
+  reason: written text (essay/blog/letter); study restricted to interviews by Lucas 2026-12-09; recoverable from git commit 34ce061
+- doc_id: altman_blog_the-engineer-crunch
+  url: https://blog.samaltman.com/the-engineer-crunch
+  reason: written text (essay/blog/letter); study restricted to interviews by Lucas 2026-12-09; recoverable from git commit 34ce061
+- doc_id: altman_blog_anonymity
+  url: https://blog.samaltman.com/anonymity
+  reason: written text (essay/blog/letter); study restricted to interviews by Lucas 2026-12-09; recoverable from git commit 34ce061
+- doc_id: altman_blog_technology-and-wealth-inequality
+  url: https://blog.samaltman.com/technology-and-wealth-inequality
+  reason: written text (essay/blog/letter); study restricted to interviews by Lucas 2026-12-09; recoverable from git commit 34ce061
+- doc_id: altman_blog_value-is-created-by-doing
+  url: https://blog.samaltman.com/value-is-created-by-doing
+  reason: written text (essay/blog/letter); study restricted to interviews by Lucas 2026-12-09; recoverable from git commit 34ce061
+- doc_id: altman_blog_super-successful-companies
+  url: https://blog.samaltman.com/super-successful-companies
+  reason: written text (essay/blog/letter); study restricted to interviews by Lucas 2026-12-09; recoverable from git commit 34ce061
+- doc_id: altman_blog_h5n1
+  url: https://blog.samaltman.com/h5n1
+  reason: written text (essay/blog/letter); study restricted to interviews by Lucas 2026-12-09; recoverable from git commit 34ce061
+- doc_id: altman_blog_employee-retention
+  url: https://blog.samaltman.com/employee-retention
+  reason: written text (essay/blog/letter); study restricted to interviews by Lucas 2026-12-09; recoverable from git commit 34ce061
+- doc_id: altman_blog_the-only-way-to-grow-huge
+  url: https://blog.samaltman.com/the-only-way-to-grow-huge
+  reason: written text (essay/blog/letter); study restricted to interviews by Lucas 2026-12-09; recoverable from git commit 34ce061
+- doc_id: altman_blog_thoughts-on-bitcoin
+  url: https://blog.samaltman.com/thoughts-on-bitcoin
+  reason: written text (essay/blog/letter); study restricted to interviews by Lucas 2026-12-09; recoverable from git commit 34ce061
+- doc_id: altman_blog_non-technical-founder-learn-to-hack
+  url: https://blog.samaltman.com/non-technical-founder-learn-to-hack
+  reason: written text (essay/blog/letter); study restricted to interviews by Lucas 2026-12-09; recoverable from git commit 34ce061
+- doc_id: altman_blog_the-separation-of-advice-and-money
+  url: https://blog.samaltman.com/the-separation-of-advice-and-money
+  reason: written text (essay/blog/letter); study restricted to interviews by Lucas 2026-12-09; recoverable from git commit 34ce061
+- doc_id: altman_blog_what-to-do-if-a-bubble-is-starting
+  url: https://blog.samaltman.com/what-to-do-if-a-bubble-is-starting
+  reason: written text (essay/blog/letter); study restricted to interviews by Lucas 2026-12-09; recoverable from git commit 34ce061
+- doc_id: altman_blog_how-to-hire
+  url: https://blog.samaltman.com/how-to-hire
+  reason: written text (essay/blog/letter); study restricted to interviews by Lucas 2026-12-09; recoverable from git commit 34ce061
+- doc_id: altman_blog_electrons-and-atoms
+  url: https://blog.samaltman.com/electrons-and-atoms
+  reason: written text (essay/blog/letter); study restricted to interviews by Lucas 2026-12-09; recoverable from git commit 34ce061
+- doc_id: altman_blog_how-things-get-done
+  url: https://blog.samaltman.com/how-things-get-done
+  reason: written text (essay/blog/letter); study restricted to interviews by Lucas 2026-12-09; recoverable from git commit 34ce061
+- doc_id: altman_blog_advice-for-ambitious-19-year-olds
+  url: https://blog.samaltman.com/advice-for-ambitious-19-year-olds
+  reason: written text (essay/blog/letter); study restricted to interviews by Lucas 2026-12-09; recoverable from git commit 34ce061
+- doc_id: altman_blog_what-happened-to-innovation-1
+  url: https://blog.samaltman.com/what-happened-to-innovation-1
+  reason: written text (essay/blog/letter); study restricted to interviews by Lucas 2026-12-09; recoverable from git commit 34ce061
+- doc_id: altman_blog_premature-optimization
+  url: https://blog.samaltman.com/premature-optimization
+  reason: written text (essay/blog/letter); study restricted to interviews by Lucas 2026-12-09; recoverable from git commit 34ce061
+- doc_id: altman_blog_party-rounds
+  url: https://blog.samaltman.com/party-rounds
+  reason: written text (essay/blog/letter); study restricted to interviews by Lucas 2026-12-09; recoverable from git commit 34ce061
+- doc_id: altman_blog_rickover
+  url: https://blog.samaltman.com/rickover
+  reason: written text (essay/blog/letter); study restricted to interviews by Lucas 2026-12-09; recoverable from git commit 34ce061
+- doc_id: altman_blog_a-founder-friendly-term-sheet
+  url: https://blog.samaltman.com/a-founder-friendly-term-sheet
+  reason: written text (essay/blog/letter); study restricted to interviews by Lucas 2026-12-09; recoverable from git commit 34ce061
+- doc_id: altman_blog_startup-advice
+  url: https://blog.samaltman.com/startup-advice
+  reason: written text (essay/blog/letter); study restricted to interviews by Lucas 2026-12-09; recoverable from git commit 34ce061
+- doc_id: altman_blog_by-endurance-we-conquer
+  url: https://blog.samaltman.com/by-endurance-we-conquer
+  reason: written text (essay/blog/letter); study restricted to interviews by Lucas 2026-12-09; recoverable from git commit 34ce061
+- doc_id: altman_blog_upside-risk
+  url: https://blog.samaltman.com/upside-risk
+  reason: written text (essay/blog/letter); study restricted to interviews by Lucas 2026-12-09; recoverable from git commit 34ce061
+- doc_id: altman_blog_software-to-avoid-the-software-people
+  url: https://blog.samaltman.com/software-to-avoid-the-software-people
+  reason: written text (essay/blog/letter); study restricted to interviews by Lucas 2026-12-09; recoverable from git commit 34ce061
+- doc_id: altman_blog_more-interesting-dinner-conversations
+  url: https://blog.samaltman.com/more-interesting-dinner-conversations
+  reason: written text (essay/blog/letter); study restricted to interviews by Lucas 2026-12-09; recoverable from git commit 34ce061
+- doc_id: altman_blog_aliens
+  url: https://blog.samaltman.com/aliens
+  reason: written text (essay/blog/letter); study restricted to interviews by Lucas 2026-12-09; recoverable from git commit 34ce061
+- doc_id: altman_blog_successful-people
+  url: https://blog.samaltman.com/successful-people
+  reason: written text (essay/blog/letter); study restricted to interviews by Lucas 2026-12-09; recoverable from git commit 34ce061
+- doc_id: altman_blog_growth-and-government
+  url: https://blog.samaltman.com/growth-and-government
+  reason: written text (essay/blog/letter); study restricted to interviews by Lucas 2026-12-09; recoverable from git commit 34ce061
+- doc_id: altman_essay_startup_playbook
+  url: https://playbook.samaltman.com/
+  reason: written text (essay/blog/letter); study restricted to interviews by Lucas 2026-12-09; recoverable from git commit 34ce061
+- doc_id: altman_essay_moores_law_for_everything
+  url: https://moores.samaltman.com/
+  reason: written text (essay/blog/letter); study restricted to interviews by Lucas 2026-12-09; recoverable from git commit 34ce061
+- doc_id: altman_essay_the_intelligence_age
+  url: https://ia.samaltman.com/
+  reason: written text (essay/blog/letter); study restricted to interviews by Lucas 2026-12-09; recoverable from git commit 34ce061

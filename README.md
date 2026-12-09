@@ -1,7 +1,7 @@
 # Tech leaders corpus (private)
 
 Digital-humanities component of Lucas Gutterman's MA paper (NSSR, psychoanalytic studies): a matched corpus
-of the long-form words of five gay and five comparison tech leaders, used to measure the imagery studied in
+of the long-form spoken interviews of five gay and five comparison tech leaders, used to measure the imagery studied in
 Klaus Theweleit's *Male Fantasies*. See `CLAUDE.md` for the design.
 
 **Copyright / privacy.** The texts in `data/` are copyrighted and are held only for non-consumptive text

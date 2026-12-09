@@ -142,3 +142,18 @@ The pilot took one session: 9 parsers, 141 documents, and about 285k tokens. Fet
 - (a) report the P1 secondary contrast as underpowered;
 - (b) allow openai.com posts signed by Altman, coded `letter` / `ghostwriting_risk=high`;
 - (c) run the P1 secondary contrast on the full date range, with the era caveat.
+
+---
+
+## Addendum 2 (2026-12-09): interviews only
+
+Lucas restricted the study to spoken interviews. All written texts were removed from the working corpus: 117 Altman blog posts, essays and letters, and 7 Amodei essays. They are listed under `dropped:` in the sources files and recoverable from commit `34ce061`. `CLAUDE.md` is updated: the genre rule, the single `core` stratum, the transcript-source order, era matching, 6-passage verbatim checks, interview-only fan-out leads, the block bootstrap, and a decisions log (§5). `verify.py` now rejects any genre other than podcast or interview.
+
+**P1 corpus now:** 28 documents. verify: 0 errors. Verbatim: 168/168 (6 per document).
+
+| | all dates | 2023+ (era window) |
+|---|---:|---:|
+| Altman | 145,177 tokens, 21 docs (53k published + 92k third-party) | 119,269, 18 docs |
+| Amodei | 88,363 tokens, 7 docs (57k published + 31k third-party) | 88,363, 7 docs |
+
+The written-text shortfall from Addendum 1 no longer applies.

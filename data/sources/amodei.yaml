@@ -28,55 +28,6 @@ docs:
   - Dario Amodei
   transcript_quality: published
   notes: episode also features Amanda Askell and Chris Olah; only Amodei turns kept
-- doc_id: amodei_the_adolescence_of_technology
-  url: https://www.darioamodei.com/essay/the-adolescence-of-technology
-  stratum: secondary
-  genre: essay
-  venue: darioamodei.com
-  parser: darioamodei
-  ghostwriting_risk: low
-- doc_id: amodei_machines_of_loving_grace
-  url: https://www.darioamodei.com/essay/machines-of-loving-grace
-  stratum: secondary
-  genre: essay
-  venue: darioamodei.com
-  parser: darioamodei
-  ghostwriting_risk: low
-- doc_id: amodei_we_must_pace_the_frontier_part_2
-  url: https://www.darioamodei.com/post/we-must-pace-the-frontier-part-2
-  stratum: secondary
-  genre: essay
-  venue: darioamodei.com
-  parser: darioamodei
-  ghostwriting_risk: low
-- doc_id: amodei_we_must_pace_the_frontier
-  url: https://www.darioamodei.com/post/we-must-pace-the-frontier
-  stratum: secondary
-  genre: essay
-  venue: darioamodei.com
-  parser: darioamodei
-  ghostwriting_risk: low
-- doc_id: amodei_policy_on_the_ai_exponential
-  url: https://www.darioamodei.com/post/policy-on-the-ai-exponential
-  stratum: secondary
-  genre: essay
-  venue: darioamodei.com
-  parser: darioamodei
-  ghostwriting_risk: low
-- doc_id: amodei_the_urgency_of_interpretability
-  url: https://www.darioamodei.com/post/the-urgency-of-interpretability
-  stratum: secondary
-  genre: essay
-  venue: darioamodei.com
-  parser: darioamodei
-  ghostwriting_risk: low
-- doc_id: amodei_on_deepseek_and_export_controls
-  url: https://www.darioamodei.com/post/on-deepseek-and-export-controls
-  stratum: secondary
-  genre: essay
-  venue: darioamodei.com
-  parser: darioamodei
-  ghostwriting_risk: low
 - doc_id: amodei_sj_dealbook2025
   url: https://singjupost.com/transcript-andrew-ross-sorkin-interviews-dario-amodei-at-dealbook-summit-2025/
   stratum: core
@@ -116,3 +67,25 @@ docs:
   parser: singjupost
   target: *id001
   transcript_quality: auto
+dropped:
+- doc_id: amodei_the_adolescence_of_technology
+  url: https://www.darioamodei.com/essay/the-adolescence-of-technology
+  reason: written text (essay/blog/letter); study restricted to interviews by Lucas 2026-12-09; recoverable from git commit 34ce061
+- doc_id: amodei_machines_of_loving_grace
+  url: https://www.darioamodei.com/essay/machines-of-loving-grace
+  reason: written text (essay/blog/letter); study restricted to interviews by Lucas 2026-12-09; recoverable from git commit 34ce061
+- doc_id: amodei_we_must_pace_the_frontier_part_2
+  url: https://www.darioamodei.com/post/we-must-pace-the-frontier-part-2
+  reason: written text (essay/blog/letter); study restricted to interviews by Lucas 2026-12-09; recoverable from git commit 34ce061
+- doc_id: amodei_we_must_pace_the_frontier
+  url: https://www.darioamodei.com/post/we-must-pace-the-frontier
+  reason: written text (essay/blog/letter); study restricted to interviews by Lucas 2026-12-09; recoverable from git commit 34ce061
+- doc_id: amodei_policy_on_the_ai_exponential
+  url: https://www.darioamodei.com/post/policy-on-the-ai-exponential
+  reason: written text (essay/blog/letter); study restricted to interviews by Lucas 2026-12-09; recoverable from git commit 34ce061
+- doc_id: amodei_the_urgency_of_interpretability
+  url: https://www.darioamodei.com/post/the-urgency-of-interpretability
+  reason: written text (essay/blog/letter); study restricted to interviews by Lucas 2026-12-09; recoverable from git commit 34ce061
+- doc_id: amodei_on_deepseek_and_export_controls
+  url: https://www.darioamodei.com/post/on-deepseek-and-export-controls
+  reason: written text (essay/blog/letter); study restricted to interviews by Lucas 2026-12-09; recoverable from git commit 34ce061

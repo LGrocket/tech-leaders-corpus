@@ -1,8 +1,10 @@
 # Tech Leaders Corpus: Project Instructions
 
-You are building and analysing a research corpus for Lucas Gutterman's final paper (MA in Philosophy, The New School for Social Research, psychoanalytic studies). The paper gives a social-psychoanalytic account of how gay male tech leaders speak, in the style of Klaus Theweleit's *Male Fantasies*. This repo is its digital-humanities component: a matched corpus of the speakers' own long-form words, and measurements of the imagery Theweleit studied.
+You are building and analysing a research corpus for Lucas Gutterman's final paper (MA in Philosophy, The New School for Social Research, psychoanalytic studies). The paper gives a social-psychoanalytic account of how gay male tech leaders speak, in the style of Klaus Theweleit's *Male Fantasies*. This repo is its digital-humanities component: a matched corpus of the speakers' own long-form **spoken interviews**, and measurements of the imagery Theweleit studied.
 
 Work in stages. **Stop and report after the pilot (Stage 2) before starting anything else.**
+
+> **Status (2026-12-09):** Stages 1–2 are done (see `results/PILOT_REPORT.md`). Lucas's decisions after the pilot are recorded in §5 and **override anything earlier in this file that conflicts with them**. Stage 3 starts only on Lucas's explicit go-ahead.
 
 ---
 
@@ -12,7 +14,7 @@ Work in stages. **Stop and report after the pilot (Stage 2) before starting anyt
 2. **Corpus text must be verbatim.** Download the original page with `curl`/`requests`, keep the raw HTML, and extract the text in code (trafilatura, BeautifulSoup). Never use the output of a summarising web tool (WebFetch or similar) as corpus text; use those tools only to *find* sources. Every document must trace back to a stored raw file and its sha256.
 3. **Only the target speaker's own words.** In interviews and podcasts, keep only the target speaker's turns and drop interviewer and other guests' turns. If a transcript has no speaker labels, flag it `speaker_turns_only=false` and leave it out of the analysis set until it's resolved.
 4. **Do not add, remove, or swap speakers.** The roster below is fixed. Every speaker in the gay group is publicly out. Never infer anyone's sexuality.
-5. **Excluded genres:** congressional and other legal testimony, tweets and X posts, books (unless Lucas supplies the text himself), and press releases or corporate PR.
+5. **Interviews only.** The corpus holds only long-form spoken interviews and podcasts (including on-stage interviews and fireside chats). **Excluded:** all written texts (essays, blog posts, op-eds, letters, books), scripted speeches and keynotes (including commencement addresses), congressional, UN and other testimony, tweets and X posts, earnings calls, investor roadshows, and press releases or corporate PR.
 6. **Be a polite scraper.** Respect robots.txt, wait at least 2 seconds between requests to the same host, and send a descriptive User-Agent. Skip paywalled content and do not try to get around a paywall.
 7. **Commit often.** Commit after each source batch and each speaker, with clear messages. Gzip raw HTML (`.html.gz`).
 8. **The human makes the interpretive calls.** You draft lexicons, codebooks and annotation samples; Lucas approves them. Mark drafts clearly as `DRAFT`.
@@ -33,21 +35,29 @@ Work in stages. **Stop and report after the pilot (Stage 2) before starting anyt
 
 Use the label `comparison` for the second group, never `control`.
 
-**Elon Musk** is an optional, separate case study. Collect his long-form interviews and essays only after all five pairs are done, and keep him out of the pairwise analyses.
+~~**Elon Musk** as an optional case study~~: not part of the study unless Lucas adds him later (see §5).
 
 ### Within-speaker contrasts
 
-- **Tim Cook:** before vs. after 30 Oct 2014, the date of his Bloomberg Businessweek coming-out essay.
+- **Tim Cook:** before vs. after 30 Oct 2014, the date of his Bloomberg Businessweek coming-out essay (the essay itself is not in the corpus).
 - **Peter Thiel:** before vs. after Gawker outed him in Dec 2007. Check the exact date and record your source.
 
-Accurate document dates are essential for these two speakers.
+Accurate document dates are essential for these two speakers. Use the **recording/event date** when the source states it, otherwise the publication date, and say which in `notes`.
 
-### Strata
+### Era matching
 
-- **`core`:** long-form spoken interviews and podcasts, keeping only the speaker's own turns. Prefer transcripts published by the show (Lex Fridman, Dwarkesh Patel, Stratechery, Conversations with Tyler, Hoover's Uncommon Knowledge, and so on). Auto-generated YouTube captions are a last resort: flag them `transcript_quality=auto`.
-- **`secondary`:** essays, blog posts, authored op-eds, and speeches or commencement addresses the speaker delivered. Mark `ghostwriting_risk` as `high` for corporate letters and as `medium` for speeches.
+Between-speaker contrasts compare material from the same era. Each pair gets a window (from the later of the two speakers' first substantial interview material to the present), drafted in `analysis/era_windows_DRAFT.yaml` for Lucas to approve. Primary contrasts use only in-window documents; the full date range is a robustness check. Within-speaker splits (Cook, Thiel) are not windowed.
 
-**Target:** 50–100k tokens per speaker in `core`, and as much `secondary` as exists. Record any shortfall instead of padding with weaker genres.
+### Corpus: interviews only
+
+One stratum, `core`: long-form spoken interviews and podcasts, keeping only the speaker's own turns. (The `stratum` column stays in the manifest and is always `core`; `secondary` is no longer collected. The pilot's written texts were removed and are listed under `dropped:` in the sources files.)
+
+Transcript sources, in order of preference:
+1. **Published by the show or event** (Lex Fridman, Dwarkesh Patel, Conversations with Tyler, Hoover's Uncommon Knowledge, a publisher's caption file, and so on): `transcript_quality=published`.
+2. **Third-party transcript sites** (e.g. singjupost.com) with speaker labels: allowed, flagged `transcript_quality=auto`, with a note "THIRD-PARTY transcript, accuracy unverified". Skip a third-party copy when the publisher's own transcript exists.
+3. **Auto-generated YouTube captions:** last resort, `transcript_quality=auto`, and only if speaker turns can be recovered.
+
+**Target:** 50–100k tokens per speaker. Record any shortfall instead of padding with excluded genres.
 
 ---
 
@@ -59,6 +69,8 @@ README.md                  # short description + copyright/privacy note
 data/
   raw/<speaker_slug>/<doc_id>.html.gz
   text/<speaker_slug>/<doc_id>.txt        # speaker's words only, UTF-8
+  sources/<speaker_slug>.yaml              # per-speaker source list: url, metadata, parser, speaker aliases (single source of truth)
+  turns/<speaker_slug>/<doc_id>.json      # all labelled turns before diarization (audit)
   manifest/<speaker_slug>.csv             # one shard per speaker (parallel-safe)
   manifest.csv                            # merged, built by scripts/merge_manifest.py
 scripts/
@@ -77,7 +89,7 @@ Speaker slugs: `altman, amodei, thiel, andreessen, cook, nadella, rabois, sacks,
 
 ### Manifest columns
 
-`doc_id, speaker, group (gay|comparison), pair_id, stratum (core|secondary), genre (podcast|interview|essay|blog|oped|speech|letter), title, venue, date (YYYY-MM-DD), url, retrieved_at, raw_sha256, extraction_method, speaker_turns_only (bool), transcript_quality (published|auto|n/a), ghostwriting_risk (low|medium|high), token_count, notes`
+`doc_id, speaker, group (gay|comparison), pair_id, stratum (core), genre (podcast|interview), title, venue, date (YYYY-MM-DD), url, retrieved_at, raw_sha256, extraction_method, speaker_turns_only (bool), transcript_quality (published|auto|n/a), ghostwriting_risk (low|medium|high), token_count, notes`
 
 ---
 
@@ -95,7 +107,7 @@ Speaker slugs: `altman, amodei, thiel, andreessen, cook, nadella, rabois, sacks,
 - Collect both strata for Altman and Amodei. Starting leads, to be verified:
   - Altman: blog.samaltman.com (all posts); Lex Fridman transcripts (e.g. lexfridman.com/sam-altman-2-transcript/); other long podcasts with published transcripts.
   - Amodei: essays on darioamodei.com ("Machines of Loving Grace" and others); Dwarkesh Patel's interview (dwarkesh.com/p/dario-amodei); his Lex Fridman transcript.
-- **Verbatim check:** for each document, pick 3 random passages from the extracted text, confirm they appear word for word in the raw HTML, and log the results.
+- **Verbatim check:** for each document, pick 6 random passages from the extracted text (`verify.py --verbatim 6`), confirm they appear word for word in the raw file, and log the results. (3 per document missed a defect in the pilot.)
 - **Diarization check:** for each podcast, print the first and last 3 kept turns, then confirm that no interviewer text leaked in and no speaker text was dropped.
 - Write `results/PILOT_REPORT.md` covering:
   - documents and tokens per speaker and stratum
@@ -107,22 +119,22 @@ Speaker slugs: `altman, amodei, thiel, andreessen, cook, nadella, rabois, sacks,
   Commit, then **stop and wait for Lucas's go-ahead.**
 
 ### Stage 3: Fan-out (once Lucas approves)
-- Start one background subagent per remaining speaker, all running in parallel. Each agent writes **only** to its own `data/*/<slug>/` folders and `data/manifest/<slug>.csv`, and runs the same verbatim and diarization checks. Repo-wide files are written only by you, the coordinator.
-- Starting leads (verify each; do not assume these URLs are right):
-  - **Thiel:** speeches and essays (e.g. "The Education of a Libertarian," Cato Unbound, 2009; First Things essays; his 2016 RNC speech); long interviews with published transcripts (e.g. Ross Douthat's NYT podcast, Uncommon Knowledge). Cover both sides of the 2007 split.
-  - **Andreessen:** a16z essays ("Why AI Will Save the World," "The Techno-Optimist Manifesto," "It's Time to Build"); pmarchive.com; long podcasts (e.g. Lex Fridman).
-  - **Cook:** the 2014 Bloomberg essay; commencement speeches (e.g. MIT 2017, Duke 2018, Stanford 2019, Tulane 2019); long interviews. Cover both sides of the 2014 split.
-  - **Nadella:** long interviews (e.g. Dwarkesh Patel); essays and LinkedIn long-form posts he wrote under his own name.
-  - **Rabois and Sacks:** long podcasts with labelled transcripts; for Sacks, All-In episodes with diarized transcripts only, plus his essays.
-  - **Hughes and Moskovitz:** essays and op-eds (skip any that are paywalled); Moskovitz's Medium and blog posts; long interviews.
+- Start one background subagent per remaining speaker, all running in parallel. Each agent writes **only** to its own `data/*/<slug>/` folders, `data/sources/<slug>.yaml` and `data/manifest/<slug>.csv`, and runs the same verbatim (6 per document) and diarization checks, reading every first/last-turn boundary. An agent that needs a new site parser reports it to the coordinator rather than editing shared scripts. Repo-wide files are written only by you, the coordinator.
+- Starting leads, interviews only (verify each; do not assume these URLs are right):
+  - **Thiel:** long interviews with transcripts (e.g. Hoover's Uncommon Knowledge, Conversations with Tyler; Ross Douthat's NYT podcast is paywalled, so look for other copies). Cover both sides of the 2007 split; pre-2007 material is expected to be thin, so report it.
+  - **Andreessen:** long podcasts (e.g. Lex Fridman, Conversations with Tyler, a16z podcast transcripts).
+  - **Cook:** long interviews and on-stage conversations, both sides of the 2014 split (e.g. AllThingsD/D conference transcripts before 2014).
+  - **Nadella:** long interviews (e.g. Dwarkesh Patel, Conversations with Tyler).
+  - **Rabois and Sacks:** long podcasts with labelled transcripts; for Sacks, All-In episodes with diarized transcripts only.
+  - **Hughes and Moskovitz:** long interviews and podcasts.
 - When all agents finish: merge the manifests, run `verify.py`, write a per-speaker coverage table, and commit.
 
 ### Stage 4: Analysis
 1. **Preprocessing:** use spaCy to tokenize and lemmatize, and keep the stopwords.
 2. **Semantic fields:** Draft `analysis/lexicons/semantic_fields_DRAFT.yaml` from the seeds below. Expand each field with nearest neighbours from embeddings (pretrained GloVe/fastText, or gensim trained on the corpus) and list the candidates separately. **Lucas prunes the list. Do not finalise it yourself.**
 3. **Measures, once Lucas approves the lexicon:**
-   - Field rate per 10k tokens for each speaker and stratum, with 95% confidence intervals from bootstrapping over documents within each speaker.
-   - Group contrasts using weighted log-odds with an informative Dirichlet prior (Monroe, Colaresi & Quinn 2008), run on core and secondary separately and never pooled across strata.
+   - Field rate per 10k tokens for each speaker, with 95% confidence intervals from a block bootstrap over ~1,000-token chunks within each speaker (keeping documents as clusters where a speaker has ≥ 8 documents). Also report rates by venue/interviewer, since interviewers steer topics.
+   - Group contrasts using weighted log-odds with an informative Dirichlet prior (Monroe, Colaresi & Quinn 2008), on in-window documents (see Era matching), with the full date range as a robustness check.
    - Pairwise contrasts within each matched pair.
    - Within-speaker contrasts for Cook (2014) and Thiel (2007).
    - Collocates (PMI, window ±5) and nearest-neighbour words for: women, woman, mother, wife, girl, body, blood, death, child/children, kids, future, birth, god, mass/masses, crowd.
@@ -149,3 +161,18 @@ sacred_apocalyptic: [god, gods, divine, salvation, apocalypse, antichrist, armag
 - Keep progress notes in commit messages and the `results/*.md` files.
 - Raise blockers (network, paywalls, missing diarization, thin coverage) as soon as you hit them instead of working around them silently.
 - Lucas wants direct, peer-level pushback. If a design choice above looks wrong once you see the data, say so in the report.
+
+---
+
+## 5. Decisions log (Lucas)
+
+| date | decision |
+|---|---|
+| 2026-12-09 | Third-party transcripts allowed, flagged `transcript_quality=auto`. |
+| 2026-12-09 | Altman blog posts that were product/company/recruiting announcements dropped (moot after "interviews only"). |
+| 2026-12-09 | Stripe Sessions 2026 voice map (voice 1 = Altman) confirmed. |
+| 2026-12-09 | Musk is not part of the study unless Lucas adds him later. |
+| 2026-12-09 | Between-speaker contrasts compare material from the same era (era window per pair). |
+| 2026-12-09 | **Interviews only.** No written texts or speeches are collected or analysed. |
+| 2026-12-09 | Storage: private repo github.com/LGrocket/tech-leaders-corpus. Push after every commit; never make it public. |
+

@@ -26,8 +26,8 @@ from common import MANIFEST, ROOT, count_tokens, raw_path, read_rows, sha256, te
 
 ENUMS = {
     "group": {"gay", "comparison"},
-    "stratum": {"core", "secondary"},
-    "genre": {"podcast", "interview", "essay", "blog", "oped", "speech", "letter"},
+    "stratum": {"core"},  # interviews only (CLAUDE.md §5)
+    "genre": {"podcast", "interview"},
     "speaker_turns_only": {"true", "false"},
     "transcript_quality": {"published", "auto", "n/a"},
     "ghostwriting_risk": {"low", "medium", "high"},
