@@ -1,17 +1,5 @@
 speaker: cook
 docs:
-- doc_id: cook_fortune_goldman2012
-  url: https://fortune.com/2012/02/15/transcript-apple-ceo-tim-cook-at-goldman-sachs/
-  stratum: core
-  genre: interview
-  venue: Goldman Sachs Technology and Internet Conference 2012 (on-stage Q&A; transcript by Fortune)
-  parser: cook_fortune_gs
-  target:
-  - Tim Cook
-  transcript_quality: auto
-  date: '2012-02-14'
-  notes: 'THIRD-PARTY transcript (fortune.com, Philip Elmer-DeWitt), "edited transcript" made by Fortune from Apple''s audio webcast; interviewer questions are not given (replaced by bold topic headings,
-    dropped); all body text is Cook''s; date = event date (Tuesday 14 Feb 2012, per the article published 15 Feb 2012); BORDERLINE genre: investor-conference fireside Q&A'
 - doc_id: cook_sj_charlierose2014
   url: https://singjupost.com/transcript-charlie-rose-interviews-tim-cook-september-12-2014/
   stratum: core
@@ -23,9 +11,10 @@ docs:
   - TIM COOK
   transcript_quality: auto
   date: '2014-09-12'
-  notes: 'THIRD-PARTY transcript (singjupost.com), accuracy unverified. The page is a COMPOSITE (2026 retrospective framing): this doc keeps only the part up to the Bono/U2 section, = the 2014 PBS interview
-    (Apple Watch launch, Beats, IBM, Snowden, U2 free album); date = air date of part 1 stated on the page (12 Sept 2014). The rest of the page is doc cook_sj_charlierose2015. Boundary set by content, not
-    by a marker on the page.'
+  notes: 'THIRD-PARTY transcript (singjupost.com), accuracy unverified. The page is a COMPOSITE (2026 retrospective
+    framing): this doc keeps only the part up to the Bono/U2 section, = the 2014 PBS interview (Apple Watch launch,
+    Beats, IBM, Snowden, U2 free album); date = air date of part 1 stated on the page (12 Sept 2014). The rest of
+    the page is doc cook_sj_charlierose2015. Boundary set by content, not by a marker on the page.'
 - doc_id: cook_sj_charlierose2015
   url: https://singjupost.com/transcript-charlie-rose-interviews-tim-cook-september-12-2014/
   stratum: core
@@ -37,9 +26,11 @@ docs:
   - TIM COOK
   transcript_quality: auto
   date: '2015-12-20'
-  notes: 'THIRD-PARTY transcript (singjupost.com), accuracy unverified. Second part of a COMPOSITE page (same page as cook_sj_charlierose2014, fetched separately). Content dates it to the 60 Minutes interview
-    by Charlie Rose (aired 20 Dec 2015): Cook discusses his coming out (Oct 2014), 1.5 million apps, Angela Ahrendts hire, car-project hiring ("I can see you''re not buying it"), encryption. date = 60 Minutes
-    air date (recording date not stated; autumn 2015). INFERRED attribution: Lucas to confirm.'
+  notes: 'THIRD-PARTY transcript (singjupost.com), accuracy unverified. Second part of a COMPOSITE page (same page
+    as cook_sj_charlierose2014, fetched separately). Content dates it to the 60 Minutes interview by Charlie Rose
+    (aired 20 Dec 2015): Cook discusses his coming out (Oct 2014), 1.5 million apps, Angela Ahrendts hire, car-project
+    hiring ("I can see you''re not buying it"), encryption. date = 60 Minutes air date (recording date not stated;
+    autumn 2015). INFERRED attribution, accepted by Lucas 2026-12-09.'
 - doc_id: cook_sj_fortune_china2017
   url: https://singjupost.com/transcript-of-adam-lashinsky-interviews-tim-cook-on-apples-future-in-china/
   stratum: core
@@ -55,7 +46,8 @@ docs:
   url: https://www.ms.now/msnbc/read-tim-cooks-interview-chris-hayes-and-kara-swisher-msna1087436
   stratum: core
   genre: interview
-  venue: 'MSNBC/Recode "Revolution: Apple Changing the World" town hall (Chris Hayes, Kara Swisher), Lane Tech High School, Chicago'
+  venue: 'MSNBC/Recode "Revolution: Apple Changing the World" town hall (Chris Hayes, Kara Swisher), Lane Tech High
+    School, Chicago'
   parser: cook_labels
   start_regex: Welcome to Lane Tech College Prep
   target:
@@ -63,8 +55,9 @@ docs:
   - TIM COOK, CEO, APPLE
   - COOK
   transcript_quality: published
-  notes: 'cold-open teaser clips (announcer + Cook soundbites that recur later) dropped via start_regex; date = taping date: town hall taped at Lane Tech High School, Chicago, on 28 Mar 2018 (the day after
-    Apple''s Chicago education event; first soundbites published 28 Mar), full hour broadcast 6 Apr 2018'
+  notes: 'cold-open teaser clips (announcer + Cook soundbites that recur later) dropped via start_regex; date =
+    taping date: town hall taped at Lane Tech High School, Chicago, on 28 Mar 2018 (the day after Apple''s Chicago
+    education event; first soundbites published 28 Mar), full hour broadcast 6 Apr 2018'
   selector: div.entry-content
   stop_regex: ^MS NOW$
   date: '2018-03-28'
@@ -80,8 +73,9 @@ docs:
   - Tim Cook
   transcript_quality: published
   date: '2018-06-04'
-  notes: NPR's own transcript (copyright NPR) served by NPR member station KPCW via NPR's syndication; www.npr.org was unreachable through this environment's proxy (connection closed). date = interview
-    day (Monday 4 June 2018, opening day of WWDC) per the page; transcript published 5 June 2018
+  notes: NPR's own transcript (copyright NPR) served by NPR member station KPCW via NPR's syndication; www.npr.org
+    was unreachable through this environment's proxy (connection closed). date = interview day (Monday 4 June 2018,
+    opening day of WWDC) per the page; transcript published 5 June 2018
   selector: div.ArtP-articleBody
   bold_q: true
   stop_regex: ^Copyright \d{4} NPR
@@ -96,7 +90,8 @@ docs:
   - TIM COOK
   transcript_quality: published
   date: '2019-06-03'
-  notes: date = interview day (after the WWDC keynote, 3 June 2019) per CBS press release; extended transcript published by CBS
+  notes: date = interview day (after the WWDC keynote, 3 June 2019) per CBS press release; extended transcript published
+    by CBS
   selector: section.content__body
 - doc_id: cook_outside2020
   url: https://www.outsideonline.com/podcast/tim-cook-health-fitness-podcast/
@@ -108,9 +103,10 @@ docs:
   - Tim Cook
   - Cook
   transcript_quality: published
-  notes: publisher transcript ("speech recognition software and human transcribers"); date = episode publication date (datePublished 2020-12-09); recorded at Apple Park "several weeks after" the 15 Sept
-    2020 Apple event (exact recording date not stated); host narration labelled "Roberts (narrating)" kept as host turns; one mislabelled line "Cook. Uh." (+ "It's a pond.", 4 words) sits in a Roberts turn
-    and is dropped
+  notes: publisher transcript ("speech recognition software and human transcribers"); date = episode publication
+    date (datePublished 2020-12-09); recorded at Apple Park "several weeks after" the 15 Sept 2020 Apple event (exact
+    recording date not stated); host narration labelled "Roberts (narrating)" kept as host turns; one mislabelled
+    line "Cook. Uh." (+ "It's a pond.", 4 words) sits in a Roberts turn and is dropped
   selector: div.c-content-expand__body
   date: '2020-12-09'
 - doc_id: cook_dualipa2023
@@ -123,16 +119,22 @@ docs:
   - Tim Cook
   transcript_quality: auto
   date: '2023-11-17'
-  notes: 'THIRD-PARTY transcript (aletteraday.substack.com newsletter "A Letter a Day" #147), accuracy unverified; date = episode release date (17 Nov 2023, per BBC/Audible/TheTVDB listings; Service95 page
-    dated 16 Nov); recording date not stated'
+  notes: 'THIRD-PARTY transcript (aletteraday.substack.com newsletter "A Letter a Day" #147), accuracy unverified;
+    date = episode release date (17 Nov 2023, per BBC/Audible/TheTVDB listings; Service95 page dated 16 Nov); recording
+    date not stated'
   selector: div.available-content
   stop_regex: ^Thank you for reading A Letter a Day
 dropped:
 - doc_id: cook_time2016
   url: https://time.com/4261796/tim-cook-transcript/
-  reason: 'time.com answers 406 Not Acceptable to the project crawler User-Agent (served to a browser UA): treated as a refusal, not worked around. TIME publisher transcript of 10 Mar 2016 interview (Gibbs/Grossman),
-    ~6-7k Cook tokens. Lucas to decide.'
+  reason: 'time.com answers 406 Not Acceptable to the project crawler User-Agent (served to a browser UA): treated
+    as a refusal, not worked around. TIME publisher transcript of 10 Mar 2016 interview (Gibbs/Grossman), ~6-7k
+    Cook tokens. Lucas to decide.'
 - doc_id: cook_nbc_rockcenter2012
   url: https://www.cultofmac.com/news/tim-cooks-interview-with-nbc-rock-centers-brian-williams
-  reason: 'too short: NBC Rock Center (Brian Williams, 6 Dec 2012) script transcript (third-party copy on cultofmac.com) yields only 809 Cook tokens after removing Williams'' voice-over; below the ~2,000-token
-    floor. Parser entry kept in git history (narration_regex in cook_labels).'
+  reason: 'too short: NBC Rock Center (Brian Williams, 6 Dec 2012) script transcript (third-party copy on cultofmac.com)
+    yields only 809 Cook tokens after removing Williams'' voice-over; below the ~2,000-token floor. Parser entry
+    kept in git history (narration_regex in cook_labels).'
+- doc_id: cook_fortune_goldman2012
+  url: https://fortune.com/2012/02/15/transcript-apple-ceo-tim-cook-at-goldman-sachs/
+  reason: Investor-conference Q&A, close to excluded investor genre (Lucas 2026-12-09)

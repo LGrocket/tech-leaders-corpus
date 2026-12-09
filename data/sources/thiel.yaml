@@ -8,9 +8,13 @@ docs:
   title: Peter Thiel (Charlie Rose, 25 Jul 2005)
   date: '2005-07-25'
   parser: thiel_charlierose
-  target: [Peter Thiel]
+  target:
+  - Peter Thiel
   transcript_quality: published
-  notes: raw is the publisher's transcript fragment loaded by the episode page https://charlierose.com/videos/10728 (caption-derived, speaker-labelled); date = broadcast date shown on the episode page (07/25/2005). The same segment is also in the full-episode page /videos/25269 (not taken, duplicate). One captioner mislabel (a 2-line Rose question labelled 'Nafta In The U.S. Today:') is left as unmatched labels and dropped.
+  notes: raw is the publisher's transcript fragment loaded by the episode page https://charlierose.com/videos/10728
+    (caption-derived, speaker-labelled); date = broadcast date shown on the episode page (07/25/2005). The same
+    segment is also in the full-episode page /videos/25269 (not taken, duplicate). One captioner mislabel (a 2-line
+    Rose question labelled 'Nafta In The U.S. Today:') is left as unmatched labels and dropped.
 - doc_id: thiel_charlierose_2014
   url: https://charlierose.com/video/transcripts/6318
   stratum: core
@@ -19,22 +23,13 @@ docs:
   title: Peter Thiel (Charlie Rose, 19 Sep 2014)
   date: '2014-09-19'
   parser: thiel_charlierose
-  target: [Peter Thiel]
+  target:
+  - Peter Thiel
   transcript_quality: published
-  notes: raw is the publisher's transcript fragment loaded by https://charlierose.com/videos/6318 ; date = broadcast date shown on the episode page (09/19/2014). Same segment also in full-episode page /videos/23840 (not taken, duplicate). One turn labelled 'Ok:' by the captioner (probably Thiel, unverified) is dropped as an unmatched label.
-- doc_id: thiel_stanfordlawyer_2011
-  url: https://law.stanford.edu/stanford-lawyer/articles/q-a-legal-matters-with-peter-thiel-92-ba-89-bs-89-and-mark-a-lemley-ba-88/
-  stratum: core
-  genre: interview
-  venue: Stanford Lawyer magazine, issue 84 (conversation with Mark A. Lemley)
-  title: 'On Innovation, Entrepreneurialism, and Law: A Conversation with Peter Thiel and Mark A. Lemley'
-  date: '2011-05-31'
-  parser: thiel_stanfordlawyer
-  interviewer: Mark Lemley
-  guest: Peter Thiel
-  target: [Peter Thiel]
-  transcript_quality: published
-  notes: 'BORDERLINE: edited print Q&A of a spoken conversation (publisher text, questions in bold, answers unlabelled after the first), not a verbatim transcript; included as the only 2006-2013 item found. Speaker attribution is by layout (bold lead = Lemley). Date = page date (May 31, 2011; Spring 2011 issue); conversation date not stated'
+  notes: raw is the publisher's transcript fragment loaded by https://charlierose.com/videos/6318 ; date = broadcast
+    date shown on the episode page (09/19/2014). Same segment also in full-episode page /videos/23840 (not taken,
+    duplicate). One turn labelled 'Ok:' by the captioner (probably Thiel, unverified) is dropped as an unmatched
+    label.
 - doc_id: thiel_kristol_2014
   url: https://conversationswithbillkristol.org/transcript/peter-thiel-transcript/
   stratum: core
@@ -42,7 +37,9 @@ docs:
   venue: Conversations with Bill Kristol (ep. 9)
   date: '2014-07-29'
   parser: thiel_kristol
-  target: [THIEL, PETER THIEL]
+  target:
+  - THIEL
+  - PETER THIEL
   transcript_quality: published
   notes: date = taping date stated on the page ('Taped July 29, 2014'); published 2014-09-15
 - doc_id: thiel_cwt001
@@ -51,7 +48,9 @@ docs:
   genre: podcast
   venue: Conversations with Tyler ep. 1 (live at George Mason)
   parser: cwt
-  target: [THIEL, PETER THIEL]
+  target:
+  - THIEL
+  - PETER THIEL
   transcript_quality: published
   notes: date = page publication date (recording date not stated on page; live event, may be slightly earlier)
 - doc_id: thiel_portal001
@@ -62,9 +61,12 @@ docs:
   date: '2019-07-17'
   parser: thiel_portalwiki
   selector: div.mw-parser-output
-  target: [Peter Thiel, PETER THIEL]
+  target:
+  - Peter Thiel
+  - PETER THIEL
   transcript_quality: auto
-  notes: THIRD-PARTY transcript (theportal.wiki fan wiki), accuracy unverified; date = episode release date listed on the wiki page (recording date not stated)
+  notes: THIRD-PARTY transcript (theportal.wiki fan wiki), accuracy unverified; date = episode release date listed
+    on the wiki page (recording date not stated)
 - doc_id: thiel_hoover_2020
   url: https://www.hoover.org/research/peter-thiel-transcript
   stratum: core
@@ -72,9 +74,11 @@ docs:
   venue: Uncommon Knowledge (Peter Robinson), Mont Pelerin Society meeting at Hoover
   parser: thiel_hoover
   date: '2020-01-17'
-  target: [Peter Thiel]
+  target:
+  - Peter Thiel
   transcript_quality: published
-  notes: date = recording date (Hoover episode page 'Recorded on January 17, 2020'; Hoover episode script PDF dated January 17, 2020); transcript page published 2020-02-07
+  notes: date = recording date (Hoover episode page 'Recorded on January 17, 2020'; Hoover episode script PDF dated
+    January 17, 2020); transcript page published 2020-02-07
 - doc_id: thiel_hoover_2021
   url: https://www.hoover.org/research/make-ticker-tape-parades-great-again-conversation-peter-thiel-0
   stratum: core
@@ -82,9 +86,11 @@ docs:
   venue: Uncommon Knowledge (Peter Robinson)
   parser: thiel_hoover
   date: '2021-12-07'
-  target: [Peter Thiel]
+  target:
+  - Peter Thiel
   transcript_quality: published
-  notes: date = recording date ('Recorded on December 7, 2021', Hoover's Uncommon Knowledge podcast feed on podbean); transcript page dated 2021-12-17
+  notes: date = recording date ('Recorded on December 7, 2021', Hoover's Uncommon Knowledge podcast feed on podbean);
+    transcript page dated 2021-12-17
 - doc_id: thiel_hoover_2022
   url: https://www.hoover.org/research/peter-thiel-leader-rebel-alliance
   stratum: core
@@ -92,7 +98,8 @@ docs:
   venue: Uncommon Knowledge (Peter Robinson), Fiesole, Italy
   parser: thiel_hoover
   date: '2022-11-09'
-  target: [Peter Thiel]
+  target:
+  - Peter Thiel
   transcript_quality: published
   notes: date = Hoover publication date (recording date not stated)
 - doc_id: thiel_cwt210
@@ -102,7 +109,9 @@ docs:
   venue: Conversations with Tyler ep. 210 (live in Miami)
   parser: cwt
   date: '2024-02-21'
-  target: [THIEL, PETER THIEL]
+  target:
+  - THIEL
+  - PETER THIEL
   transcript_quality: published
   notes: date = recording date stated on the page ('Recorded February 21st, 2024'); published 2024-04-17
 - doc_id: thiel_hoover_2024a
@@ -112,9 +121,11 @@ docs:
   venue: Uncommon Knowledge (Peter Robinson), part 1 of 2
   parser: thiel_hoover
   date: '2024-10-08'
-  target: [Peter Thiel]
+  target:
+  - Peter Thiel
   transcript_quality: published
-  notes: date = recording date stated on the page ('Recorded on October 8th, 2024'); published 2024-11-18. Same session as thiel_hoover_2024b (one conversation released in two parts)
+  notes: date = recording date stated on the page ('Recorded on October 8th, 2024'); published 2024-11-18. Same
+    session as thiel_hoover_2024b (one conversation released in two parts)
 - doc_id: thiel_hoover_2024b
   url: https://www.hoover.org/research/part-ii-apocalypse-now-peter-thiel-ancient-prophecies-and-modern-tech
   stratum: core
@@ -122,9 +133,11 @@ docs:
   venue: Uncommon Knowledge (Peter Robinson), part 2 of 2
   parser: thiel_hoover
   date: '2024-10-08'
-  target: [Peter Thiel]
+  target:
+  - Peter Thiel
   transcript_quality: published
-  notes: date = recording date stated on the page ('Recorded on October 8th, 2024'); published 2024-12-06. Second half of the same session as thiel_hoover_2024a
+  notes: date = recording date stated on the page ('Recorded on October 8th, 2024'); published 2024-12-06. Second
+    half of the same session as thiel_hoover_2024a
 - doc_id: thiel_sj_rubin
   url: https://singjupost.com/transcript-of-what-the-trump-administration-must-do-instead-of-revenge-peter-thiel/
   stratum: core
@@ -132,8 +145,13 @@ docs:
   venue: The Rubin Report (Dave Rubin)
   parser: singjupost
   date: '2025-03-02'
-  notes: date = premiere date stated in the singjupost intro ('premiered on Mar 2, 2025'; the parser's date regex only reads full month names, page publication date was 2025-03-05)
-  target: &id001 [Peter Thiel, PETER THIEL, THIEL, Thiel]
+  notes: date = premiere date stated in the singjupost intro ('premiered on Mar 2, 2025'; the parser's date regex
+    only reads full month names, page publication date was 2025-03-05)
+  target: &id001
+  - Peter Thiel
+  - PETER THIEL
+  - THIEL
+  - Thiel
   transcript_quality: auto
 - doc_id: thiel_sj_peterson
   url: https://singjupost.com/transcript-why-we-stopped-progressing-peter-thiel-on-dr-jordan-b-peterson-podcast/
@@ -152,3 +170,7 @@ docs:
   target: *id001
   transcript_quality: auto
   notes: NYT's own transcript is paywalled (not accessed); third-party copy used
+dropped:
+- doc_id: thiel_stanfordlawyer_2011
+  url: https://law.stanford.edu/stanford-lawyer/articles/q-a-legal-matters-with-peter-thiel-92-ba-89-bs-89-and-mark-a-lemley-ba-88/
+  reason: Edited print Q&A, not a verbatim transcript (Lucas 2026-12-09)

@@ -1,6 +1,6 @@
 # Stage 3 report: Marc Andreessen (`andreessen`, comparison, P2)
 
-Status: collection done. 12 documents, **98,291 tokens**, all publisher transcripts (`published`), none third-party. verify: 0 errors; verbatim 72/72.
+Status: collection done. 12 documents, **98,147 tokens**, all publisher transcripts (`published`), none third-party. verify: 0 errors; verbatim 72/72.
 
 ## 1. Documents
 
@@ -17,11 +17,11 @@ Status: collection done. 12 documents, **98,291 tokens**, all publisher transcri
 | andreessen_cwt152 | 2022-04-14 (recording) | Conversations with Tyler ep. 152 | published | 9,952 |
 | andreessen_dwarkesh | 2023-02-01 (publication) | Dwarkesh Podcast | published | 13,564 |
 | andreessen_cwt206 | 2024-01-30 (recording; live at a16z American Dynamism Summit) | Conversations with Tyler ep. 206 | published | 5,279 |
-| andreessen_hoover_uk | 2025-01-09 (recording, corrected year; see §5) | Uncommon Knowledge, Peter Robinson | published | 10,941 |
+| andreessen_hoover_uk | 2025-01-09 (recording, corrected year; see §5) | Uncommon Knowledge, Peter Robinson (read-aloud manifesto excerpt removed) | published | 10,797 |
 
-**Totals:** published 98,291 (12 docs); third-party 0.
+**Totals:** published 98,147 (12 docs); third-party 0.
 **Earliest date: 1996-10-16. Latest: 2025-01-09.** Substantial material (>= 2k tokens per doc) exists from 1996 on, so Andreessen does not constrain the P2 era window; Thiel's earliest date will set it.
-By decade: 1990s 6.1k, 2000s 14.0k, 2010s 25.2k (2012–2016), 2020s 53.1k. Gap: 2017–2020 (nothing with a publisher transcript found that fit under the cap).
+By decade: 1990s 6.1k, 2000s 14.0k, 2010s 25.2k (2012–2016), 2020s 53.0k. Gap: 2017–2020 (nothing with a publisher transcript found that fit under the cap).
 
 Within-speaker splits are dropped project-wide, so there is no before/after table here.
 
@@ -33,13 +33,14 @@ Within-speaker splits are dropped project-wide, so there is no before/after tabl
   1. **Charlie Rose caption debris.** The publisher's transcripts are caption-derived and contain spurious "labels" made of title-cased caption text (`Ok:`, `Aol Shareholder:`, `Ibm During The Summer:`). In context the text under them is sometimes Rose and sometimes Andreessen, so the parser assigns it to `UNATTRIBUTED (caption label debris)`, which is never kept (2–10 segments per episode). A debris label that ends with a real speaker's name (`I. Marc Andreessen:`) is given to that speaker. One inline `>>` speaker change inside an Andreessen entry (2000) let a Rose question leak ("What was your job?"); text after an inline `>>` is now unattributed too. After the fix, a scan of question sentences in the kept Charlie Rose text found only Andreessen's own rhetorical or tag questions.
   2. **Caption alignment.** Speaker changes in these captions sometimes fall mid-sentence (e.g. "In 1990, I was actually working at" / next entry). That can't be repaired without the audio. The effect is a few words per change, not whole turns.
   3. **Re-airs.** Charlie Rose re-aired the 2012 interview in three later compilations, and part of the 2009 interview in another. An 8-gram overlap check removed them (see §4). 2012b has no overlap with 2012.
-  4. Ferriss copyright notice ("WHAT YOU'RE WELCOME TO DO:") and Hoover video clips (Reagan ad, Friedman, Gore, Letterman, Trump) are under their own labels and dropped. Host outros are dropped with the host's turns.
+  4. **Read-aloud manifesto removed (Lucas, 2026-12-09).** Andreessen's last Uncommon Knowledge turn read an excerpt of his written Techno-Optimist Manifesto aloud. The 4 quoted passages are removed with `drop_text` in the sources file. His own spoken words around them stay as separate paragraphs ("Love to." / "This is really key point today."). This removed 144 tokens. Last 3 kept turns re-read: "Yes, 100%, no question…" / "Love to. This is really key point today." / "Peter, a pleasure."
+  5. Ferriss copyright notice ("WHAT YOU'RE WELCOME TO DO:") and Hoover video clips (Reagan ad, Friedman, Gore, Letterman, Trump) are under their own labels and dropped. Host outros are dropped with the host's turns.
 
 ## 3. Parsers
 
 New plugin `scripts/site_parsers/andreessen.py`:
 - `andreessen_charlierose`: charlierose.com `/video/transcripts/<id>`. This is the publisher's transcript endpoint that the video page loads; it is plain HTML with no login. The markup is `<dl><dt>time<dd><a>Name:</a><span>…`. Debris handling is described in §2.
-- `andreessen_plain`: plain-text labels from a `label_regex` in the sources file (`Marc:` on a16z 2014; `>> Marc Andreessen:` on hoover.org), reading only `<p>` that share a parent with labelled paragraphs. The existing `labels` parser needs bold or ALL-CAPS labels, so it doesn't fit these pages.
+- `andreessen_plain`: plain-text labels from a `label_regex` in the sources file (`Marc:` on a16z 2014; `>> Marc Andreessen:` on hoover.org), reading only `<p>` that share a parent with labelled paragraphs. Optional `drop_text` removes exact passages that aren't the speaker's own words; any remainder of the paragraph becomes its own paragraph, so verbatim sampling (which stays inside one paragraph) still matches the raw page. The existing `labels` parser needs bold or ALL-CAPS labels, so it doesn't fit these pages.
 
 Existing parsers were used as-is: `cwt`, `substack_transcript` (Dwarkesh), and `labels` (Ferriss: `div.entry-content`; Hanania: `div.body.markup`). No shared-script bugs.
 
@@ -47,7 +48,7 @@ Existing parsers were used as-is: `cwt`, `substack_transcript` (Dwarkesh), and `
 
 | source | reason |
 |---|---|
-| Lex Fridman #458 (2025-01-26), lexfridman.com/marc-andreessen-2-transcript/ | **Token cap.** It parsed cleanly: 38,792 tokens, 27% of the corpus from one document, and the total would have been ~137k. 2025 is covered by Hoover. Listed under `dropped:` as a reserve. |
+| Lex Fridman #458 (2025-01-26), lexfridman.com/marc-andreessen-2-transcript/ | **Venue-comparison reserve** (Lucas, 2026-12-09: stays out of the main corpus). Token cap. It parsed cleanly: 38,792 tokens, 27% of the corpus from one document, and the total would have been ~137k. 2025 is covered by Hoover. Listed under `dropped:` as a reserve. |
 | Lex Fridman #386 (2023) | lexfridman.com/marc-andreessen-transcript/ returns 404 (no transcript) |
 | Huberman Lab (2023), hubermanlab.com (published, labelled) | token cap (~25k est.); page says the transcript is "under human review"; reserve |
 | Cheeky Pint (Stripe, John Collison, with Charlie Songhurst), cheekypint.substack.com | token cap; labelled `Marc (hh:mm:ss):`; reserve |
@@ -65,14 +66,16 @@ Existing parsers were used as-is: `cwt`, `substack_transcript` (Dwarkesh), and `
 | Invest Like the Best, Uncapped (Jack Altman) | not pursued: cap reached; Uncapped only on a third-party site |
 | Andreessen essays, a16z blog posts | excluded genre |
 
-## 5. Decisions for Lucas (flagged)
+## 5. Decisions (resolved by Lucas, 2026-12-09)
 
-1. **Lex #458 reserve.** This is the one venue shared with P1 (Altman and Amodei are both on Lex). Including it takes Andreessen to ~137k, above the ~110k stop. My recommendation: leave it out unless venue matching across pairs matters to you.
-2. **Charlie Rose transcripts are caption-derived** (the publisher's own, so coded `published`), with debris labels and some mid-sentence speaker-boundary errors (§2). They give 30k tokens and all of the 1996–2012 material. Keep, or code `auto`?
-3. **Hoover date.** The page says "Recorded on January 9, 2024", but the conversation is about the Nov 2024 election and the incoming Trump administration, and the feed published it 2025-01-14. I set the date to 2025-01-09. Please confirm.
-4. **Manifesto read aloud.** Andreessen's last Hoover turn (~200 words) is him reading from his written Techno-Optimist Manifesto ("We are not victims, we are conquerors…", "the eros of the train…"). It is spoken, but the text is written. It loads `armor_containment` / `sacred_apocalyptic` terms. Keep or trim?
-5. Hanania's transcript is "lightly edited" by the host. It is coded `published`.
-6. Venue confound: 5 of 12 documents (30k tokens) are Charlie Rose, and the 1990s–2000s material is all Charlie Rose, so era and interviewer are confounded for the early years.
+1. Lex #458 stays out of the main corpus, kept under `dropped:` as a venue-comparison reserve.
+2. The Charlie Rose transcripts stay, coded `published`. They are caption-derived, with debris labels and some mid-sentence speaker-boundary errors (§2).
+3. The Uncommon Knowledge date 2025-01-09 is confirmed. The page says "Recorded on January 9, 2024", but the content (the Nov 2024 election, the incoming Trump administration) and the 2025-01-14 feed date fix the year. The note is kept.
+4. The read-aloud Techno-Optimist Manifesto excerpt is removed, and his own surrounding words are kept (§2 item 4). The removal is noted in the document's `notes`.
+
+Still open (no action needed):
+- Hanania's transcript is "lightly edited" by the host. It is coded `published`.
+- Venue confound: 5 of 12 documents (30k tokens) are Charlie Rose, and all of the 1990s–2000s material is Charlie Rose, so era and interviewer are confounded for the early years.
 
 ## Appendix: diarization check output (`diarize.py --check andreessen`)
 
@@ -237,7 +240,7 @@ first kept turns:
 - [Marc Andreessen] Makes the hair on the back of your neck go up.
 last kept turns:
 - [Marc Andreessen] Yes, 100%, no question. He is, and then his people are. And they, yes, this stuff, they understand.
-- [Marc Andreessen] Love to. We believe in the romance of technology, of industry. The romance. The eros of the train, the car, the electric light, the skyscraper, the microchip, the neural network, the rocket, the split atom. We believe in…
+- [Marc Andreessen] Love to. This is really key point today.
 - [Marc Andreessen] Peter, a pleasure.
 
 ```

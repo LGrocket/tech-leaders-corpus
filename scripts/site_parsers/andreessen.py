@@ -10,7 +10,8 @@ andreessen_charlierose: charlierose.com transcript endpoint (/video/transcripts/
     ends with a real speaker's name ('I. Marc Andreessen:') is attributed to that speaker.
 andreessen_plain: plain-text labels ('Marc: ...', '>> Marc Andreessen: ...') given by `label_regex` (named group
     `name`) in the sources file; only <p> that share a parent with labelled <p> are read; unlabelled <p> continue
-    the turn; paragraphs before the first label (page intro) are dropped.
+    the turn; paragraphs before the first label (page intro) are dropped. Optional `drop_text`: exact passages
+    removed from turns (read-aloud written text); the speaker's own words around them stay, as separate paragraphs.
 """
 import re
 
@@ -66,11 +67,28 @@ def p_plain(soup, src):
             cur, t = m.group("name").strip(), t[m.end():]
         if cur is not None:
             add_turn(turns, cur, norm(t))
+    n_dropped = 0
+    for drop in src.get("drop_text") or []:  # exact passages not in the speaker's own words (e.g. read-aloud text)
+        hit = False
+        for tr in turns:
+            new = []
+            for para in tr["paras"]:
+                if drop in para:
+                    hit = True
+                    new += [x for x in (norm(y) for y in para.split(drop)) if x]  # remainders become own paragraphs
+                else:
+                    new.append(para)
+            tr["paras"] = new
+        if not hit:
+            raise ParseError(f"drop_text not found: {drop[:40]}")
+        n_dropped += 1
+    turns = [tr for tr in turns if tr["paras"]]
     title = norm(meta(soup, "og:title") or soup.title.get_text())
     pt = meta(soup, "article:published_time")
     tm = soup.find("time")
     date = (pt or (tm.get("datetime") if tm and tm.get("datetime") else "") or "")[:10] or None
     return {"title": title, "date": date, "turns": turns, "method": "bs4:plain_text_labels",
+            "drop_text_removed": n_dropped,
             "date_note": "date = page publication date" if date else "no date found"}
 
 

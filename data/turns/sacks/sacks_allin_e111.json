@@ -1204,5 +1204,7 @@
  ],
  "method": "bs4:sacks_named_labels",
  "dropped_cold_open_segments": 0,
+ "embedded_labels_split": 0,
+ "paras_reassigned": 0,
  "date_note": "date = page publication date"
 }

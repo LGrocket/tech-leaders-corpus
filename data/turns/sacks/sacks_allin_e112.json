@@ -1323,7 +1323,7 @@
    ]
   },
   {
-   "speaker": "Sacks",
+   "speaker": "MISLABELLED (host question addressed to Sacks)",
    "paras": [
     "Sacks, Ipu, can you please explain to me why Alec Baldwin is gonna get charged with manslaughter for this rust thing? That seems really crazy."
    ]
@@ -1379,5 +1379,7 @@
  ],
  "method": "bs4:sacks_named_labels",
  "dropped_cold_open_segments": 0,
+ "embedded_labels_split": 0,
+ "paras_reassigned": 1,
  "date_note": "date = page publication date"
 }

@@ -15,7 +15,12 @@ the current turn; paragraphs before the first label (page chrome, show notes) ar
 "End of interview." or Sonix's "The above video transcript ... was transcribed by ...").
 `start_regex` (optional): drop turns before the first turn whose text matches it.
 A leading "[hh:mm:ss]" / "(hh:mm:ss)" timestamp at the start of a paragraph or turn is removed.
-Source keys: selector (CSS, default "body"), speakers, start_regex, end_regex, date.
+A known speaker label embedded after sentence-final punctuation inside a paragraph ("... foreign… HH: That's
+incorrect") is split out as a new turn (counted as embedded_labels_split).
+`reassign` (optional): list of {regex, speaker}; a paragraph matching regex is attributed to `speaker`
+(and following unlabelled paragraphs continue it). Used for documented mislabels in machine-diarized
+transcripts, e.g. a host's question addressed to Sacks that the transcript labels "Sacks:".
+Source keys: selector (CSS, default "body"), speakers, start_regex, end_regex, reassign, date.
 """
 import re
 
@@ -35,6 +40,9 @@ def p_named_labels(soup, src):
         raise ParseError(f"no {src.get('selector')}")
     end_re = re.compile(src["end_regex"]) if src.get("end_regex") else None
     turns, cur, ended = [], None, False
+    inline = re.compile(r"(?<=[.?!…—\-])\s+(" + "|".join(re.escape(x) for x in speakers) + r"):\s+")
+    reassign = [(re.compile(r["regex"]), r["speaker"]) for r in src.get("reassign") or []]
+    n_inline = n_reassigned = 0
     for e in body.find_all("p"):
         t = el_text(e)
         if not t:
@@ -47,7 +55,16 @@ def p_named_labels(soup, src):
             cur, t = m.group(1), t[m.end():]
         elif cur is None:
             continue
-        add_turn(turns, cur, TS.sub("", t.strip()).strip())
+        # a label run into the previous sentence ("... foreign… HH: That's actually incorrect") opens a new turn
+        for k, seg in enumerate(inline.split(t)):
+            if k % 2 == 1:
+                cur, n_inline = seg, n_inline + 1
+                continue
+            seg = TS.sub("", seg.strip()).strip()
+            for rx, who in reassign:
+                if seg and rx.search(seg):
+                    cur, n_reassigned = who, n_reassigned + 1
+            add_turn(turns, cur, seg)
     if end_re and not ended:
         raise ParseError("end marker not found")
     dropped = 0
@@ -68,7 +85,8 @@ def p_named_labels(soup, src):
     if pt:
         date, basis = parse_date(pt[:10]), "date = page publication date"
     return {"title": title, "date": date, "turns": turns, "method": "bs4:sacks_named_labels",
-            "dropped_cold_open_segments": dropped, "date_note": basis or "no date found"}
+            "dropped_cold_open_segments": dropped, "embedded_labels_split": n_inline,
+            "paras_reassigned": n_reassigned, "date_note": basis or "no date found"}
 
 
 PARSERS = {"sacks_named_labels": p_named_labels}

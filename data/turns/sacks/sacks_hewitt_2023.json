@@ -419,7 +419,18 @@
   {
    "speaker": "DS",
    "paras": [
-    "Yeah, listen, I think if your point is that do I believe in peace through strength, am I a fan of Ronald Reagan, the answer is yes. But part of the reason why I am a fan of Reagan, and this is where I think his legacy has been misappropriated by some of the people we’re talking about, is that Reagan, at the end of the day, was a peacemaker, that when Gorbachev came along, and Margaret Thatcher told him this is a man we could do business with, Reagan sat down and made peace. And he ignored some of the hardliners in his own administration who basically didn’t, were too suspicious. And Reagan sat down and signed arms control treaties, and made peace with Gorbachev. He seized the opportunity. Moreover, when the foreign… HH: That’s actually incorrect, David. David, that’s incorrect. Do you know Reyjavik at all?",
+    "Yeah, listen, I think if your point is that do I believe in peace through strength, am I a fan of Ronald Reagan, the answer is yes. But part of the reason why I am a fan of Reagan, and this is where I think his legacy has been misappropriated by some of the people we’re talking about, is that Reagan, at the end of the day, was a peacemaker, that when Gorbachev came along, and Margaret Thatcher told him this is a man we could do business with, Reagan sat down and made peace. And he ignored some of the hardliners in his own administration who basically didn’t, were too suspicious. And Reagan sat down and signed arms control treaties, and made peace with Gorbachev. He seized the opportunity. Moreover, when the foreign…"
+   ]
+  },
+  {
+   "speaker": "HH",
+   "paras": [
+    "That’s actually incorrect, David. David, that’s incorrect. Do you know Reyjavik at all?"
+   ]
+  },
+  {
+   "speaker": "DS",
+   "paras": [
     "You don’t think…"
    ]
   },
@@ -1686,5 +1697,7 @@
  ],
  "method": "bs4:sacks_named_labels",
  "dropped_cold_open_segments": 0,
+ "embedded_labels_split": 1,
+ "paras_reassigned": 0,
  "date_note": "date = page publication date"
 }

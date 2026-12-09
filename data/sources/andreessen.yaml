@@ -148,9 +148,17 @@ docs:
   transcript_quality: published
   date: '2025-01-09'
   notes: 'date = recording date stated on page as ''January 9, 2024'', corrected to 2025: the conversation refers to the November 2024 election and Andreessen advising the incoming Trump administration;
-    podcast feed publication 2025-01-14'
+    podcast feed publication 2025-01-14 | read-aloud excerpt of his written Techno-Optimist Manifesto removed from his last turn (4 passages via drop_text, ~120 words; Robinson asked him to read it); his
+    own spoken words around it (''Love to.'', ''This is really key point today.'') kept (decision by Lucas 2026-12-09)'
+  drop_text:
+  - We believe in the romance of technology, of industry. The romance. The eros of the train, the car, the electric light, the skyscraper, the microchip, the neural network, the rocket, the split atom.
+  - We believe in adventure. Undertaking the hero's journey, rebelling against the status quo, mapping uncharted territory, conquering dragons, and bringing home the spoils for our community. We believe
+    that we have been and will always be the masters of technology, not mastered by technology.
+  - Victim mentality is a curse in every domain of life, including in our relationship with technology, both unnecessary and self-defeating. We are not victims, we are conquerors. We believe America and
+    her allies should be strong and not weak. Economic, cultural, and military strength flow from technological strength. A technologically strong America is a force for good in a dangerous world.
+  - We believe in greatness.
 dropped:
 - doc_id: andreessen_lex458
   url: https://lexfridman.com/marc-andreessen-2-transcript/
-  reason: 'token cap: 38,792 Andreessen tokens (would take the total to ~144k, above the ~110k stop, and be 27% of his corpus from one document); 2025 is covered by Uncommon Knowledge. Published, parses
-    cleanly with parser lex (target Marc Andreessen); available as a reserve if Lucas wants it.'
+  reason: 'venue-comparison reserve (Lucas 2026-12-09: stays out of the main corpus). token cap: 38,792 Andreessen tokens (would take the total to ~144k, above the ~110k stop, and be 27% of his corpus from
+    one document); 2025 is covered by Uncommon Knowledge. Published, parses cleanly with parser lex (target Marc Andreessen); available as a reserve if Lucas wants it.'
