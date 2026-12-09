@@ -159,9 +159,10 @@ def p_singjupost(soup, src):
     # served to every visitor - not a paywall), often mid-paragraph. Re-join the two halves before parsing.
     html_str = re.sub(r'</div>\s*<div id="show-more-\d+" class="content-hidden"[^>]*>', "", str(soup))
     soup = BeautifulSoup(html_str, "lxml")
-    body = soup.select_one("div.entry-content")
+    sel = src.get("selector", "div.entry-content")
+    body = soup.select_one(sel)
     if body is None:
-        raise ParseError("no div.entry-content")
+        raise ParseError(f"no {sel}")
     ps = [e for e in body.find_all("p") if el_text(e)]
 
     def label_of(e, t):
@@ -218,7 +219,8 @@ def p_singjupost(soup, src):
             date, basis = pt[:10], "date = singjupost page publication date (event date not stated; event may be earlier)"
     return {"title": title, "date": date, "turns": turns, "method": "bs4:singjupost_labels",
             "dropped_cold_open_segments": dropped, "embedded_labels_split": n_embedded,
-            "note": "THIRD-PARTY transcript (singjupost.com), accuracy unverified",
+            "note": ("THIRD-PARTY transcript (singjupost.com), accuracy unverified" if src["parser"] == "singjupost"
+                     else None),
             "date_note": basis or "no date found"}
 
 
@@ -469,8 +471,30 @@ def p_vtt(soup, src, raw):
 
 PARSERS = {
     "lex": p_lex, "cwt": p_cwt, "ted": p_ted, "substack_transcript": p_substack_transcript,
-    "posthaven": p_posthaven, "singjupost": p_singjupost, "yc": p_yc, "vtt": p_vtt, "darioamodei": p_darioamodei, "trafilatura": p_trafilatura, "selector": p_selector,
+    "posthaven": p_posthaven, "singjupost": p_singjupost,
+    # generic labelled transcript: same logic as singjupost inside the CSS `selector` given in the sources file
+    # (labels = bold name or ALL-CAPS name, optional (timestamp), colon; unlabelled paragraphs continue the turn)
+    "labels": p_singjupost, "yc": p_yc, "vtt": p_vtt, "darioamodei": p_darioamodei, "trafilatura": p_trafilatura, "selector": p_selector,
 }
+
+
+# Site-specific parsers contributed per speaker live in scripts/site_parsers/<slug>.py, each defining
+# PARSERS = {"<slug>_<site>": fn}. fn(soup, src) returns the same dict shape as the parsers above
+# (use helpers from this module: el_text, norm, add_turn, meta, parse_date, ParseError, block_paras).
+def _load_plugins():
+    import importlib.util
+    d = Path(__file__).resolve().parent / "site_parsers"
+    for f in sorted(d.glob("*.py")) if d.exists() else []:
+        spec = importlib.util.spec_from_file_location(f"site_parsers.{f.stem}", f)
+        mod = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(mod)
+        for k, v in getattr(mod, "PARSERS", {}).items():
+            if k in PARSERS:
+                raise RuntimeError(f"parser name clash: {k} ({f})")
+            PARSERS[k] = v
+
+
+_load_plugins()
 
 
 # ---------------------------------------------------------------- driver

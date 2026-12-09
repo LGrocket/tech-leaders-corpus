@@ -22,7 +22,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from common import MANIFEST, ROOT, count_tokens, raw_path, read_rows, sha256, text_path  # noqa: E402
+from common import MANIFEST, ROOT, shard_path, count_tokens, raw_path, read_rows, sha256, text_path  # noqa: E402
 
 ENUMS = {
     "group": {"gay", "comparison"},
@@ -78,8 +78,9 @@ def main():
     ap.add_argument("--verbatim", type=int, default=0)
     ap.add_argument("--seed", type=int, default=20261209)
     ap.add_argument("--speaker")
+    ap.add_argument("--shard", help="check data/manifest/<slug>.csv instead of the merged manifest")
     a = ap.parse_args()
-    rows = read_rows(MANIFEST)
+    rows = read_rows(shard_path(a.shard)) if a.shard else read_rows(MANIFEST)
     if a.speaker:
         rows = [r for r in rows if r["speaker"] == a.speaker]
     errors, warnings, vlog = [], [], []
@@ -115,7 +116,7 @@ def main():
         else:
             warnings.append(f"{d}: speaker_turns_only=false -> excluded from analysis set")
     if a.verbatim:
-        out = ROOT / "results" / "checks" / "verbatim_log.tsv"
+        out = ROOT / "results" / "checks" / (f"verbatim_log_{a.shard}.tsv" if a.shard else "verbatim_log.tsv")
         out.parent.mkdir(parents=True, exist_ok=True)
         with out.open("w", encoding="utf-8") as f:
             f.write("doc_id\tok\tpassage\n")
