@@ -1,6 +1,6 @@
 # Stage 3 agent brief (read fully before starting)
 
-You are one of eight parallel collection agents for a private research corpus. Read `/home/user/CLAUDE.md` first: its §5 decisions log overrides anything earlier in it. Then look at the pilot as a worked example:
+You are one of eight parallel collection agents for a private research corpus. Read `/home/user/CLAUDE.md` first: its §5 decisions log overrides anything earlier in it. **Update 2026-12-09: there are no within-speaker splits (Cook 2014 / Thiel 2007 are dropped); ignore any instruction about before/after counts or outing dates.** Then look at the pilot as a worked example:
 - `data/sources/altman.yaml`, `data/sources/amodei.yaml` (source-list format)
 - `results/PILOT_REPORT.md` (incl. both addenda)
 - `results/checks/diarization_checks.md`
@@ -37,7 +37,6 @@ Run everything from `/home/user` with `.venv/bin/python`.
 ## Report (required): `results/stage3/<slug>_report.md`
 - Table: doc_id, date (+ basis), venue/interviewer, transcript_quality, speaker tokens.
 - Totals: published vs third-party tokens; earliest and latest dates (needed for era windows).
-- For thiel/cook: documents and tokens before vs after the split date.
 - Checks: verify result, verbatim count, diarization problems found and how you fixed them.
 - New parsers you wrote and why; any shared-script bugs.
 - Skipped sources with reasons (paywall, 403, robots, no labels, duplicate, excluded genre).

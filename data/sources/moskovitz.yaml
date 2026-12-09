@@ -7,32 +7,67 @@ docs:
   venue: 'The Tim Ferriss Show #686'
   parser: labels
   selector: div.entry-content
-  target: [Dustin Moskovitz, DUSTIN MOSKOVITZ, Dustin, Moskovitz]
+  target:
+  - Dustin Moskovitz
+  - DUSTIN MOSKOVITZ
+  - Dustin
+  - Moskovitz
   transcript_quality: published
+  start_regex: nice to see you and nice to reconnect
+  date: '2023-08-10'
+  notes: date = episode/transcript publication date on tim.blog (recording date not stated); copyright/usage preamble before the first question skipped via start_regex
 - doc_id: moskovitz_ericries
   url: https://www.ericriesshow.com/dustin-moskovitz/
   stratum: core
   genre: podcast
   venue: The Eric Ries Show
-  parser: labels
-  selector: body
-  target: [Dustin Moskovitz, DUSTIN MOSKOVITZ, Dustin, Moskovitz]
+  parser: moskovitz_ericries
+  target:
+  - Dustin Moskovitz
+  - DUSTIN MOSKOVITZ
+  - Dustin
+  - Moskovitz
   transcript_quality: published
+  start_regex: Welcome to the Eric Ries Show
+  title: Lessons From Co-Founding Facebook, And Now Asana | Dustin Moskovitz
+  notes: cold-open teaser clips before the host intro dropped (they recur later in the episode)
 - doc_id: moskovitz_saastr2017
   url: https://www.saastr.com/dustin-moskovitz-asana-fast-growth-mindful-business-video-transcript
   stratum: core
   genre: interview
   venue: SaaStr Annual 2017 (on-stage interview with Alex Konrad, Forbes)
   parser: labels
-  selector: body
-  target: [Dustin Moskovitz, DUSTIN MOSKOVITZ, Dustin, Moskovitz]
+  selector: div.entry-content
+  target:
+  - Dustin Moskovitz
+  - DUSTIN MOSKOVITZ
+  - Dustin
+  - Moskovitz
   transcript_quality: published
+  date: '2017-02-07'
+  notes: event = SaaStr Annual 2017 (San Francisco, 7-9 Feb 2017); the page (a 2023 'look back' repost) does not give the session day, so date = first conference day (approximate to +2 days); transcript
+    published by SaaStr with the session video
 - doc_id: moskovitz_stratechery2025
   url: https://stratechery.com/2025/an-interview-with-asana-founder-dustin-moskovitz-about-ai-saas-and-safety/
   stratum: core
   genre: interview
   venue: Stratechery (Ben Thompson)
+  parser: moskovitz_stratechery
+  target:
+  - Dustin Moskovitz
+  - DM
+  transcript_quality: published
+  notes: Stratechery Daily Update Interview, served in full on the public page (no login); interviewer questions are unlabelled bold paragraphs
+- doc_id: moskovitz_lacy_startups
+  url: https://www.launchrock.com/library/expert-advice/dustin-moskovitz
+  stratum: core
+  genre: interview
+  venue: Sarah Lacy interview (Startups.com library, launchrock.com mirror)
   parser: labels
   selector: body
-  target: [Dustin Moskovitz, DM]
+  target:
+  - Dustin Moskovitz
+  - DUSTIN MOSKOVITZ
+  - Dustin
+  - Moskovitz
   transcript_quality: published

@@ -1,0 +1,235 @@
+Absolutely. It's great to see you, Eric.
+
+Sure. I've actually been doing a number of creative projects with AI, and feel like I kind of have this new access to a bunch of creative tools that weren't available to me before, including things like Midjourney and Dali, that allowed me to actually draw and paint and just a skill I didn't have at all, but especially with writing. And so there are a lot of workflows I do day-to-day, where
+I take just some ideas and I jot out some bullet points and then I work with an AI to build it out into a strategy memo or discussion doc.
+And it's particularly good at the more generative creative aspects. So I am talking about Asana functionality and then I want a customer use case. We struggle a lot with that, or at least I do. Partially because I know some, but maybe I don't have permission to talk about them, or I know our internal Asana use cases, but
+you don't want to talk about your own use cases, you want to talk about somebody else's, and Claude can just do a better job within those constraints and give you something pretty rich and detailed.
+
+Yeah. It is really interesting because my story is people kind of project on this idea that I've been at Facebook for 20 years and then I recently started Asana. And the reality is there was a bush
+in the White House the last time I worked in Facebook. And so that was a much different company than we have now. It was just at the very beginning of newsfeed, but well before... Maybe an Instagram acquisition was right as I was leaving, but before Instagram and WhatsApp and Oculus. The empire that has since been built is totally after my time. And even in the last year I was at Facebook, I was working on internal communication tools and not product.
+So it's a little weird to get credit for building that behemoth, when really I built a particular app that was important and is honestly not even that important to their strategy anymore. And then almost my entire career has been building Asana. And so I think of myself as a SaaS CEO first and foremost who used to do stuff in consumer.
+
+Yeah, it's interesting. There are a lot of things I really quite love. It's no secret I'm a big fan of Threads, for example. And I think in some ways, I think Threads will do a better job of realizing the real potential of the vision we had at the beginning of a global connected community. Whereas Facebook ended up more in little silos. I think most of the activity that still exists
+on Facebook happens in groups, so it's a lot more Reddit than people understand. They go to their newsfeed and they're like, "Where's all the content?" Well, it's in the groups. And there are a lot of groups that are actually quite good and active, but it's not the same thing as the one global conversation like people experienced at Twitter. And I think that's quite valuable, and some of the most interesting conversations I've ever had were there.
+Now we're seeing that rebuilt at Threads. I'm just like, "This is phenomenal. Thank you, Zach, thank you team for building this." So that's really great.
+I really love the Quest. I know there's a lot of strong opinions on it, but I think it's just a quite good device, and I've been able to do valuable things with it like starting to learn to play piano. Quest AR stuff I think is really cool. And then of course there's been a lot of controversy and it's been tough watching that. In a lot of cases I think Facebook is misunderstood, in a lot of cases I think they're really just running up against the reality
+of having something really powerful that has consequences that are hard to predict and hard to manage. And so that's been tough to watch. I can see it both ways. Mostly I think the problems are really big and really hard, and they do a pretty good job with them considering.
+
+Yeah,. Yeah, totally. So a lot of the
+controversies that we're talking about are about content moderation. And there can be a feeling reading the news of everyone disagrees with Facebook, and therefore it's obvious what Facebook should do. And there's a trick going on there, because actually everyone disagrees with Facebook in different directions. Some people want more content moderation, some people want less. And so there's not actually anything they could do that would resolve that. And right now, they're just kind of somewhere in the middle. And it's multidimensional.
+There can be Pareto efficient wins and things like that. I think they look for them, but mostly I think they're caught between a rock and a hard place. And Congress doesn't agree on what they should do in the public, and it's because the public doesn't agree either. And I don't think people appreciate quite how difficult a situation that is as a company.
+
+Oh, yeah. This is a big question. We have to unpack it into a few.
+
+So the founding of Asana starts with
+Justin and I solving the problems of collaboration inside our own teams. And there's a history of him doing that at Google before he came to Facebook. And then when he came to Facebook, we started collaborating on it to help coordinate, especially the R&D teams of Facebook, but also teams across the entire company. And we ended up building a number of internal tools for this, one of which was effectively a collaborative work management system like Asana, but there were also other things. I built performance management system,
+discussion and decision-making tool, a suite of ideas. And we came to feel that what we call the task system was the most interesting of these and the most novel, and that we had implemented it in a different way. And at the time, there were a couple competitors, there was Track, Basecamp, Jira, but they're still pretty new. This is like 2006, 2007.
+And so vast majority
+of people just use spreadsheets and documents and whiteboards and meetings and long email threads. And this database way of thinking about communication really changed what was possible and how effective it was and how you could align around shared sorts of truth about who was doing what by when. So we eventually decided this was not a Facebook-specific thing, this was a universal problem,
+and we left Facebook to build it out for real. So we didn't take that internal tool, we just started over and thought about the basic vision of trying to make collaboration as effortless as possible. And that led to the product vision, but it also led us to think a lot about corporate culture and what makes the softer parts of collaboration effortless as well. Because a lot of it is just the messiness of human communication and conflict.
+And so we not only sat down and thought about product design architecture and things like that, but also things like our values and investing in communication practices like nonviolent communication from Marshall Rosenberg. Honestly, I mean, we recruited you as an advisor, because we wanted to adopt Lean Startup methodology. We cared a lot. One of the things that Facebook did really well I think was a focus on leverage, which I think comes across in Lean Startup, and
+so that became a big part of how we thought is what is the most impactful thing we could be doing with our time and with the product and with our purpose. And just tried to start building a culture that was built to last because we were trying to engage with all of that stuff head on, and then using some of the product principles to reinforce it. So for example, we work with
+Conscious Leadership Group.
+
+Yeah, they're great. So they have a bunch of practices for how teams collaborate, and one of them is just having clarity around decision rights, which is similar to clarity around ownership. And also the inverse of that is taking responsibility for things. And so one of the outcomes you get in Asana is if you use it this way is you have very clear assignment, and
+you have very clear due dates, and that creates a clear expectation between you and your manager about what's expected. And a lot of the conflict that happens in those peer-wise relationships is just as simple as that. "I thought you were going to do this thing by Friday and you didn't. I thought this was the priority and you did something else instead." And so just by using Asana, you can kind of avoid some of those landmines. And then if you hit them, then we'll also try and help you with the communication aspect of it. And only some of that exists
+in Asana right now, but I have plans to build in quite a lot more.
+
+Has an entrepreneur ever had doubts? "No,
+Eric. Just have one foot in front of the other."
+
+Yeah. Well, I'll answer the question about is a distraction second. But one of the lessons I took away from Facebook is that no matter how well you're doing, people will tell you you're not and that you're about to fail. So even when I was leaving in 2008, the narrative was like-
+
+Yeah. It
+was like, "This is a fad. It's going to be replaced by these other up-and-comers." Later Snapchat came around. Even in 2012 around the IPO, it was like there's this huge dip and it's always the end of Facebook. Now, 20 years on, they seem to be seen as a going concern. And so that gave me some armor going into entrepreneurship the second time of like, "Oh yeah, everyone's going to tell me it's a terrible idea. It's never going to work. And I just have to judge for
+myself and judge with the founder." But I take for granted that, that will not match reality. It's just going to happen regardless. So yeah, I think a lot of the hard work of entrepreneurship is really managing your own psychology. This is something like Ben Horowitz says I think, it's the number one job of CEO, and I think that's right.
+And so I also think a lot about how you integrate work into your life in healthy ways and have boundaries
+and just try and invest a lot of time into my own physical health and mental health, because it's the easiest way for the company to die. It's like I burn out or I get discouraged and my psychology kind of gets the better of me. So that's just really critical. And then why did we have confidence? Well, for one, we had seen a prototype system deployed and we saw it working and we saw how good it was.
+
+And I think that's just something a lot of entrepreneurs don't
+get to have, but it's really nice if you can. It's like basically we proved product market fit before we started the company. Core-related product, again, not the same code, not the same URI.
+
+Yeah, not to give us conviction. And then why would it not be a distraction? So we had a really important design principle based on our observation of the other tools, which was this had to be not only the team collaboration product,
+but also the individual productivity platform. Because what was happening is a system, some of the older systems and some of the systems today, they're just too high friction to get a piece of work into the system. And so you only do it when you have a big enough piece of work to warrant it. You're like building a house, and so then you need Gantt charts, and this results in basically having a centralized project management team
+that is running those systems, and then everyone else has something else. They've got a legal pan on their desk, they've got sticky nuts on their monitor, they've got a VIM file if they're an engineer. And the PMO is basically trying to synchronize that status information into the centralized repository. And then it's always out of date.
+They've got it for one minute when they first hear it directly from the engineer, and then they've got to talk to the engineer again to get a status update. But Asana is built to be your personal
+command center. It opens up into my tasks, not into the team page or the project page. And we had a design goal of faster than Notepad, faster than them. Which sounds hard, because they're just text boxes. But you can enter a line into Asana, press enter, enter a new line, press enter. And then something you can't do in those text editors is you can reorder them with keyboard shortcuts, you can select multiple and do batch actions, like adding a follower, changing the due date or assignee.
+And so that's how you get to faster than notepad for an individual productivity system. And then as a byproduct, you're collaborating with people, you're able to organize it into projects and portfolios and goals. You get this shared collaborative structure. It's also a problem, by the way, in a lot of the document systems, is people are reinventing their hierarchy and fighting over it.
+
+Yeah. And Asana breaks out of that.
+
+Yeah, that's totally right. And in fact, we screwed it up, because we misbuilt our architecture at the beginning, and had to rebuild it in kind of the 2015 to 2017 timeframe.
+And so we were not meeting the design principle for a while and it was very sad.
+
+Yeah, it's frustrating. And so we lost some customers then, and I'm sure we lost a lot of first impressions that we made poorly. And so if you used Asana then and it felt slow to you, I definitely encourage you to come back and try again.
+
+Yeah, thank you.
+
+Yeah. I think that's the right way to think about this... Is it Simon Sinek that wrote the Infinite Game?
+
+Okay. These are repeated interactions. And so you can be successful in the short run, but eventually your reputation catches up.
+I am surprised how long it can take, but there has been a lot of eventual justice and eventual karma lately. And I think we can improve on how long it takes too. I think this is partly a journalism issue, it's partly a governance issue. But ultimately, people eventually see who is a good and trustworthy business partner and who isn't. So for example, there was recently a well-known company that went through an acquisition. And post acquisition, the new owner stopped paying vendors.
+Just like existing legal contracts, there's no ambiguity about whether they continue to need to be paid by the new owner. And I saw this as a vendor and said, "Well, that's crazy. Why would we give advanced terms to a company like that, at least until they show that they're able to operate more normally?" Which then eventually happened.
+And so that's a very quick cycle of there are consequences if you don't honor your contracts. Another one from the same company
+is they violated the severance agreements of the old employees. And so now, if you're a new employee signing, you shouldn't trust those contracts at all. They don't mean anything. And so maybe that's fine. Maybe the company doesn't care about the employee trusting, but I think it has real consequences for them when you're trying to compensate them with employee equity especially. Because if it's a private company
+for example, and you have constraints on whether they can sell on secondary model markets, if they're an alumni versus a current employee, then I think it is rational for those people to be like, "I should just assume this equity doesn't exist. Only my cash comp exists. If I get lucky, I'll be able to turn the equity into liquidity."
+And I think a lot of companies in the 2010s were doing this in other ways. They're just staying private for 15 or 20 years and had transfer restrictions and all that stuff.
+And if you don't meet employees on the other side with the commitment of like, yeah, we're restricting you, but we're going to help you get the liquidity that you were promised because this is part of your compensation, then eventually it becomes really hard for you to hire that next round of people. And the pressure is building and people are discounting their compensation. And the way you're going to have to fix that in the short run is with cash, which will create a burn problem. So basically, these are all various stories and how I think it's short-sighted to operate that way,
+but the lesson that some people have taken away is if it works well, it works, and you can fool some of the people a lot of the time.
+And that's very frustrating for me to see that it sees as much as it does, but I see how the reputation builds and how it becomes a problem and how you get into a corner where all of a sudden you need a $400 million bond and nobody trusts you with that kind of thing. And it can cause much bigger problems for
+you. I don't know if you know what that reference is about.
+
+Or say $10 billion to bail out your auto company.
+
+Yeah. Well, let's go there, but I just want to understand the VC thing. You said it's not a good strategy if your goal is to accomplish something, but is their goal that?
+
+Yeah, totally. Well, you just have to keep in mind that they have misaligned incentives with these VCs, because the VCs only care about what happens up to the IPO. These VCs, that's not true of all VCs.
+
+Yeah. And so as an entrepreneur, you should not take what they're saying at face value. It's not necessarily good advice for you.
+And I also think there's a problem where you don't necessarily know how your VC is going to act until you are a public company. And in the meantime, they've raised four funds and forwarding generations of companies. And so again, there's this reputational issue of the facts don't come out until very late and it's kind of too late for it to feed back into self-correcting the system. And I hope it eventually does, but I don't know for
+sure.And again, I think there is a role for the legal system here. Crypto is like... What's the word for comical drawing?
+
+Yeah, caricature. Yeah. Crypto is a caricature of the sociopathic behavior, just totally extractive. I heard there was a new crypto offering where they literally said they were going to rug pole at the beginning. And it spiked like 40%. And you're
+like, great, we want to be in on that rug pull. And it's like nobody's trying to do anything here, create value.
+
+Yeah. And so I think this is a legal issue. I think most reasonable people would be like, "This is predatory behavior. It should be illegal, just like certain kinds of telemarketing." And that will happen. And there may be a lot more of that kind of legal nuance that we should be exploring like with SPACs. And I'm hopeful, but it won't happen quickly.
+So crypto is the most perverse version of this. And I'm in two minds on the psychology part, because I do worry that some of these people are genuinely sociopaths in the psychological sense, in which case they don't actually feel guilt and remorse. That's the definition. And so I'm not convinced they retire and lament how they wasted their career or anything like
+that and feel bad about it. Maybe they're just sociopaths. But if you're not a sociopath, that is going to happen. You're going to feel guilty.
+
+And so you should be careful not to use sociopaths as role models, because they may actually be a different kind of human than you. And so if you're a more normal human, there are many positive mental health aspects to doing things with purpose. In fact, I have felt this even in the past few weeks where I was
+unsure about the Asana vision. I directionally knew where we were going and I was excited about it and trying things, but then the past few weeks, it just all crystallized and became super clear what was important. And that has been so useful for me, because now I'm going into meetings and I'm just like, "This is not the important thing. I'm going to leave." I delegate more roadmap ideas come up, and I'm just like, "That's a good idea, but it's not as good as this other idea, and so we're not going to do it."
+And it's just become a lot easier and a lot easier for my health. I'm just not second guessing everything.
+
+Yeah, it's a great feeling when you have it. And then actually having the collaboration be effortless is also a great feeling, because the work about work is part of what makes work miserable. And so a big part of our vision was improving the individual subjective experiences of knowledge workers at work. And I think we're
+really living up to it and have a lot more that we can do. And I think that will have positive mental health aspects for people. Hope it doesn't make it easier for the sociopaths to collaborate. We can talk about how to address that as well. But yeah, so there's a lot of personal benefits to clarity of purpose. There's also obviously a lot of personal and interpersonal benefits to being able to communicate well and resolve conflict and not have that be
+a thing that's between you and is an energy vampire in every conversation.
+And honestly, so we work with Conscious Leadership Group at Asana, and also basically I work with it in my marriage. Carrie is quite trained on it, and it's just like our natural language for working through conflict. Are you above the line, below the line? Are we on the Jama Triangle right now? And our marriage has never been better. It's great. Yeah. So just a lot of positive benefits I think from being
+well-grounded and having coherence to your culture and values and integrity. I think part of what happens psychologically is anxiety comes from that de-coherence, like something in my brain isn't fitting well with something else in my brain. And so our individual practices are meant to restore coherence for the individual, and our team practices are meant to restore coherence for the team, and Asana the system is meant to try and do it for the entire organization.
+
+So one thing is we have the Asana map for the work. And so this literal thing you're talking about of someone leaves or perhaps someone joins, what normally happens if you're not using a system like Asana is that they go through an onboarding process and might go to lectures, and then they have a manager or mentor that's showing
+them the work. And it's easy to just have a lot of things lost in translation there, and your onboarding materials go out a dates and things like that. In the Asana world, you come into the team workspace and you can see just like, here are the goals, here's the next milestone, here's what my teammates are working on.
+And so it's much easier to jump in without having to create some new starter project on the side so you have your own little sandbox to learn in.
+And then similarly, when somebody leaves, hopefully it's a mutual conversation and they hand off work, but inevitably they're going to hand off work in the form of just reassigning tasks. And then all that history of the prior conversations and the assets and how decisions were made is all right there. And it's there not only for the stuff they're working on, but anything in the company. And so you can be a new employee at Asana and you can just go splunking in 2014 conversations.
+
+And see how our values
+came to be and what they... B six of them, what was the B two, and reconstruct any decision you want. And then of course we also have a heavy Google Doc and discussion culture, and same thing, just less structured. And that's part of what we do too is in recruiting, you want people to really rock the company, not because they need to homogeneously fit into it, but they need to be compatible. And then there will be
+some self... What's the word?
+
+Yeah, self-selection into trying to make the company a bit more like itself because people are joining who are like it. But it's not going to really be like that because there's still going to be heterogeneity and people coming from different cultures and bringing in their own practices. So we're always evolving, but we want to be continuing to evolve in a continuously coherent way as much as we can. And also, I have a pretty
+strong point of view that a lot of companies try and resist. So I often get the question, how do you scale your culture?
+And I'm just like, I'm not trying to scale this culture. I just want to actively steer it, but we should embrace the change. In fact, we recently hired some new go-to-market executives from Salesforce, and there's been a lot of fear internally about that, are we going to become more like Salesforce? And I'm like, "Yeah, that was the point. They know the things we don't."
+And it's just a different mindset to evolve in culture, but you have to be very grounded in what is most important to preserve? Well, your mission, your values, everything else I think is scaffolding, basically.
+
+Well, it's the same things we've been talking about. It's the slow boring boards, right? And so it's a lot of storytelling and a lot of correcting, and maybe you have to correct bad hires or
+a manager director makes an exception somewhere that was out of line with the values and you got to not let that cut scar. It's easy for things to set precedent, and then all of a sudden, one manager made an exception here to or values or a policy, and other managers see that's a thing you can do .and you got to pick your battles, but some of those battles are very much worth fighting.
+
+I thought you were going to say, just have a surplus.
+
+Yeah. I often tell a very similar story with respect to trust, which is like you build trust by putting
+one ball in the jar at a time. But whenever you lose trust, you just turn the jar over and throw out all.
+
+Yeah. And so there is a offense-defense imbalance here for sure.
+
+Yeah.
+
+Well, it's interesting,
+because I think my subjective experience is I'm just constantly battling entropy. And so reliving it, but it's only some of the time. And I don't even have a good sense of how consistent it is. When something's happened in a meeting that I'm in, and I'm like, "Oh, wow, this was so not the flow state I wanted." I'm like, "This was with the
+CEO. People don't even understand that they need to do it a certain way with me." What's happening in all the meetings I'm not in?
+
+Yeah. So I don't want to be too pessimistic, but I'm like, the thing I have in mind here that I think really works against flow is readout meetings.
+
+Yeah, it's the only kind of meeting you have. So somebody comes with a slide deck or document and they're basically, they're reading a bunch of facts to you. In
+the most perverse version, they're literally reading what is on the slide verbatim. It's like the worst way to run a meeting. And I think the right way to run a meeting is you just send that as a pre-read, everybody reads it on their own. And then you have a discussion in the meeting. And the discussion is where flow happens and where progress happens. And I have been surprised how often I find myself in a readout meeting no matter how hard I push on it, and I'm just going to keep pushing on it because I think it's so important
+and it's a big unlock. Because I also think they're slow and not having value, and there's a better way, there's a smarter way is me saying our corporate marketing.
+And so I'm still motivated to fix it and also just, yeah, it's a lot. And then, yeah, when I'm in flow, it's with the people who have been here the longest, they know me the best. They know my modes of working and how to talk to me and even when to come to me with certain kinds of requests.
+And it's like being in a great relationship or a friendship, or as Justin would say, in a band or something. We're just really in harmony with people and yeah, it feels really good. It feels like co-creation.
+
+Well, yeah, I think you said it earlier of I think it's good business. And so
+when employees feel well taken care of. And also, we were talking earlier about when they have clarity of expectations from your manager, things like that, they have higher engagements, which means they have lower attrition, they do better work. One of the things Asana does is it helps you see which work is most important. So it's not just that they're doing more work or working harder, but they're working in a more focused directed way, pointed at the right goals, and you get into flow state more often.
+Whereas if you're in a high -conflict relationship with your employees, you're in flow state less often, and you have lower engagement and higher attrition, and these things have business consequences.
+
+Yeah. I think you made the whole pitch.
+
+Yeah, no, I think that's right. And I guess I just want to start by saying the time trade-off, yeah, that was real. That's hard for us too. That's hard for me day-to-day. And so it's hard to invest in it until you've reaped of the rewards
+and you're like, "Oh, okay, your mind learns if I do this thing, this conversation's going to go better. If I grounded goals with the team and build some buy-in the project's going to execute better."
+
+Yeah.
+
+Totally. And I think this, again, I like to relate the team psychology and the personal psychology. This is really at the root of a lot of anxiety and actually lower back pain too. I don't know if you know the Sarno
+stuff. But basically, a lot of anxiety and back pain comes from people not feeling their feelings and repressing emotion. And the Sarno theory is basically your body is trying to express this thing, and it's doing it by constricting your oxygen flow in your lower back. And the way that I solved my back pain, well, I did multiple things, but one of them, and the way I've heard from a lot of other people is basically
+just by doing the inner work and processing my emotions and feeling my feelings all the way through. I was actually having this experience a few weeks ago where some stuff was happening in the world, my life, and I was just in a really bad place, kind of burnt out and just spent a weekend just fully dedicated to, I did a long meditation.
+I probably haven't meditated in six months, but I did a 40-minute meditation,
+did some yoga, and did some emotional work, which we won't get into, and just felt so much better after. I just needed to lean into it rather than try and work around it or compartmentalize. And I think the same is true for teams. They're compartmentalizing their conflict and that's causing lower back pain from them.
+
+Yep.
+
+Isn't your wife a coach?
+
+Well, I really like The 15 Commitments to Conscious Leadership. I think it's a very easy read. I'm only a third of the way through it, but Tim Ferriss' answer is this book Awareness. It's a pretty short read, but certainly more spiritual, but it's also very funny, and there's a live audience that's responding to it on the audible version,
+so that's really good. I like Brene Brown's work. Maybe Dare to Lead would be a particularly good one, or her Netflix special, which I think of as a comedy special that is also very wise and deep.
+
+Yeah. That's probably the best answer. If you want to just laugh and have a good time and learn some really deep things, watch Brene Brown's Netflix special or her TED Talk, which kind of started it off.
+
+Yeah. Unfortunately, I may have to de-pedestal myself a bit here, because I don't actually think I came up with any of that. I think it was entirely
+open philanthropy, and it's because it's their strategy to try and almost find the alpha in knowledge or find the alpha in doing good opportunities. And the pandemic thing is really depressing from our point of view, because this was no secret. It wasn't for SARS-1. There had been plenty of pandemics, Ebola, bird flu, the Obama administration was on this before COVID-19.
+And just the problem was the rationality, not only of the government, but I think of the public. I think Congress defunded that stuff because they were representing the American view, which is like you don't plan ahead for disasters, you just provide relief for them, and you just, the disaster is an act of God that can't be mitigated.
+And that is the real insight, which just seems very obvious to me and
+applies across all of our global catastrophic risk work. And then once you have that pattern, you just apply the pattern over and over. And AI risk for me was a long journey. I sound like a Cassandra now, but it's because everyone else sounded like a Cassandra to me 10 years ago. And I just kept engaging with the conversation and trying to really understand it and really understand what they were saying. And I
+came up with a bunch of what I think of as the straw man rebuttals to AI. We'll keep it in an air-gapped location, we won't hook it up to the critical infrastructure. All these things that I now see as just totally nonsensical, not viable in the slightest.
+And I was the guy advancing and having my team just very patiently explain why they wouldn't work, until I kind was left with nothing except for their arguments that
+were really compelling. And then observing the progress of AI, which is outpacing my expectations. And so yeah, I think the process is much more about holding my own stories lightly enough to change them, to be able to update on new evidence and new reasoning. And I do think that goes back to the inner work, because for most people, that is an ego issue. The opinion is tied to their identity. And so to change the
+opinion would mean also changing their identity. And then you put up all kinds of walls.
+
+Yeah, very good at resisting that. And so I think the inner work was important for being receptive to the dialogue that lets me align with the very good advice of the Open Philanthropy team.
+
+Yeah. So there's a few steps to it. And I apologize in advance, it's a confusing
+family of brands and people. But Kerry and I have been on a philanthropic journey for a while, and we founded a foundation Good Ventures about 10 years ago and basically started with the principle of leverage. We wanted to try and find the most important work that we could do. And had some trouble finding other people who could collaborate with us with that mindset, until we met Holden Karnofsky and Ellie
+Hassenfeld who were the GiveWell founders, because that's exactly what they were trying to do with global health and well-being with GiveWell is find not just really great charities like Charity Navigator might do or GuideStar, but the very best. And so they only recommend a handful every year that they think just have unusually large ability to create great health outcomes. And so we started working with them in 2011, and we basically have been the prime supporter
+of GiveWell ever since.
+I think that may have changed in recent years, because they want to diversify their funding, and they also have a very large number of individual investors that are not foundations, just people giving as part of their paycheck. So that's GiveWell. And then their MO is proven cost-effective, neglected. And so that's really great for global health because there's often a lot of great research that can tell you say, what
+is the life-saving value of deploying an additional Hilaria bed net on the margin? But it doesn't work as well in other areas like pandemics, because you don't know if there's going to be a pandemic or you might be advocating for a piece of legislation, and it's just probabilistic whether you'll succeed and probabilistic whether you influence the outcome at all. And so that's not a good candidate for the GiveWell donor base.
+And so we
+decided to start a new organization that became Open Philanthropy that is basically the same principle of trying to find the most important work we can do, but without the constraint of proven. So it's much more about expected values and probabilistic math and reasoning than it is about the GiveWell side, randomized control trials and scaling up things that work. Does that make sense?
+
+In philanthropy?
+
+In philanthropy?
+
+Well, so in philanthropy, one of the things I'm really excited about right now is less inventing of new institutions. So I described
+three effectively new institutions, Good Ventures, Open Philanthropy, and Givewell. Good Ventures actually doesn't have any staff. It's basically there are some contractors that work for us basically, but mostly they're taking recommendations from the Open Philanthropy staff and just writing checks. SO Good Ventures is pretty thin. But even open philanthropy, we would rather have not created it, WE'D rather it just existed and we became an additional funder on the margin for it. And we are starting to get there now. We are partnering more with other large
+funders. I think by the time this goes out, we'll have announced we're doing an elimination project that we're with another very large foundation.
+And then additionally, we've started re-granting program. So we're giving grants to other existing organizations that we think are really good. So we just did $45 million to USAID. We actually did a $50 million grant, I think it was 50 million to the Gates Foundation, which is crazy. They have plenty of money, but they actually think quite a lot like us,
+especially in global health. And so often it's like, well, we think this program should exist, but actually the Gates Foundation's already equipped to do it better than we could. So we'd rather just help motivate them to do it and co-fund it, rather than create a bunch more bureaucracy unnecessarily. So I'm hopeful that's where philanthropy is going and that there will be more funders working together rather than carving out unique visions. And I admit we're on poor moral ground there
+having carved out a unique vision, a trap we often get into with people.
+
+Yeah. So first of all, reject the false trade off. So our opponents are deliberately creating a polarized frame that does not exist. There's the doomers who think everything is awful and they want to ban math and ban AI. And then there's the libertarians who think AI is going to
+be amazing and why would you ever want to get in the way of it? And it is purposefully rejecting the third frame, which almost the entire safety community actually exists then, which is AI is going to be great and we need to mitigate some very real problems. And there are just some unknowable risks. I'm not going to say they're probabilistic risks because that gets you into your own kind of language trap. But there are risks that I
+think are non-trivial, it's very plausible they could manifest. And there are very good reasons to think if you don't change anything, the thing that is likely to happen will be that they manifest.
+But of course it is a dynamic system and people are in conversation and they're identifying the risks and they're trying to battle them. And so for me, my personal view is all of the concern lies in how quickly that might play out,
+and whether there is a race to the bottom on ethics and safety because everyone's just scrambling to be out on the frontier. So the types of things that I think are good solutions are things that can align those organizations and get them out of the game theoretic traps so that they can cooperate and lead to the better outcomes for them and for the world. That means slowing down a little bit, being a little more deliberative, having... At this point, I feel pretty
+confident we need some regulatory enforcement of the red teaming that happens before a new model is released because otherwise it's just clear as day that you're going to have a lab on the frontier that just doesn't do it or cuts the corners or certifies something safe that they haven't really tested.
+And so I think that is the highest purpose of government is to look out for those kinds of negative externalities and do the things that cause the companies to do what needs to be done. However,
+government is slow. And so a lot of my concern is maybe the danger is playing out in the next few years while we're all arguing about the governance. And so what happens in the meantime? And my advice for AI entrepreneurs is be ethical in the meantime because we need you to be, and we don't have any other defenses, other than the anthropic approach, which is to try and create a race to the top culturally and mimetically.
+And more power to them, but I don't want to hang my hat on that.
+And so I would much rather have every single lab leader saying this is important, and ideally tying their own hands through things like responsible scaling policies so that you don't get to a place where you're always making a judgment, do we go forward, Jim here or not based on the evidence? You've agreed ahead of time where the danger lies and where the red lines are. And so
+that I think is really important. I think we're very fortunate that many of the lab leaders, not just anthropic do think this way, but they also live inside corporate environments and have investors and various contracts, and it's just very easy to get to pathfinding outcomes.
+
+Maybe I'm misunderstanding the question. Is the question about how do you know when you want to go beyond the law with ethics? Or is the question why will that benefit you?
+
+Well, that was very philosophical. On some level, my answer is they should want to be built to last and
+they should be pretty long-sighted about that, but it can be difficult. So I had a conversation, we haven't talked about this recently, and this is another dangerous topic area, but there's this idea of which customers should you support and should you have any red lines around that? Like Cloudflare engaged very heavily with this a few years ago. And I had a conversation with one of our investors Generation, and we were talking about oil companies as an example.
+And they were like, "Well, you shouldn't want oil companies as customers because their business is dying. And so your LTV calculations basically are wrong for those customers." But it really depends on timelines. Maybe our LTV calculations are wrong in a 15-year timescale, but they're not wrong in a 10-year timescale. And so it kind of doesn't matter because the future's so discounted.
+And then it also depends on what they do, because in some cases they're trying to convert into renewable energy companies.
+And so we got into all these weird discussions around, well, I guess we kind like to support this part of Shell, but not this part of Shell. I'm like, "We don't actually have agency to implement those kind of roles. And it creates a really weird relationship with the customer." And so I'm left having a light touch on that kind of thing. But I think it's a good principle to bring to other ideas. So again, like your relationship with your employees, maybe you can do something exploitative in the short run
+and maybe you'll get away with it, but if you're not a sociopath, you're going to feel bad about it later. And also those people are going to tell the next generation of employees and they're not going to trust you and that'll cause problems for you in the end of the game.
+And so just really encourage people to play that out. And I think we're seeing this a bit with some of the companies on the public market who I think are running into the borders of regulation and causing a big outcry,
+and they may really not like what comes for them after that. Like with TikTok where they messaged all of America with push notification and people are like, "Well, that's legal, but I probably should not have done that." And so now it won't be legal anymore. And there's a calculated risk that I think businesses and entrepreneurs take there. And some of it is always, will I get caught?
+Will I get found out? And I think that will happen more often than you think, but you'll always know. And I think again, if you're not a sociopath, you have to pay that tax.
+
+So crazy.
+
+Or like crypto, right.
+
+All of these non-securities shouldn't be securities, and they could have played that very differently. So great while it lasted and now I think it'll be a different world.
+
+Yeah, of course. Looking forward to it.

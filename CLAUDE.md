@@ -37,16 +37,15 @@ Use the label `comparison` for the second group, never `control`.
 
 ~~**Elon Musk** as an optional case study~~: not part of the study unless Lucas adds him later (see §5).
 
-### Within-speaker contrasts
+### Dates
 
-- **Tim Cook:** before vs. after 30 Oct 2014, the date of his Bloomberg Businessweek coming-out essay (the essay itself is not in the corpus).
-- **Peter Thiel:** before vs. after Gawker outed him in Dec 2007. Check the exact date and record your source.
+No within-speaker contrasts: Lucas reads homosexuality as a lifelong sexual orientation, not a public social state, so coming-out/outing dates play no role in the design (§5).
 
-Accurate document dates are essential for these two speakers. Use the **recording/event date** when the source states it, otherwise the publication date, and say which in `notes`.
+Accurate document dates still matter for era matching. Use the **recording/event date** when the source states it, otherwise the publication date, and say which in `notes`.
 
 ### Era matching
 
-Between-speaker contrasts compare material from the same era. Each pair gets a window (from the later of the two speakers' first substantial interview material to the present), drafted in `analysis/era_windows_DRAFT.yaml` for Lucas to approve. Primary contrasts use only in-window documents; the full date range is a robustness check. Within-speaker splits (Cook, Thiel) are not windowed.
+Between-speaker contrasts compare material from the same era. Each pair gets a window (from the later of the two speakers' first substantial interview material to the present), drafted in `analysis/era_windows_DRAFT.yaml` for Lucas to approve. Primary contrasts use only in-window documents; the full date range is a robustness check.
 
 ### Corpus: interviews only
 
@@ -85,7 +84,7 @@ results/
   REPORT.md
 ```
 
-Speaker slugs: `altman, amodei, thiel, andreessen, cook, nadella, rabois, sacks, hughes, moskovitz, musk`.
+Speaker slugs: `altman, amodei, thiel, andreessen, cook, nadella, rabois, sacks, hughes, moskovitz`.
 
 ### Manifest columns
 
@@ -121,9 +120,9 @@ Speaker slugs: `altman, amodei, thiel, andreessen, cook, nadella, rabois, sacks,
 ### Stage 3: Fan-out (once Lucas approves)
 - Start one background subagent per remaining speaker, all running in parallel. Each agent writes **only** to its own `data/*/<slug>/` folders, `data/sources/<slug>.yaml` and `data/manifest/<slug>.csv`, and runs the same verbatim (6 per document) and diarization checks, reading every first/last-turn boundary. An agent that needs a new site parser reports it to the coordinator rather than editing shared scripts. Repo-wide files are written only by you, the coordinator.
 - Starting leads, interviews only (verify each; do not assume these URLs are right):
-  - **Thiel:** long interviews with transcripts (e.g. Hoover's Uncommon Knowledge, Conversations with Tyler; Ross Douthat's NYT podcast is paywalled, so look for other copies). Cover both sides of the 2007 split; pre-2007 material is expected to be thin, so report it.
+  - **Thiel:** long interviews with transcripts (e.g. Hoover's Uncommon Knowledge, Conversations with Tyler; Ross Douthat's NYT podcast is paywalled, so look for other copies). Spread across years.
   - **Andreessen:** long podcasts (e.g. Lex Fridman, Conversations with Tyler, a16z podcast transcripts).
-  - **Cook:** long interviews and on-stage conversations, both sides of the 2014 split (e.g. AllThingsD/D conference transcripts before 2014).
+  - **Cook:** long interviews and on-stage conversations, spread across years (e.g. AllThingsD/D conference transcripts).
   - **Nadella:** long interviews (e.g. Dwarkesh Patel, Conversations with Tyler).
   - **Rabois and Sacks:** long podcasts with labelled transcripts; for Sacks, All-In episodes with diarized transcripts only.
   - **Hughes and Moskovitz:** long interviews and podcasts.
@@ -136,7 +135,6 @@ Speaker slugs: `altman, amodei, thiel, andreessen, cook, nadella, rabois, sacks,
    - Field rate per 10k tokens for each speaker, with 95% confidence intervals from a block bootstrap over ~1,000-token chunks within each speaker (keeping documents as clusters where a speaker has ≥ 8 documents). Also report rates by venue/interviewer, since interviewers steer topics.
    - Group contrasts using weighted log-odds with an informative Dirichlet prior (Monroe, Colaresi & Quinn 2008), on in-window documents (see Era matching), with the full date range as a robustness check.
    - Pairwise contrasts within each matched pair.
-   - Within-speaker contrasts for Cook (2014) and Thiel (2007).
    - Collocates (PMI, window ±5) and nearest-neighbour words for: women, woman, mother, wife, girl, body, blood, death, child/children, kids, future, birth, god, mass/masses, crowd.
    - KWIC concordances (±40 words) for the top hits in each field and speaker, exported to `analysis/outputs/kwic/` for close reading.
 4. **Annotation sample:** export 200 stratified passages to `analysis/annotation/sample_for_lucas.csv` for hand-coding of metaphor and field. LLM pre-annotation goes in a separate column that is hidden by default. Report Cohen's kappa only after Lucas has coded the sample.
@@ -176,3 +174,4 @@ sacred_apocalyptic: [god, gods, divine, salvation, apocalypse, antichrist, armag
 | 2026-12-09 | **Interviews only.** No written texts or speeches are collected or analysed. |
 | 2026-12-09 | Storage: private repo github.com/LGrocket/tech-leaders-corpus. Push after every commit; never make it public. |
 | 2026-12-09 | No self-made transcriptions: do not download or transcribe YouTube/podcast audio. Use only existing text transcripts (publisher or third-party). |
+| 2026-12-09 | **No within-speaker splits** (Cook 2014, Thiel 2007 dropped): homosexuality is read as a lifelong sexual orientation rather than a public social state. |

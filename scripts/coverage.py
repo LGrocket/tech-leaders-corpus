@@ -1,8 +1,7 @@
 """Coverage table: every speaker, every source, with dates, venues and tokens; totals per speaker.
 
 Reads data/manifest.csv (run merge_manifest.py first) and writes
-  results/coverage.xlsx  - sheet "Speakers": per-speaker totals (live formulas over "Sources") and the
-                           Cook/Thiel before/after splits; sheet "Sources": one row per document
+  results/coverage.xlsx  - sheet "Speakers": per-speaker totals (live formulas over "Sources"); sheet "Sources": one row per document
   results/coverage.md    - the same tables in Markdown (readable on GitHub)
 Usage: python scripts/coverage.py
 """
@@ -14,7 +13,6 @@ from datetime import date
 from pathlib import Path
 
 from openpyxl import Workbook
-from openpyxl.comments import Comment
 from openpyxl.styles import Alignment, Border, Font, PatternFill, Side
 from openpyxl.utils import get_column_letter
 
@@ -22,15 +20,9 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from common import MANIFEST, ROOT, SPEAKERS, read_rows  # noqa: E402
 
 TARGET = 50_000
-# Within-speaker split dates (CLAUDE.md §1). Thiel's exact date is set by the Thiel agent's report.
-SPLITS = {
-    "cook": ("2014-10-30", "Bloomberg Businessweek coming-out essay (CLAUDE.md)"),
-    "thiel": (None, "Valleywag/Gawker outing, Dec 2007: exact date pending the Thiel agent's report"),
-}
 FONT = "Arial"
 HEAD = PatternFill("solid", start_color="1F3864")
 BAND = PatternFill("solid", start_color="F2F2F2")
-INPUT = Font(name=FONT, color="0000FF")
 THIN = Border(bottom=Side(style="thin", color="BFBFBF"))
 
 
@@ -133,33 +125,6 @@ def main():
         ws.cell(row=rt, column=c).number_format = "#,##0"
     ws.cell(row=rt, column=8).number_format = "0%"
 
-    # splits
-    sr = rt + 3
-    ws.cell(row=sr - 1, column=1, value="Within-speaker splits").font = Font(name=FONT, bold=True, size=12)
-    sh = ["Speaker", "Split date", "Interviews before", "Tokens before", "Interviews on/after", "Tokens on/after", "Basis"]
-    for i, h in enumerate(sh, 1):
-        ws.cell(row=sr, column=i, value=h)
-    style_header(ws, sr, len(sh))
-    for k, slug in enumerate(["cook", "thiel"]):
-        rr = sr + 1 + k
-        name = SPEAKERS[slug][0]
-        dt, basis = SPLITS[slug]
-        ws.cell(row=rr, column=1, value=name).font = Font(name=FONT)
-        c = ws.cell(row=rr, column=2, value=d(dt) if dt else None)
-        c.font = INPUT
-        c.number_format = "yyyy-mm-dd"
-        c.comment = Comment(f"Input. {basis}", "coverage.py")
-        ws.cell(row=rr, column=3, value=f'=IF(B{rr}="","",COUNTIFS({S},A{rr},{D},"<"&B{rr}))')
-        ws.cell(row=rr, column=4, value=f'=IF(B{rr}="","",SUMIFS({T},{S},A{rr},{D},"<"&B{rr}))')
-        ws.cell(row=rr, column=5, value=f'=IF(B{rr}="","",COUNTIFS({S},A{rr},{D},">="&B{rr}))')
-        ws.cell(row=rr, column=6, value=f'=IF(B{rr}="","",SUMIFS({T},{S},A{rr},{D},">="&B{rr}))')
-        ws.cell(row=rr, column=7, value=basis)
-        for cc in range(3, 8):
-            ws.cell(row=rr, column=cc).font = Font(name=FONT)
-        for cc in (4, 6):
-            ws.cell(row=rr, column=cc).number_format = "#,##0"
-    note = sr + 4
-    ws.cell(row=note, column=1, value="Blue = input cell (edit to change the split date). All other figures are formulas over the Sources sheet.").font = Font(name=FONT, italic=True, color="595959")
     ws.freeze_panes = f"A{hr+1}"
     out = ROOT / "results" / "coverage.xlsx"
     wb.save(out)
