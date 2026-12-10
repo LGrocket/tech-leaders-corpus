@@ -1,0 +1,7 @@
+corpus,tokens,hits,per10k,content_tech,content_money,content_people,content_info,content_emotion,content_other,threat,participate
+tech_leaders,672142,87,1.29,0.103,0.149,0.069,0.057,0.034,0.586,0.138,0.046
+guests_techceo,136137,9,0.66,0.333,0.0,0.0,0.111,0.0,0.556,0.0,0.111
+guests_techtopic,253019,66,2.61,0.212,0.015,0.015,0.015,0.0,0.742,0.061,0.076
+guests_nontech,961767,231,2.4,0.013,0.056,0.03,0.03,0.0,0.87,0.325,0.026
+ceo_tech_ecw,92741,14,1.51,0.214,0.214,0.0,0.0,0.0,0.571,0.143,0.0
+ceo_nontech_ecw,381175,40,1.05,0.025,0.7,0.0,0.0,0.0,0.275,0.125,0.0

@@ -1,0 +1,50 @@
+group,category,n_questions,uptake,uptake_ci,self_uptake,abstraction,abstraction_ci,abstraction_after_control,answer_words_median
+leaders (all venues),body,107,0.262,0.18–0.35,0.168,0.012,0.008–0.017,0.019,68
+leaders (all venues),death,55,0.109,0.04–0.20,0.055,0.011,0.006–0.018,0.019,63
+leaders (all venues),family,107,0.346,0.25–0.44,0.29,0.01,0.006–0.013,0.019,51
+leaders (all venues),sex_love,81,0.148,0.07–0.22,0.111,0.012,0.008–0.016,0.019,69
+leaders (all venues),emotion,210,0.186,0.14–0.24,0.124,0.012,0.009–0.014,0.019,65
+leaders (all venues),business,594,0.466,0.43–0.51,0.298,0.021,0.018–0.023,0.019,85
+leaders (all venues),history_books,166,0.301,0.23–0.37,0.187,0.013,0.010–0.016,0.019,56
+leaders (Lex/CWT/Dwarkesh hosts),body,23,0.304,0.13–0.48,0.174,0.015,0.007–0.024,0.02,78
+leaders (Lex/CWT/Dwarkesh hosts),death,8,0.0,0.00–0.00,0.0,0.013,0.004–0.024,0.02,62
+leaders (Lex/CWT/Dwarkesh hosts),family,11,0.182,0.00–0.45,0.182,0.015,0.004–0.030,0.02,50
+leaders (Lex/CWT/Dwarkesh hosts),sex_love,16,0.125,0.00–0.31,0.062,0.019,0.007–0.032,0.02,23
+leaders (Lex/CWT/Dwarkesh hosts),emotion,44,0.182,0.07–0.30,0.159,0.01,0.005–0.017,0.02,27
+leaders (Lex/CWT/Dwarkesh hosts),business,89,0.427,0.33–0.53,0.292,0.019,0.015–0.024,0.02,100
+leaders (Lex/CWT/Dwarkesh hosts),history_books,30,0.4,0.23–0.57,0.2,0.021,0.013–0.030,0.02,60
+tech-CEO podcast guests,body,21,0.048,0.00–0.14,0.095,0.01,0.004–0.017,0.017,88
+tech-CEO podcast guests,death,6,0.333,0.00–0.67,0.333,0.005,0.000–0.014,0.017,63
+tech-CEO podcast guests,family,14,0.143,0.00–0.36,0.143,0.01,0.001–0.023,0.017,42
+tech-CEO podcast guests,sex_love,30,0.067,0.00–0.17,0.067,0.015,0.008–0.022,0.017,60
+tech-CEO podcast guests,emotion,47,0.191,0.09–0.30,0.085,0.01,0.006–0.014,0.017,41
+tech-CEO podcast guests,business,81,0.42,0.31–0.52,0.247,0.018,0.013–0.022,0.017,103
+tech-CEO podcast guests,history_books,33,0.152,0.03–0.27,0.03,0.01,0.004–0.019,0.017,16
+tech-topic guests,body,23,0.13,0.00–0.30,0.043,0.012,0.006–0.020,0.025,73
+tech-topic guests,death,22,0.136,0.00–0.27,0.091,0.007,0.003–0.012,0.025,56
+tech-topic guests,family,12,0.333,0.08–0.58,0.167,0.011,0.002–0.021,0.025,92
+tech-topic guests,sex_love,28,0.071,0.00–0.18,0.071,0.007,0.003–0.012,0.025,65
+tech-topic guests,emotion,97,0.165,0.09–0.24,0.124,0.013,0.009–0.018,0.025,51
+tech-topic guests,business,71,0.408,0.30–0.52,0.127,0.037,0.026–0.049,0.025,75
+tech-topic guests,history_books,57,0.123,0.05–0.21,0.105,0.008,0.005–0.012,0.025,78
+non-tech guests,body,146,0.267,0.19–0.34,0.096,0.002,0.001–0.003,0.005,55
+non-tech guests,death,90,0.311,0.21–0.41,0.133,0.002,0.001–0.004,0.005,94
+non-tech guests,family,115,0.417,0.33–0.50,0.2,0.003,0.002–0.006,0.005,83
+non-tech guests,sex_love,221,0.231,0.18–0.29,0.14,0.002,0.001–0.003,0.005,43
+non-tech guests,emotion,319,0.235,0.19–0.28,0.125,0.004,0.003–0.005,0.005,62
+non-tech guests,business,55,0.327,0.20–0.45,0.109,0.009,0.006–0.013,0.005,116
+non-tech guests,history_books,428,0.327,0.28–0.37,0.192,0.004,0.003–0.005,0.005,81
+ECW tech CEOs,body,16,0.25,0.06–0.50,0.062,0.003,0.001–0.006,0.017,13
+ECW tech CEOs,death,3,0.333,0.00–1.00,0.0,0.0,0.000–0.000,0.017,4
+ECW tech CEOs,family,48,0.521,0.38–0.67,0.354,0.008,0.003–0.015,0.017,35
+ECW tech CEOs,sex_love,9,0.111,0.00–0.33,0.111,0.008,0.000–0.021,0.017,32
+ECW tech CEOs,emotion,21,0.19,0.05–0.38,0.19,0.01,0.005–0.015,0.017,48
+ECW tech CEOs,business,225,0.453,0.39–0.52,0.244,0.019,0.015–0.022,0.017,47
+ECW tech CEOs,history_books,29,0.207,0.07–0.38,0.069,0.008,0.004–0.013,0.017,21
+ECW non-tech CEOs,body,106,0.415,0.32–0.51,0.198,0.01,0.007–0.014,0.017,63
+ECW non-tech CEOs,death,20,0.2,0.05–0.40,0.05,0.008,0.003–0.014,0.017,57
+ECW non-tech CEOs,family,182,0.462,0.39–0.53,0.363,0.006,0.004–0.009,0.017,21
+ECW non-tech CEOs,sex_love,22,0.227,0.05–0.41,0.136,0.011,0.005–0.019,0.017,64
+ECW non-tech CEOs,emotion,117,0.145,0.09–0.21,0.103,0.011,0.008–0.014,0.017,71
+ECW non-tech CEOs,business,921,0.436,0.41–0.47,0.227,0.017,0.015–0.019,0.017,59
+ECW non-tech CEOs,history_books,28,0.143,0.04–0.29,0.0,0.009,0.003–0.014,0.017,63
