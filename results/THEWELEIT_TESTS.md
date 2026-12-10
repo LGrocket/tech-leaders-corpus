@@ -129,3 +129,62 @@ Cook's and Hughes's generic women are equity categories: under-representation, l
 - Uptake is lexical: an answer can engage without repeating the word, as Cook's does.
 - Small counts for death and flood.
 - Female and male referents come from a pronoun-and-noun list with no coreference. "She" is sometimes a generic "he or she".
+
+## 4. Follow-up: Thiel's women; gay vs comparison mention rates (added 2026-12-10)
+
+### Thiel's female referents (42; all listed in `female_packet_DRAFT.csv`)
+
+Nearly every woman Thiel names is a political antagonist. Most come from 2024–25 political shows (Rubin, Peterson, Uncommon Knowledge):
+- **Greta Thunberg** (CWT 2024, Uncommon Knowledge 2024, Rubin, Peterson)
+  - framed through his Antichrist / katechon thesis: "She is the katechon stopping climate change"
+  - mocked: "Greta on her bicycle", "past her sell-by date"
+- **Elizabeth Warren:** the billboards saying "she would break up Facebook, Google, Amazon".
+- **Kamala Harris:** rebranded from "the sixty-year-old person who should be a grandma" to a teenager; "the fake accent".
+- **Claudine Gay:** "the plagiarizing DEI woman".
+- **Rosa Luxemburg:** "this crazed communist".
+- **Witches:**
+  - the village that finds "some random elderly woman and accuse[s] her of witchcraft" (Girard's scapegoat)
+  - Salem: "these women hadn't made a pact with the devil".
+- **The one idealised woman:** "Mother Teresa was a greater saint than Constantine."
+- **No woman from his own life appears.** His only kin words refer to other people's families.
+
+**The Theweleit reading.** The mapping onto his two figures of woman is unusually direct:
+- The **red woman** of *Male Fantasies* is political, revolutionary and engulfing. Rosa Luxemburg is her archetype in the Freikorps literature: the Freikorps murdered her.
+- The **white woman** is the desexualised nurse, mother or saint.
+- Thiel's women split the same way: Luxemburg, Thunberg, Warren, Harris and Gay against Mother Teresa.
+
+The red figures carry the threats Theweleit traced:
+- **Dissolution of order:** breaking up companies, the precautionary state.
+- **The apocalyptic:** the Antichrist.
+- **Expiry and age:** "grandma", "sell-by date", "elderly woman", "the mean grandmother" (2019, of Clinton).
+
+**Caveats.**
+- Interviewers on political shows ask about these women.
+- The Antichrist frame is a public thesis Thiel lectures on, not a slip.
+- The reading should come from the passages, not the count.
+
+### Do the gay speakers mention women more?
+
+Female referents per 10k tokens (pairs: gay vs comparison; exact sign-flip test over the 5 pairs; the smallest possible p is 0.06):
+
+| measure | gay mean | comparison mean | gay higher | p |
+|---|---|---|---|---|
+| all female referents | 4.0 | 5.4 | 2/5 | 0.25 |
+| excluding own kin and spouse words | 3.7 | 4.4 | 3/5 | 0.75 |
+| generic "woman/women/female" (the category) | 0.9 | 0.1 | **5/5** | 0.06 |
+| same, in-window only | 0.9 | 0.1 | 4/5 | 0.12 |
+
+**No overall difference.** The comparison group's higher raw rate is Nadella's and Moskovitz's wives.
+
+**Women as a category come up mostly among the gay speakers, but treat this as a lead only.**
+- Counts are tiny: 26 hits in all (gay 3/11/6/1/5, comparison 1/1/1/0/0).
+- I chose the measure after seeing Thiel, which is a forking path.
+
+**In the hits, women appear inside talk about identity categories:**
+- **Cook:** "a ceiling, for not only LGBTQ, but for women, for people of color"; "women and under-represented minorities".
+- **Altman:** "women and racial minorities".
+- **Hughes:** "African-American women", the Women's March.
+- **Thiel:** the same lists, critically ("intersectionality", "Black women", "a Black trans woman").
+- **Andreessen**, the one comparison hit: "gender dynamics between men and women … acceptance of homosexuality".
+
+So women most often enter the gay speakers' talk as members of a list of minority groups that, explicitly or implicitly, includes themselves. The frame is endorsed by Cook, Altman and Hughes and attacked by Thiel. That reading is interpretive and for Lucas to judge. It is not evidence about gay men in general.
