@@ -160,3 +160,53 @@ New reference corpora (CEO turns only; nobody from the roster; Musk excluded):
 - Gates appears twice; Tan (YC) and Allaire (Circle) are borderline "CEO" choices.
 - The classification is mine, and Lucas should check it.
 - Rates are pooled; the per-CEO spread is not yet tested.
+
+## 4. Investor baseline and era check (added 2026-12-10)
+
+### Investor corpus
+
+These are investors (not on the roster) on the same shows, keeping only the investor's own turns: 10 episodes, 110k words, verbatim 60/60.
+- **VC/angel:** Hoffman, Srinivasan, Graham, Moritz and Gross (CWT); Friedman (Dwarkesh).
+- **Fund:** Dalio, Rubenstein and Asness (CWT); Ackman (Lex).
+- **Excluded as borderline:** Saylor, Aschenbrenner, Hobart.
+- Configuration: `reference/build_guests.py` (`INVESTOR`).
+
+This is the role-matched baseline for the roster's four investors (Thiel, Andreessen, Rabois, Sacks). The tech-CEO podcast set is the baseline for the six operators (Altman, Amodei, Cook, Nadella, Hughes, Moskovitz).
+
+| per 10k | investors [95% CI] | tech-CEO pod [CI] | roster investors: Thiel / Andreessen / Rabois / Sacks | roster operators: Altman / Amodei / Cook / Nadella / Hughes / Moskovitz |
+|---|---|---|---|---|
+| certainty | 36.5 [29.7–49.1] | 37.1 [32.1–43.0] | **65.5** / 48.2 / **54.2** / 44.4 | **48.0** / 28.7 / **54.2** / 40.3 / 25.3 / 39.6 |
+| hedges | 75.2 [62–91] | 69.7 [51–92] | **154.7** / 70.4 / 75.4 / 58.2 | 91.3 / 75.5 / 51.9 / 51.2 / 55.9 / 66.5 |
+| I | 321.7 [290–372] | 245.3 [207–283] | *223.7* / *201.8* / 309.0 / *270.0* | **393.6** / **294.0** / **342.3** / **311.6** / **329.8** / **344.2** |
+| they | 149.3 [127–163] | 93.4 [81–107] | *74.8* / 129.9 / *105.8* / 164.0 | 71.9 / 97.7 / 115.4 / 64.0 / 92.1 / 132.9 |
+| money | 65.8 [36–88] | 16.9 [10–24] | *19.0* / 58.3 / 47.4 / 37.9 | 18.9 / 24.7 / 17.9 / 21.4 / 74.7 / 19.1 |
+| skin/finger | 0.2 | 0.6 | 0.1 / 0.3 / 0.0 / 0.8 | all 0.0–0.3 |
+
+**Bold** marks a speaker above the role-matched CI; *italic* marks a speaker below it.
+
+**What this changes:**
+1. **Certainty is a trait of four speakers, not of the group.**
+   - Against the role-matched baseline, Thiel, Rabois, Cook and Altman are above it.
+   - Andreessen, Sacks, Nadella and Moskovitz are inside it; Amodei and Hughes are below it.
+   - It is still the strongest signal we have, but only at the level of the individual speaker.
+2. **"I" reverses by role.**
+   - The operators say "I" more than the tech CEOs on the same shows (all six are above).
+   - Thiel, Andreessen and Sacks say "I" less than other investors.
+   - The earlier finding that the leaders say "I" more belongs to the operators.
+3. **Low "they" is a CEO trait, and among the investors it holds only for Thiel and Rabois.**
+   - Investors in general use "they" as often as ordinary speech does (149 per 10k).
+   - Thiel (75) and Rabois (106) are below the investor CI.
+4. **The missing skin holds for investors as well:** 0.2 per 10k. Every role is affected: CEO, investor, tech or not.
+5. **Thiel barely talks about money** (19 per 10k, against 66 for investors), and hedges twice as much as anyone. His profile is the most distinctive of the ten.
+
+### Era check (`reference/era_check.py` → `reference/outputs/era_check.tsv`)
+
+**ECW is not skewed by its age.**
+- Restricting ECW to events from 2014 onward (64 docs) or 2018 onward (44 docs) changes almost nothing: certainty is 32–34 in every subset, hedges 35–51, "they" 85–102.
+- The leader-consistency counts are the same.
+- Restricting the leaders to their in-window documents (93 of 104) also leaves every measure within ±1.
+
+**Net position after all baselines:**
+- Most group-level "leader" features are register effects: executive, podcast, tech.
+- What remains is a handful of individual signatures, above all Thiel's, then Rabois, Cook and Altman.
+- None of it splits along the gay/comparison line.

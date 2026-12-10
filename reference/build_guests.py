@@ -53,6 +53,13 @@ TECHCEO = {  # tech/AI company CEOs (not on the roster; Musk excluded) on the sa
     "cwt": ["patrick-collison", "brian-armstrong", "tobi-lutke"],
     "dwarkesh": ["mark-zuckerberg", "mark-zuckerberg-2", "demis-hassabis", "patrick-collison"],
 }
+INVESTOR = {  # VC/angel and fund investors (not on the roster) on the same shows; reference only (2026-12-10)
+    # VC/angel: Hoffman, Srinivasan, Graham, Moritz, Gross (CWT), Friedman (Dwarkesh); fund: Dalio, Rubenstein, Asness (CWT), Ackman (Lex)
+    "lex": ["bill-ackman"],
+    "cwt": ["reid-hoffman", "balaji-srinivasan", "paul-graham", "michael-moritz", "daniel-gross", "ray-dalio",
+            "david-rubenstein", "cliff-asness"],
+    "dwarkesh": ["nat-friedman"],
+}
 URL = {"lex": "https://lexfridman.com/{}-transcript", "cwt": "https://conversationswithtyler.com/episodes/{}/",
        "dwarkesh": "https://www.dwarkesh.com/p/{}"}
 PARSER = {"lex": "lex", "cwt": "cwt", "dwarkesh": "substack_transcript"}
@@ -64,7 +71,7 @@ def main():
     (ROOT / "reference" / "checks").mkdir(parents=True, exist_ok=True)
     rng = random.Random(42)
     rows, vlog = [], []
-    for stratum, shows in (("nontech", NONTECH), ("techtopic", TECHTOPIC), ("techceo", TECHCEO)):
+    for stratum, shows in (("nontech", NONTECH), ("techtopic", TECHTOPIC), ("techceo", TECHCEO), ("investor", INVESTOR)):
         for show, slugs in shows.items():
             for slug in slugs:
                 doc_id = f"{show}_{slug}"
@@ -86,7 +93,7 @@ def main():
                     continue
                 labels = {t["speaker"] for t in res["turns"]}
                 guest_turns = [t for t in res["turns"] if t["speaker"].strip().lower().rstrip(":") not in HOSTS]
-                if stratum == "techceo":  # keep the CEO's own turns only (drop clips, audience, co-guests)
+                if stratum in ("techceo", "investor"):  # keep the guest's own turns only (drop clips, audience, co-guests)
                     sur = [x for x in slug.split("-") if not x.isdigit()][-1]
                     guest_turns = [t for t in guest_turns if sur in t["speaker"].lower()]
                 guest_turns, n_teaser = drop_teasers(guest_turns)

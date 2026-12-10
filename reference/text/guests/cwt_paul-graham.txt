@@ -1,0 +1,366 @@
+Thank you.
+
+Practically everything to do with people. She’s a real expert on people and social protocol — what to wear at events, what to say to someone, [laughs] anything like that.
+
+Well, partly, I just don’t have as much natural ability, and partly, I just don’t care as much about these things. The conversations we have are not “Paul, you can’t wear that.” They are like, “Paul, you can’t wear that.” [laughs] I’m like, “Really? Why not? What’s wrong with this?” I just don’t care as much.
+
+Oh, it’s all the people. The earlier you’re judging start-ups, the more you’re just judging the founders. It’s like location for real estate. The founders are like that, so yes, sure. Which is why the earlier stage you invest, the more you want to have these people who are good judges of people.
+
+What am I better at?
+
+You mean to do with start-ups?
+
+I can tell if people know what they’re talking about when they come and talk about some idea, especially some technical idea. I can tell if they know, if they actually understand [laughs] the idea, or if they just have a reading-the-newspaper level of understanding of the thing.
+
+Determination — it’s hard to judge by looking at the person. The way you would judge determination — because people act determined; people think they’re supposed to act determined. No one walks into their Y Combinator interview thinking, “Well, I need to seem diffident.” [laughs] Nobody thinks that. They all think they’re supposed to seem tough, which is actually really painful and stressful. It’d be better if they just were themselves because someone trying to act tough — it’s so painful to watch.
+But the way you tell determination is not so much from talking to them as from asking them stories about things that have happened to them. That’s where you can see determination.
+
+No, it’s what they did in the story, right?
+
+Something went wrong, and instead of giving up, they persevered.
+
+Is that true, though? I’ve heard about that.
+
+Something like that.
+
+I’m not even sure this is true. It could be that it’s not actually true, and that there’s something else going on. If you look at athletes, for example, athletes learned how to stay good for longer. You have people who are really international quality soccer players at age 34. That didn’t used to happen back in the days of Johan Cruyff, smoking cigarettes between halves. [laughs] He didn’t last till 34. It might have seemed like all the good football players are 34, and it’s just an artifact of them lasting longer.
+
+Well, Patrick Collison probably didn’t seem to most people to be the big star, and you can prove this, because if he had, they would have invested in early Stripe rounds, and they didn’t. Anybody who claims they knew early on that Patrick Collison was going to be a big star — show me the equity.
+
+Sure, yes. Some people did, but certainly not everyone. I don’t know if this is true. I’ll investigate this summer when we’re going to go back to YC and talk to some founders, and I’ll talk to the partners, and I’ll see what’s going on, because I had a mental note to check and see if this is actually true.
+
+Oh, yes.
+
+No, not necessarily. Not as true. Part of the reason you want to find young founders who’ve done stuff from side projects is that it guarantees the idea is not bullshit. Because if young founders sit down and try to think of a start-up idea, it’s more likely to be bullshit because they don’t have any experience of the world.
+Older founders can do things like start supersonic aircraft companies, or build something for geriatric care, and actually get it right. Younger founders are likely to get things wrong if they try and do stuff like that. It’s just a heuristic. It’s a heuristic for finding matches between young founders and ideas.
+
+Well, growth. You’ve got to have high growth rates because VCs — it’s so risky investing in start-ups, investing in these early-stage companies that maybe don’t even have any revenues. The only thing that can counterbalance the fact that [laughs] half the companies completely fail is that the ones that don’t fail sometimes have astonishing returns.
+
+Well, VC has been dwindling in the sense that they have smaller and smaller percentages of companies. If you go back and look at the stories from the 1980s, they would do these rounds where they would get 50 percent of the company. Even when YC started, they would get 30, and now it’s down to 10 in these rounds — God knows what they’re called; they keep renaming the rounds. For a given round size, the amount of equity they get is much smaller than they used to.
+
+I did not say that they wouldn’t make money.
+
+Well, I meant something very specific in that essay. Incidentally, I talk in that essay about how I was talking to a founder, and I was talking about how Microsoft was this threat. You can see he was clearly puzzled, like, how could Microsoft possibly be threatening? I didn’t mention who the founder was, but it was actually Zuck. It was Mark Zuckerberg, [laughs] who was puzzled that Microsoft could be a threat.
+Still to this day, if you ask founders, “Are you afraid that Microsoft might do what you’re doing?” None of them are. It’s still not a threat to start-ups. Yes, it makes more money now, but it’s still not a threat like it used to be. It doesn’t matter in the sense of factoring into anyone’s plans for the future. No start-up is thinking, “Well, I better not do that because Microsoft might enter that and destroy me.”
+
+He is a technical guy. He was a CS major.
+
+Well, now he’s become a manager, but he knows how to program.
+
+Oh, no, he does a lot more than —
+
+Yes, but he’s not a nontechnical guy. He’s not just some business guy. He’s a technical guy who also is very formidable, and that’s a good combination.
+
+Well, maybe OpenAI is a special case because you have to have giant warehouses full of GPUs. You can’t just mess around and throw something out there [laughs] and see if it works. Maybe it requires some amount of advanced planning for something on that scale. I don’t know. I don’t know what he meant by it, and I also don’t know what it’s like inside OpenAI, really. I don’t know either.
+
+Well, it’s harder. I know I wouldn’t start a start-up alone because it’s just so much weight to bear to do something like that.
+
+Well, people should do some work. When I talk to people who are in their teens or early 20s about starting a start-up, I tell them, “Instead of sitting around thinking of start-up ideas, you should be working with other people on projects. Then, you’ll get a start-up idea out of it that you probably never would have thought of, and you’ll get a co-founder too.” I wish people would do more of that. You can get co-founders — just work with people on projects. You just can’t get co-founders instantly. You’ve got to have some patience.
+
+Boy, what a fabulous question. I wish you’d asked me that an hour ago, so I could have had some time to think about it between now and then.
+
+Oh, okay. How do I do it? People are, for various reasons — for multiple reasons — they’re afraid to think really big. There are multiple reasons. One, it seems overreaching. Two, it seems like it would be an awful lot of work. [laughs]
+As an outside person, I’m like an instructor in some fitness class. I can tell someone who’s already working as hard as they can, “All right, push harder.”
+[laughter]
+It doesn’t cost me any effort. Surprisingly often, as in the fitness class, they are capable of pushing harder. A lot of my secret is just being the person who doesn’t have to actually do the work that I’m suggesting they do.
+
+Wait. That was such an interesting question. We should talk about that some more because that really is an interesting question. Imagine how amazing it would be if all the ambitious people can be more ambitious. That really is an interesting question. There’s got to be more to it than just the fact that I don’t have to do the work.
+
+By reshuffling networks, you mean introducing people to one another?
+
+Yes.
+
+Eh, maybe. That is true. When you read autobiographies, there’s often an effect when people go to some elite university after growing up in the middle of the countryside somewhere. They suddenly become more excited because there’s a critical mass of like-minded people around. But I don’t think that’s the main thing. I mean, that is a big thing.
+
+And Oxford.
+
+Near London only in the sense that everything in England is near everything else by American standards. It’s not really that London was the center of ideas. There were a lot of smart people there, but things were more spread out. Be careful with English history there.
+Back to this idea, though, of how to get people to be more ambitious. It’s not just introducing them to other ambitious people. There is a skill to blowing up ideas, blowing up not in the sense of destroying, like making them bigger. There is a skill to it, to take an idea and say, “Okay, so here’s an idea. How could this be bigger?” There is somewhat of a skill to it.
+
+Yes. Oh, yes. We often do this in YC interviews.
+
+Well, that’s why I’m mulling over what actually goes on, because there is this skill there. The weird thing about YC interviews is, in a sense, they’re a negotiation. In a negotiation, you’re always saying, “Oh, I’m not going to pay a lot for that. It’s terrible. It’s worthless.” Yet in YC interviews, the founders often walk out thinking, “Wow, our idea is a lot better than we thought,” just because of what we do.
+You know what we do in YC interviews? We basically start YC, the first 10 minutes of YC is the interview. You see what it’s like to work with people by working with them for 10 minutes, and that’s enough, it turns out.
+
+I’ve thought a lot about where the cutoff is. Like, where’s the point? If you made a graph, what’s your probability of changing your mind after minute number N? After minute number one or two, the probability of changing your mind is pretty high. I would say YC interviews could actually be seven minutes instead of ten minutes, but ten minutes is already almost insultingly short, so we kept it at ten. We could have made it seven.
+
+Yes. Although that doesn’t mean you’re always right.
+
+It’s just not going to flip. I didn’t say seven minutes is enough to tell, notice. [laughs] I said seven minutes is the point where you’re probably not going to change your mind.
+
+If it changes from two to seven, uh —
+
+It’s probably that we misunderstood what they’re working on initially.
+
+No, more like they’re near some idea that we’re familiar with, and we just assume they must be doing that idea. And they say, “Oh, no, no, no, we’re not doing that. We’re doing this.” I’m like, “Oh, okay. Thank goodness.” Then, they get extra points because not only they’re not doing the stupid thing, but they understand that the stupid thing is stupid. They get extra credit for what we were subtracting for it in the past.
+
+Well, YC — one of the reasons I’m so contemptuous of university admissions is that I am also in the admissions business. I am obsessed. [laughs] We not only measure when we fail, but we’re obsessed with the failure cases. YC has a list of all the companies that we’ve missed, that have applied to YC and we’ve turned down, and they’ve gone on to be successful. We spend a lot of time, like someone thinking about past injuries.
+
+When there are common elements, my God, do we act quickly to fix that. I remember early on, there was this company doing email, if you wanted to send mass emails. I forget what their name was. This was back when we were reading the applications. If the first reader gave it a sufficiently low grade, it would never be seen by anybody else.
+The first reader was Robert Morris. He was designated wet blanket of YC. He gave this application a C, with the comment “spam company.”
+[laughter]
+Nobody ever saw it again. They ended up going public. After that, I changed that thing in the software that made it so that no second reader would see it. After that, every application had to be seen by at least two people.
+
+Oh, really? Did I already talk about this? Do you know the answer to this?
+
+Well, it’s a bizarre strategy. I learned how to hang glide, which sounds crazy.
+
+If you’re afraid of flying, how could you learn how to hang glide? The answer is, you learn how to hang glide gradually. You start by just running along the flat. If there’s a headwind, maybe you feel a little lift. Then you go 10 feet up the hill, run as fast as you can, and you reach a total altitude above ground level of like a foot. You’re not afraid when you’re a foot above the ground. You go out a little further up the hill until a month later, you’re jumping off a cliff with a hang glider on your back.
+After I was good at hang gliding, I took flying lessons. There’s this intermediate point where I was totally comfortable jumping off a cliff with a hang glider on my back, moderately comfortable flying a Cessna 172 — where the instructor had just turned off the engine [laughs] and said, “Okay, land it,” because the glide ratio is actually similar to a hang glider — and still afraid of getting on an airliner.
+That shows you how irrational these things are. But when I finally did get on an airliner, my God, it was like a spaceship [laughs] compared to the planes I’d been flying. It was fabulous. It totally worked. My fear of flying was completely cured.
+
+Boy, if I learned anything, I haven’t considered it until this moment.
+
+I don’t know. You ask me these hard questions. I don’t have time to think about them. I don’t think I’ve ever consciously used anything I learned there. It was certainly convenient to be able to —
+
+Yes, a lot of technical-type founders hate the idea of doing sales and going and talking to people, and so you can tell them, “Look, just go do this.” You know, after a few months, they’ll be used to it. They may never like it. I would hate doing that myself now, but they can at least do it.
+
+I have no idea. I need to learn more about the —
+
+You’re an economist. You’ve read books about this stuff. I don’t know. What do I know about the Medici? [laughs]
+
+They could well be overrated. They were the ones who had all the publicity. I have no idea.
+
+Man, if you asked how it affected my ideas about painting, I can give you an answer.
+
+One thing I remember — there was one moment I was sitting in Florence, and I realized I had gone to the wrong place. Because I was studying Florentine history, all the buildings are right around you, and I found myself thinking, “Damn, Florence was New York City [laughs] in 1450.”
+
+That’s why it was good at art. It wasn’t some weird Florentine thing about art or some special Florentine sense of aesthetics. They were just the most progressive city. It’s really too bad that the far left has hijacked that word. It’s such a good word. Maybe we can get it back.
+[laughter]
+I remember thinking, “I’ve gone to the wrong place.” I went to the place where the puck used to be over hundreds of years ago. [laughs]
+
+Oh, not really.
+
+The Academia was a pretty crappy art school.
+
+Oh, I can learn a lot from looking at the works, but I don’t have to go and live there.
+
+I had already learned that from Harvard.
+
+No, no, no. I was already very well aware of this phenomenon, to the extent YC uses anything like that. We were definitely thinking. YC was started within the convex hull of Harvard, [laughs] like the places Harvard spread out through Cambridge, but YC’s original office was within it. We’ve consciously tried to make YC the Harvard of start-ups. No question about that. We had the model right there.
+
+The thing is, though, all universities have an admissions process that’s corrupt in that way, except possibly Caltech. Caltech might actually do undergrad admissions properly. So, since they’re all messed up, Harvard does still have this draw compared to the others.
+
+God, what a question. How do you make these questions? Does AI make programming more like painting? I have no reason to believe that. [laughs] It might be true.
+
+Well, what I was seeing when I said programming was like painting is that they’re both building something. You’re not building something any more with AI than when you were writing code by hand, so I would guess not.
+
+I don’t know.
+
+Well, I see all these AI-generated images, and I don’t know which ones are from Midjourney and which ones aren’t. I can’t say for sure about Midjourney, but I have definitely seen some AI-generated stuff that looks amazing, that looks truly impressive.
+
+This whole thing about what’s art and what isn’t? I think it’s all a matter of degree. My crap carnation coffee mug is art. It’s just not very good art. [laughs] There’s not some threshold, where above this threshold it’s art. Everything people make is art, just to varying degrees of goodness. I can tell you, some of the things I’ve seen that were AI-generated, I’d be impressed if a person made them. That probably is over your threshold.
+
+Ah, wow. [laughs] Boy, there is a topic I think about a lot. There’s a bunch of different reasons people can be underrated. Almost all good artists are underrated.
+
+It sounds weird, but if you look at where the money’s spent at auction, it’s almost all fashionable contemporary crap because if you think about how prices in very high-end art are set, they’re auction prices. How many people does it take to generate an auction price? Two. Just two. So, you have boneheaded Russians who want to have a Picasso on their wall so people will think they’re legit, or hedge fund managers’ wives who’ve been told to buy impressive art to hang in their loft so when people come over, they’ll say, “Oh, look, they’ve got a Damien Hirst.”
+The way art prices at the very high end are set is almost entirely by deeply bogus people, [laughs] which is great, actually. When I was an artist, I used to be annoyed by this. Now that I buy a lot of art at auction, I’m delighted because it means there’s all this money. You see Andy Warhol’s screen prints selling for $90 million.
+
+A couple hundred thousand.
+
+Yes, I know because I buy them. [laughs] I used to be annoyed by this, and now I think it’s the most delightful thing in the world because there’s all this loose money sloshing around, and so-called contemporary art is like this sponge that just absorbs all of it. There’s none left. Some of the things I buy, I am the only bidder. I get it for the reserve price. No one else in the world wants it, or even knows that it’s being sold, so I am delighted about this.
+The answer to your question, which artists are undervalued? Essentially, all good artists. The very, very, very famous artists, artists famous enough for Saudis to have heard of them — Leonardo, I would say, is probably not undervalued. But except for the artists who are household names — every elementary school student knows their names — they’re all undervalued.
+
+Oh, I can explain this very briefly. Brand and craft became divorced. It used to be that the best artists were the best craftspeople. Once art started to be reproduced in newspapers and magazines and things like that, you could create a brand that wasn’t based on quality.
+
+It certainly helps.
+
+You invent some shtick, right?
+
+And then — technically, it’s called a signature style — you paint with this special shtick. If someone can get some ball rolling, some speculative ball rolling, which dealers specialize in, then someone buys the painting with your shtick and hangs it on the wall in their loft in Tribeca. And people come in and say, “Oh, my goodness, that’s a so and so,” which they recognize because they’ve seen this shtick. [laughs]
+
+No, no, no, newspapers were huge. Modernism was well —
+
+Well, the 1920s were good enough to make painting like Cezanne fashionable. It was just about getting going in the 1920s.
+
+[laughs]
+
+Well, there’s nothing stopping you —
+
+— except the planning people. Do you know anything about building houses in England? You just cannot build.
+
+Well, it’s the reason it looks so nice here.
+
+If they had America’s zoning rules here, the entire countryside would be plastered with houses. You wouldn’t have any fields left at all because the difference in value between agricultural and building land — it’s like, God, 100X or something like that, and this place is small.
+
+Wealthier than where?
+
+A country house has got to have a certain amount of land around it. You can’t just have them plastered down a street. It would look wrong. You want a different style of architecture or something like that. There is a place where they build big houses.
+You know what it is? It’s like when the Macintosh appeared, and you could have whatever font you wanted, right? Most people have bad tastes. In the old days, you had to have a classical-looking house because that was the only way to build houses. In the Victorian period, actually, was when things went wrong. You could have an Italian villa, or wait, no, it could be a Greek temple, or [laughs] something that looked like it was from the Tudor period. Take your pick and mix them together, Greek temple with Tudor bits. It was all over from that point on, really.
+It’s not like they build good houses in America either.
+
+No, in Palo Alto, there are neighborhoods of houses built by this guy called Eichler, this developer who hired some of the best midcentury architects. And arguably, those neighborhoods are good, although they messed up the trees.
+
+’50s and ’60s.
+
+I’m sure someone is building some good houses somewhere. The point is, you don’t really need to, and so it only happens by accident. The developers mostly are thinking, “We need to just turn this land into houses as soon as possible. The buyers don’t have any taste. We don’t need to sweat that, so we’ll just build random houses that look big and have large master bedrooms. People will buy them. We’ll get our capital back and go on and do the next one.”
+They don’t need to be good. Houses don’t need to be good. They didn’t need to be beautiful in the old days, either. It was just technology was so constrained, you didn’t have any choice.
+
+I often think about this question.
+
+Yes, sadly, the way I think about it is, I keep trying to escape from the obvious answer, and I don’t manage to, because the obvious answer to that is Athens, right? Which is, that’s where everyone would pick.
+
+Well, there are things where I am obsessed with the mystery of what the hell was going on in Dark Age Europe. I’m deliberately using the term “Dark Age” because they’re trying to outlaw it. [laughs]
+
+If the term “Dark Ages” hadn’t been invented already, that would be a fabulous invention to describe that period. Yes, sure, new things were getting invented. Some people were doing good things just like always happens. But it was as bad as things have been. There are so few records, nobody knows how things happened.
+I would be really interested to know when barbarians infilled the Roman Empire, but there were still big Roman landholders, and they had to give a large percentage of their estates to these new barbarians, who were in a sense running things. They were in the cockpit, but they didn’t know what the buttons did.
+
+No, no.
+
+Like Provence.
+
+Provence in 600. What was going on? What was going on in Provence in 600? I would be very interested to see that. Almost like morbid curiosity. I wouldn’t learn as much as I would in going to Athens, [laughs] but I just really want to know what was going on.
+
+I can tell.
+
+Maybe, maybe. The reason I’m interested in medieval Europe is, it’s where our world came from — the clocks we use, the writing system, all the clothes eventually evolved from that. The reason I’m interested — I long ago realized that the medieval period wasn’t a dip. It wasn’t like there was this high level of civilization, and then it dropped down for a while, and then it rose back up again.
+It was more like there was one civilization that was high and went down, and another civilization based in the north that rose up. In a sense, it was the beginning of everything. That’s why I want to know what the hell was going on in 600 or 700.
+
+Maybe, maybe. I don’t know. Oh, 2,000 years is a long time, or even 1,700 years. Actually, Roman was half decent —
+
+— until 200, so, 1,500 years. But 1,500 years — things could have changed a lot.
+
+I’m sure people didn’t think so at the time. People were thinking at the time, “It didn’t have to be this bad.” [laughs] I don’t know. Neither of us knows about this kind of thing.
+
+I am optimistic because they still have a gear that they haven’t shifted into. I suppose I’ll really have gotten native when I say “we” instead of “they.”
+
+Yes, but I’m British by birth.
+
+No, no, no. Yes, I’m really British.
+
+Yes, yes. Just ask HMRC. As far as they’re concerned, I never left. [laughs] HMRC is the British IRS.
+Okay, the reason I’m optimistic about Britain — I was just thinking about this this morning — is because people here are not slack. They’re not lazy, and they’re not stupid, and that’s the most important thing. Eventually, non-lazy, non-stupid people will prevail.
+I’ve funded a couple of start-ups here. You can see, when you introduce these people to the idea of trying to make something grow really fast and have these really big ambitions, it’s like teaching them a foreign language, but they do learn it. They do learn it. It’s not like English people are somehow genetically inferior to Americans. I think they have all that potential still to go. I’m astonished when I see statistics. I think GDP per capita in the UK is only two-thirds of what it is in America.
+
+It’s preposterous, I know. Imagine the potential there. Imagine the potential.
+
+No, I think Mississippi’s probably already up close to its full potential. I don’t know. I’ve never actually been there. I shouldn’t say things like that.
+
+I don’t know. You’re an economist. I don’t know what the term capital maintenance means.
+
+Undercapitalized — I don’t know what these things mean.
+
+The NHS is run by the government, so things run by governments are often bad. Although the NHS seems to be pretty good. Even though people attack it, it’s a lot more civilized than the American system.
+
+Well, that’s only recently got bad. That’s just in the last couple of years.
+
+Actually, when things get bad enough, they fix things. This place is not run by the kind of yahoos that America is. It may be a small country, but people running things — they’re not just boneheaded political appointees. [laughs] When things are wrong, they notice they’re wrong, and they fix them. This is a very old country. That’s another reason it’s not going to tank. They’ve been through some bad stuff before. There have been ups and downs.
+
+Yes, I am.
+
+I can’t tell you because there are all sorts of things happening behind the scenes to fix the problem.
+
+No, no, no, politics. The problems with San Francisco are entirely due to a small number of terrible politicians. It’s all because Ed Lee died. The mayor, Ed Lee, was a reasonable person. Up till the point where Ed Lee died, San Francisco seemed like a utopia. It was like when Gates left Microsoft, and things rapidly reverted to the mean. Although in San Francisco’s case, way below the mean, and so it’s not that it didn’t take that much to ruin San Francisco. It’s really, if you just replaced about five supervisors, San Francisco would be instantly a fabulously better city.
+
+Well, the reason San Francisco fundamentally is so broken is that the supervisors have so much power, and supervisor elections, you can win by a couple hundred votes. All you need to do is have this hard core of crazy left-wing supporters who will absolutely support you, no matter what, and turn out to vote.
+Everybody else is like, “Oh, local election doesn’t matter. I’m not going to bother.” [laughs] It’s a uniquely weird situation that wasn’t really visible. It was always there, but it wasn’t visible until Ed Lee died. Now, we’ve reverted to what that situation produces, which is a disaster.
+
+Oh, God knows. You keep asking me questions I have no idea about.
+
+No, that’s not true. That is not true. [laughs] I really have no idea what AI regulation will look like, or even should look like, which is an easier question.
+
+If you said I had to make up the regulations for AI this afternoon, it would be really hard.
+
+[laughs] That’s how far away I am from being able to answer that question on the spot. I couldn’t even figure it out in a day.
+
+I’ll tell you one meta fact though. There was a guy on Twitter — I think his name was Rob Miles — who said that trying to make safe AI will be like trying to make a secure operating system.
+That is absolutely true, and therefore frightening, because the way you make a secure operating system is not by sitting down and thinking at a table with a piece of paper about the principles for making a secure operating system. More like you try and make such principles, and then someone hacks your operating system. [laughs] Then you think, “Oh, okay, sorry.” You patch it, and then they hack that.
+Making a secure operating system is like making a fraud-proof tax code. It’s basically a series of patches that were based on successful hacks. Is it Mellon? They say the US tax code is, basically, a series of responses to things Mellon did.
+
+Secure operating systems are like that. I’m worried about AI because you’re not going to be able to figure out — whatever the regulations are, they’ll be wrong, I’ll tell you that. They’ll be overregulated in some ways, and miss and just have huge holes in others.
+
+It’s probably which aspect of the problem they choose to focus on. You could focus on either one. If you focus on how it could be good, there are all sorts of exciting things to discover, and you discover lots of genuine ways it could be good. If you focus on how it could be bad, it’s true there, too. So it could be either.
+I manage to keep both thoughts in my head simultaneously. I simultaneously think there will be all kinds of good things and all kinds of bad things. They will be unimaginably good and unimaginably bad. [laughs] It sounds like that produces oscillation, doesn’t it?
+
+That’s worrying. That in itself is worrying.
+
+Well, Clojure is a dialect of Lisp, and Clojure’s very successful, so it’s been successful in that respect. There’s another way it’s been successful. Some languages that are not considered dialects of Lisp, like JavaScript — if you showed JavaScript to people in 1970, they would say, “This is a Lisp. Except for the syntax, this is a Lisp.” It’s literally successful through Clojure. It’s de facto successful through JavaScript.
+But why doesn’t everybody use Clojure or some other dialect of Lisp? Because the notation is frightening. There’s an initial hump with the notation, and if you give people initial hump — you must know about this. There must be names for this in economics.
+If you put some sort of obstacle, like a container, right in front of people’s front door, they’ll go off to the left, and then they won’t go right back in front of the container and resume their original path. No, they’ll take this other path that goes miles out of their way, just because of that one block in front of their front door. The syntax, the reverse Polish notation, puts people off.
+
+No, no.
+
+It does.
+
+Because it’s trained based on the amount of code that’s out there.
+
+You can’t. You have to train on actual examples people have written.
+
+There was some research paper recently, where they trained an AI on the output of AIs, and it converges on crap. Maybe there’ll be some solution because it is a very rapidly evolving field, but I think you have to have a large corpus, initially, of examples written in the language.
+
+Oh, math, I think must be like that. I think anything.
+
+Not as much in my experience, not as much. You don’t have to think ahead as much in painting. It’s annoying to be interrupted, no matter what, but it doesn’t absolutely destroy you, like it does in the middle of writing a program or something. You don’t build a big mental model of something in your head when you’re painting. That’s what it is. It’s when you’ve got this giant house of cards in your head. That’s when you get destroyed by an interruption.
+
+Do they spend too much or too little time working —
+
+Well, if you think about what it’s like in schools, kids are constantly being interrupted, and they always have been.
+
+So, whatever the answer is, it’s not going to be kids these days. It will be a statement about school for centuries. Kids have such short attention spans. The one thing they can’t do is things that are big and long. I think if you said, “Okay, you have five hours to sit in a quiet room and build something,” I don’t think they’d be up to it, anyway.
+
+No, I would not major in philosophy.
+
+Well, it’s hard to say. It’s hard to say. It’s good to be able to take ideas and flip them around like a Rubik’s Cube, and take them apart, and notice the two parts are the same shape or something like that, but I don’t think I actually learned that in philosophy classes. I think I would’ve learned that in classes about anything hard.
+I mistakenly thought that you could just go and learn the most abstract truths. It sounds great to a high school student. “Why do I have to learn all the specific crap? I’ll just learn the most general truths.” Needless to say, that’s one of those things that sounds too good to be true, and it is, because if you go and look in philosophy classes . . .
+I remember when Bill Clinton was saying, “It depends on what the meaning of ‘is’ is.” I’m like, “Hey, that’s what I majored in, [laughs] what the meaning of ‘is’ is, literally.” I think it was pretty much a waste.
+
+Which kinds?
+
+Yes. Well, ideas about whatever you’re thinking about. I remember, until a few years ago, I was working very intensely on programming. I had the problem I was working on loaded into my head, and whenever I was doing something without any interruptions, I would start to think about that, so I think it’s good for whatever you happen to be thinking about. Mathematicians, apparently, walk a lot.
+
+What, when you’re walking with someone else?
+
+Walking makes all kinds of thinking better. I’ve seen images — like MRI images or something like that — of brain activity. I don’t know how they do MRI images, [laughs] but some kind of images of brain activity. Your brain is definitely more active when you’re walking. Classic YC office hours were to walk down the block and talk as you walk, which also has the side benefit that you are side-by-side, and not looking the other person in the face, which I think may be better. It’s certainly better than —
+
+Or you’re driving your kid back to boarding school. You’re taking kids —
+
+Or talk at all. [laughs]
+
+Oh, my God.
+
+I actually have —
+
+It doesn’t pour with rain on you like it did today? I was drenched today.
+
+There was no gazebo where I was this morning.
+I think it’s good to always walk in the same place. You don’t want to see things that distract you. If you’re trying to have ideas, you’re not going to get ideas from things you see. Probably not. Not relevant ones. You want to walk in the same place, and it should be something where there’re no distractions, so I would think the countryside. Where I go walk is on this preserved medieval common — to an American, it would look like a large park — and it’s the perfect thing. I just always take the same route. There’s not much on it. [laughs] I see grass and trees. That’s about it.
+
+Boy, there’s a good question. I’ve learned a few things about soundproofing. Can I only say one thing?
+
+No, no. You said, “What’s the most important?” Can I say some more?
+
+Okay. Well, one is that sound comes through holes. It doesn’t come through your walls; it comes through your windows, probably, in most places. If you fix the holes, you fix the noise problem.
+The other thing I’ve learned is basically, the solution — it’s either multiple layers, in the case of windows, or simply mass. You make some big, thick door, and make it have hinges that make it sink down. That’s what recording studios have. When the door opens, it rises up a little bit, and when it closes, it goes shoomp right down onto the floor.
+So, great big, heavy doors, multiple-paned windows. And, weirdly enough, I’ve managed to soundproof some places so effectively that I’ve noticed this phenomenon you only notice with soundproofing — all kinds of things make annoying noises you never noticed before.
+[laughter]
+
+Yes, exactly. Soundproofing is worth it, though. Quiet is really good, at least for me.
+
+What is the optimal level of fame? I suppose it’s when you can get resources you need or something like that, or if there’s someone you need to talk to, they’ll talk to you. I can now talk to most people I need to talk to. If I want to talk to somebody, I can find somebody who will introduce me, so that must be enough.
+
+I don’t know. That’s the thing. This sounds very arrogant, but I realized this with Y Combinator. I realized that Y Combinator had become famous long after it had become famous. As far as I was concerned, I was just doing what we’d always been doing. Every six months, we would get all these applications. We’d have to find the needle in the haystack, [laughs] get all these start-ups, help them grow, find investors for them, and then it would start again.
+It didn’t seem like YC was any different. It was the same building, the same people. We would get more start-ups. Meanwhile, YC was starting to be considered as this giant gatekeeper for Silicon Valley or something like that.
+
+You’re not aware. Famous people don’t know how famous they are, unless they’re experts on it, like movie stars or something like that. They’re always basically taken by surprise. We were especially taken by surprise because the thing is, the companies we funded would grow until they had thousands of employees, but YC itself didn’t grow.
+YC’s market-wise — the value of the portfolio grew with these giant companies, but we didn’t see it. We were still just a few people doing the same thing we’d always been doing, so how could we be famous? I discovered that was one of the biggest mistakes I made with YC. I didn’t realize how many people were watching us. I thought we could just keep doing what we were doing, and nothing really mattered.
+
+No, because when — basically, anybody outside Silicon Valley who wants to blame Silicon Valley for something, well, who do they blame? They’ve never heard of the people who are actually powerful in Silicon Valley. They only know a handful of people who have consumer brands, me among them. Basically, the world sucks because of tech, and tech sucks because of Paul Graham, [laughs] because they’ve never heard of any of the other people.
+I don’t seem to get quite so much of that anymore. I don’t know. I’m glad about that. With YC, definitely, I didn’t know how prominent YC was becoming, and how many people would be out to get us as a result.
+
+That’s what Charlie Munger said, right?
+
+Well, Tintoretto. [laughs]
+
+Well, Vasari had a very low opinion of him.
+
+I don’t know. I don’t know.
+
+Yes. You have a thing about the Medici, clearly. He said that Tintoretto was too independent-minded, that Tintoretto was a mad genius, and that he would’ve been better if he had constrained his creativity and stayed within the limits of proper art. You know what I mean? A very Florentine sort of idea. I think Tintoretto would have looked down on Vasari as a minor-league artist, but that was interesting. That was interesting to learn that’s how at least some of Tintoretto’s contemporaries viewed him, and Vasari in particular.
+
+Which Y Combinator founder?
+
+Oh, I thought you meant Jessica was and agreed with me about Tintoretto.
+
+I don’t know. I’m now going to look. I never thought about this, but I was just looking at some Tintorettos. I was just in Venice, looking at the Scuola Grande di San Marco, where all those Tintorettos are, and they were so dirty. It was hard to tell [laughs] what the paintings actually looked like, [laughs] but I’m going to go look. I’m going to go look and see if they seem freakish.
+
+[laughs] Thank you. Boy, that was so many hard questions.

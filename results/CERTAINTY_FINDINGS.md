@@ -2,7 +2,7 @@
 
 The reading packet is in `results/CERTAINTY_PACKET.md`, and every hit is in `analysis/annotation/certainty_packet_DRAFT.csv`.
 
-1. **The gap is real, and it is not agreement filler.**
+1. **The gap is real at the corpus level, and it is not agreement filler.** (Against role-matched baselines it holds only for Thiel, Rabois, Cook and Altman: see `LEADERS_VS_REFERENCE.md` §4.)
    - Certainty words that are not standalone replies run at 46.5 per 10k words for the leaders, 38.0 for the tech CEOs on the same podcasts, and 30–33 for the Economic Club CEOs.
    - Only 3% of the leaders' markers are standalone replies like "Absolutely."
 2. **Certainty comes packaged with hedging.**

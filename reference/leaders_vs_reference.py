@@ -30,7 +30,8 @@ ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "reference" / "outputs"
 CACHE = ROOT / "reference" / "cache" / "lvr_counts.pkl"
 LEADERS = ["altman", "amodei", "thiel", "andreessen", "cook", "nadella", "rabois", "sacks", "hughes", "moskovitz"]
-REFS = ["guests_techtopic", "guests_nontech", "npr", "cnn", "guests_techceo", "ceo_tech_ecw", "ceo_nontech_ecw"]
+REFS = ["guests_techtopic", "guests_nontech", "npr", "cnn", "guests_techceo", "ceo_tech_ecw", "ceo_nontech_ecw",
+        "guests_investor"]
 HAND_IDIOMS = re.compile(r"\b(on the (one|other) hand|hand in hand|first[- ]?hand|hands[- ]on|hand(ed|s|ing)? (it )?(over|off|out)|"
                          r"on hand|at hand|upper hand|out of hand|show of hands|in good hands|lend a hand|hands down|"
                          r"heavy[- ]handed|second[- ]?hand|free hand|hand[- ]picked|hand[- ]written|by hand)\b", re.I)
