@@ -182,3 +182,4 @@ sacred_apocalyptic: [god, gods, divine, salvation, apocalypse, antichrist, armag
 | 2026-12-09 | Sacks: shortfall accepted; allintranscripts (AWS Transcribe + GPT) All-In docs kept as `auto`, with a robustness rerun excluding them; Torenberg 2024 dropped (host-edited); P4 rates reported by venue and role (co-host vs interviewee). |
 | 2026-12-09 | Era windows approved: P1 2023, P2 2014, P3 2014, P4 2017, P5 2018 (all open-ended); see `analysis/era_windows.yaml`. Stage 3 collection closed (104 docs). |
 | 2026-12-09 | Reference corpora (not part of the roster; for comparison only) built in `reference/`: same-show guests (Lex, CWT, Dwarkesh; 63 episodes) and MediaSum NPR/CNN interviewee turns 2014–2020. |
+| 2026-12-10 | CEO reference corpora added in `reference/` (comparison only): Economic Club of Washington tech vs non-tech CEOs (one interviewer) and tech/AI-CEO episodes from Lex/CWT/Dwarkesh. |

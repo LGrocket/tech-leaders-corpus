@@ -1,6 +1,7 @@
 """Leaders vs reference interviewees: body/touch detail + a broad search for other differences (EXPLORATORY).
 
-Corpora: tech_leaders (10 speakers, 104 docs), guests_techtopic, guests_nontech (same shows), npr, cnn (MediaSum).
+Corpora: tech_leaders (10 speakers, 104 docs), guests_techtopic, guests_nontech, guests_techceo (same shows), npr, cnn
+(MediaSum), ceo_tech_ecw / ceo_nontech_ecw (Economic Club of Washington, one interviewer).
 Per document, with spaCy (tagger/lemmatizer; no parser) we count:
   - lemma unigrams (alphabetic)                    -> keyness vs each reference corpus
   - tense: past share of finite verbs; future markers ('will'/'ll'/'going to' + VB)
@@ -29,7 +30,7 @@ ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "reference" / "outputs"
 CACHE = ROOT / "reference" / "cache" / "lvr_counts.pkl"
 LEADERS = ["altman", "amodei", "thiel", "andreessen", "cook", "nadella", "rabois", "sacks", "hughes", "moskovitz"]
-REFS = ["guests_techtopic", "guests_nontech", "npr", "cnn"]
+REFS = ["guests_techtopic", "guests_nontech", "npr", "cnn", "guests_techceo", "ceo_tech_ecw", "ceo_nontech_ecw"]
 HAND_IDIOMS = re.compile(r"\b(on the (one|other) hand|hand in hand|first[- ]?hand|hands[- ]on|hand(ed|s|ing)? (it )?(over|off|out)|"
                          r"on hand|at hand|upper hand|out of hand|show of hands|in good hands|lend a hand|hands down|"
                          r"heavy[- ]handed|second[- ]?hand|free hand|hand[- ]picked|hand[- ]written|by hand)\b", re.I)
@@ -82,6 +83,10 @@ def load_corpora():
         if r["status"] == "ok":
             docs.append((f"guests_{r['stratum']}", r["doc_id"], r["doc_id"],
                          (ROOT / "reference" / "text" / "guests" / f"{r['doc_id']}.txt").read_text(encoding="utf-8")))
+    for r in csv.DictReader(open(ROOT / "reference" / "ceos_manifest.csv", encoding="utf-8")):
+        if r["status"] == "ok":
+            docs.append((f"ceo_{r['cls']}_ecw", r["doc_id"], r["doc_id"],
+                         (ROOT / "reference" / "text" / "ceos" / f"{r['doc_id']}.txt").read_text(encoding="utf-8")))
     for l in open(ROOT / "reference" / "cache" / "mediasum_guests.jsonl", encoding="utf-8"):
         d = json.loads(l)
         docs.append((d["source"].lower(), d["doc_id"], d["doc_id"], d["text"]))
@@ -89,14 +94,18 @@ def load_corpora():
 
 
 def count_docs():
-    if CACHE.exists():
-        return pickle.load(open(CACHE, "rb"))
+    cached = pickle.load(open(CACHE, "rb")) if CACHE.exists() else []
+    docs_all = load_corpora()
+    want = {(d[0], d[2]) for d in docs_all}
+    have = {(r["corpus"], r["doc_id"]) for r in cached}
+    if want <= have:
+        return [r for r in cached if (r["corpus"], r["doc_id"]) in want]
     from empath import Empath
     emp = Empath()
     nlp = spacy.load("en_core_web_sm", disable=["parser", "ner"])
     nlp.max_length = 3_000_000
-    res = []
-    docs = load_corpora()
+    res = [r for r in cached if (r["corpus"], r["doc_id"]) in want]   # incremental: count only new docs
+    docs = [d for d in docs_all if (d[0], d[2]) not in have]
     texts = (d[3] for d in docs)
     for (corpus, spk, doc_id, text), sp in zip(docs, nlp.pipe(texts, batch_size=8, n_process=3)):
         toks = [t for t in sp if not (t.is_space or t.is_punct)]
@@ -220,7 +229,7 @@ def main():
             sp_cnt[s].update(d["lem"])
             sp_n[s] += sum(d["lem"].values())
     key_out = {}
-    for c in ("guests_techtopic", "guests_nontech", "npr", "cnn"):
+    for c in REFS:
         ref = Counter()
         for d in by[c]:
             ref.update(d["lem"])

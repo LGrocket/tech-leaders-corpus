@@ -1,0 +1,201 @@
+It’s great to be here.
+
+OK. Well, what NASDAQ is and what we stand for are two very different things.
+
+So, but NASDAQ was started in 1971. And we were a subsidiary of the National Association of Securities Dealers, N-A-S-D. And we were formed to be the first electronic market to drive automated quotes. So, N-A-S-D-A-Q is the National Association of Security Dealers Automated Quotation system.
+
+Yeah. So, I’m in my 10th year, mmm hmm.
+
+We’re just glad to be keeping pace. So, you know, the NASDAQ – obviously, NASDAQ as a company, we’ve really transformed the business. And today we really are a technology company that serves the broader financial system, but including our markets. So, we provide great markets, and love to talk about them. We also provide technology to 130 other markets and regulators around the world. We provide technology that underpins 3,800 banks. And then we also provide this great index business that you just mentioned, that has about $850 billion of assets under management. And that is really kind of tied to the fact that we really do work hard to connect corporates with investors. And the companies that choose to list on NASDAQ are the greatest innovators of our day, so we’re really proud of that.
+
+Mmm hmm.
+
+And now Walmart.
+
+We do have the top – we have the top eight companies in the world listed on NASDAQ. And we’re really proud of that too, so.
+
+Yeah. I mean, it is – there are some differences. And I think the first thing is that we do – there’s some soft stuff and some hard stuff. So, I’m going to start a little bit with the soft stuff. So the first thing is everyone at NASDAQ works for listings. No matter what you do in your job, whether you’re in their software business, the data business, the exchange business, we all work for our listed companies. And that really means that we come to work every single day and saying, how do we make the markets better? How do we make them perform better? We invest in our technology. We invest in our relationships. We invest in products like indexes and all the needs that public companies have to be great public companies. And then we invest in the foundations of the entire financial system with core technology that manages risk and roots criminals out of the system. But we do care about it because, at the end of the day, we really focus on the liquidity, transparency, and the integrity we bring to those companies. And for a listed company, if I’m going to go in and pitch a listed company – and maybe I’ll talk about the fact that we did actually have Walmart switch from New York to NASDAQ last year. And when we look at underpinning their decision –
+
+No. Luckily, no. So, we – first is that we have the NASDAQ 100 Index. And that, for the top 100 companies, is actually a sizable investment that we make in the company through the NASDAQ 100 Index products. So we are, essentially, kind of a 3 to 4 percent owner of the companies that sit in the NASDAQ 100. So for them, that was a very large investment that was going to come into their stock. And that only – and the NASDAQ 100 is the only index in the United States that’s tied to where you list. We have companies that are in the Dow 30. We have many, many companies in the S&P 500. But the NASDAQ is the only one that is tied to the listing. And then we also have better markets. And they really did do a deep dive on the quality of trading at NASDAQ. We’ve invested a lot in our technology, modernizing it, making it cloud-ready, and driving performance. And we can show that if you’re listed on NASDAQ, you’ll have a better trading outcome, which means that your investors have a better outcome. And that lowers your cost of capital. And then we also provide a whole suite of IR services, governance solutions that really help you navigate the public markets really successfully. And New York doesn’t own any of those. So that’s why.
+
+Yeah. So, first, I would say that most investors – you know, it’s a pretty ubiquitous experience for investors when they come and choose to list in – or, trade in any company, because we all trade each other’s stocks. So, we trade all stocks in the United States, and the New York Stock Exchange trades all stocks in the United States. There are, in fact, 40 venues that trade all stocks in the United States. So, as an investor, you have a very good experience all the time. We can actually demonstrate they have a slightly better experience in that NASDAQ-listed companies. And it’s measurable. But the fact is that it’s really you have to choose your investment thesis. And you go and you can have instantaneous execution of any order you put in any system at or better than the best bid and offer. And that’s a great experience for investors. And that’s created through a whole series of players in the markets, not just us. But we do play a big role in making sure that everyone has equal access to information about what is the best bid and offer in the stock, what was the last trade in the stock, how do you want to think about managing your positions? We give a whole suite of intelligent solutions to support investors. How do you want to allocate your assets, especially as an institutional investor? How do you make sure that you’re getting that information instantaneously with no delay, like 20 microseconds of latency? That’s what we do. And that’s the experience we create.
+
+No, they don’t.
+
+Not – retail investors don’t. And even institutional investors will – they might – so what we like to say is we always want to be the first venue of choice. So if you’re coming into the stock market and you’re trying to buy a stock and you go through any sort of retail broker, we want to work with that broker to be the first venue they choose to send it to. And that means that we have to be faster than anyone else and we have to be more deterministic than anyone else. And that’s what we strive to be every day.
+
+Yeah. Well, there are 12 exchanges, but we own three of them, so. And then there are a whole bunch of single dealer platforms, what we call alternative trading systems.
+
+So, they’re an internalizer. So, they would have – they would basically work with the retail broker, and the retail broker would send all their orders to Citadel, and Citadel would internalize it. And if they don’t have another side – if they don’t have the other side of the trade, they’ll then leg that order into NASDAQ, or –
+
+We do.
+
+Yeah. So, we make money in multiple ways. So, I would say that we have three big business divisions. So, I’ll start there. So, our trading business, so just – I’ll answer your question in a second. But our trading business is we get paid for every share traded and every option –
+
+A teeny little bit. It’s one – is five one hundredths of a penny per share traded.
+
+And so that’s how much we kind of make in general. But it adds up. So about 23 percent of our revenue is from trading. And then we have what we call our Capital Access Platforms Division. And that includes listings. And we do charge an annual listing fee. It maxes out at about $200,000 a year. So it’s pretty good. New York maxes out at $500,000 a year. So, we’re much more efficient. And then we have our index business. And, as you know, you get paid basis points on assets under management. And then we have other software solutions that serve those clients. And then we have our fintech division. And that’s all licensed software.
+
+Yeah, so we never comment on any company as they’re going through the process. But I can say that it is quite exciting to think that there are a lot of amazing companies looking to tap the public markets. You know, it’s wonderful to have them understand the power of the public markets as a way to help them drive their growth.
+
+We fight for every listing. We really do. It is all the time. It’s like a constant, constant –
+
+Yeah. Well, they have an obligation to give you the best price.
+
+So, yeah. They have – it’s something called best execution. So, it’s a rule that says that that broker is responsible for getting you the best execution they can at any given moment, all day long. And then they’re measured on that. The firms have to do regulatory reporting on that. And we provide the regulatory reporting tools that allow them to report on that.
+
+Yes.
+
+Exactly. We’re all electronic today.
+
+But, think about it, we – I mean, I would just say, in the month of March, so far this month, across all of the venues that trade stocks, we are executing 22 billion shares a day. Which is a record. So that’s a new record. Before COVID, it was averaging 10 . So, if you think about it, the markets have doubled over the last six years in terms of volumes. But if you’re trading 22 billion shares a day you can’t do that manually, so.
+
+Well, we have a – we have a great way. We have a bell ringing ceremony at the NASDAQ market site. You know, and what’s nice about ours is that everyone can be on the same level. So, like, in New York you stand on a podium and you look down on everyone. And NASDAQ, you’re all with everyone. So, we can have 100 people up at the podium with you as you are celebrating your moment. And we love it. It’s really fun. We have a great time with that.
+
+Yeah. It’s a great question. So, we actually do – we are the largest provider of what we call market surveillance technology, trade surveillance technology in the world. So, we use our own solution. And it’s a very sophisticated system that takes in every order, every trade that’s done in our markets or, if I’m a trading firm, every order and every trade that you do in your trading desk, and we compare it against the consolidated feed, we compare it against other known behaviors. We do a lot of work to make sure that we kind of know what we call the topology of bad behavior looks like. So, if you’re doing wash sales or if you’re doing insider trading. And then we send – if we see an alert, like if we see something that looks suspicious, we generate an alert and we send it to the SEC. The SEC and FINRA then gather up all that information across all the markets. And they’re the ones who really go in and then do the investigations. But it’s a very sophisticated process. And it’s – you know, it requires a lot of coordination across the exchanges and with the regulator.
+
+Well, we – it’s actually kind of amazing at how well they do – how well they do at rooting out insider trading. I’m very impressed. And same across other countries too. Like in Europe we’ve seen that. And –
+
+There we go. They’re going to think, oh my gosh, you think you can get away with it.
+
+I was born in Springfield, Massachusetts, but I grew up in Baltimore.
+
+Yeah.
+
+Yep. My dad worked at T. Rowe Price for his whole career.
+
+I went to Williams College.
+
+Well, my father had gone to Williams. So that made a difference. And I loved it there. I thought it was just an amazing place.
+
+I majored in political science with a concentration in Soviet studies. So, of course, the Soviet Union –
+
+It disappeared the year I graduated. So, the wall fell in 1990, and I graduated in 1991. I’m, like, oh, I guess I have to find another profession.
+
+So, I went straight to business school, because 1991 was a recession. And so, I said, you know, I ultimately am going to want to go to business school. I might as well go now. And so –
+
+Vanderbilt Business School.
+
+Well, my husband was at the law school. Boyfriend at the time. But we had met at Williams. And he had ended up at the law school there. And so I applied to one school. And I was very lucky to get in.
+
+So, I came to NASDAQ. So, we moved to Washington because, at the time, being a subsidiary of the NASD, NASDAQ was actually based here in Washington, D.C. So, we moved to Washington. My husband took a job at Shaw Pittman. And I took a job at NASDAQ. I was an intern. And then I turned it into a full-time job.
+
+Yeah.
+
+Well, we were all in D.C. then. And then we moved the headquarters to New York in 2000.
+
+And so, by then I was already running the data division within NASDAQ. We had three business units. And they just created the data business unit, and they asked me to head that up. And so, I was – I said to – I actually went to my boss and I said, great that we’re moving to New York, but I won’t be moving, so. Because I had two kids. They were in a great school. My husband had a wonderful job. And so we said, you know, I can commute when I need to. Actually, the data business is still largely run out of Washington – – 25 years later.
+
+Yes, I did.
+
+So, I got a call from a headhunter who asked me, what would you think about working for, you know, the best private equity firm in the country – – to help them go public? And at the time I was the CFO of NASDAQ. Very happy in the job. And it was a cold call. And I said, well, did you know that I live in Washington, D.C.? And Clarke – I don’t know if you remember Clarke Murphy – he was kind of taken aback. He’s like, no, I didn’t know that. So, anyway, so I interviewed for the job. And I got lucky. I ended up at Carlyle, as the CFO.
+
+Well, thank you. So, we had a great time. It was a really cool time.
+
+Yeah. So, I mean, the first – the biggest thing was I’d run a business, and I’d been doing all the deals for NASDAQ, and then I became the CFO. Which is much more of a risk manager job. And then I came to Carlyle. And that was so amazing, you know, to be able to take this incredible firm, and take it public. But I did realize I really liked risk taking more than risk management. And Bob, 1 the CEO, was ready – he was getting ready to think about retiring. So, they asked me to come back as president with the – at least the opportunity to become the CEO.
+
+Do you remember the bake-off meetings?
+
+Oh no. It was very fair. But, I have to tell you, NASDAQ, honestly – I sat in both meetings. And then they had to come back and do it again for Bill, because he wasn’t there that day. And, I mean, NASDAQ just did a better job, I have to say. I did not make the decision. I let you guys make the decision. But however you judged that decision was up to you.
+
+Yeah. So, five years ago – in fact, five years ago, I think, this week, we bought a company called Verafin. And Verafin is a very advanced solution that provides antifinancial crime technology to 2,750 banks. And so, we started two years ago putting out a report on how much criminal activity happens across banks around the world. How big is this problem? What are the biggest impediments to solving the problem? And how should technology and, frankly, collaboration – because we work with Rob Nichols, 2 I know he’s here, and others across the financial industry to figure out – it’s a collective action problem. So, if you have to size the problem, it’s about a $4 trillion problem in terms of money laundering and fraud that occurs across the global banking system. And the banks are kind of put to the front line to solve this problem on behalf of governments. And it’s hard. If you’re just looking at your own transactions in your own bank, it’s kind of an impossible problem to solve. And most of the countries around the world do not allow banks to share information across banks for this purpose. But the United States does. So, we solve the problem by bringing data together across the banks, through something called a consortia data lake, that allows us to look across the system to say: What are the criminal behaviors? How are they manifesting themselves in wires or ACH? We can see the payor and the payee, so that we can flag things more effectively. And we’re able to take down false positives and find a lot more of the criminal activity as a result.
+
+No. I’m not. I think that we have to recognize that the software businesses – including NASDAQ but I’ll say it more broadly – the software businesses are all adapting to this technology. And so while the technology is advancing, the software businesses are integrating it into their technology, and making it a core part of their offering. And it is a huge empowerment tool. I mean, it’s an incredible thing. And it’s developing extremely quickly. But it’s certainly, in our industry – if I’ll just move now to the financial industry – the financial industry, they need precision. They need complete accuracy. They need battle-tested systems that are highly secured. And they need to have it integrated into a very complex workflow. And they need to integrate it into some very indebted systems. And that’s going to – so we are a provider of technology across that. And I think that what we’re doing is just integrating those new workflow capabilities into the tools. So how do we make them more efficient and effective? How do we help them find criminal behaviors more effectively? How do we actually help them manage risk more effectively? We have this thing called Settlement Guard, which helps them predict settlement failures. So, they can save billions of dollars, and that’s all through AI. So, I don’t think any software business is going to sit still. Any business that sits still in the world of AI will ultimately fail.
+
+Right. So, we’re being very – we’re leaning in very hard on integrating software in an enterprise level, and, frankly, an industrial strength secure level, to bring that to the industry.
+
+We have 10,000 employees.
+
+We have about 2,500 employees in the United States.
+
+That’s a good question. I think overall it’s about, I want to say, 60/40 men to women. But it might be a little not so. Maybe 65/35 .
+
+Well, we use LinkedIn a lot, actually. But, I mean, first of all, we have every type of role at NASDAQ. So, 50 percent of our employees are in product and technology. About, I would say, 20 percent of our roles are in like client success, and marketing, and managing clients, and sales. Maybe 25 . And then the rest of them are all in what we call expert functions, like finance and legal and, you know, other infrastructure parts of the business, market services, our trading business. And so, you can really kind of come up through any skill and find a job at NASDAQ.
+
+Yeah. So, it wouldn’t affect our company directly. We obviously are very, very vigilant on anything related to IT security. So we’re very focused on that. We do have employees in the region. So, we’re very focused on that. But I would say that beyond that, it’s really more a matter of how it affects the economy, how it affects the volatility of the markets, how we make sure we provide resilient markets to be able to weather the storm. And then, of course, ultimately how will affect the overall economy. And, you know, that has an effect on every business. But it’s not as much a direct effect on us.
+
+Me, personally?
+
+I am, but I don’t.
+
+So, I’m allowed to. I buy the NASDAQ 100.
+
+Yeah. I buy the index.
+
+Well, I have a lot of that. So –
+
+I actually have.
+
+It’s a good return.
+
+Well, I do love my job. And I love what I do. I have a lot of impact.
+
+And I love the country. I do, in fact, love the country. I admire the secretary of treasury, whoever takes that job. It’s an enormous responsibility. And I have to say, I think we’re fortunate to have had a lot of amazing people in that role. But I do love what I do.
+
+Again, I love what I do. I think that it’s – you know, you can’t really predict a hypothetical, so.
+
+Yes.
+
+You know, when COVID hit I was, you know, doing taekwondo. And COVID hit. And I, you know, it’s a time – we kind of went through COVID. And was time to go back to the studio. And the one thing that kept coming to my mind was, I really can’t afford to get a concussion. And sparring is a big part of the sport. And so, I actually decided to focus more on just fitness, and pickleball. So, a slightly different – slightly different end of the spectrum.
+
+Is it? Yeah. You just can’t afford it, right?
+
+We never got to spar though, so.
+
+I enjoy it a lot, yeah.
+
+I can say – I mean I am going to have to knock on wood somewhere, but – I don’t think this is wood, but – you know, so far so good.
+
+You know, I think the thing that we really focus on is we want to be the trusted fabric of the world’s financial system. And what does that mean? Trust is a huge word for us. And we spend every single minute of our day making sure that we deserve that term. And I think – and then the second thing is that word “fabric.” You know, we are the kind of the inner workings that – you know, kind of, if you think about it, we’re the core infrastructure that really powers markets. We power the financial system through, like, critical infrastructure technology that really allows firms to get on the field and stay on the field as they’re managing through a very complex world. And then we provide these amazing companies the ability – and small – the smallest companies all the way to the largest companies – the ability to find investors and raise capital. And it’s what makes this country great. I mean, it really is. If you think about it, you know, the innovation ecosystem and the financial ecosystem of the United States are the best, best, best in the world. And we’re a part of that. It’s great.
+
+They’re all amazing at what they do. And I really mean that. And they all bring – they’re very different people. If you meet the CEOs of all of the companies that we mentioned, they’re just incredible at what they do but they’re very different. They’re really – you know, they – you can see also how their culture is defined, either around them or by them. And I have to say, they’re amazing leaders. They really are.
+
+So in terms of trading coming into the NASDAQ? So, 20 percent of investment comes from outside the United States into the U.S. markets in general. That’s a huge number. That’s up from 12 percent before COVID.
+
+Yeah, we operate all of – almost all of the exchanges of the Nordics. So, we have Sweden, Denmark, Iceland, Finland, Lithuania –
+
+I’m not done yet. Lithuania, Latvia, and Estonia. So the Nordic and Baltic markets are NASDAQ Nordic, actually. So, NASDAQ Stockholm, NASDAQ Denmark, or NASDAQ Copenhagen. But they’re called the Nordic markets and NASDAQ Nordics. And we have a very large headquarters in Stockholm with about 700 employees. And we have another large presence in Lithuania.
+
+So, I should ask you. We worked together for a while.
+
+No. I would say that I was – I’m always very curious. I ask a lot of questions. I’ve got a lot of – a lot of energy. I wake up every single morning – I wake up happy. I can tell you that. I wake up happy every day, pretty much, and ready to take on whatever it is. I make sure that I – you know, I really come with the right attitude to work every day. I have a lot of energy. I ask a lot of questions, a lot of curiosity.
+
+And I also feel like – the other thing is, I get things done. Like I’m very much a get-things-done person.
+
+Yeah, my brother’s the same way, for sure. I have an older brother. He ran a hedge fund. Well, he still runs – he’s kind of finishing – winding it down. But he’s run a hedge fund for 28 years.
+
+Two boys, yeah.
+
+Well, the younger one’s at venture capital. He does venture capital. And the other – the older one is at the University of Chicago, that great – that great university that David’s familiar with. And he’s in – he’s doing data science and public policy, a joint degree. So they –
+
+But neither one of them wants to be in, like, the markets business. But they do – they do like working in the private sector. But I think our older one in particular really wants to really focus on public service.
+
+I didn’t. That was one thing I was one thing I was actually quite intentional about. First of all, never at NASDAQ ever. I mean, it was incredible. When you went to some of the trading firms, it was a little different. And I remember I had to – I was the head of the OTC Bulletin Board when I was 28 years old, right? So, I’m this young woman running kind of the wild west of the markets. And I was running this trading quality committee. So how do we change the rules of the OTC Bulletin Board to introduce more guardrails? And so, of course, these head traders are, like, who is this 28-year-old – – telling me what to do? And I remember thinking to myself, when I get in the room within five minutes I want them to forget I’m a woman and just focus on what I have to say. And that’s what I focused on.
+
+And it worked. I mean, because you walk in with an attitude of, like, I have something worth saying, I have expertise in this area, I want to make sure that they are willing and able to listen. And it did work. It worked really well, I have to say. And I think that’s the most important thing you can realize is that you come with your own self. I’ve always projected my whole self. But I’ve focused on being super prepared for every meeting, demonstrating expertise, and making sure that within five minutes we’re just having a really, really substantive conversation.
+
+Yeah, my mom. So, my mom had been a stay-at-home mom until I was nine, and then she decided to go back to law school. So, she went to University of Maryland law school and became a lawyer when I was 11. And so, I got to see her rise up through her own firm. And she became the first female partner of her law firm. And so, she worked really hard. And yet, she made dinner almost every night. And my father started making dinner occasionally. But, you know, it was – in watching her, she just had so much more confidence. You know, she really came into herself. And she became this incredibly confident woman who could take on anything. And she always has. But I really saw her develop as a person through her career. And I was really lucky to have that as a role model.
+
+Definitely not. Definitely, not. Even my mother-in-law said that once. So, no.
+
+Yes.
+
+Right. He’s a potter. He does pottery – teaches pottery. So, yeah, he’s a – he was a lawyer for many years, and then decided that, as I was becoming, you know, higher up in the organization, he wanted to be more involved with the kids. So he became a potter. And then now he teaches pottery. He’s actually on the board of the Glen Echo Pottery Studio here in Maryland.
+
+Yeah, well, luckily I don’t have to buy it, but I do buy other people’s work, and then he sells it through Glen Echo.
+
+Yes.
+
+That’s correct. Well, his father’s Jewish.
+
+Yeah. So, his mother was Catholic, his father was Jewish, and he was raised as a Christian.
+
+But really, frankly, they eloped and he was – he grew up in Africa. His parents were in the Foreign Service. So, he kind of grew up in a secular world more than a religious world.
+
+Yeah, I literally – I have thought about that question, well, more than once. And I literally wouldn’t change a thing. I’ve loved everything I’ve ever done. I’m so lucky, you know, to have all these opportunities. I got so many opportunities early in my career. Every two years I was given a new job and new adventure. And then, you know, lots of people, including you, took great risks on me. And I’ve been really, really fortunate. So, I would not change a thing.
+
+Definitely – no. I actually am not.
+
+I would appreciate that. That would be great.
+
+All right. Thank you, David. Thank you very much. Thank you. Adena T. Friedman Chair and Chief Executive Officer Nasdaq, Inc. Adena Friedman has been the Chief Executive Officer of Nasdaq since January 1, 2017, and was appointed Chair of the Board of Directors on January 1, 2023. She brings more than 20 years of industry leadership and expertise and is credited with significantly shaping Nasdaq’s transformation into a leading global exchange and technology company serving the financial industry. Prior to her current role as Chair and CEO, Adena held several senior leadership roles at Nasdaq including President and COO where she was responsible for the operations of the company’s business segments with a focus on driving efficiency, product development, growth and expansion. She rejoined Nasdaq in 2014, after serving as Chief Financial Officer and Managing Director of The Carlyle Group from March 2011 to June 2014 and playing a critical role in taking the company public in May 2012. Before Carlyle, Adena was a key member of Nasdaq's management team for over a decade, serving in a variety of roles, including head of the company's data products business, head of corporate strategy and Chief Financial Officer. She played an instrumental role in Nasdaq’s acquisition strategy, overseeing the acquisitions of INET, OMX, and the Philadelphia and Boston Exchanges. She originally joined Nasdaq in 1993 as an intern. Since December 2018, Adena has served as a Class B director at the Federal Reserve Bank of New York. In January 2024, Adena was elected to the Business Roundtable (BRT) Board of Directors and currently serves as the Chair of the BRT's Technology Committee. In July 2020, Adena began her term as a member of the Vanderbilt University Board of Trust. She earned a Bachelor of Arts degree in political science from Williams College in Massachusetts and a Master of Business Administration from Vanderbilt University’s Owen Graduate School of Management.

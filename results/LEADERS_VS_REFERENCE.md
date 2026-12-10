@@ -1,6 +1,11 @@
 # Leaders vs other interviewees: EXPLORATORY
 
-Scripts: `reference/leaders_vs_reference.py` and `reference/hands_strict.py`. Tables are in `reference/outputs/lvr_*.csv` and `hands_strict.txt`.
+Scripts: `reference/leaders_vs_reference.py` `reference/hands_strict.py` and `reference/ceo_compare.py`. Tables are in `reference/outputs/lvr_*.csv` and `hands_strict.txt`.
+
+> **Update (CEO comparison, §3):** against other CEOs, most of the "leader-specific" findings in §1–2 turn out to be
+> **executive register**, not something about these ten. The skinless body, low "they", few deaths, *embrace* with no
+> person as its object: all of these hold for CEOs generally, tech and non-tech alike. What survives against every CEO
+> corpus: **certainty markers** and, less firmly, negation. Read §1–2 with §3 in mind.
 
 **Corpora.** The 10 leaders (104 docs, 672k words) are compared with four reference corpora:
 - **tt**: same-show guests who talk about tech/science (13 episodes)
@@ -87,3 +92,71 @@ Caveats:
 - The reference guests are a mix of scientists, historians and writers, not executives. "Leader-specific" may partly mean **executive or investor talk**: business, product and money words, "I think", certainty. A corpus of non-gay, non-tech executives (for example, CEO interviews from the same shows) would separate *leader* from *executive*. I have not built one.
 - Gay/comparison plays no role here. None of these differences split by group in the earlier analyses: the 5/5-pair tests were for "people", and the "I" pattern was mixed.
 - These results are descriptive and exploratory. They are meant to direct the close reading (KWIC for skin/face absences, *embrace* objects, "people" vs "they").
+
+## 3. Against CEOs: tech/AI vs non-tech (added 2026-12-10)
+
+New reference corpora (CEO turns only; nobody from the roster; Musk excluded):
+- **ECW**: Economic Club of Washington on-stage interviews, all with the same interviewer (David Rubenstein), with published transcripts (PDF).
+  - **Tech CEOs**: 15 events, 93k words (Bezos, Gates ×2, Ballmer, Schmidt, Dell, Rometty, Otellini, Gelsinger, Benioff, Mollenkopf, Khosrowshahi, Lores, Tan, Allaire).
+  - **Non-tech CEOs**: 66 events, 381k words (Dimon, Barra, Buffett, Fink, Fraser, Solomon, Bastian and others).
+  - Dates run from 2009 to 2026. Prepared speeches inside events were dropped and only the Q&A kept.
+  - Verbatim check: 486/486.
+- **Tech/AI-CEO podcasts**: the same shows as the leaders.
+  - 12 episodes, 136k words, 9 CEOs: Zuckerberg ×3, Hassabis ×2, Collison ×2, Bezos, Pichai, Srinivas, Huang, Armstrong.
+  - Only the CEO's own turns are kept.
+- Classification is by hand, in `reference/ceo_classes.py` and `reference/build_guests.py`.
+- Table: `reference/outputs/ceo_compare.tsv`.
+
+| per 10k | leaders | tech-CEO pod | tech CEO (ECW) | non-tech CEO (ECW) | leaders below/above: pod / ECW-tech / ECW-nontech |
+|---|---|---|---|---|---|
+| skin/flesh/finger/palm | 0.2 | 0.6 | 0.1 | 0.2 | 4/0 · 0/1 · 5/1 |
+| face/eyes/mouth | 1.9 | 2.4 | 2.0 | 2.5 | 1/1 · 0/1 · 6/1 |
+| taste/smell | 0.2 | 0.4 | 0.3 | 0.3 | 0/0 · 0/2 · 4/2 |
+| inner body | 0.6 | 0.4 | 0.4 | 1.4 | 3/4 · 0/3 · 7/1 |
+| limbs/torso | 11.1 | 10.7 | 10.4 | 17.7 | 1/4 · 0/3 · **10/0** |
+| hands (strict) | 0.57 | 1.18 | 0.54 | 1.05 | |
+| touch verbs | 1.4 | 1.1 | 0.9 | 1.7 | 2/5 · 0/5 · 3/2 |
+| death words | 2.1 | 1.6 | 2.2 | 1.6 | 0/4 · 3/1 · 3/4 |
+| **certainty** | **46.3** | 37.1 | 32.2 | 33.6 | 2/6 · 1/**8** · 2/**8** |
+| negation | 103 | 81 | 73 | 79 | 0/4 · 0/8 · 2/8 |
+| hedges | 83.5 | 69.7 | 50.9 | 36.2 | 2/1 · 0/6 · 0/10 |
+| I | 300 | 245 | 342 | 323 | 1/7 · 3/0 · 4/1 |
+| we | 189 | 195 | 251 | 320 | 5/3 · 6/1 · 9/0 |
+| they | 97 | 93 | 100 | 102 | 3/4 · 3/3 · 4/4 |
+| people | 59 | 50 | 40 | 43 | 2/2 · 2/7 · 2/7 |
+| human/humanity | 9.7 | 11.7 | 2.7 | 1.7 | 6/1 · 1/7 · 0/7 |
+| family words | 7.8 | 4.4 | 27.6 | 20.9 | 2/5 · 9/0 · 10/0 |
+| money | 31.6 | 16.9 | 45.8 | 51.7 | 0/5 · 6/1 · 7/1 |
+| past share % | 19.7 | 16.2 | 25.4 | 27.0 | 0/7 · 8/0 · 9/0 |
+
+### What changes
+
+1. **"Touch without skin" belongs to CEOs in general.**
+   - Every CEO corpus is as skinless, faceless, tasteless and deathless as the leaders.
+   - At ECW, skin/fingers run 0.1–0.2 per 10k for both tech and non-tech CEOs.
+   - Across 11 CEO uses of *embrace*, the objects are tools, technologies, "the fact that"; never a person.
+   - So the displacement of touch is a feature of the executive's public speech, not of these ten, and not of any subgroup among them.
+   - For the paper this may be the better claim: it is a Theweleitian point about an armoured *role*, and it rests on a reference population of about 100 CEOs.
+   - The one industry gradient: non-tech CEOs talk more of limbs and the inner body (17.7 vs 10.4; 1.4 vs 0.4). The leaders sit with the tech CEOs, below the non-tech CEOs on limbs 10/10.
+2. **Low "they" is role, not person.** Every CEO corpus is at about 100, against about 160 in general speech. CEOs speak as "we" (the firm) and "I". The leaders are actually below the non-tech CEOs on "we" (9/10).
+3. **"I" is venue-dependent.** Rubenstein's biographical questions push ECW CEOs higher than the leaders. On the same podcasts, the leaders say "I" more than the tech CEOs (7/10).
+4. **"people" and "human/humanity" are tech-podcast/AI discourse.**
+   - The leaders exceed the ECW CEOs on both (7/10).
+   - They do not exceed the tech CEOs on the same shows (2/10 and 1/10).
+5. **What survives everywhere: certainty, then negation.**
+   - Leaders: 46 per 10k (CI 43–50). Tech-CEO pod: 37. ECW: 32–34.
+   - 8/10 leaders are above both ECW CIs; 6/10 are above the tech-CEO-pod CI.
+   - Paired with heavy hedging (a podcast trait), this gives an emphatic-and-qualified style: *clearly, obviously, absolutely* next to *sort of, I think*.
+   - This is the most robust leader-specific finding so far, and worth a KWIC packet.
+6. **Venue dwarfs industry.**
+   - Tech and non-tech CEOs under the same interviewer barely differ: only fewer "we", fewer limbs, more future markers among the tech CEOs.
+   - On-stage ECW vs podcast moves many measures by a factor of 2–6: money, numbers, family, he/she, past tense.
+   - The family-word and past-tense gaps in §2 are therefore mostly interviewer/venue effects. Rubenstein asks about parents and careers.
+
+### Limits
+
+- ECW events are on-stage, in front of an audience, mostly before 2020, with one interviewer's style.
+- The tech-CEO podcast set is 9 people.
+- Gates appears twice; Tan (YC) and Allaire (Circle) are borderline "CEO" choices.
+- The classification is mine, and Lucas should check it.
+- Rates are pooled; the per-CEO spread is not yet tested.

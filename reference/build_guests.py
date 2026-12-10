@@ -48,6 +48,11 @@ TECHTOPIC = {
     "cwt": ["kevin-roose", "terence-tao"],
     "dwarkesh": ["daniel-kokotajlo-ege-erdil", "paul-christiano-2", "ajeya-cotra", "ryan-greenblatt", "michael-nielsen"],
 }
+TECHCEO = {  # tech/AI company CEOs (not on the roster; Musk excluded) on the same shows; reference only
+    "lex": ["mark-zuckerberg-3", "jeff-bezos", "sundar-pichai", "demis-hassabis-2", "aravind-srinivas", "jensen-huang"],
+    "cwt": ["patrick-collison", "brian-armstrong", "tobi-lutke"],
+    "dwarkesh": ["mark-zuckerberg", "mark-zuckerberg-2", "demis-hassabis", "patrick-collison"],
+}
 URL = {"lex": "https://lexfridman.com/{}-transcript", "cwt": "https://conversationswithtyler.com/episodes/{}/",
        "dwarkesh": "https://www.dwarkesh.com/p/{}"}
 PARSER = {"lex": "lex", "cwt": "cwt", "dwarkesh": "substack_transcript"}
@@ -59,7 +64,7 @@ def main():
     (ROOT / "reference" / "checks").mkdir(parents=True, exist_ok=True)
     rng = random.Random(42)
     rows, vlog = [], []
-    for stratum, shows in (("nontech", NONTECH), ("techtopic", TECHTOPIC)):
+    for stratum, shows in (("nontech", NONTECH), ("techtopic", TECHTOPIC), ("techceo", TECHCEO)):
         for show, slugs in shows.items():
             for slug in slugs:
                 doc_id = f"{show}_{slug}"
@@ -81,6 +86,9 @@ def main():
                     continue
                 labels = {t["speaker"] for t in res["turns"]}
                 guest_turns = [t for t in res["turns"] if t["speaker"].strip().lower().rstrip(":") not in HOSTS]
+                if stratum == "techceo":  # keep the CEO's own turns only (drop clips, audience, co-guests)
+                    sur = [x for x in slug.split("-") if not x.isdigit()][-1]
+                    guest_turns = [t for t in guest_turns if sur in t["speaker"].lower()]
                 guest_turns, n_teaser = drop_teasers(guest_turns)
                 text = "\n\n".join("\n".join(t["paras"]) for t in guest_turns)
                 ntok = len(text.split())
@@ -92,7 +100,7 @@ def main():
                 v = verbatim_check({"doc_id": doc_id}, raw, text, 6, rng)
                 vlog += v
                 rows.append(dict(doc_id=doc_id, show=show, stratum=stratum, url=url, status="ok", title=res.get("title", ""),
-                                 date=res.get("date", ""), guest_labels="; ".join(sorted(l for l in labels if l.strip().lower() not in HOSTS)),
+                                 date=res.get("date", ""), guest_labels="; ".join(sorted({t["speaker"] for t in guest_turns})),
                                  host_labels_dropped="; ".join(sorted(l for l in labels if l.strip().lower() in HOSTS)),
                                  words=ntok, teaser_paras_dropped=n_teaser, verbatim_ok=f"{sum(x[2] for x in v)}/6",
                                  raw_sha256=hashlib.sha256(raw).hexdigest(), retrieved_at=retrieved))

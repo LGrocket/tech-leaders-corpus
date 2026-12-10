@@ -1,0 +1,163 @@
+Yeah.
+
+Yeah, well, I would say you missed two. There was – there’s also Korea.
+
+There’s what we’ve got in Taiwan.
+
+Korea and Taiwan. Similar issue, but –
+
+I bring that up – by the way, it’s – this is one of the rare cases where I’m being interviewed by another person from Baltimore, so it’s comfortable – or it was comfortable.
+
+Yeah, exactly. Look, I think a couple things. One is, while you’re here, we’re continuing to run the business. And this industry is – you know, this is a – this is a dynamic industry. You don’t go into this industry, you don’t sustain yourself in this industry, unless you can deal with big disputes like – this is the – this is the premier league, I guess, in terms of what you’re – what we’re doing. But in terms of regrets, no regrets at all. You know, the unique thing about Qualcomm – and hopefully we’ll have an opportunity to expand on this – is that we’re at the center of most industries. We’re relevant in a lot of different industries. So, I feel like the majority of what the company is working on are things that every company wants to deal with, and so it’s an exciting place to work.
+
+Well, the company started in 1985. It was started by about seven founders who were really trying to work on how do I drive or how do they drive what at the time was a new technology, which was digital communications. It was at the time something that was just used for military applications, but it had a lot of opportunity to really revolutionize, I guess, the consumer – the way consumers and people communicate. And we spent about 30 years trying to figure out how do we connect people – how do we connect people. And the company, so, what they – what they were founded on was really how do we drive quality communications, so Qualcomm. And started out being – doing a lot of work on truck tracking and things that connected cars. Then it – then they had the great idea let’s try to figure out how to revolutionize cellular communications, which they did this thing called CDMA1. And then that drove into the capability to have a connected computer in your pocket, which is where we sit today. And then the next wave, the next 30 years of Qualcomm will really be about how do we connect everything in the world so that everything is into each other.
+
+A little bit – a little – closer to 30,000, yeah.
+
+Mid-$20s billion, yeah.
+
+That’s right.
+
+Correct.
+
+Well, I would say there are additional things. CDMA is fantastic. It’s the basis of a lot of cellular communications. But Qualcomm – that was really the first wave of Qualcomm. And there was – you’re correct, there was an actual – a battle between CDMA and GSM, and actually other varieties of digital communications, and it ended up that CDMA was and continues to be a very, very efficient way to deliver communications. Then what happened was we had the idea that, in addition to communicating with voice, could we connect and put data in your pocket? And at the time, although it’s considered to be very normal today, people argued, why would you want to have a data connection? Why would you want to have an internet connection on a device that you carry around with you? And, of course, Qualcomm always said that’s going to revolutionize a lot of industries, and so we worked on really the fundamental technology that enables that to occur. So, what happens, if you think about these big moves in the cellular industry, there had to be some company that came before and figured out what are the base technologies that are required so that other business models 10 years, sometimes 15 years in the future can exist. And that’s what Qualcomm worked on. First range was CDMA. Second variety was LTE3; we’re now working on 5G4. But then, as you work through that, you essentially have to say, well, what other technologies are required? Well, we need to figure out ways that you can get a computer so that it’s power-efficient and in your pocket. So, we did a lot of work on I would say the fundamental computing elements that are tailored for mobile that we put in the smartphone. That’s where the smartphone came about.
+
+Well, you know, the smartphone is sort of like pasta. The number of people that say that they invented it are pretty large. But –
+
+By we way, we have – (laughs) – we have our own – we have our own claim on it. In fact, you can go to the Smithsonian and see that device, which is a late-’90s device. LTE (Long-Term Evolution) is a standard for high-speed wireless communication for mobile devices and data terminals, based on the GSM/EDGE and UMTS/HSPA technologies. 5G (5th generation) mobile networks or 5th generation wireless systems are the proposed next telecommunications standards beyond the current 4G/IMT-Advanced standards. 5G planning aims at higher capacity than current 4G, allowing a higher density of mobile broadband users, and supporting device-to-device, more reliable, and massive machine communications. Steve Jobs was an American entrepreneur, business magnate, inventor, and industrial designer. He was the chairman, chief executive officer (CEO), and co-founder of Apple Inc. But independent of who actually invented it – and of course, we have our own claim on that – it really comes down to what were the key technologies, the seminal technologies that allowed that technology to exist. And we clearly have a claim on that.
+
+1G is really about – 1G and 2G, if I could, are really about how do you get voice communication in an efficient way to people. At first it was analog. Then it became digital cellular.
+
+3G was how do I figure out how to get a little bit of data in a device. And if you remember, in the 3G timeframe, people didn’t understand why should – why would I even want to have data in a device. That was the argument that people had. Of course, Qualcomm worked very hard on that.
+
+4G was how do I get the same IP connection that exists on my laptop, but I want to get it in a smart, connected computer in my pocket. It ended up that all of those technologies sort of came together at the 4G time, and then we’ve had tremendous growth in industries as a result.
+
+5G is, of course, there is the – there’s more G, of course.
+
+So you have more technology in the cellular world. But 5G is, I think, the first time that industries that are not traditionally cellular will be disrupted in a large way by cellular technologies. And so, what do I – what do I mean by that? You should think of it as, today, what is – what is disrupting business worldwide? It’s how do I deal with the big data that comes from either my consumer base, my infrastructure base, or just being – having all of my things in my business connected to the internet. Well, it ends up that we’re working on all of the technologies that enables that to occur. So, a great example. If you look at 5G – and we think the economic impact of 5G will be equivalent to the GDP6 – or the world GDP impact of a country the size of India today. Twenty percent of that impact – so the big impact – will actually accrue to the automobile industry, GDP (gross domestic product) is a monetary measure of the market value of all final goods and services produced in a period (quarterly or yearly) of time. which is counterintuitive. But it just shows how much connectivity and mobile computing will influence industries that are different than cellular.
+
+I do.
+
+I carry an iPhone with me.
+
+I do. And depending on which meeting I’m in, I’ll have – – I’ll have one or the other. But the –
+
+They’re all very good. I would say lately I feel like the Google Pixel is very good. And I have – you’re not – you don’t get in this industry unless you’re really into gadgets, and I would say I have hundreds of phones at home that are a cause of some angst in the family as to – as to where they’re all stored, but I can tell you they’re – the amount of innovation that’s going into the phone today in areas like the – like the camera or in AI7 or in just personalization, it’s incredible.
+
+No, absolutely not. Absolutely not.
+
+Well, I was originally studying electromagnetics at Michigan, and so that was – electromagnetics is really the study of how waves propagate and antennas and things. And the reason that no one really knows what that is is because it’s very difficult to get paid in a job for electromagnetics. And so – and so, at the time, newly married, I decided to go work for a company called Qualcomm. And, quite frankly, just very lucky. I was – my brother, older brother, very smart guy, sent me a piece of paper and said, hey, there’s this company called Qualcomm that wants engineers that are like you; why don’t you go apply there? AI (artificial intelligence) is intelligence displayed by machines, in contrast with the natural intelligence displayed by humans and other animals. And so, I ended up getting a job. I started there at the bottom level of an engineer. And the reason I went there was I thought everyone there was smarter than me, and I said that’s a good – that’s a good environment to go into. And it continues to be true, by the way, here.
+
+Well, I was very lucky. I can – I can tell you, the company – the company is very aggressive from a technology point of view. We always want to go – “aggressive” is probably the wrong term. Ambitious. So, we want to go into new areas as technology’s changing. Now, we happen to always be at the nexus of a lot of innovation and a lot of societal impact. And so, for me, that provided a lot of opportunity to go into things. But, like anyone else in business, I was lucky to be in the right place at the right time with the right company culture that allowed that to turn out to be a good result.
+
+I’ll tell you, I have – I won’t comment directly on your question, other than to say I have tremendous – no regrets in being part of Qualcomm. When I – or continuing at Qualcomm. When I took the job as the CEO of Qualcomm – and it happened very quickly –
+
+Well, look, we had – we’d always had a succession plan. Paul had been the CEO for a long time, continues to be an executive chairman. We continue to have a very strong relationship, talk all the time, as you would expect for people that have known each other for a long time. I think – but with respect to regrets, none. We knew at the time, and I knew at the time of becoming CEO, that we would have to make some big changes to the company to deal with the change of – look, the first 28 years of the company’s history – we’re 32 years old – we had almost unlimited market growth at our back. So, we had everything from the smartphone wave in front of us, digital communication in front of us, the end market growing at 20, 30 percent a year. But we knew that at some point that was going to slow down. By the way, when I say slow down, our end markets still grow, you know, in the high single digits, which is at least double GDP. But we knew that a number of different industries were going to then be disrupted by cellular. So how do we position the company so that we continue to be profitable in the slowergrowing but still growing cellular business, but how do we go into these new opportunities that are expanding? That was really what the – what the challenge was of my CEO tenure.
+
+Yeah. I think he would tell you it’s a pretty good job.
+
+Yeah.
+
+Well, I mean, one of the reasons why we don’t do it is the – is the structure of the cellular phone industry. And essentially, what it is is the brand of the OEM8, the handset manufacturer, really is the leading element, whereas in the PC space the industry is organized probably less – with less-strong PC brands. There are still very strong PC brands, but from a branding perspective the OEM is probably not as strong. And so, essentially, we sit behind them. But we also deal with everyone in the industry, and our view is be a strong technology provider behind the scenes to everyone. And sometimes, if you were to promote your brand too much, I think you can come in conflict with that. Now, in China we have a very strong brand, that if you go on the internet and buy a phone there’s a strong affinity for our products. It’s actually called the Snapdragon product, and you’ll see that has a very strong brand. It’s just because it’s very valuable there. It probably isn’t as valuable here.
+
+Well, what happened was we did, actually, resolve a dispute on how we charge for our technology. And ultimately, it was something that we thought as a company, and I think the Chinese government thought, was a win-win situation that allowed us to essentially Original equipment manufacturer continue our business model and adjust our business model so that we can really help drive the growth of LTE in China. So, if you look at China, huge, huge cellular industry in China. A couple stats. One, China Mobile, which is the largest carrier in the world, has over 900 million subscribers, just tremendous size in terms of its capacity. The number of base stations in the city of Shenzhen, which 20 years ago was a very small fishing village next to Hong Kong you couldn’t get to – and that’s probably an overestimate, but it was definitely a less-big, you know –
+
+– metropolis than it is today – there are more base stations in Shenzhen than there are in the – in the entire country of France. And, you know, that – participating in that growth and participating in that business and the growth of the cellular industry in China we thought was an important thing to be a part of.
+
+Yes.
+
+We did. We signed three big deals with handset OEMs that are lessknown in the United States, but they’re number three, four, and five, I think, in the world.
+
+We came on a different plane later.
+
+Yeah, yeah.
+
+I think they’re pretty well-scripted, actually, those things.
+
+Yeah.
+
+Well, you know, obviously, the shareholder meeting is in March, so there’s an endpoint on that for sure. And I think, you know, in that case there’s not much more I can say than what was in the press release, which essentially is we didn’t think that the offer was in the ballpark of value, and there’s a lot of uncertainty or at least unknown timing related to regulatory. And, you know, if you look at our board, just speaking as one person, you know, it’s a pretty strong board. Actually, it’s a world-class board that has a strong – a strong resume not only outside of Qualcomm, but directly as to what they’ve done in Qualcomm. So, this is – you know, in our view, it’s probably the wrong next step. It’s kind of an unusual case. But, you know, we’re pretty comfortable with where we’re going to take the company, and we’ll let the shareholders decide.
+
+Well, we’re nowhere near it, I can tell you that much.
+
+But the – at least that’s my view. The board, of course, has to decide, but –
+
+Correct.
+
+That’s correct.
+
+Well, not surprisingly, I probably won’t answer that one – that one either.
+
+But the – but here’s where that acquisition is. So, it’s, I think, a wellpositioned company as part of Qualcomm. It really helps us get into some of these areas that I was talking about in 5G. We’re focused on getting through regulatory approval. And it’s a very complementary merger. And, by the way, even being complementary, it takes about 14 months to get – to get through. We’re kind of in the – I would say the late innings of that. We think it’ll close here either this calendar year or early next year. And then there will be, you know, some discussion about how to get closed. We think the price is a full price, but I’m sure there will be lots of discussion about that.
+
+Yeah.
+
+And I think there are a number of other shareholders in the company who want us to do the right thing long term, and we’re listening very closely to them as well.
+
+Yeah.
+
+Well, you know, we do – if you look at our two big businesses, we have a licensing business and we have a chip business. The chip business, I would say, is firing on all cylinders. The licensing business also is firing on all cylinders, with one exception, which is that we have a dispute with – actually, we have two disputes, but we have a dispute with Apple over the licensing fee. And that’s not unusual. If you look at the history of that business, it tends to have somewhat lumpy revenue from time to time as a result of these disputes. But if you look, it’s really a contract dispute. We have a valid contract with – actually not directly with Apple, but with their contract manufacturers. We’re in the process of enforcing that contract. It’s in – it’s in the legal process. We’re very confident that we have the stronger hand, and it’ll play forward.
+
+Well, we actually – we were actually sued on the – on the contract, but that’s not unusual. If you – the numbers that are involved, the companies that are involved probably look, you know, notable as a result, but we have disputes all the time. Many of them are resolved without anyone even knowing about it, and this one will get resolved too.
+
+Yes.
+
+Well, that’s – big technology companies always have a complicated relationship. If you look, it’s not uncommon for Qualcomm to have a dispute with an OEM, maybe use them as a supplier. They might be a customer of ours two different ways. And I think that’s really the challenge of being a CEO in a big technology company, is you have to try to figure out how to resolve all of those things.
+
+You would find it. It’ll be rectangular. It’s about the size of a dime. And in our case, you might see several Qualcomm chips. You know, if you look at our latest chip, it probably has 5 billion transistors. If you were to compare that kind of on the scale of human achievement, it’s probably some of the most complicated things, if not the most complicated single structure that we’ve created.
+
+We do the designs. The manufacturing tends to be done by specialty companies that we actually don’t own. So, we outsource the design of the – excuse me, of the manufacture of the chip, but we do the design. So, if you look at the makeup of our company, it’s essentially design engineers. We have some attorneys. Some people think we have a lot of attorneys and no engineers, but – – but in reality, we have a lot of engineers. But we don’t have manufacturing facilities, by and large. We do have some. But the majority of our – of our products are manufactured by other companies. Tim Cook is an American business executive, industrial engineer, and developer. Cook is the Chief Executive Officer of Apple Inc., previously serving as the company's Chief Operating Officer, under its founder Steve Jobs. And there’s a very efficient way that the – that the semiconductor industry is organized called the fabless model10, where all of the fabs are essentially – tend to be in these large companies, and they spread the financial CAPEX11. So, all of the financial risk is spread across the entire industry instead of in one company. And that’s been a tremendous force of innovation. It’s been one of the reasons why Qualcomm’s been able to spend so much time on the innovation portion, the design portion, versus all of the manufacturing pieces.
+
+We read about it through the leak, like everyone else.
+
+Now, we had had some discussions earlier – about a year earlier, but since those broke off we heard about it the same way. But this – you know, I think that’s not unusual in a – in a hostile.
+
+We had – like everyone in the industry, we always have discussions: Could we find shareholder value in some form of combination? We had had discussions in the past. But I would just caution everyone to understand the industry that we’re in. The semiconductor industry is going through a period of consolidation, and so everyone talks to everyone else all the time. So, it’s a very – you know, everyone knows everyone.
+
+Well, I think for us the argument is – probably the best is, one, there’s no real path to value that we see, at least in terms of offers now, in terms of an alternative. And if you look, we’re probably the best-positioned company for 5G and the connected world. We are sitting in a momentary spot where our revenue is a little bit difficult to model because of these licensing disputes. But those will get resolved, and what you’ll see is a company that really is providing the fundamental technology – probably one of the only companies in the world that can provide technology at scale into the connected world when the connected world is disrupting almost every industry, and a track record of being able to do it. The fabless model is an attractive and popular option for many semiconductor companies. By adopting a fabless business strategy, a company can focus time and resources on the design of innovative integrated circuits, while avoiding the high cost of building, operating, and upgrading a manufacturing facility. CAPEX (capital expenditure) are funds used by a company to acquire, upgrade, and maintain physical assets such as property, industrial buildings, or equipment.
+
+We got a – we had a good chance to interact with the administration. It was – it was a good opportunity, I think.
+
+It will be. We are one of the companies that has a lot of offshore revenue, and in many respects that capital was stranded and not able for us to invest back in the business. And so, you know, we think it’s moving in the right direction. Like everyone else, there’s always elements of it that we would like to have changed. That’s probably the difficult part of this problem. In fact, we were going into – was it – the Rayburn Building yesterday, and you can tell there’s a tax bill in the mix because it’s very difficult to get through security. It’s a long line. But we were there, of course.
+
+Yeah.
+
+We do, and I would say less on the lobbying piece, although we have a lot of important components. Our issues tend to be related to patent law and tend to be related to spectrum policy. Both of them, we think, are necessary kind of fundamental conditions for innovation to appear. But for us, a lot of what we do, because our business model is so related to, let’s say, foreign governments and having the right playing field worldwide, we spend a lot of time trying to get the help of the U.S. government to really help us propagate our business model worldwide.
+
+They do, actually. If you – if you look, we’ve had some success. Some of the reasons that we’ve been able to resolve our issues, let’s say, in China was we had good partnership with the U.S. government.
+
+That’s correct.
+
+I think about it, but I don’t think I had a lot of options there, let’s say.
+
+Yeah. Well, I – my wife would tell me that I have a lot of hobbies that I talk about that I don’t do. And I do a lot of email, which is really what I do most of the time. But, you know, I like to swim. I would like to spend more – I’d like to fish more. I talk about fishing a lot, but I do it not as much as I’d like to, or as much as I’m able to. But like anybody in this industry, you pretty much work all the time. I mean, it’s a – it’s a worldwide industry. There’s, you know – and, you know, we’re very thankful to be in a position that people want to hear from us. And so, it’s – that’s really what fills the time.
+
+We are. I would tell you the ethos of the company, it’s probably less of a semiconductor company. We view ourselves as an innovation company that uses semiconductors and software to distribute that innovation worldwide. We have probably – we have – as a semiconductor company, we probably have more systems engineers and software engineers. That’s the majority of the people. And that’s just as a result of that fabless model that we talked about. Now, we also, however, think that that is the right place to drive the best value. And that’s where the real value is, at the design area, at the system design area. Now, we also then lobby for semiconductor issues. And we think it’s very important – actually, think very important for the U.S. to maintain its lead in this area because it’s so important to the fundamental technologies that, you know, will drive economic growth in the future.
+
+Not really. It’s pretty well – it’s a – that is the – that’s the element that drives it.
+
+It actually takes about three-plus months to get a chip out. And they – and it can take longer. So, you essentially have to commit to the chip, you know, a quarter ahead or more – in some cases a quarter-and-a-half ahead – to get production. So, it makes it pretty exciting.
+
+They’re already happening. I would say –
+
+I have been in them. They work well. Just like in a plane, I like to have the person in charge, but that may be more of a statement of my own personality versus anything else. But the – driverless cars, I think, will be a reality. I think it’s a 30-year journey. There are a lot of – there’s a lot of work to be done, the least of which is we need to get every car connected to every car and get it connected to the internet. And I think we’ll have a lot more safety as a result. We’re working on that through cellular. We’ve been working with kind of cellular vehicle-to-X, essentially, as a technology that we’re here in Washington talking about. But I think the trend of having a connected car with a lot of computing power is going to be a safer – and also, if you think about society and you’re going to have big cities, 30 million people in a city, how do you move logistics? How do you move people, how do you move goods through a city? And there’s a lot of technology to be used in there that’s just over and above – the efficiency by which you can do logistics actually will be a big benefit. And having more computing power and having cars work in a kind of coordinated fashion, there will be big benefits there as well.
+
+You know, you’re going to – you’re going to – it’s not just one. You’re going to have a continual amount of, I would say, smarts in the cellphone. So, you talk about AI. People talk about, you know, artificial intelligence. And a lot of when they think about it, they think about something that happens in a data center, something in a Microsoft data center or Facebook or at Amazon, what have you. But what’s happening is we’re putting all of that technology in the device that’s in your pocket, and it’s essentially going to make decisions based on what it sees in its local environment – what you allow it to see, of course. And it’s going to adapt itself to what your needs are going to be. It’s going to anticipate what you need. And that is a – we’re just beginning that phase, and that will have a tremendous improvement in sort of how this device helps you run your life.
+
+Well, I would say I haven’t met a CEO that doesn’t think their company is undervalued, and I’m probably in that same fraternity of folks. But the – you know, we’re pretty excited about the future. We think the opportunity to connect everything in the world, and at the time when that’s the fundamental driver of value we’re in a unique position to do that.
+
+Oh.
+
+Well, I’ll probably not answer that question, the first one.
+
+I think we’re exceedingly well-positioned. I think our products are the best they’ve been in the history that I can remember. We’re more relevant in more industries than ever before. And I would say we’re probably the best in the industry in resolving the type of problems that we have.
+
+I think in the near term yes. In the long term it’s really, I would say, a sourcing problem, in the sense that you need to have people interested in going into those industries and you need to have capital flowing into those industries. If you look today, if you wanted to start up a semiconductor company, very tough to do. It’ll be tough to raise money. It’ll be tough to really get the time it takes to move forward because all the money is going into other areas. But I think there’s just tremendous opportunity to drive – you know, the amount of innovation space that’s left, you know, unsecured, or, you know, no one’s claimed it, is pretty high right now.
+
+Yeah. I would say I am – I’m a pretty good IT guy. I am –
+
+Yeah, yeah.
+
+I can, yeah. In fact, that’s probably my main benefit to the – or that’s my main value proposition to the family, is that I can do their IT for them. I can take out the garbage and I can do the IT.
+
+David, thank you. Steve Mollenkopf CEO, Qualcomm Incorporated Steve Mollenkopf is chief executive officer of Qualcomm Incorporated. Mollenkopf began his Qualcomm career as an engineer and, for more than 20 years, has helped define and implement Qualcomm’s strategy and technologies. He also serves on the company’s board of directors. Mollenkopf oversaw Qualcomm’s investment in technologies that propelled smartphones into the mainstream. During his tenure as president and chief operating officer, Qualcomm became a leader in mobile technology, including computing, graphics and multimedia. The company also extended its 3G and 4G modem leadership position. Prior to his role as president and COO, Mollenkopf led the company’s chipset business, overseeing the launch of 4G technology. He helped make Qualcomm the world’s largest mobile chipset supplier and a global leader in LTE technology. He guided QCT through the worldwide expansion of Code Division Multiple Access (CDMA) technology; the introduction of Wideband Code Division Multiple Access (W-CDMA) technology; the launch of 4G/LTE systems; and drove Qualcomm’s technology leadership position in smartphones. He also spearheaded the company’s largest acquisition, the $3.1 billion purchase of chipmaker Atheros. The deal helped expand Qualcomm’s business far beyond smartphones, and accelerated the adoption of Qualcomm’s technologies and platforms in new segments. Mollenkopf is a published IEEE author and holds seven patents in areas such as power estimation and measurement, multi-standard transmitters, and wireless communication transceiver technology. Mollenkopf is chairman of the Technology CEO Council, a board member for the Semiconductor Industry Association, and a past chairman of the Global Semiconductor Alliance. He holds a Bachelor of Science degree in electrical engineering from Virginia Tech and a Master of Science degree in electrical engineering from the University of Michigan.

@@ -1,0 +1,58 @@
+"""Hand classification of Economic Club of Washington (ECW) guests for the CEO reference corpus. EXPLORATORY.
+tech = CEO (or founder/exec chair who ran it) of a software/internet/computing/semiconductor/AI company.
+nontech = CEO of a company in any other industry (finance, industry, consumer, health, energy, transport, media).
+Excluded entirely: roster speakers (satya-nadella), Musk, telecoms/IT services (ambiguous), interpreter-mediated
+interviews, politicians/officials/academics, panels and multi-guest events, non-CEOs.
+Values: slug -> (class, surname used to find the speaker label, company)."""
+ECW = {
+    # tech / computing / internet / semis
+    "jeff-bezos": ("tech", "BEZOS", "Amazon"), "michael-dell": ("tech", "DELL", "Dell"),
+    "ginni-rometty": ("tech", "ROMETTY", "IBM"), "eric-e-schmidt": ("tech", "SCHMIDT", "Google"),
+    "eric-schmidt": ("tech", "SCHMIDT", "Google"), "steve-ballmer": ("tech", "BALLMER", "Microsoft"),
+    "paul-s-otellini": ("tech", "OTELLINI", "Intel"), "marc-benioff": ("tech", "BENIOFF", "Salesforce"),
+    "patrick-gelsinger": ("tech", "GELSINGER", "Intel"), "steve-mollenkopf": ("tech", "MOLLENKOPF", "Qualcomm"),
+    "dara-khosrowshahi": ("tech", "KHOSROWSHAHI", "Uber"), "enrique-lores": ("tech", "LORES", "HP"),
+    "garry-tan": ("tech", "TAN", "Y Combinator"), "jeremy-allaire": ("tech", "ALLAIRE", "Circle"),
+    "bill-gates": ("tech", "GATES", "Microsoft/Gates Fdn"), "bill-gates-0": ("tech", "GATES", "Microsoft/Gates Fdn"),
+    # non-tech
+    "marillyn-hewson": ("nontech", "HEWSON", "Lockheed Martin"), "g-richard-wagoner": ("nontech", "WAGONER", "GM"),
+    "bob-dudley": ("nontech", "DUDLEY", "BP"), "james-dimon": ("nontech", "DIMON", "JPMorgan"),
+    "jamie-dimon": ("nontech", "DIMON", "JPMorgan"), "dan-gilbert": ("nontech", "GILBERT", "Quicken Loans"),
+    "william-c-ford-jr": ("nontech", "FORD", "Ford"), "brian-moynihan": ("nontech", "MOYNIHAN", "Bank of America"),
+    "brian-moynihan-0": ("nontech", "MOYNIHAN", "Bank of America"), "oscar-munoz": ("nontech", "MUNOZ", "United"),
+    "dennis-muilenburg": ("nontech", "MUILENBURG", "Boeing"), "jeffrey-r-immelt": ("nontech", "IMMELT", "GE"),
+    "jeffrey-r-immelt-0": ("nontech", "IMMELT", "GE"), "jeff-immelt": ("nontech", "IMMELT", "GE"),
+    "rex-w-tillerson": ("nontech", "TILLERSON", "ExxonMobil"), "rex-tillerson": ("nontech", "TILLERSON", "ExxonMobil"),
+    "kevin-plank": ("nontech", "PLANK", "Under Armour"), "christopher-m-crane": ("nontech", "CRANE", "Exelon"),
+    "wes-bush": ("nontech", "BUSH", "Northrop Grumman"), "evan-g-greenberg": ("nontech", "GREENBERG", "Chubb"),
+    "james-gorman": ("nontech", "GORMAN", "Morgan Stanley"), "larry-merlo": ("nontech", "MERLO", "CVS"),
+    "lloyd-blankfein": ("nontech", "BLANKFEIN", "Goldman Sachs"), "ellen-kullman": ("nontech", "KULLMAN", "DuPont"),
+    "frederick-w-smith": ("nontech", "SMITH", "FedEx"), "kenneth-i-chenault": ("nontech", "CHENAULT", "American Express"),
+    "kenneth-i-chenault-0": ("nontech", "CHENAULT", "American Express"), "warren-e-buffett": ("nontech", "BUFFETT", "Berkshire"),
+    "jeffrey-l-bewkes": ("nontech", "BEWKES", "Time Warner"), "daniel-f-akerson": ("nontech", "AKERSON", "GM"),
+    "muhtar-kent": ("nontech", "KENT", "Coca-Cola"), "jw-marriott-jr": ("nontech", "MARRIOTT", "Marriott"),
+    "indra-k-nooyi": ("nontech", "NOOYI", "PepsiCo"), "henry-r-kravis": ("nontech", "KRAVIS", "KKR"),
+    "ed-bastian": ("nontech", "BASTIAN", "Delta"), "edward-h-bastian": ("nontech", "BASTIAN", "Delta"),
+    "jeffrey-b-kindler": ("nontech", "KINDLER", "Pfizer"), "anne-mulcahy": ("nontech", "MULCAHY", "Xerox"),
+    "richard-parsons": ("nontech", "PARSONS", "Time Warner/Citi"), "alex-gorsky": ("nontech", "GORSKY", "J&J"),
+    "robert-f-smith": ("nontech", "SMITH", "Vista Equity"), "laurence-d-fink": ("nontech", "FINK", "BlackRock"),
+    "mary-t-barra": ("nontech", "BARRA", "GM"), "mary-t-barra-0": ("nontech", "BARRA", "GM"),
+    "john-s-watson": ("nontech", "WATSON", "Chevron"), "doug-oberhelman": ("nontech", "OBERHELMAN", "Caterpillar"),
+    "leslie-moonves": ("nontech", "MOONVES", "CBS"), "phebe-novakovic": ("nontech", "NOVAKOVIC", "General Dynamics"),
+    "michael-l-corbat": ("nontech", "CORBAT", "Citigroup"), "stephen-schwarzman": ("nontech", "SCHWARZMAN", "Blackstone"),
+    "w-james-mcnerney-jr": ("nontech", "MCNERNEY", "Boeing"), "kenneth-c-frazier": ("nontech", "FRAZIER", "Merck"),
+    "mike-roman": ("nontech", "ROMAN", "3M"), "gregory-j-hayes": ("nontech", "HAYES", "Raytheon"),
+    "mellody-hobson": ("nontech", "HOBSON", "Ariel"), "scott-kirby": ("nontech", "KIRBY", "United"),
+    "kathy-warden": ("nontech", "WARDEN", "Northrop Grumman"), "anthony-capuano": ("nontech", "CAPUANO", "Marriott"),
+    "jane-fraser": ("nontech", "FRASER", "Citigroup"), "rosalind-brewer": ("nontech", "BREWER", "Walgreens"),
+    "robin-hayes": ("nontech", "HAYES", "JetBlue"), "carol-b-tome": ("nontech", "TOME", "UPS"),
+    "bernard-looney": ("nontech", "LOONEY", "BP"), "bill-anderson": ("nontech", "ANDERSON", "Bayer"),
+    "marc-rowan": ("nontech", "ROWAN", "Apollo"), "h-lawrence-culp-jr": ("nontech", "CULP", "GE"),
+    "robin-vince": ("nontech", "VINCE", "BNY"), "david-ricks": ("nontech", "RICKS", "Eli Lilly"),
+    "david-cordani": ("nontech", "CORDANI", "Cigna"), "vicki-hollub": ("nontech", "HOLLUB", "Occidental"),
+    "mark-clouse": ("nontech", "CLOUSE", "Campbell"), "david-m-solomon": ("nontech", "SOLOMON", "Goldman Sachs"),
+    "charlie-scharf": ("nontech", "SCHARF", "Wells Fargo"), "adena-t-friedman": ("nontech", "FRIEDMAN", "Nasdaq"),
+    "adena-t-friedman-0": ("nontech", "FRIEDMAN", "Nasdaq"), "raj-subramaniam": ("nontech", "SUBRAMANIAM", "FedEx"),
+    "joaquin-duato": ("nontech", "DUATO", "J&J"), "david-joyner": ("nontech", "JOYNER", "CVS"),
+    "ken-chenault": ("nontech", "CHENAULT", "American Express"),
+}
