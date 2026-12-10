@@ -59,7 +59,7 @@ def kwic(words, i, n=40):
 
 def head_subject(tok):
     h = tok.head if tok.dep_ in ("advmod", "npadvmod", "nsubj", "dobj", "pobj", "attr") else tok
-    while h.pos_ not in ("VERB", "AUX") and h.head is not h:
+    while h.pos_ not in ("VERB", "AUX") and h.head.i != h.i:   # spaCy Token objects are not identical: compare indices
         h = h.head
     subj = next((" ".join(x.text for x in c.subtree)[:30] for c in h.children if c.dep_ in ("nsubj", "nsubjpass", "expl")), "")
     return h.lemma_.lower(), subj
@@ -104,7 +104,9 @@ def main():
         txt = (ROOT / "data" / "text" / r["speaker"] / f"{r['doc_id']}.txt").read_text(encoding="utf-8")
         ntok[r["speaker"]] += len(txt.split())
         inw = r["date"] >= str(win[r["pair_id"]])
-        for doc in nlp.pipe(txt.split("\n\n"), batch_size=64):
+        MRK = re.compile(r"\b(" + "|".join(WORD2CLASS) + r")\b|" + PHRASE_RE.pattern, re.I)
+        paras = [p for p in txt.split("\n\n") if MRK.search(p)]   # parse only paragraphs with a marker
+        for doc in nlp.pipe(paras, batch_size=64):
             for sent in doc.sents:
                 sw = sent.text.split()
                 stext = sent.text.strip().replace("\n", " ")
