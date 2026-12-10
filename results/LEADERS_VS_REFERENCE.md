@@ -210,3 +210,32 @@ This is the role-matched baseline for the roster's four investors (Thiel, Andree
 - Most group-level "leader" features are register effects: executive, podcast, tech.
 - What remains is a handful of individual signatures, above all Thiel's, then Rabois, Cook and Altman.
 - None of it splits along the gay/comparison line.
+
+## Correction (2026-12-10): the "limbs/torso" measure
+
+About 90% of the limbs/torso count is the lemma *back*, mostly the adverb ("go back"). Without *back*, the rates per 10k are:
+
+| group | limbs per 10k |
+|---|---|
+| leaders | 1.0 |
+| tech CEOs on podcasts | 1.3 |
+| ECW tech CEOs | 0.9 |
+| investors | 1.1 |
+| tech-topic guests | 0.8 |
+| ECW non-tech CEOs | 2.5 |
+| non-tech guests, NPR, CNN | 3.5–4.0 |
+
+So the claims made with this measure (§1 and §3) hold in direction, but rest on far fewer real body words. The inner body (blood, bone, breath, tears) shows the same pattern:
+
+| group | inner body per 10k |
+|---|---|
+| leaders | 0.6 |
+| tech CEOs and investors | 0.4–0.5 |
+| ECW non-tech CEOs | 1.4 |
+| general speech | 2.6–3.6 |
+
+**Revised reading of the body gap.** There are two layers:
+1. **The surface body** (skin, fingers, face, taste) is rare in every executive and investor corpus, tech or not. It is a feature of the role.
+2. **The deep body** (limbs, blood, bone, breath, tears) shows a gradient: general speech > non-tech CEOs > tech CEOs ≈ investors ≈ tech-topic guests ≈ the leaders.
+
+The leaders are never below their tech/finance peers.
