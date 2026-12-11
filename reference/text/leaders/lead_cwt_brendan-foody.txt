@@ -1,0 +1,241 @@
+My proudest achievement.
+[laughter]
+
+That’s a phenomenal place to start. For background on what the company does — we hire all of the experts that teach the leading AI models. When one of the AI labs wants to teach their models how to be better at poetry, we’ll find some of the best poets in the world that can help to measure success via creating evals and examples of how the model should behave.
+One of the reasons that we’re able to pay so well to attract the best talent is that when we have these phenomenal poets that teach the models how to do things once, they’re then able to apply those skills and that knowledge across billions of users, hence allowing us to pay $150 an hour for some of the best poets in the world.
+
+It could be some combination depending on the project. An example might be similar to how a professor in English class would create a rubric to grade an essay or a poem that they might have for the students. We could have a poet that creates a rubric to grade how well is the model creating whatever poetry you would like, and a response that would be desirable to a given user.
+
+That’s so much of the challenge of it, especially with these very subjective domains in the liberal arts. So much of it is this question of taste, where you want some degree of consensus of different exceptional people believing that they’re each doing a good job, but you probably don’t want too much consensus because you also want to get all of these edge case scenarios of what are the models doing that might deviate a little bit from what the norm is.
+
+Some amount, exactly, but still a response that is conducive with what most users would want to see in their model responses.
+
+We often are. We do a lot of this. It’s where we’ll have the humans create a rubric or some eval to measure success, and then have the models say their perspective. You actually can get a little bit of signal from that, especially if you have an expert — we have tens of thousands of people that are working on our platform at any given time. Oftentimes, there’ll be someone that is tired or not putting a lot of effort into their work, and the models are able to help us with catching that.
+
+That was a little bit of a unique deal.
+
+I’ll step back and provide a little bit of context on APEX, or the AI Productivity Index, and why we chose them to help with it. The largest disconnect that we were seeing in AI research is that everyone was focused on academic evals, like GPQA for PhD-level reasoning or IMO for Olympiad math, which were wholly disconnected from the outcomes that customers actually care about, of how do we get the model to automate a medical diagnosis or a legal draft? Or preparing a certain financial analysis of a company.
+So, we chose legal experts, medical experts, finance experts — people that have a broad economic perspective to see what is the right methodology to think about measuring success across each of these domains. Working with them on segmenting: What are all the different industries within law? What are all the different types of law? How do we leverage our marketplace of all of these experts to best capture and measure how well models have automated all of those domains?
+
+I think that’s part of it. I think a lot of them obviously have meaningful real-world experience, but also this broad vantage point of the entire industry, of not just someone that specializes in a particular type of law or a particular industry in big law, but rather having this very large perspective in how we should structure the project, how we should think about the rigorous processes associated with curating the datasets, setting up the reviews, et cetera.
+
+I think the largest takeaway is that the rate of model improvement at economically valuable tasks is incredible. If you look at the level that GPT-4o scored on this model, a frontier model a year ago, and that against GPT-5 today, the delta is profound. It often gets —
+
+Yes, call it a 25 percent–, 30 percent–improvement.
+
+Per year, exactly. Now, GPT-5 is at 64 percent, so maintaining that would definitely be challenging. It gets my mind wondering, what will this technology be able to do in another year or two? And how will that have this profound impact on the economy that so many of us have been wondering about for a while?
+
+I’ll walk through the methodology and how we derive that. Essentially, within each industry, we start out with surveys of hundreds of experts. Within consulting, we get experts that were previously at McKinsey, Bain, BCG, and other top consulting firms. Then we survey, how do they spend their time? What percentage of their time is in customer meetings, is in online research, is in analysis, preparing deliverables for customers? Then, within each of those buckets, we ask them to write the corresponding prompts and rubrics associated with how they spend their time.
+Using their time is the best proxy we have for the economic value associated with their salary, or what customers are willing to pay for, and it’s incredible to see. The model scoring 64 percent on that is pretty profound. Obviously, there is some complexity in mapping that to economic impact because in certain industries like medicine, you can’t have a 30 percent failure rate. You need to have near-perfects or similar to driverless cars in some ways. In other industries, like an initial legal draft or a consulting analysis, this technology is already starting to have a profound impact, and it’s only accelerating.
+
+It’s interesting. I think what you’re getting at is there’re two key things the models struggle at that humans tend to be very good at. The first is these longer horizon tasks of not just something that we could do in a few hours, but something that might take us 50 or 100 hours to do. Then the second thing is integrating multiple tools with our response and going about doing these things, maybe interacting with people as one of those elements. I think that that’s coming very soon. The next version of APEX —
+
+I’ll talk about it in terms of APEX, and then I’ll talk about it in terms of model advancement because there’s a large correlation between the two. We’re doing a lot to measure all of those capabilities and how models interact with the entire workspace, and how models do these very long-horizon tasks in an eval that we’re launching in the next couple of months. Very quickly, once researchers are able to measure those capabilities, they’ll be able to help flag them. I would be shocked if we don’t have enormously capable models across those dimensions of lots of tool use with very long horizon tasks in the next six to twelve months.
+
+Wow, that’s an interesting question. I think it depends domain by domain, but in law, I think it’s going to be a long time. The reason is that there’s so much taste involved in legal responses that effectively getting all of the taste that Cass has into the model is going to be difficult. I do think we’ll very quickly get to the point where Cass has a really hard time finding a mistake the model makes, where he has to spend maybe a week just trying to probe it.
+
+That might be about two or three years, it wouldn’t surprise me, for a question and response.
+
+Maybe.
+
+It depends also a little bit on how tightly you define an error. He might have all sorts of knowledge of niche areas of the law that the model isn’t strong at. There’s some question of how you measure this, but I hold Cass in very high regard with respect to his niche knowledge of the law and ability to stump the models.
+
+There’re interestingly a lot of areas in law where the right way of approaching something is not written down or codified. It exists more in the heads of experts — at least not explicitly. I think it’s those domains where there’s a lot of taste that isn’t well-documented that the models will struggle immensely with, because they either need those tokens in the pre-training data of doing these web-scale training runs. Or they need it in the post-training data, of having a legal expert from us to create those datasets. If they don’t have those, then the model will inevitably struggle with that particular problem.
+
+It certainly would. It’s something we’ve talked about a bunch in the past. I think that the largest way that these deep domain experts can help to contribute to the advancement of AI is defining the evals. When we have these phenomenal tests for model capabilities — whether in economics, law, or other domains — it’s amazing how fast the researchers can hill climb them and optimize around them. So, more help in building these tests and sending them to us and other labs is extremely impactful.
+
+I’m not sure exactly.
+
+It would improve science. I think maybe two things. One is awareness of this. I think that while evals are the thing that everyone’s talking about in Silicon Valley and the AI labs, it feels like most people in the rest of the country couldn’t quite describe exactly why you need an eval.
+I think the second is a little bit of fear, where everyone worries about how is AI going to impact their jobs, their work, their ability to contribute to the economy, and be meaningful. I think that that’s always top of mind, even for nonprofit organizations that want to contribute and preach this world of abundance.
+
+It would be very useful. One thing I will say, though, is that there are two kinds of data, is a good way of thinking about it. The first kind of data is just the output, where you have some curriculum that the model is reading and learning from.
+The second kind of data is some way of measuring success, where you have the rubric for the response, you have the test question and answer, you have the unit test, and code. That second kind of data is the most valuable, where we’re able to have the models attempt the problem many, many times, score those responses, and learn from them, but both are incredibly impactful and things we would love to get support with.
+
+Interesting. Forget about realism, social sciences I think that we tend to focus a lot on what’s economically valuable. If people have tests that the models are bad at, that map to a meaningful amount of economic value — and it could be an academic domain that can be applied to create a lot of value in other areas — that’s super exciting for us. Maybe a good heuristic is, if we could build a model that, without seeing this test and reading through it, could max out the test, how much economic impact would that add? Whatever test is able to measure that the best is most helpful.
+Maybe in medicine, it’s a test around how well the model is doing a certain diagnosis in a particularly difficult domain where we think the models can add a ton of impact. Maybe in economics, it’s areas of analysis and modeling of businesses that aren’t well codified but could meaningfully impact the way that we underwrite businesses. Those types of things are what’s going through my head.
+
+I think that it’s people that have phenomenal taste of what would users of the end products, users of these frontier models want to see. Someone that understands that when a prompt is given to the model, what is the type of response that people are going to be amazed with? How we define the characteristics of those responses is imperative.
+Probably more than just poets that have spent a lot of time in school, we would want people that know how to write work that gets a lot of traction from readers, that gains broad popularity and interest, drives the impact, so to speak, in whatever dimension that we define it within poetry.
+
+The best analog is a rubric. If you have some —
+
+A rubric for how to grade. If the poem evokes this idea that is inevitably going to come up in this prompt or is a characteristic of a really good response, we’ll reward the model a certain amount. If it says this thing, we’ll penalize the model. If it styles the response in this way, we’ll reward it. Those are the types of things, in many ways, very similar to the way that a professor might create a rubric to grade an essay or a poem.
+Poetry is definitely a more difficult one because I feel like it’s very unbounded. With a lot of essays that you might grade from your students, it’s a relatively well-scoped prompt where you can probably create a rubric that’s easy to apply to all of them, versus I can only imagine in poetry classes how difficult it is to both create an accurate rubric as well as apply it. The people that are able to do that the best are certainly extremely valuable and exciting.
+
+There are other kinds of data they could do if it can’t be captured in a rubric. Another kind is RLHF, where you could have the model generate two responses similar to what you might see in ChatGPT, and then have these people with a lot of taste choose which response they prefer, and do that many times until the model is able to understand their preferences. That could be one way of going about it as well.
+
+It depends what you’re optimizing for. I think that generally, we’re in the mindset of, for the power users of these AI products, what are the types of responses that they would want to see and be happy with? But it’s challenging because that sometimes deviates from the types of responses that the top 1 percent of experts in poetry might say is a broadly good poem. So, striking that balance is really up to a lot of the researchers and product leaders at the labs. What do they think good looks like? And how do we act as their partner in defining that?
+
+Maybe. [laughs] I will say it ties back to the goal of APEX, which is that we saw people were too focused on a lot of these purely academic domains and not focusing enough on how will people actually use the models and the economy. But I certainly do think that, especially as we start to automate more industries and there’re more liberal arts and these kinds of domains where people want to spend time on poetry, certainly building the tools to help them create phenomenal poems and make them happy and their readers happy is definitely the way we would go about it. I’m not sure if it would be using the archetypes of these former poets. How would you go about it, Tyler?
+
+It does evoke this really interesting idea of how we want to teach models and measure the success of these models. Is it via consensus? Is it via a handful of the top experts in that given domain? There’s really no correct answer. I think that different AI labs, different researchers will go down different routes, and that will frame the ways that these products feel and the things that they ultimately achieve.
+
+It certainly is. My guess is that in a long enough time horizon, we’ll enshrine taste from every different decade and every different era. Then the model will be able to learn what taste do you have and how does it pull on each of those knowledge bases to best personalize it to your preferences.
+
+I think it will become an immense amount very quickly. There’s obviously still going to be the personal conversations over the coffee table that people don’t want recorded. But my firm belief is, especially for economically valuable tasks, we’ll move towards a world where people do things once.
+Instead of the investment banker redundantly analyzing a data room to prepare an analysis of a company every couple of weeks for a new project and a new customer, they’ll teach the model how to do that once in the particular domains that they operate in. Similar to building software once, they’ll be able to use that many times as they use their agent. Instead of the customer support rep monotonously responding to tickets every day, they’ll find the mistake that the agent makes. They’ll turn that into an RL environment, and then, all of a sudden, the agent will be able to solve that problem many times.
+I think, in many ways, the economic incentives and how knowledge work will change has a lot of similarities to software, and that we’ll move towards these fixed-cost investments of teaching an agent how to do something, building an RL environment for something, and then being able to use agents as many times as we want to perform that activity. That’s why I believe that a huge portion of the economy will become an RL environment machine.
+
+I think a lot of both.
+
+It certainly depends a lot by person. I would imagine yours are quite valuable.
+
+Could be a good side hustle.
+[laughter]
+
+I would pay a lot just out of pure curiosity. If I were trying to think about how valuable it would be to our customers and our business, I imagine it would be something in the order of — it’s hard because it changes over time — certainly tens of thousands, if not many hundreds of thousands of dollars a year, and how that evolves over time.
+But my guess is that for the vast majority of people, they’ll still care a lot about privacy, so maybe that data will be collected to personalize their individual agent, but they’re not going to be comfortable with that getting added to the broader model weights to customize the base model that billions of users are —
+
+Maybe. I suspect you’re probably more comfortable with it than most people. [laughs] Most people would probably say, “Well, you’re asking the AI to be the layer of trust to remove the sensitive information, but it’s going to have a bias in doing so.”
+I think there’s always going to be some level of sensitivity around these topics. I actually believe that some of the companies that have done a very good job around their brand of privacy are going to have an advantage in it. Apple — while maybe not totally at the frontier of AI yet — has done such a good job in their brand around privacy. That’s going to allow them to have a lot of trust from users in a way that they’re able to collect all of this personalized information.
+
+I think so. I think that I definitely am already at the point where there are certain domains where I trust ChatGPT or whatever model I’m using more than I trust a particular expert in that industry for a very quick medical perspective even in some cases, or whatever it is. I think that there’s some element of it being highly competent. There’s some element of it not having a face to it that causes us to place this high trust.
+But I do think that the point you made at the beginning is around evoking the question of what is the point at which these models will be able to do everything that experts aren’t able to do. My read on the market is that models are advancing very, very quickly in being able to automate — call it 50 percent or 75 percent of what humans and experts are able to do — but will really struggle with that last 25 percent. I think that for a very long time, human expertise will be imperative to help accomplish that last 25 percent as the ultimate bottleneck to more economic prosperity and productivity.
+
+Oh, I think that’s probably not too far off. I think the models —
+
+Yes, less than a year.
+
+I’m not too calibrated on poetry, so I’d have a hard time saying.
+
+I agree. I think that’s consistent with my intuition as well. I think that this longer tail of advancement is generally the most difficult.
+The other heuristic I have for it is that, going back to this dimension of the time horizon of the task, models are in some ways superhuman with what you can do in a chat window with your chatbot, but they still can’t draft an email for us. They still can’t schedule a meeting. Those things will come, but I think that there’s a long way before we’re able to tell a model, “Go off and build a startup for 90 days.” There’s going to be an immense amount of human expertise associated with how do we get to that across every knowledge work vertical that we want the models to operate in?
+
+I think the most interesting part of our business is that everyone else in Silicon Valley is talking about how we automate away jobs, versus we’re very focused on how do we build this new job category of people training agents, building RL environments to help teach models. That’s what I believe it’ll converge to. Instead of the investment bankers doing the analysis, they’ll build RL environments and train agents. It’ll be the same across consulting and software engineers, and customer support and pretty much every knowledge work vertical.
+It’s hard to say the exact pace at which that’ll happen, but I would not be surprised if, within five years, a majority of high-end knowledge workers are training models, whether in their full-time jobs or through our marketplace, to help improve agents at whatever workflows they want to automate.
+
+They just need to know about the thing. The only element of technical AI that they’ll need is to find where the model makes a mistake. As long as they can find where the model makes a mistake and understand, in some ways, the frontier of the model and its capabilities — how you can push it to its limit — then it’s relatively easy to create some criteria or way of measuring that mistake so that the model can learn from it.
+I think we’ll have that across every different vertical, with every different tool, with these very long horizons, whether it’s 100 hours or 100 days that we want the model to work on something. That’s going to very quickly become the primary bottleneck to model improvement.
+
+I think it’s extremely price elastic. In fact, I think that the elasticity is the exact right thing to home in on with respect to how job displacement will evolve in these domains. I think if we make software engineers 10 times more efficient, we’ll have even more software engineers. Maybe we’ll have 10 times as many software engineers and build 100 times as much software, right? Versus other domains, maybe that’s not the case. Maybe we only need so much accounting in the world, or we only need so much customer support, but I think software engineers certainly will be able to do so much more.
+
+I think that building businesses is also. A lot of the product and distribution associated with software is certainly going to be something we see a lot more of. I think there’re a lot of domains. Even if you think about investing — obviously, it’s not as price elastic as software, but I do think that there’s still enormous inefficiency with respect to how we allocate capital in the economy.
+If I think back to the early days of Mercor, we were having a hard time getting our $10,000 of working capital for our initial seed investments. Then very quickly, once you get to a reasonable scale, the markets are very, very capitalized. I think a lot of this early capital allocation, as well as even just better understanding how companies will develop over time, is going to be really interesting.
+Also, how that information and analysis manifests itself within companies. For an operator — they have this investing problem of what are all the different bets that they have within their companies? How do they allocate capital and resources associated with that? I think that there’s so much elasticity with respect to how we build more products, how we distribute those products, and how we allocate resources within companies more effectively.
+
+I think education is one of the things I’m most excited about, where a good heuristic is if everyone has Sal Khan as their personal tutor, available 24/7 to teach them whatever topic they want to learn. It’ll be that it’s much easier to motivate themselves. It’s much better access to information, much better ways of explaining that information, and that’ll be profoundly impactful.
+
+Yes.
+
+That’s true. That’s true.
+
+I think in some ways, areas of that may shrink. But I also think that there’s a large element to teaching that exists in personal relationships, of which the model will be able to do part, but not all of it, of how does the teacher act as guiding the student through their journey and helping them to improve both in their curriculum as well as their emotional development. So, I think teachers will still play an important role in the economy, ideally, able to just provide higher touch points of contact with all the students in smaller class settings.
+
+Right now, we have just over 300 people across the world as our full-time employees.
+
+We used our technology and our platform to help with it a bunch. The origin story of the company was automating all of the ways that we would review resumés, conduct interviews, and decide who to hire. The ways that we assess talent, the ways that we optimize funnels to build out teams, is really ingrained in the DNA of the company and a top priority of me and my co-founders. I’m extremely grateful for everyone that we have on the team, and they make it look easy.
+
+This is something we’ve talked about a bunch because you obviously wrote a phenomenal book on talent. I think one of the largest problems that people make is that they don’t measure the actual skills and capabilities that they want someone to exhibit on the job. Instead of focusing on how do we measure how well this person does their investment analysis of the data room, they have this vibes-based conversation of where did the person grow up, how similar are they, do they think they would enjoy hanging out together.
+Obviously, that’s still important if you’re having a working relationship, but I think that they often over-index on that relative to the skills that people actually exhibit.
+
+I think that’s the cleanest way to do it.
+
+I think that’s definitely more difficult. You probably want to look for cases in their life where they’ve worked in similar roles because you can’t curate a project that’s as similar to exactly what they’ve done. You would see the best proxy for that, and then really drill in to understand the details of that working environment, how similar it is, how well they performed in that, talking to people that previously worked with them in that environment to get a gauge for it.
+It definitely is more difficult to measure someone’s slope and how they’ll develop on the job over a six-month time horizon than it is to measure their Y-intercept. I think that’s one trend that we’ve found in talent assessment.
+
+I think it can be, but I also think it can be a false signal because I’ve definitely had cases where I over-index on, “Oh, this person feels a little bit awkward,” or whatever it is, but they do a phenomenal job at the actual work. So, I think it’s important to be very cautious around which of these signals are actually correlated with performance and which ones aren’t.
+
+It depends a lot on the job. [laughter] It depends a lot on the job.
+
+I think that it will be certainly superhuman because humans aren’t very good at it, but it’s still such a difficult problem that there’s going to be variance. For roles like the one you described, what’s going through my head is there’re a lot of confounding variables. Did the person have an issue in their family that caused them to be off their game or not show up to work? Did they get sick during the interview process and maybe weren’t full of energy?
+There’re all these things that just add noise to that problem, but I do believe that, as we’re able to get all of that data in context, to have all the notes from the manager around what was happening in this person’s life, both during the interview process as well as on the job, that will allow it to, over time, become phenomenal. Maybe we have that on a 10-year time horizon.
+
+I think that one of the largest inefficiencies in labor markets is that everything is disaggregated, and that when one of our friends is applying to a job, they would apply to a couple dozen jobs. When a company is considering who to hire, they’ll consider a fraction of a percent of people in the economy. It feels like there needs to be a structural change there, where there’s an aggregator that everyone applies to, and every company hires from facilitating this perfect flow of information.
+
+I think a very good AI will help with that working. The reason I think it doesn’t happen today is that there’s a very difficult matching problem. Let me give LinkedIn as an analog. LinkedIn has all the distribution to pretty much every company and every candidate, but at the very same time, it’s incredibly difficult to understand, based on someone’s LinkedIn profile, whether they’ll actually perform well at a given job.
+I believe that, in that case, it’s very much a matching problem — less so a distribution and aggregation problem — to facilitate this effective flow of information and aggregation within knowledge markets.
+But I think it’s also in line with the fact that the nature of jobs is changing dramatically. Previously, everyone would think about this problem in the context of full-time roles, but as we trend towards this world of everyone building our RL environments, and being able to do work remotely, and train models in this fractional way, that also will shift the dynamics of enabling more aggregation, enabling more globalized matching, and how that will impact the economy.
+
+I think in some companies and industries, that will happen. I agree with it. My hope is that we have models that are helping to run companies in a very thoughtful, efficient way that are data-driven about it, where the models have an eval set of all the performance reviews of people in that given company, and they’re able to make an accurate prediction over whether this reference, or that piece of nepotism should actually be considered, or maybe as a countersignal. That’s my hope, but it’ll probably play out with some combination of both over time.
+
+I think there will be a lot of second chances, and the reason that there will be is that oftentimes they’re effective. The models will identify that, and realize that maybe someone wasn’t the right fit for that first role. There’s another role that they could be a really good fit for. I do think that there are jobs in the economy that almost everyone would excel at, and it’s really just this matching problem of finding the intersection of something that they’re excited about where they’ll also add an immense amount of economic value.
+
+We run up against a lot of those. One thing I’ve found in talent assessment is that, initially, people tried to work against AI, similar to what we do in academic settings, where people would try to say, “We’re going to have you write the essay on paper so that you’re not able to use ChatGPT to help you with the essay.” Really, the right way of approaching it is seeing what people can do when using all of those tools.
+If we tell them, “Hey, use all of these phenomenal Codegen tools, and record your screen in building a product to see what you’re able to do over the course of an hour,” that’s a far better predictor of this person’s ability to actually deliver impact than it is to say, “Don’t use the tools at all.” So, I think that’s one shift that we’re going to see, and will likely frame the relevancy of a lot of these AI cheating tools over the coming few years.
+
+I think that there were cases where people could fool us, but now we’re quite good at figuring it out. [laughs] We’re quite good at figuring it out and also moving towards assessments where we almost encourage it, and are comfortable with the fact that they’re using these tools because we want to see what they’re able to do with them.
+
+Well, [laughs] this is something we’ve talked with them a lot about because the Thiel Fellowship is constrained by that exact matching problem that we were talking about earlier, where they can only consider, and interview a fraction of a percent of the people in the world that they think would be a good fit for the fellowship. So, we’ve worked with them on building out AI interviews that are able to better assess Thiel Fellows, and using models to analyze the transcripts of those recordings to see what are the signals to better select Thiel Fellows, and all of that, which I find very interesting.
+
+I think that you’re right in the element that referrals are very important. Oftentimes, great people know great people, and so they’ll always need to leverage referrals.
+But at the same time, I think they rightfully care a lot about people that think unconventionally and come from unconventional backgrounds — the people from every part of the world that might otherwise not get a meeting with a venture capitalist or some of these more traditional institutions, and so, ensuring that they’re able to consider those candidates, and give them this opportunity, and incorporate them into the fellowship is incredibly important, and part of the mission.
+
+Absolutely.
+
+I think so.
+
+I think it ties to what we were talking about earlier, of the elasticity of demand for better investors, because in some ways, hiring has so much overlap with investing. Imagine if we could have Peter interview everyone in the world when they’re 18 or 20, or whatever the age is, and make a decision around whether he wants to give them a 100K check. That would probably be very powerful with respect to economic mobility and how many companies we’re able to create. I think that will happen. It’s just a matter of time of building the right technology and the right focus to enable it.
+
+I agree with that. I think that’s certainly the case. Imagine if you had a panel of domain experts across every industry that were able to perform these interviews. Certainly, the best models will be better than any single best individual, but I would expect that the aggregate sum of all experts in each domain will likely remain better than the models for a long time.
+
+That’s a fascinating question. Can it be AI-related?
+
+Let’s see. I would love to travel. I think that sounds like it would be a lot of fun because, as you can imagine, in running the company, I’ve worked a hundred hours a week for the last three years, and I love doing it, and I’ll continue doing that.
+But I do think that seeing the world, and getting more of this understanding of how do perspectives vary by country and geography, how are people thinking about AI differently elsewhere is really interesting. I really like that. I remember after ChatGPT came out, Sam did this world tour of going to all the different places, seeing what they thought about AI, how they viewed it impacting their world. I think that global perspective is incredibly valuable, and informative.
+
+I want to go to Japan a lot. I’ve never been to Japan, so I’ll have to make it out there. That’s probably my top pick.
+
+Yes.
+
+Yes, I completely agree. I think also being able to connect with those individuals very quickly around “Hey, I’ve been to this place. I’m very familiar with India, and all these different things” is really helpful in building relationships and setting up trust across all the different people that we work with and interact with.
+
+[laughs] One of my favorite topics. I can tell the story, which is, I initially realized that Safeway donuts were selling for $5 a dozen. My 8th-grade mind was thinking that is such a deal. I would pay $2 a donut, and I bet my friends would as well. So, I would bike down to Safeway, and I would buy Safeway donuts for $5 a dozen, go to my middle school, and sell them for $2 each.
+Eventually, my middle school called me into the principal’s office to shut me down, because I was scaling up my operations. Then I moved my donut stand about 50 feet off of school campus so they couldn’t police me. I paid my mom $20 a week to drive me in her minivan to be able to bring more donuts from Safeway.
+
+She charged me $20, exactly.
+
+[laughs] I think it was about right. I anchored it on the cost of an Uber. I was like, I’m not going to pay more than an Uber, but I need the car to wait long enough that I’m able to load up 10 or 20 dozen donuts, so I did this. I’d pay my friends in donuts because I perceived the cost of the donuts as my cost basis versus they perceived it as $2 each. I had a little bit of arbitrage in the salaries.
+I had competition pop up, where they would sell Chuck’s Donuts, which are higher-end donuts, but they had a $1 cost basis. I dropped my prices to $1 for two weeks to drive them out of business before I had learned anything about [laughs] anti-competitive laws. Those were just a few of the stories from my 8th-grade “donut dynasty” is what we called it.
+
+I did. Actually, I won awards for it, but I wasn’t nearly as good as my co-founders. In high school, we all did speech and debate together.
+
+We knew each other from high school.
+
+Age 14, exactly. We were on the policy debate team together. We also did national extemporaneous speaking. They were the winningest speech and debate team of all time in policy debate, the most competitive event, where they won the Tournament of Champions, the National Speech and Debate Association, and NDCA — the three largest national tournaments, which no other team has ever done. I did okay, but I’m dyslexic, and so I [laughs] would always stumble over words, or mix things up. I wasn’t quite the same level as them.
+I think there’re a few things that go into the answer of what makes one phenomenal at it. I think that high clarity of thought often correlates very strongly with people that speak very well, and so, as you mentioned, intelligence plays another role. I think a second thing is confidence. Someone that’s willing to speak and improve and iterate on it, because oftentimes, it’s just doing more of that activity that allows you to improve on it.
+Then maybe a third one is, more than just intelligence, it’s also the speed of thought. I think about those as different dimensions. There are certain people I think of as having very high aptitude, but thinking very deeply and slowly about a given thing. Other people that I think of as having reasonably high aptitude, or medium aptitude, but being able to be quick on their feet. I definitely think there’s some innate element of that.
+
+I tend to think I’m more in this slower, deeper thinking bucket, but it depends a little bit on how much coffee I’ve had. [laughs]
+
+It’s shockingly strong, actually. I’m not sure exactly, but I find that one unique thing is that it feels like my brain works a little bit differently, and that there are certain things that people are so much better at than I am, where they’re reading through evidence in a debate round very quickly, and I could never do that.
+But there are certain ideas or ways of approaching a problem that are just different, that enable more creativity, potentially being unconventional in doing so. I think that that is one advantage I’ve had. One of our early investors, actually, Scott Sandell, is dyslexic, and has backed a lot of dyslexic entrepreneurs, and so we’ve talked about this a little bit.
+
+Totally. Yes, asking people to help read something for them. [laughs]
+
+That certainly could be the case.
+
+Totally. One thing I really came to appreciate, especially during high school, is that there are certain things that some people are phenomenal at, and others are horrible at. I felt areas of debate in reading through evidence quickly where I felt extremely unintelligent, and it was super humbling. So much of finding success in your career is just understanding what are your strengths, and how do you leverage those, and much less about what are your weaknesses.
+That’s something that I’ve taken with how I approach Mercor, but also how I encourage our employees to think about their roles within the business. What are the things where they have these comparative advantages and phenomenal strengths, and how do they leverage those most effectively.
+
+I’m so in the company, I don’t know. I obviously was in college for a couple of years before I dropped out, and so I had some people around me. So much of our company is 22 plus or minus a couple of years, so I guess I have that heuristic. I certainly don’t think that I have spent as much time with people my age as if I had stayed in school, as another comparison.
+
+I think certainly in San Francisco. Not in New York, [laughs] but certainly in San Francisco.
+
+I haven’t thought too much about this. I think it’s probably gender imbalance in San Francisco, especially in certain industries. I think that dating apps are probably, generally in society — I don’t use dating apps — but are, generally, in society helping to drive a lot more efficiency in solving this matching problem.
+
+No, I think they’re good. I’m very much a proponent of better technology to solve these matching problems and enable people to be happy in their lives.
+
+I certainly love my diet and good food. It’s funny. My dad always loved cooking growing up, and was certainly much more of a foodie than I am, but a little bit of it rubbed off on me. While I’m not as much into cooking, I love eating good food.
+
+Lots of good restaurants. There are the everyday restaurants that I think are very good, and then higher-end. Every day I love Mexican food. El Metate is a great Mexican restaurant. For higher end food, I like Cotogna in California, Quince, lots of good restaurants like that.
+
+I find that Beli is really accurate, the app for food ratings in San Francisco, because there’s a high density of users. So, if you use Beli as your guide, you’ll generally find good spots.
+
+Mercor means marketplace in Latin, and we want to build the largest marketplace in the world, so we named it Mercor.
+
+Okay, there you go.
+
+[laughs] Exactly. Well, it’s funny. In high school, my co-founders and I went to a Jesuit school, and my co-founder, Surya, studied Latin, and so we’ve always certainly thought a lot about Latin roots and Latin words.
+
+That’s correct.
+
+Well, none of the three of us were Catholic despite going to Catholic school, which was a little bit funny. One [laughs] interesting story is that my mom was concerned about whether I would start selling drugs when I was doing my donut stand in 8th grade, because it’s an easy step. I like to think that Catholic school helped instill good values in what I should care about, and being very focused on school at the time, on speech and debate, on building companies, and so, very grateful for that education.
+
+The next goal for the company is really in scaling up a lot of these super-realistic evaluations that I’ve talked about, of how do we measure the ways that models use all sorts of different tools on trajectories that would take someone days or weeks to do is a big focus for us, and especially how that impacts enterprise, right?
+For the last two years, people have been very focused on the idea of intelligence rather than the idea of models being useful. Bridging the gap between what do enterprises actually want to use, how do we measure that, and how do we get those capabilities and models is, to me, the most exciting thing that I could work on.
+
+That’s an interesting question. I feel like Mercor is at the intersection of labor markets and AI research. We grew up with the DNA in labor markets, of thinking all about how do we aggregate all these people on our platform? How do we match them? We hired people that are deep domain experts in labor markets like Sundeep Jain, who was the chief product officer, chief technology officer at Uber.
+But I am most fascinated by all the advancements in AI research, of how do we apply human talent and human labor to all of these problems at the frontier, and more efficient ways to train models, and what are the specific rubrics or data types that are driving the most model improvement. I’ve been most interested in how to learn that.
+
+Thank you so much for having me, Tyler.

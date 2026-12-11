@@ -1,0 +1,151 @@
+=== lead_cwt_chase-koch (Chase Koch, 8088 words, labels ['CHASE KOCH', 'COWEN', 'KOCH', 'TYLER COWEN'])
+  FIRST [CHASE KOCH] Thanks for having me on, Tyler. It’s an honor.
+  FIRST [KOCH] Yes, I definitely rejected it when I was 10 years old, I think like most 10-year-olds would. It was more than a lecture, just to put people in the room with me and my father and my sister. These were Sunday philosophy le
+  FIRST [KOCH] My sister Elizabeth, she knew the answer. She was right in there. I was usually either half asleep or not paying attention. It wasn’t really until later on in life, call it my late 20s, that the principles really hit me.
+  LAST  [KOCH] I think it’s another way for people to engage with something that they’re dealing with right now. I’d encourage downloading Principle Companion as well. Thanks for the opportunity.
+  LAST  [KOCH] Amazing.
+  LAST  [KOCH] Thanks again, Tyler. I really appreciate you.
+
+=== lead_cwt_marc-rowan (Marc Rowan, 7801 words, labels ['COWEN', 'MARC ROWAN', 'ROWAN', 'TYLER COWEN'])
+  FIRST [MARC ROWAN] Thank you so much. While I do lots of interviews, this is actually my first podcast.
+  FIRST [ROWAN] I think globally about the shape of our business. We are today a $650 billion asset manager. Roughly $500 billion of that is credit, and $150 billion of that are various forms of equity. Quite frankly, it’s just math. We
+  FIRST [ROWAN] I’m not sure it’s better. I think you have to look at the structure of our business. I assume by other institutions, you’re really talking about the banking sector.
+  LAST  [ROWAN] I can bring my mountain bike as well.
+  LAST  [ROWAN] Spanish is the next thing I want to learn.
+  LAST  [ROWAN] Absolute pleasure. Thank you.
+
+=== lead_cwt_jeremy-grantham (Jeremy Grantham, 5270 words, labels ['COWEN', 'GRANTHAM', 'JEREMY GRANTHAM', 'TYLER COWEN'])
+  FIRST [JEREMY GRANTHAM] Hi, nice to be with you.
+  FIRST [GRANTHAM] Not as currently configured, no. Not a prayer, not even close.
+  FIRST [GRANTHAM] Lithium today, I would say.
+  LAST  [GRANTHAM] We have been trying to filter these issues in, like we tried to filter climate change for 15 years. Every time I talked about the stock market, I had to plug climate change and waking up, that it would dominate investmen
+  LAST  [GRANTHAM] It’s been a real pleasure. Thank you.
+  LAST  [GRANTHAM] *indicates an edit Jeremy requested for clarity.
+
+=== lead_cwt_john-arnold (John Arnold, 8294 words, labels ['ARNOLD', 'COWEN', 'JOHN ARNOLD', 'TYLER COWEN'])
+  FIRST [JOHN ARNOLD] Oh, thank you for that intro, and great to be here.
+  FIRST [ARNOLD] There was always an imbalance on the close. If you could sense what it was, whether it was imbalance for buyers or imbalance for sellers, it definitely offered an opportunity. The close set the index for the day as to th
+  FIRST [ARNOLD] I’ve always had a difficult time answering this question. I think part of it is, trading is a team sport for sure. I always took the view of my personality is got to either be around or get around smarter people, and lis
+  LAST  [ARNOLD] I think that’s why we were talking earlier about evaluations. We’re very focused on the evaluations that we fund, of trying to do long-term effects of programs and policies. Oftentimes, if you’re just looking at what the
+  LAST  [ARNOLD] We’re really digging into housing policy and housing finance. Housing finance is one of the most complicated issues that I’ve seen in this space. Trying to understand it at a superficial level has given me no insight, so
+  LAST  [ARNOLD] Thank you.
+
+=== lead_cwt_noubar-afeyan (Noubar Afeyan, 7653 words, labels ['AFEYAN', 'COWEN', 'NOUBAR AFEYAN', 'TYLER COWEN'])
+  FIRST [NOUBAR AFEYAN] Welcome. We say Shnorhavor Amanor yev Surb Tznund. That’s Merry Christmas in Armenian, and we celebrate this day as our Christmas.
+  FIRST [AFEYAN] The fact that it is a combination of mindsets and beliefs as opposed to a birthright and connections.
+  FIRST [AFEYAN] By putting myself in the shoes of the students and imagining what I would have wanted to know before I launched down a path of doing entrepreneurship in as professional a way as I could fathom because I also think that, 
+  LAST  [AFEYAN] This will be a funny thing to say, and I apologize to anybody that I offend. If we were all Americans by choice, we’d have a better America because Americans by choice, of which I’m one, actually have a stronger commitme
+  LAST  [AFEYAN] I think there’s some things to be said about that, is to really make a new pact, a compact to say, “What’s the America that I really want to be contributing to?” If that’s more equal, less discriminating, different rules
+  LAST  [AFEYAN] Thank you.
+
+=== lead_cwt_gaurav-kapadia (Gaurav Kapadia, 8070 words, labels ['COWEN', 'GAURAV KAPADIA', 'KAPADIA', 'TYLER COWEN'])
+  FIRST [GAURAV KAPADIA] Thank you, Tyler. I am blushing.
+  FIRST [KAPADIA] I did.
+  FIRST [KAPADIA] I think one of the reasons Queens has done pretty well, first of all, it’s, obviously, New York has done very well. One of the very logical outgrowths is, people moved to the outer boroughs. While there’s not been a lot 
+  LAST  [KAPADIA] Oh, that’s a great question. What will I learn about next? I want to spend a lot more time . . .This is going to be super nerdy, but digging into how — I’ve done some of this, as you know — how we can make practical poli
+  LAST  [KAPADIA] Going back to our Robert Moses conversation, there’s probably a lost art of making things work that I want to re-engage in, so myself as a concerned citizen, others can make things a lot better. That’s probably a technic
+  LAST  [KAPADIA] Thank you.
+
+=== lead_cwt_stephen-jennings (Stephen Jennings, 6724 words, labels ['COWEN', 'JENNINGS', 'STEPHEN JENNINGS', 'TYLER COWEN'])
+  FIRST [STEPHEN JENNINGS] So good to be with you, Tyler, and it’s been amazing to reconnect. It’s like those 30 years were really like a week.
+  FIRST [JENNINGS] 32 years. We just picked up the same thread of conversation and ways of thinking.
+  FIRST [JENNINGS] Kenya has been on a path of modernization, political and economic modernization and development, really going back to the ’80s. It’s averaged over 5 percent GDP growth over that period, but it’s also modernized as an eco
+  LAST  [JENNINGS] The coast is very diverse, so you can go to where all the people are, Diani Beach. You can go north to Lamu, which is more the Swahili experience. Or you can go south and get somewhere absolutely gorgeous and isolated. I
+  LAST  [JENNINGS] I’m trying to understand, and I’m trying to help my team to understand, the best way to manage and work with people in Africa. Because I think we thought we knew a lot, but I think there’s some things we don’t understand
+  LAST  [JENNINGS] Thanks so much, Tyler.
+
+=== lead_cwt_noam-dworman (Noam Dworman, 8363 words, labels ['COWEN', 'DWORMAN', 'NOAM DWORMAN', 'TYLER COWEN'])
+  FIRST [NOAM DWORMAN] Hello, Tyler. Thank you very much for having me.
+  FIRST [DWORMAN] Ah, that’s a great question. The originator of the Comedy Cellar, named Bill Grundfest — this was a very important issue for him. He felt that if it got warm, this had a serious effect on how the comedians went over. I t
+  FIRST [DWORMAN] Yes. The problem is that the kind of air conditioning systems that we have, you take what you can get. In a very, very hot day, they underperform, and then the thermostats, as you know, they’re slow. They don’t keep thin
+  LAST  [DWORMAN] I’m trying to keep having fun. Again, one of the things I admire about you, and I think as I get to know you, and I’m more comfortable speaking with you — but I think that we’re similar only in the sense that I think you
+  LAST  [DWORMAN] I don’t know exactly what I’ll do next after that. It’ll be whatever I want to do that I’m interested in at the time to enjoy myself. That’s really the way it’s been all along.
+  LAST  [DWORMAN] Thank you, Tyler. Thank you very much.
+
+=== lead_cwt_blake-scholl (Blake Scholl, 5737 words, labels ['BLAKE SCHOLL', 'COWEN', 'SCHOLL', 'TYLER COWEN'])
+  FIRST [BLAKE SCHOLL] Good morning. Let’s convert some jet fuel into human progress.
+  FIRST [SCHOLL] I think about this in the shower like every day. There is a much better airport design that, as best I can tell, has never been built. Here’s the idea: You should put the terminals underground. Airside is above ground. T
+  FIRST [SCHOLL] Imagine you pull into a gate. The jetway is actually an escalator that comes up from underneath the ground. Then you pull forward, so you can delete a whole bunch of claptrap that is just unnecessary. The terminal underg
+  LAST  [SCHOLL] By the way, it’s still there, like living rent-free in the Oval Office. It was 115 days to repealing the ban on supersonic flight over land via executive order on June 6. The barriers are all removed. The technology is t
+  LAST  [SCHOLL] I don’t know. I think a lot about why problems that seem really obvious, that have in some ways solutions that seem really obvious, don’t get solved. I think if we could figure that out, we could maybe unlock a lot of in
+  LAST  [SCHOLL] Thanks, Tyler.
+
+=== lead_cwt_reid-hoffman-2 (Reid Hoffman, 7413 words, labels ['COWEN', 'HOFFMAN', 'REID HOFFMAN', 'TYLER COWEN'])
+  FIRST [REID HOFFMAN] Always great to be here.
+  FIRST [HOFFMAN] It’s interesting. I think it will go up.
+  FIRST [HOFFMAN] I think it’ll go up because the questions around sorting out who owns what and so forth, and the degree of risk management and detailed legal contracts will actually go up because of the amplification that AI is, as ampl
+  LAST  [HOFFMAN] [laughs] AI is going so fast. There’s a bunch of things that we didn’t cover in Impromptu, so I actually think we will do another book and set a content around AI, possibly within this calendar year, which will be pretty
+  LAST  [HOFFMAN] Thank you.
+  LAST  [HOFFMAN] Reid’s podcast Possible is back this summer with a three-part miniseries called “AI and The Personal,” which launched on June 21st. Featured guests use AI, hardware, software and their own creativity to better people’s d
+
+=== lead_cwt_eric-schmidt (Eric Schmidt, 8047 words, labels ['COWEN', 'ERIC SCHMIDT', 'SCHMIDT', 'TYLER COWEN'])
+  FIRST [ERIC SCHMIDT] I wanted to be an astronaut as all the boys of my age did because this was during the moon-landing period. My father, who you are the natural successor to, I must say, as an economist, took us to Italy, and I grew up in 
+  FIRST [ERIC SCHMIDT] As an American, I’ve always thought Americans were very, very locally focused, and even today in the world you all live in, we’re still too locally focused and not globally focused.
+  FIRST [SCHMIDT] Well, what’s interesting is, I asked my father, “If you’re such a good economist, why are we not rich?”
+  LAST  [SCHMIDT] In the media, there’s this fascination with founders and how brilliant they are, but corporate success is a team sport.
+  LAST  [SCHMIDT] As much as we love and identify our founders, it is the people who work for them every day, who worked the 16 hours a day, and they did so because they loved the founders, they loved the vision of the company, and they c
+  LAST  [SCHMIDT] Thank you very much.
+
+=== lead_cwt_chris-dixon (Chris Dixon, 9984 words, labels ['CHRIS DIXON', 'COWEN', 'DIXON', 'TYLER COWEN'])
+  FIRST [CHRIS DIXON] Thanks for having me.
+  FIRST [DIXON] Yes, so the core thesis of my book and the core thesis of my career now is that the internet began as a decentralized network, which meant that if you created a website, or let’s say you were a musician and you created a
+  FIRST [DIXON] The challenge with things like Spotify and YouTube and just generally the structure of the modern internet is that you’ve had these services pop up, which are very dominant. It’s very consolidated. Ninety percent of the 
+  LAST  [DIXON] I feel like I learned when I did, at least in grad school, just this freedom. I use plasticity. You learn how to do these moves and meta-moves intellectually that I find really interesting, and it just forces you to real
+  LAST  [DIXON] You can see both sides, and I feel like I could argue both sides. I feel like that about a lot of things in politics, too, and things I feel like I can argue, I can give a pretty good argument for a bunch of different th
+  LAST  [DIXON] Thank you. That was a lot of fun.
+
+=== lead_cwt_jack-clark (Jack Clark, 7637 words, labels ['CLARK', 'COWEN', 'JACK CLARK', 'TYLER COWEN'])
+  FIRST [JACK CLARK] Well, thanks for having me, Tyler. Pleasure to be here.
+  FIRST [CLARK] Ooh, I’d hazard a guess that it’s going to be things that are the trades and the most artisanal parts of them. You might think of trades as having things like electricians or plumbing, or also things like gardening. I th
+  FIRST [CLARK] I think the human front will never disappear. People will purchase certain things because of the taste of the person, even if that taste looks like certain types of modern art production, where the artist actually backs 
+  LAST  [CLARK] There are two things that I’m spending a lot of time on. One is just theory of mind. How do we actually figure out how things are thinking, and also maybe ways to test for theory of mind. I’m reading a lot of the literat
+  LAST  [CLARK] Very bad right now, but that’s good. It gives me something that I can derive meaning from as we head into an increasingly AI-driven age.
+  LAST  [CLARK] Thanks very much.
+
+=== lead_cwt_brendan-foody (Brendan Foody, 7807 words, labels ['BRENDAN FOODY', 'COWEN', 'FOODY', 'TYLER COWEN'])
+  FIRST [BRENDAN FOODY] My proudest achievement.
+  FIRST [BRENDAN FOODY] [laughter]
+  FIRST [FOODY] That’s a phenomenal place to start. For background on what the company does — we hire all of the experts that teach the leading AI models. When one of the AI labs wants to teach their models how to be better at poetry, w
+  LAST  [FOODY] That’s an interesting question. I feel like Mercor is at the intersection of labor markets and AI research. We grew up with the DNA in labor markets, of thinking all about how do we aggregate all these people on our plat
+  LAST  [FOODY] But I am most fascinated by all the advancements in AI research, of how do we apply human talent and human labor to all of these problems at the frontier, and more efficient ways to train models, and what are the specifi
+  LAST  [FOODY] Thank you so much for having me, Tyler.
+
+=== lead_cwt_craig-newmark (Craig Newmark, 5694 words, labels ['COWEN', 'CRAIG NEWMARK', 'NEWMARK', 'TYLER COWEN'])
+  FIRST [CRAIG NEWMARK] Good to meet you.
+  FIRST [NEWMARK] In my ignorance, when I first put up the first Craigslist site, I just kept it simple, knowing I have no design skills—except simplicity and speed is a design criterion. And people haven’t gotten the message. I’ve seen d
+  FIRST [NEWMARK] Them at Craigslist, no need. Jim is committed. Throughout the whole world, I just struggle like anyone else. When I want to cancel a streaming service, it is never straightforward.
+  LAST  [NEWMARK] It made vague sense in terms of milieu, but my brother lived in that milieu, and we drove through it a few times, and The Sopranos perfectly captures it. Also, in the same milieu, there’s The Real Housewives of New Jerse
+  LAST  [NEWMARK] Basically, I need to learn better skills in terms of understanding the social impact, or not, of the people I provide grants to. This is a big problem in philanthropy. It’s related to the whole giving pledge thing becaus
+  LAST  [NEWMARK] I’m now considering two big grants, both at the same major university in the neighborhood, and I need to help them understand that they can’t rely on university marketing communications to do a good job. They’ll have to 
+
+=== lead_cwt_jimmy-wales (Jimmy Wales, 8895 words, labels ['COWEN', 'JIMMY WALES', 'TYLER COWEN', 'WALES'])
+  FIRST [JIMMY WALES] Thank you. It’s very good to be here.
+  FIRST [WALES] Well, I think it depends on that person because if you’re looking to make a marginal impact, if you have unique knowledge on some fairly obscure topic that no one else has, then you may be the best person or the only per
+  FIRST [WALES] On the other hand, if you want to be the 11 millionth person who’s keeping an eye on the Donald Trump article, your contribution, while important, is probably going to be, marginally speaking, a little bit less, so I thi
+  LAST  [WALES] Wow. I’m really focused a lot these days on WT.Social. WT.Social is rethinking social media, trying to create a new social media platform with a different business model. I would say it is a pilot project. We’ve got abou
+  LAST  [WALES] I could tell you — this is not announced yet, but as this won’t go out until November, it will be announced — I got this goofball idea that I’m really excited about, and I’m having fun with, which is, I’m putting togethe
+  LAST  [WALES] [laughs] Great.
+
+=== lead_cwt_vitalik-buterin (Vitalik Buterin, 6834 words, labels ['BUTERIN', 'COWEN', 'TYLER COWEN', 'VITALIK BUTERIN'])
+  FIRST [VITALIK BUTERIN] I guess it involves a combination of things. Some of it is reading what various economists on the internet say. Some of it is reading papers. Sometimes, if I want to dig into some topic more deeply, I end up reading book
+  FIRST [VITALIK BUTERIN] I also go to conferences. I was just at the Economics and Computation conference with Glen Weyl and other people in Ithaca last week, which I thought was very interesting.
+  FIRST [VITALIK BUTERIN] It’s always kind of an indispensable opportunity to physically go to places and actually talk to people, because that way you learn things about both what people are thinking about and how people are thinking in the spac
+  LAST  [BUTERIN] You might ask, “Well, why don’t we have them here?” Then you look at people that are actually trying to build those trains, and it’s like, “Oh, five billion dollars for how many people?”
+  LAST  [BUTERIN] Cost disease is part of it. Also, I think part of it is that, especially in lower-population-density environments, there are going to be contexts where more decentralized solutions — and in this case, I mean decentralize
+  LAST  [BUTERIN] Thank you.
+
+=== lead_cwt_pierpaolo-barbieri (Pierpaolo Barbieri, 8599 words, labels ['BARBIERI', 'COWEN', 'PIERPAOLO BARBIERI', 'TYLER COWEN'])
+  FIRST [PIERPAOLO BARBIERI] Thank you. It’s a great pleasure to be here, Tyler. Thanks for the invitation.
+  FIRST [BARBIERI] I think it has the potential to change the world dramatically, but it’s going to take time. The world needs a new way to send money across borders, and over the medium run, what the Chinese are trying to do with their ow
+  FIRST [BARBIERI] The centrality of the dollar in the international financial architecture is threatened by the fact that other countries will want to use their new digital currencies to push forward first international transfers, then bi
+  LAST  [BARBIERI] My best weird work habit — it’s actually a non-work habit. Now, I really never try to do email in bed. I used to do a lot of email in bed, and cutting that out has been fantastic to be able to sleep better and create a b
+  LAST  [BARBIERI] God knows I work a lot, but I wouldn’t be able to work as I do if I didn’t sleep well. Not doing email on your bed, not doing work on your bed is absolutely essential for that. That’s a relatively new development. I forc
+  LAST  [BARBIERI] Great pleasure, Tyler. Thank you for your time.
+
+=== lead_cwt_moxie-marlinspike (Moxie Marlinspike, 4726 words, labels ['COWEN', 'MARLINSPIKE', 'MOXIE MARLINSPIKE', 'TYLER COWEN'])
+  FIRST [MOXIE MARLINSPIKE] Thank you. Nervous to be here.
+  FIRST [MARLINSPIKE] I don’t know.
+  FIRST [MARLINSPIKE] Yes. There’s some valid concern. Much of cryptography is based on problems that we think are difficult to solve. People have been thinking about them for a long time, but maybe AI is better at thinking about them than we
+  LAST  [MARLINSPIKE] No Starlink.
+  LAST  [MARLINSPIKE] Yes. I’m anchoring off the coast of Malibu. Anyone who can get there can use it for free. The cost of admission is the difficulty of getting there. I guess a few other art projects that I can’t really talk about yet.
+  LAST  [MARLINSPIKE] Thank you.

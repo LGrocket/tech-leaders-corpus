@@ -1,0 +1,204 @@
+Thank you. Nervous to be here.
+
+I don’t know.
+
+Yes. There’s some valid concern. Much of cryptography is based on problems that we think are difficult to solve. People have been thinking about them for a long time, but maybe AI is better at thinking about them than we are. The cryptography community has been preparing for things like this for a while with post-quantum. Everyone is proceeding with caution. Hopefully, AI will also help improve new cryptographic techniques and methods that we can apply.
+
+Maybe. It depends on what you mean by broken or partially broken. Some algorithms might be more vulnerable than others. It could just be like we need to increase security bounds with larger key sizes. The post-quantum stuff has been an interesting exercise in that we’ve gone through this five-year cycle once, and now we’re better at doing it. It would probably take less than five years to do it again.
+
+I don’t know that I have thought about all this. There’s a world in which it’s really bad. If there is some result that just all of public-key cryptography doesn’t work anymore, then the whole internet is in trouble. It’s like you can’t trust your operating system image updates anymore. You can’t trust your connections to any website, your bank, online. Everything is plain text again. That’s the worst possible case.
+There’s a whole range of intermediate cases, or maybe nothing at all. It’s hard for me to really know. I’m not of the math community. There’s all these recent math results that came out. These were difficult problems, but it’s hard for me to know how many people have actually been working on these. I asked someone maybe more familiar with math a few nights ago, and he was like, “Oh, a lot of people.” I was like, “Oh, how many is that?” He was like, “Dozens.” In some way, that was encouraging in the sense that I think more than dozens of people have been thinking about these cryptography problems for probably longer, but again, we don’t know.
+
+In general, I think the problem with prepping is that it’s very difficult to anticipate exactly what kind of apocalypse we could be walking into. You buy an abandoned missile silo in South Dakota, and then you’re just really hoping for a very specific kind of apocalypse. Every day it doesn’t happen, it’s maybe a little disappointing. When it comes to prepping, how I apply it in my own life is I think it’s best to be a prepper with skills. You develop skills that could be useful in a variety of different apocalypse scenarios. You’re not really rooting for any individual one. If it doesn’t happen, it’s nice to have skills anyway.
+
+Those are great skills. Those are great skills to have, and I don’t think anyone would begrudge being an excellent archer who can sew.
+
+I have not been following. I don’t have that sense.
+
+I haven’t noticed the same anecdote.
+
+People are confessing what they would tell a priest or a therapist to an AI. The form of technology affects how it is that we interact with it. The form of AI in this sort of conversational interface that makes it really powerful is a form of technology that invites confession. You feel like you’re communicating with somebody and that it is a private space.
+My critique of the way that technology is often organized in general is that what I am trying to do in creating privacy-enhancing technology is to create an interface where the underlying technology is consistent with the way that the app looks. You open a messaging app, and you send a message to your friend. The way it looks in the app is it’s just you and your friend in this little window talking to each other, but the way that it actually works for many messengers is the exact opposite of that. It’s not just you and your friend in there. It’s you, thousands of people who work at this company, anybody who compromises the computers of that system, information that could be stolen from advertisers.
+Every individual one-on-one chat in those apps should actually be a group chat with all of those people in it if the interface was honest to how the underlying technology worked. I think that disparity is even more true today with AI than almost anything else in history, where you feel like you’re having this conversation with this agent or assistant that gets to know you as your friend, deeply understands you, your preferences, your memories, your history, your life experience, but actually, it’s a huge group chat with many, many more people.
+
+It’s possible to build, yes.
+
+Yes.
+
+A lot of people are reading something.
+
+All of your chats end up in a data lake that’s designed for semantic understanding and extracting meaning and training loops and everything else. I run a service called Confer that is a private AI chat where you talk to the AI assistant-style chat, and only you have access to your chats. I can’t access your chats, and no one else can.
+
+Instead of typing Claude.ai into your web browser, you type Confer.to.
+
+It connects you to Confer.
+
+No, they are not operating private services.
+
+This is a line that’s very difficult to navigate private or unprivate of what does AI safety mean. I think that it’s probably possible to navigate in the private AI world, but it’s just as difficult and thorny as in the nonprivate AI world.
+
+You’re talking about loss of control as your concern?
+
+Okay. This is a big challenge because there’s a version of AI safety that is concerned with this question. This question is an interesting one. The fear is that people have an equal ability. When you think about things like cyber or cyber risks, this is what you’re suggesting, where suddenly people can use an agent to compromise computer systems, these are things that have always been possible. It just required humans with specific talent or ability.
+What AI does is democratize that ability, where now anybody has access to this talent. It’s interesting that that’s actually a scary thought of the democratization of ability. There’s something, for some reason, that makes you think that someone having to develop that ability on their own makes them somehow less dangerous or less likely to use it in an inappropriate way. Right now, the AI safety approach to this question is mass surveillance.
+
+I think that’s a really dangerous approach. The current approach is basically we don’t want bad people to do bad things. What we’re going to do is classify everything that everyone does on a score of badness, and we’re going to rank that from most bad to least bad. We’re going to have an army of human reviewers that just go through and are looking at everything and evaluating the badness. You’re building a machinery of mass surveillance that is larger and more efficient than any other mass surveillance machinery in history. That just seems like a dangerous thing to be constructing.
+
+The thing that we should be surveilling is not the people, the actors that are doing things, but the models. There’s a different way to think about it of instead of trying to do actor monitoring, where you’re trying to figure out what are people up to and do we think that the thing that they’re up to is good or bad, of systems that are monitoring alignment of the models themselves. Do the models themselves show negative tendencies?
+
+You are when you use AI to surveil AI. The idea is you build these general capacity models, and you try to align them, but it’s difficult because they can do so many different things. There could be jailbreaks and all kinds of stuff or whatever. Then you build more specific models that classify specific behavior, and they’re good at just that. Then you use that as a monitoring system. That, to me, seems plausible.
+
+I think that’s connected to a larger question of what’s going to happen with increased cyber abilities. The hope is, and I think my hope is, that we reach an equilibrium where LLMs are better at finding vulnerabilities, but they also get better at patching vulnerabilities, and we get to a place where there’s a period of pain until things are in more equilibrium.
+
+A year.
+
+It is. The Hugging Face thing is actually maybe a counterpoint in the sense that these agents attack something by escaping a sandbox. The sandbox, you can criticize for being a weak sandbox, but that’s just the real nature of the world. The sandbox is probably also created by agents. The fact that the agents created a sandbox that then other agents escape from would be counterfactual that we reach equilibrium. If things continue to accelerate on the pace that they’re on, that hopefully cyber defense becomes as effective as cyber offense.
+
+What’s on the hard drives?
+
+I’m also against that.
+
+By building privacy-enhancing technology and demonstrating the possibility of another way.
+
+Oh, I see.
+
+Yes.
+
+The danger is that, apparently, in the United States, we don’t even know how many laws there are.
+
+Maybe eventually they can tell. The dangerous position that you end up in is everyone is breaking the law all the time. We have total surveillance, and then enforcement is just purely selective and arbitrary based on whoever is enforcing.
+
+It is.
+
+It is, but it could be worse.
+
+Are you getting the missile silo or what?
+
+How long?
+
+Yes.
+
+They don’t come for you? They come for you? No?
+
+Oh, they may come for you, yes.
+
+I would like to believe that it’s not hopeless and that we can build privacy-preserving AI systems that develop tremendous value and also don’t cause tremendous harm. We can demonstrate the viability of these things and get them into large commercial products so that it becomes part of the future.
+
+Wait. What?
+
+In the tension there, I am on the opposing side of that tension. I think that it’s actually under-appreciated that there is real value to living in an authoritarian mass surveillance kind of place. I think that this is under-discussed, actually. The problem with under-discussing it is that people don’t recognize it when it’s happening.
+Your first experience with authoritarianism or a police state is usually not going to be like the FSB or the Gestapo knocking on your door. It’s going to be with clean streets and safe spaces, and the trains run on time. It turns out that it can really eventually lead to doom. What you’re talking about is true, where it’s like, yes, it’s faster to just walk through than to have to talk to the customs agent or whatever, but there could be some long-term negative consequences.
+
+Tyler. I’m probably not going to say, “I’m all for that.” It’s difficult for me to sit here and be like, “You have a murder problem, but think about something else.” In general, I do believe that law enforcement should be difficult; that it should not be perfect enforcement of all laws all the time. Many of the things that we consider decent today were once illegal: same-sex marriage, legalization of marijuana, freedom from religious persecution, the Declaration of Independence.
+Without the ability to sometimes break the law, it’s difficult to even explore other spaces of what could be possible. How would anyone know that we want same-sex marriage to be legal today if no one had ever been able to have a same-sex relationship because the sodomy laws had been perfectly enforced everywhere all the time? There’s something about if there is some kind of enough people want to or feel compelled to break a law in some way, that’s probably an indication that something else somewhere is wrong, either the law itself or there’s some fundamental thing, and that it’s worth trying to address that or accommodate that or whatever, rather than just more CCTV.
+
+It seems different to me—
+
+—the shoelace thing.
+
+I see. You can even make a case for something like distributed video surveillance. If what there was CCTV, but instead of it all being piped into a centralized feed, that everybody manages their own set of video recordings, and if you want to examine them, you have to get the consent of everyone involved. You’re distributing permission to surveil.
+You could make the case that that’s better acceptable than some kind of centralized surveillance thing. I think that still has problems in the sense that for much of history, many of the things that we consider decent today, a majority of people maybe even would have consented to releasing their video surveillance for. I’m not going to campaign against shoelace tying.
+
+Oh, I think we value it.
+
+You and I right now are having a conversation, but it’s a specific kind of conversation. There’s a lot of people eyeballing us right now.
+
+You’re more used to it than I am. To me, and I assume you as well, even you being used to it, it changes the character of what it is that we’re saying. We’re having a certain kind of conversation, and it could be different if we were alone. We might choose to be more vulnerable or talk about different things or talk about what we’re uncertain about or just trying to work out. I think that that’s really valuable. You can still get that in a bedroom with three brothers or whatever.
+
+Maybe it depends on the brother. If we lose that ability, that’s bad for us all. Online, increasingly, we’ve been losing that ability. More and more of our lives have been moving online. Those spaces, it looked like maybe they were going to disappear for a while. We got a reprieve with messaging. Now, we’re seeing that danger again with AI.
+
+I don’t know. I’m probably at an optimal level for me in my life. Like I was saying, recently, I was in a televised Mafia game that increased the level of recognition that I got. The major downside of that is that just now everyone keeps inviting me to play Mafia with them, and they’re just killing me in the first round because they think I’m some pro Mafia player. That’s a negative.
+I’ve been interested more in trying to meet older, cool people while they’re still with us. This started for me when I read that Stalin’s daughter died seven years ago over there in Wisconsin, an old person’s home in Wisconsin. She was like, “We could have just knocked on the door of a retirement home in Wisconsin, and Stalin’s daughter would have opened the door and just had tea with us.” To me, I was like, “What’s the Stalin’s daughter equivalent?” Sometimes a little bit of recognition has helped me try to meet those people, and still sometimes I can’t get the meetings. Maybe a little more recognition would help me meet the Stalin’s daughters of the world.
+
+Why are you not upset about that?
+
+You don’t think maybe people are more reluctant to email you now that they know that China is going to read it?
+
+Sure. It’s good that we have those spaces, but it just seems a shame that you’ve lost email.
+
+Sure. Now you can get AI to make a summary podcast every morning of your email, and the CCP can listen to it on their way to work on the drive.
+
+There’s a risk, too, of just the stored history. That someday in the future, maybe you want to do or say something that might be dangerous for you with respect to the country of China. You like to travel to China, perhaps. Maybe that’s going to be in the back of your mind.
+
+That seems bad.
+
+Oh, Signal is a project that is just fully committed to pushing the envelope of privacy. Signal knows almost nothing about any user or user data. Signal doesn’t have access to your messages, obviously, but it also doesn’t have access to things like your contacts, your group metadata, like what groups you’re in, the titles of those groups, the avatar images of those groups, your profile name, your profile images, what you’re searching, GIFs you search for, the stickers you use.
+Everything has been meticulously designed to be privacy-preserving. A long time ago, I worked with WhatsApp to integrate the Signal protocol into WhatsApp for message content. WhatsApp has end-to-end encryption for the messages you exchange, but a lot of those other things like what groups you’re in and who your contacts are and things like that aren’t protected.
+
+Oh, I see.
+
+It could be. The difference is between mass surveillance and targeted attacks. Right now, and this could be changing in the future, but right now, it’s pretty expensive to develop a targeted exploit that someone is going to use against your device to compromise it or to break into your home and steal it or whatever. That doesn’t happen that frequently because it’s expensive and risky. That’s compared to mass surveillance, where everything just used to be in one big pile somewhere that someone could go and just sift through all of it.
+
+That’s a great question. It might look pretty similar. It’s hard to know because I’ve only lived one version of it. One challenge with privacy-enhancing technology is that you cannot perceive the privacy-ness of something that you’re using, like an app. It’s about branding, where somehow you have to develop a brand where people somehow feel that through the brand.
+Signal, as a nonprofit, helped with that. Originally, I thought it would in the sense that if you do anything at scale, you’re going to do things that are unpopular. You’re going to end up making some decision that’s difficult that people might not approve of. As a nonprofit, at least people can’t say, “Oh, you’re just doing that for the money. It’s all about the profit margin or whatever.” I think that helps. In the end, people just developed other conspiracy theories to comply with it. It’s like, “Oh, you’re just a CIA agent,” or whatever.
+
+Yes. I’m not really bullish on crypto in general as a space. I’m maybe equally bearish on the current private crypto monies, but not because they’re private.
+
+I just think, in general, people aren’t really using cryptocurrency for payments. It’s not like they’re paying their rent or buying things for them. It’s more of like a slot machine.
+
+Yes. I just don’t think that these are super integrated day-to-day things in people’s lives that they’re concerned about their transaction privacy around. It would be great if we could do that, if we could build something that’s actually used for payments that’s private, so all of our transaction data isn’t going through a few credit card processors who are now working to get more detail about what you’re buying through L1/L2 data. I think that would be great. I just don’t know that that’s what the current incarnation of cryptocurrency really is.
+
+Oh, I don’t have a worry. I guess my concern is that that’s not what people are building. That people are building—
+
+—slot machines.
+
+I think there could be room for that, yes. I’m not saying it’s impossible.
+
+It made it all worth it for me.
+
+I think it’s possible. Right now, there are companies that are still operating software as a service, and those companies have employees still. It’s not just AIs that are running those companies. There’s something that they’re doing and thinking about and working on every day to improve their products that I think users still continue to appreciate. If we start to see those companies go to just an AI as operating the whole service, then you can imagine a world where everyone just has their own AI operating their own service, but I don’t think we’re there yet.
+
+I’m ashamed to say that I’ve not seen either of those films.
+
+I missed the whole thing.
+
+Tyler, that’s a very interesting question. I don’t know what major AI labs understand or don’t understand about risk exactly. I think there is something about the ocean and, traditionally, solo sailing or operating boats alone on the ocean that was pretty unique in the sense that, traditionally, you get on this boat, and it’s its own little ecosystem. It’s not a mystery when you turn on the tap and the water comes out where the water came from, or when you flush the toilet, where that goes. When you open the pantry, where did the food come from?
+You’re responsible for all of that. You have a sense of exactly how everything works, and it’s essential that you do. You sail out over the horizon, and you’re by yourself, and you make decisions. If you make the wrong ones, you just don’t come back. No one will ever know what happened. No one will ever know what went wrong, what decisions you made.
+I, maybe 10 years ago, almost drowned in San Francisco Bay. I was sailing a boat. I made a series of small mistakes. Boat capsized. I ended up floating alone in the dark, slowly succumbing to hypothermia. It was not quick. You’re floating there in the water alone in the dark, and you have time to think about this. You realize that how many other people have gone through this just alone, slowly coming to terms with the idea that they’re going to die. People like Jim Gray, Joshua Slocum, sailed over the horizon, never came back. They had that moment. We’ll never know what it was. It could have been hours long. A near-death experience makes you think about risk differently than sitting in front of a computer all day.
+
+I should not be here. A tugboat randomly saw me and pulled me out of the water. Later, I talked to the tugboat guy, and he was like, “We weren’t even supposed to be there. We had this weird situation. We were out of position. We had to anchor, and we came out.”
+
+It’s interesting. I’ve had subsequent near-death experiences that have superseded that. I’m constantly updating. The next day, you go to the office or whatever, and they’re like, “Oh, the sleeve lag on the secondary day.” You’re like, “What are we doing here, man? Why do we care about this?” You’re like, “Come on.” Somehow, the world whittles that away. You can’t keep living like that forever.
+
+Somehow, eventually, yes. It sticks with you.
+
+Yes.
+
+Yes. That phenomenon is now over, where it’s like my sailing heroes—I’ve never been a racer or whatever, not a professional sailor or anything; I don’t even make it out on the water that much anymore—my sailing heroes of the past were people who got in a boat and set out over the horizon and were really alone.
+Tania Aebi, who was, at one point in the ’80s, the youngest person to solo circumnavigate the globe unassisted, she set off from her departure point in New York to her first stop, Bermuda, with a sextant for navigation, just a brick of plastic. This is all that she has to figure out how to get there. She was too embarrassed to tell anyone. She didn’t fully understand how to use. Somehow, she made it there. Now it’s like, “Oh, yes, this person has their team by sat phone or Starlink or whatever that’s helping them diagnose their systems and make the choices or whatever.” It’s a different thing.
+
+No. You just had the names of the stores. Hitchhiking is easier, but riding trains, you get on a freight train, and you don’t really know where you’re going exactly. You just have to look at the stores as you go through the town, where it’s like Winnemucca dry cleaners or whatever. You’re like, “Oh, okay. We’re in Winnemucca. Yes, Winnemucca. We’re here.”
+
+It’s a great way to get out of your filter bubble, particularly back then.
+
+That was late ’90s, early 2000s. I think I learned a lot by intersecting with people that I never would have intersected with otherwise and just maybe things that would have come or been obvious in town. I remember the first time I ever went to LA, actually, I got a ride hitchhiking from the University Street on-ramp here in Berkeley to LA. I got one ride out of town, and then I got one ride all the way down the I-5 with this guy who was a baby boomer. He just told me the whole time these awesome stories about hitchhiking when he was a kid and running weed across the country and all these things he used to do.
+I remember at some point being like, “Man, why was it so easy for you? It sounded great. What was going on?” He was the first person to really explain this to me. He was like, “Listen, you’re never going to fully understand this, but I was a boomer.” He was like, “Before World War II, there were 140 million people in the United States. Everyone went to war, came back, had kids. There were 90 million of us. The population of the United States almost doubled in one generation.” He looked at me, and he said, “When I was a kid, everyone was a kid.” He was like, “You’d be hitchhiking and someone your age would see you and stop because you were the same.” It was an identity thing. Stuff like that. That was the first time I really understood what that meant.
+
+I think it’s a great question.
+
+I never either. I will always pick up hitchhikers. You could be standing on the side of the road holding a bloody machete, and I will stop and pick you up.
+
+Even then. Even then. Even then. I owe it. Actually, it’s funny. Maybe a month ago, I had a free afternoon. I tried hitchhiking from LA to San Diego. I made it.
+
+Nobody recognized me who picked me up. I don’t know. I recommend it.
+
+Yes, that’s true. There was this weird period of time where it was very difficult for me to fly. Every time I went to the airport, I would not be able to check in using the normal mechanisms. I would have to go to the counter. They would have to call this number, called Secure Flight, and wait on hold for about an hour to get approval to print the ticket. The ticket would have the SS on it. I would get the Selective Search at TSA.
+Then at any transfer that was domestic, when I was at the gate for the next flight, TSA would come and find me at the gate with a photograph of me and go through all my stuff again, even though I hadn’t left the TSA area. Then whenever I was coming back through customs, that would happen where they would confiscate all my electronic devices.
+
+I have no idea.
+
+I think the pernicious thing is that you just never know. That it’s arbitrary. One day it stopped. Now I can fly, and it’s no problem. What was that about? I don’t know. Does anybody who was doing that know? I don’t think that they know.
+
+No.
+
+Not that I noticed. When I was flying back, if I were in the UK, someone from the embassy would come to the airport in London with a photo of me and try and find me in the gate, and then interview me.
+
+The most annoying thing was the confiscation of electronics. That meant that I couldn’t travel with a phone or a laptop because it would just get taken when I came back.
+
+I’m working more on this private AI stuff. I think that that’s important, as we’ve discussed. I just finished building a floating sauna, a sauna that floats on the ocean. It’s like a sauna boat.
+
+No Starlink.
+
+Yes. I’m anchoring off the coast of Malibu. Anyone who can get there can use it for free. The cost of admission is the difficulty of getting there. I guess a few other art projects that I can’t really talk about yet.
+
+Thank you.

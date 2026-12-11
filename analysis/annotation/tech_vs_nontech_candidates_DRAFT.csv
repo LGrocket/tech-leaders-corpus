@@ -1,90 +1,214 @@
-show,speaker,role,cls,flag,url
-CWT,Chase Koch,Koch Industries exec,nontech,,https://conversationswithtyler.com/episodes/chase-koch/
-CWT,Marc Rowan,Apollo CEO,nontech,,https://conversationswithtyler.com/episodes/marc-rowan/
-CWT,Jeremy Grantham,GMO cofounder,nontech,,https://conversationswithtyler.com/episodes/jeremy-grantham/
-CWT,John Arnold,energy trader / philanthropist,nontech,,https://conversationswithtyler.com/episodes/john-arnold/
-CWT,Noubar Afeyan,Flagship / Moderna,nontech,,https://conversationswithtyler.com/episodes/noubar-afeyan/
-CWT,Gaurav Kapadia,XN founder,nontech,,https://conversationswithtyler.com/episodes/gaurav-kapadia/
-CWT,Stephen Jennings,Renaissance Capital / Tatu City,nontech,,https://conversationswithtyler.com/episodes/stephen-jennings/
-CWT,Noam Dworman,Comedy Cellar owner,nontech,borderline,https://conversationswithtyler.com/episodes/noam-dworman/
-CWT,Blake Scholl,Boom Supersonic CEO,nontech,borderline,https://conversationswithtyler.com/episodes/blake-scholl/
-CWT,Ray Dalio,Bridgewater,nontech,already collected,https://conversationswithtyler.com/episodes/ray-dalio/
-CWT,David Rubenstein,Carlyle,nontech,already collected,https://conversationswithtyler.com/episodes/david-rubenstein/
-CWT,Cliff Asness,AQR,nontech,already collected,https://conversationswithtyler.com/episodes/cliff-asness/
-Lex,Bill Ackman,Pershing Square,nontech,already collected,https://lexfridman.com/bill-ackman-transcript
-Lex,Kimbal Musk,restaurants/food,nontech,borderline,https://lexfridman.com/kimbal-musk-transcript
-Lex,Mark Cuban,"entrepreneur, Cost Plus Drugs",nontech,borderline,https://lexfridman.com/mark-cuban-transcript
-Lex,Ivanka Trump,real estate/fashion,nontech,borderline,https://lexfridman.com/ivanka-trump-transcript
-Lex,David Kirtley,Helion Energy CEO,nontech,borderline,https://lexfridman.com/david-kirtley-transcript
-Ferriss,Frank Blake,Home Depot CEO,nontech,,https://tim.blog/2018/03/22/the-tim-ferriss-show-transcripts-frank-blake/
-Ferriss,Bill Rasmussen,ESPN founder,nontech,,https://tim.blog/2018/05/30/the-tim-ferriss-show-transcripts-bill-rasmussen/
-Ferriss,Bill Rasmussen,ESPN founder,nontech,,https://tim.blog/2022/02/04/bill-rasmussen-fearless-transcript/
-Ferriss,Blake Mycoskie,TOMS founder,nontech,,https://tim.blog/2018/06/01/the-tim-ferriss-show-transcripts-blake-mycoskie/
-Ferriss,Blake Mycoskie,TOMS founder,nontech,,https://tim.blog/2020/07/17/blake-mycoskie-2-transcript/
-Ferriss,Blake Mycoskie,TOMS founder,nontech,,https://tim.blog/2021/12/05/blake-mycoskie-3-transcript/
-Ferriss,Ricardo Semler,Semco CEO,nontech,,https://tim.blog/2018/06/05/the-tim-ferriss-show-transcripts-ricardo-semler/
-Ferriss,John Crowley,biotech CEO,nontech,,https://tim.blog/2018/06/05/the-tim-ferriss-show-transcripts-john-crowley/
-Ferriss,Shep Gordon,talent manager,nontech,,https://tim.blog/2018/06/06/the-tim-ferriss-show-transcripts-shep-gordon/
-Ferriss,Cindy Eckert,Sprout Pharmaceuticals,nontech,,https://tim.blog/2018/06/26/the-tim-ferriss-show-transcripts-cindy-eckert/
-Ferriss,Liz Lambert,hotelier,nontech,,https://tim.blog/2018/06/26/the-tim-ferriss-show-transcripts-liz-lambert/
-Ferriss,Joshua Skenes,chef-owner,nontech,,https://tim.blog/2018/01/01/the-tim-ferriss-show-transcripts-joshua-skenes/
-Ferriss,Ray Dalio,Bridgewater,nontech,,https://tim.blog/2018/02/01/the-tim-ferriss-show-transcripts-ray-dalio/
-Ferriss,Richard Branson,Virgin,nontech,,https://tim.blog/2018/02/02/the-tim-ferriss-show-transcripts-sir-richard-branson/
-Ferriss,Arianna Huffington,HuffPost / Thrive,nontech,ambiguous,https://tim.blog/2018/02/02/the-tim-ferriss-show-transcripts-arianna-huffington/
-Ferriss,Brian Grazer,film producer,nontech,,https://tim.blog/2018/02/03/the-tim-ferriss-show-transcripts-brian-grazer/
-Ferriss,Bozoma Saint John,marketing exec,nontech,,https://tim.blog/2018/02/04/the-tim-ferriss-show-transcripts-bozoma-saint-john/
-Ferriss,Howard Marks,Oaktree,nontech,,https://tim.blog/2018/09/27/the-tim-ferriss-show-transcripts-howard-marks/
-Ferriss,Howard Marks,Oaktree,nontech,,https://tim.blog/2020/05/18/howard-marks-2-transcript/
-Ferriss,Nick Kokonas,Alinea Group / Tock,nontech,ambiguous,https://tim.blog/2018/10/22/the-tim-ferriss-show-transcripts-nick-kokonas/
-Ferriss,Nick Kokonas,Alinea Group / Tock,nontech,ambiguous,https://tim.blog/2020/05/17/nick-kokonas-2-transcript/
-Ferriss,Chip Wilson,Lululemon,nontech,,https://tim.blog/2021/05/21/chip-wilson-transcript/
-Ferriss,Jacqueline Novogratz,Acumen,nontech,,https://tim.blog/2021/05/06/jacqueline-novogratz-transcript/
-Ferriss,David Rubenstein,Carlyle,nontech,,https://tim.blog/2021/01/28/david-rubenstein-transcript/
-Ferriss,Martine Rothblatt,United Therapeutics,nontech,,https://tim.blog/2020/12/17/martine-rothblatt-transcript/
-Ferriss,Richard Koch,investor,nontech,,https://tim.blog/2020/09/29/richard-koch-transcript/
-Ferriss,Richard Koch,investor,nontech,,https://tim.blog/2023/07/07/richard-koch-2-transcript/
-Ferriss,John Paul DeJoria,Paul Mitchell / Patrón,nontech,,https://tim.blog/2020/06/20/john-paul-dejoria-transcript/
-Ferriss,Bob Iger,Disney,nontech,,https://tim.blog/2020/01/27/bob-iger-transcript/
-Ferriss,Gary Keller,Keller Williams,nontech,,https://tim.blog/2019/12/18/gary-keller-transcript/
-Ferriss,Chip Conley,hotels,nontech,,https://tim.blog/2019/06/24/the-tim-ferriss-show-transcripts-chip-conley/
-Ferriss,Julie Rice,SoulCycle,nontech,,https://tim.blog/2019/06/05/the-tim-ferriss-show-transcripts-julie-rice-371/
-Ferriss,Peter Mallouk,Creative Planning,nontech,,https://tim.blog/2019/01/21/the-tim-ferriss-show-transcripts-peter-mallouk/
-Ferriss,James Dyson,Dyson,nontech,ambiguous,https://tim.blog/2021/09/03/james-dyson-transcript/
-Ferriss,Ed Thorp,hedge fund,nontech,,https://tim.blog/2022/05/28/ed-thorp-transcript/
-Ferriss,Eric Ripert,chef-owner,nontech,,https://tim.blog/2018/02/02/the-tim-ferriss-show-transcripts-eric-ripert/
-Ferriss,Aryeh Bourkoff,LionTree,nontech,,https://tim.blog/2022/10/24/aryeh-bourkoff-transcript/
-Ferriss,Danny Meyer,Union Square Hospitality,nontech,,https://tim.blog/2023/04/10/danny-meyer-transcript/
-Ferriss,Sam Zell,Equity Group,nontech,,https://tim.blog/2020/03/08/sam-zell-transcript/
-Ferriss,David Maisel,Marvel Studios,nontech,,https://tim.blog/2023/06/08/david-maisel-marvel-transcript/
-Ferriss,Rich Paul,Klutch Sports,nontech,,https://tim.blog/2023/10/10/rich-paul-transcript/
-Ferriss,Guy Laliberté,Cirque du Soleil,nontech,,https://tim.blog/2023/10/26/guy-laliberte-cirque-du-soleil-transcript/
-Ferriss,Barbara Corcoran,Corcoran Group,nontech,,https://tim.blog/2024/03/06/barbara-corcoran-transcript/
-Ferriss,Chatri Sityodtong,ONE Championship,nontech,,https://tim.blog/2025/06/06/chatri-sityodtong-ceo-of-one-championship-transcript/
-Decoder,Rahul Purini,Crunchyroll president,nontech,,https://www.theverge.com/2024/2/26/24081180/crunchyroll-president-purini-anime-funimation-shutdown-sony-merger-decoder-interview
-Decoder,Ola Källenius,Mercedes-Benz CEO,nontech,,https://www.theverge.com/2024/4/29/24144356/mercedes-benz-ceo-apple-carplay-next-gen-decoder
-Decoder,Shelli Taylor,Alamo Drafthouse CEO,nontech,,https://www.theverge.com/21729806/alamo-drafthouse-ceo-interview-shelli-taylor-decoder-podcast
-Decoder,Ethan Brown,Beyond Meat CEO,nontech,,https://www.theverge.com/22193672/beyond-meat-ceo-interview-ethan-brown-decoder-podcast
-Decoder,Thomas Ingenlath,Polestar CEO,nontech,,https://www.theverge.com/22574395/polestar-decoder-interview-thomas-ingenlath-ev-cars
-Decoder,Thomas Ingenlath,Polestar CEO,nontech,,https://www.theverge.com/24148110/polestar-ceo-volvo-geely-evs-electric-car-slowdown-decoder-interview
-Decoder,Christian Meunier,Jeep CEO,nontech,,https://www.theverge.com/22733877/jeep-ceo-decoder-wrangler-interview-electric-ev-car-grand-cherokee
-Decoder,Jeremy Andrus,Traeger CEO,nontech,,https://www.theverge.com/23189676/traeger-smart-grills-decoder-company-culture-private-equity-ceo-andrus
-Decoder,Jennifer Hyman,Rent the Runway CEO,nontech,ambiguous,https://www.theverge.com/23277843/rent-the-runway-ceo-jennifer-hyman-fashion-rental-decoder-podcast-interview
-Decoder,Neal Arthur,Wieden+Kennedy CEO,nontech,,https://www.theverge.com/23317682/advertising-wieden-kennedy-ceo-neal-arthur-interview-decoder
-Decoder,Jim Rowan,Volvo CEO,nontech,,https://www.theverge.com/23958821/volvo-ceo-interview-electric-cars-apple-carplay-google-android-auto-decoder
-Decoder,RJ Scaringe,Rivian CEO,nontech,ambiguous,https://www.theverge.com/24201749/rivian-ceo-rj-scaringe-ev-electric-truck-r1-tesla-model-y-competition-decoder-interview
-Decoder,Roy Jakobs,Philips CEO,nontech,,https://www.theverge.com/24242833/philips-ceo-roy-jakobs-ai-healthcare-fda-cpap-recall-decoder-podcast-interview
-Decoder,Almar Latour,Dow Jones CEO,nontech,,https://www.theverge.com/decoder-podcast-with-nilay-patel/626229/dow-jones-ceo-almar-latour-wsj-interview-ai-journalism
-Decoder,Mark Barrocas,SharkNinja CEO,nontech,,https://www.theverge.com/decoder-podcast-with-nilay-patel/695613/sharkninja-ceo-mark-barrocas-interview-flexflame-grill-home-appliance
-Decoder,Matt Strauss,NBCU Media Group chair,nontech,,https://www.theverge.com/podcast/1024228/matt-strauss-nbc-univerisal-versant-comcast-peacock-streaming-tv
-Decoder,Mitch Glazier,RIAA CEO,nontech,ambiguous (trade body),https://www.theverge.com/podcast/1029684/riaa-mitch-glazier-napster-ai-labels-music
-Decoder,Sam Reich,Dropout CEO,nontech,,https://www.theverge.com/podcast/860601/hank-green-sam-reich-dropout-ceo-interview-decoder
-Decoder,Jim Farley,Ford CEO,nontech,,https://www.theverge.com/podcast/784875/ford-ceo-jim-farley-interview-ev-cars-china-trump-tariffs-carplay
-Decoder,Jim Farley,Ford CEO,nontech,,https://www.theverge.com/podcast/956873/ford-ceo-jim-farley-decoder-joanna-stern-evs-china-apple-carplay
-Decoder,Mary Barra,GM CEO,nontech,also at ECW,https://www.theverge.com/podcast/803379/gm-ceo-mary-barra-sterling-anderson-cadillac-iq-ev-autonomy-interview
-Decoder,Sean Fitzpatrick,LexisNexis CEO,nontech,ambiguous,https://www.theverge.com/podcast/807136/lexisnexis-ceo-sean-fitzpatick-ai-lawyer-legal-chatgpt-interview
-Decoder,Alex Lintner,Experian CEO,nontech,ambiguous,https://www.theverge.com/podcast/866751/experian-ceo-alex-lintner-credit-scores-ai-privacy-interview
-Decoder,Roland Busch,Siemens CEO,nontech,,https://www.theverge.com/podcast/875233/siemens-ceo-roland-busch-ai-automation-digital-twins-nato-tariffs
-Decoder,Chris Cocks,Hasbro CEO,nontech,,https://www.theverge.com/podcast/891458/hasbro-ceo-chris-cocks-jk-rowling-harry-potter-toys
-Decoder,Roger Dahle,Weber CEO,nontech,,https://www.theverge.com/podcast/958790/weber-blackstone-ceo-roger-dahle-grilling-griddles-merger-outdoor-cooking
-Decoder,Amy Lanzi,Digitas CEO,nontech,,https://www.theverge.com/podcast/959792/digitas-ceo-amy-lanzi-cannes-ad-industry-marketing-ai-creators
-Decoder,Lila Snyder,Bose CEO,nontech,ambiguous,https://www.theverge.com/podcast/975732/bose-ceo-lila-snyder-ai-wearables-licensing-headphones-audio
+doc_id,show,speaker,cls,role,flag,sampled,url
+lead_cwt_chase-koch,CWT,Chase Koch,nontech,Koch Industries exec,,all,https://conversationswithtyler.com/episodes/chase-koch/
+lead_cwt_marc-rowan,CWT,Marc Rowan,nontech,Apollo CEO,,all,https://conversationswithtyler.com/episodes/marc-rowan/
+lead_cwt_jeremy-grantham,CWT,Jeremy Grantham,nontech,GMO cofounder,,all,https://conversationswithtyler.com/episodes/jeremy-grantham/
+lead_cwt_john-arnold,CWT,John Arnold,nontech,energy trader / philanthropist,,all,https://conversationswithtyler.com/episodes/john-arnold/
+lead_cwt_noubar-afeyan,CWT,Noubar Afeyan,nontech,Flagship / Moderna,,all,https://conversationswithtyler.com/episodes/noubar-afeyan/
+lead_cwt_gaurav-kapadia,CWT,Gaurav Kapadia,nontech,XN founder,,all,https://conversationswithtyler.com/episodes/gaurav-kapadia/
+lead_cwt_stephen-jennings,CWT,Stephen Jennings,nontech,Renaissance Capital / Tatu City,,all,https://conversationswithtyler.com/episodes/stephen-jennings/
+lead_cwt_noam-dworman,CWT,Noam Dworman,nontech,Comedy Cellar owner,borderline,all,https://conversationswithtyler.com/episodes/noam-dworman/
+lead_cwt_blake-scholl,CWT,Blake Scholl,nontech,Boom Supersonic CEO,borderline,all,https://conversationswithtyler.com/episodes/blake-scholl/
+lead_cwt_ray-dalio,CWT,Ray Dalio,nontech,Bridgewater,already collected,existing,https://conversationswithtyler.com/episodes/ray-dalio/
+lead_cwt_david-rubenstein,CWT,David Rubenstein,nontech,Carlyle,already collected,existing,https://conversationswithtyler.com/episodes/david-rubenstein/
+lead_cwt_cliff-asness,CWT,Cliff Asness,nontech,AQR,already collected,existing,https://conversationswithtyler.com/episodes/cliff-asness/
+lead_lex_bill-ackman-transcript,Lex,Bill Ackman,nontech,Pershing Square,already collected,existing,https://lexfridman.com/bill-ackman-transcript
+lead_lex_kimbal-musk-transcript,Lex,Kimbal Musk,nontech,restaurants/food,borderline,all,https://lexfridman.com/kimbal-musk-transcript
+lead_lex_mark-cuban-transcript,Lex,Mark Cuban,nontech,"entrepreneur, Cost Plus Drugs",borderline,all,https://lexfridman.com/mark-cuban-transcript
+lead_lex_ivanka-trump-transcript,Lex,Ivanka Trump,nontech,real estate/fashion,borderline,all,https://lexfridman.com/ivanka-trump-transcript
+lead_lex_david-kirtley-transcript,Lex,David Kirtley,nontech,Helion Energy CEO,borderline,all,https://lexfridman.com/david-kirtley-transcript
+lead_ferriss_the-tim-ferriss-show-transcripts-frank-blake,Ferriss,Frank Blake,nontech,Home Depot CEO,,all,https://tim.blog/2018/03/22/the-tim-ferriss-show-transcripts-frank-blake/
+lead_ferriss_the-tim-ferriss-show-transcripts-bill-rasmussen,Ferriss,Bill Rasmussen,nontech,ESPN founder,,all,https://tim.blog/2018/05/30/the-tim-ferriss-show-transcripts-bill-rasmussen/
+lead_ferriss_bill-rasmussen-fearless-transcript,Ferriss,Bill Rasmussen,nontech,ESPN founder,,all,https://tim.blog/2022/02/04/bill-rasmussen-fearless-transcript/
+lead_ferriss_the-tim-ferriss-show-transcripts-blake-mycoskie,Ferriss,Blake Mycoskie,nontech,TOMS founder,,all,https://tim.blog/2018/06/01/the-tim-ferriss-show-transcripts-blake-mycoskie/
+lead_ferriss_blake-mycoskie-2-transcript,Ferriss,Blake Mycoskie,nontech,TOMS founder,,all,https://tim.blog/2020/07/17/blake-mycoskie-2-transcript/
+lead_ferriss_blake-mycoskie-3-transcript,Ferriss,Blake Mycoskie,nontech,TOMS founder,,all,https://tim.blog/2021/12/05/blake-mycoskie-3-transcript/
+lead_ferriss_the-tim-ferriss-show-transcripts-ricardo-semler,Ferriss,Ricardo Semler,nontech,Semco CEO,,all,https://tim.blog/2018/06/05/the-tim-ferriss-show-transcripts-ricardo-semler/
+lead_ferriss_the-tim-ferriss-show-transcripts-john-crowley,Ferriss,John Crowley,nontech,biotech CEO,,all,https://tim.blog/2018/06/05/the-tim-ferriss-show-transcripts-john-crowley/
+lead_ferriss_the-tim-ferriss-show-transcripts-shep-gordon,Ferriss,Shep Gordon,nontech,talent manager,,all,https://tim.blog/2018/06/06/the-tim-ferriss-show-transcripts-shep-gordon/
+lead_ferriss_the-tim-ferriss-show-transcripts-cindy-eckert,Ferriss,Cindy Eckert,nontech,Sprout Pharmaceuticals,,all,https://tim.blog/2018/06/26/the-tim-ferriss-show-transcripts-cindy-eckert/
+lead_ferriss_the-tim-ferriss-show-transcripts-liz-lambert,Ferriss,Liz Lambert,nontech,hotelier,,all,https://tim.blog/2018/06/26/the-tim-ferriss-show-transcripts-liz-lambert/
+lead_ferriss_the-tim-ferriss-show-transcripts-joshua-skenes,Ferriss,Joshua Skenes,nontech,chef-owner,,all,https://tim.blog/2018/01/01/the-tim-ferriss-show-transcripts-joshua-skenes/
+lead_ferriss_the-tim-ferriss-show-transcripts-ray-dalio,Ferriss,Ray Dalio,nontech,Bridgewater,,all,https://tim.blog/2018/02/01/the-tim-ferriss-show-transcripts-ray-dalio/
+lead_ferriss_the-tim-ferriss-show-transcripts-sir-richard-branson,Ferriss,Richard Branson,nontech,Virgin,,all,https://tim.blog/2018/02/02/the-tim-ferriss-show-transcripts-sir-richard-branson/
+lead_ferriss_the-tim-ferriss-show-transcripts-arianna-huffington,Ferriss,Arianna Huffington,nontech,HuffPost / Thrive,ambiguous,all,https://tim.blog/2018/02/02/the-tim-ferriss-show-transcripts-arianna-huffington/
+lead_ferriss_the-tim-ferriss-show-transcripts-brian-grazer,Ferriss,Brian Grazer,nontech,film producer,,all,https://tim.blog/2018/02/03/the-tim-ferriss-show-transcripts-brian-grazer/
+lead_ferriss_the-tim-ferriss-show-transcripts-bozoma-saint-john,Ferriss,Bozoma Saint John,nontech,marketing exec,,all,https://tim.blog/2018/02/04/the-tim-ferriss-show-transcripts-bozoma-saint-john/
+lead_ferriss_the-tim-ferriss-show-transcripts-howard-marks,Ferriss,Howard Marks,nontech,Oaktree,,all,https://tim.blog/2018/09/27/the-tim-ferriss-show-transcripts-howard-marks/
+lead_ferriss_howard-marks-2-transcript,Ferriss,Howard Marks,nontech,Oaktree,,all,https://tim.blog/2020/05/18/howard-marks-2-transcript/
+lead_ferriss_the-tim-ferriss-show-transcripts-nick-kokonas,Ferriss,Nick Kokonas,nontech,Alinea Group / Tock,ambiguous,all,https://tim.blog/2018/10/22/the-tim-ferriss-show-transcripts-nick-kokonas/
+lead_ferriss_nick-kokonas-2-transcript,Ferriss,Nick Kokonas,nontech,Alinea Group / Tock,ambiguous,all,https://tim.blog/2020/05/17/nick-kokonas-2-transcript/
+lead_ferriss_chip-wilson-transcript,Ferriss,Chip Wilson,nontech,Lululemon,,all,https://tim.blog/2021/05/21/chip-wilson-transcript/
+lead_ferriss_jacqueline-novogratz-transcript,Ferriss,Jacqueline Novogratz,nontech,Acumen,,all,https://tim.blog/2021/05/06/jacqueline-novogratz-transcript/
+lead_ferriss_david-rubenstein-transcript,Ferriss,David Rubenstein,nontech,Carlyle,,all,https://tim.blog/2021/01/28/david-rubenstein-transcript/
+lead_ferriss_martine-rothblatt-transcript,Ferriss,Martine Rothblatt,nontech,United Therapeutics,,all,https://tim.blog/2020/12/17/martine-rothblatt-transcript/
+lead_ferriss_richard-koch-transcript,Ferriss,Richard Koch,nontech,investor,,all,https://tim.blog/2020/09/29/richard-koch-transcript/
+lead_ferriss_richard-koch-2-transcript,Ferriss,Richard Koch,nontech,investor,,all,https://tim.blog/2023/07/07/richard-koch-2-transcript/
+lead_ferriss_john-paul-dejoria-transcript,Ferriss,John Paul DeJoria,nontech,Paul Mitchell / Patrón,,all,https://tim.blog/2020/06/20/john-paul-dejoria-transcript/
+lead_ferriss_bob-iger-transcript,Ferriss,Bob Iger,nontech,Disney,,all,https://tim.blog/2020/01/27/bob-iger-transcript/
+lead_ferriss_gary-keller-transcript,Ferriss,Gary Keller,nontech,Keller Williams,,all,https://tim.blog/2019/12/18/gary-keller-transcript/
+lead_ferriss_the-tim-ferriss-show-transcripts-chip-conley,Ferriss,Chip Conley,nontech,hotels,,all,https://tim.blog/2019/06/24/the-tim-ferriss-show-transcripts-chip-conley/
+lead_ferriss_the-tim-ferriss-show-transcripts-julie-rice-371,Ferriss,Julie Rice,nontech,SoulCycle,,all,https://tim.blog/2019/06/05/the-tim-ferriss-show-transcripts-julie-rice-371/
+lead_ferriss_the-tim-ferriss-show-transcripts-peter-mallouk,Ferriss,Peter Mallouk,nontech,Creative Planning,,all,https://tim.blog/2019/01/21/the-tim-ferriss-show-transcripts-peter-mallouk/
+lead_ferriss_james-dyson-transcript,Ferriss,James Dyson,nontech,Dyson,ambiguous,all,https://tim.blog/2021/09/03/james-dyson-transcript/
+lead_ferriss_ed-thorp-transcript,Ferriss,Ed Thorp,nontech,hedge fund,,all,https://tim.blog/2022/05/28/ed-thorp-transcript/
+lead_ferriss_the-tim-ferriss-show-transcripts-eric-ripert,Ferriss,Eric Ripert,nontech,chef-owner,,all,https://tim.blog/2018/02/02/the-tim-ferriss-show-transcripts-eric-ripert/
+lead_ferriss_aryeh-bourkoff-transcript,Ferriss,Aryeh Bourkoff,nontech,LionTree,,all,https://tim.blog/2022/10/24/aryeh-bourkoff-transcript/
+lead_ferriss_danny-meyer-transcript,Ferriss,Danny Meyer,nontech,Union Square Hospitality,,all,https://tim.blog/2023/04/10/danny-meyer-transcript/
+lead_ferriss_sam-zell-transcript,Ferriss,Sam Zell,nontech,Equity Group,,all,https://tim.blog/2020/03/08/sam-zell-transcript/
+lead_ferriss_david-maisel-marvel-transcript,Ferriss,David Maisel,nontech,Marvel Studios,,all,https://tim.blog/2023/06/08/david-maisel-marvel-transcript/
+lead_ferriss_rich-paul-transcript,Ferriss,Rich Paul,nontech,Klutch Sports,,all,https://tim.blog/2023/10/10/rich-paul-transcript/
+lead_ferriss_guy-laliberte-cirque-du-soleil-transcript,Ferriss,Guy Laliberté,nontech,Cirque du Soleil,,all,https://tim.blog/2023/10/26/guy-laliberte-cirque-du-soleil-transcript/
+lead_ferriss_barbara-corcoran-transcript,Ferriss,Barbara Corcoran,nontech,Corcoran Group,,all,https://tim.blog/2024/03/06/barbara-corcoran-transcript/
+lead_ferriss_chatri-sityodtong-ceo-of-one-championship-transcript,Ferriss,Chatri Sityodtong,nontech,ONE Championship,,all,https://tim.blog/2025/06/06/chatri-sityodtong-ceo-of-one-championship-transcript/
+lead_decoder_crunchyroll-president-purini-anime-funimation-shutdown-sony-merger-decoder-inter,Decoder,Rahul Purini,nontech,Crunchyroll president,,all,https://www.theverge.com/2024/2/26/24081180/crunchyroll-president-purini-anime-funimation-shutdown-sony-merger-decoder-interview
+lead_decoder_mercedes-benz-ceo-apple-carplay-next-gen-decoder,Decoder,Ola Källenius,nontech,Mercedes-Benz CEO,,all,https://www.theverge.com/2024/4/29/24144356/mercedes-benz-ceo-apple-carplay-next-gen-decoder
+lead_decoder_alamo-drafthouse-ceo-interview-shelli-taylor-decoder-podcast,Decoder,Shelli Taylor,nontech,Alamo Drafthouse CEO,,all,https://www.theverge.com/21729806/alamo-drafthouse-ceo-interview-shelli-taylor-decoder-podcast
+lead_decoder_beyond-meat-ceo-interview-ethan-brown-decoder-podcast,Decoder,Ethan Brown,nontech,Beyond Meat CEO,,all,https://www.theverge.com/22193672/beyond-meat-ceo-interview-ethan-brown-decoder-podcast
+lead_decoder_polestar-decoder-interview-thomas-ingenlath-ev-cars,Decoder,Thomas Ingenlath,nontech,Polestar CEO,,all,https://www.theverge.com/22574395/polestar-decoder-interview-thomas-ingenlath-ev-cars
+lead_decoder_polestar-ceo-volvo-geely-evs-electric-car-slowdown-decoder-interview,Decoder,Thomas Ingenlath,nontech,Polestar CEO,,all,https://www.theverge.com/24148110/polestar-ceo-volvo-geely-evs-electric-car-slowdown-decoder-interview
+lead_decoder_jeep-ceo-decoder-wrangler-interview-electric-ev-car-grand-cherokee,Decoder,Christian Meunier,nontech,Jeep CEO,,all,https://www.theverge.com/22733877/jeep-ceo-decoder-wrangler-interview-electric-ev-car-grand-cherokee
+lead_decoder_traeger-smart-grills-decoder-company-culture-private-equity-ceo-andrus,Decoder,Jeremy Andrus,nontech,Traeger CEO,,all,https://www.theverge.com/23189676/traeger-smart-grills-decoder-company-culture-private-equity-ceo-andrus
+lead_decoder_rent-the-runway-ceo-jennifer-hyman-fashion-rental-decoder-podcast-interview,Decoder,Jennifer Hyman,nontech,Rent the Runway CEO,ambiguous,all,https://www.theverge.com/23277843/rent-the-runway-ceo-jennifer-hyman-fashion-rental-decoder-podcast-interview
+lead_decoder_advertising-wieden-kennedy-ceo-neal-arthur-interview-decoder,Decoder,Neal Arthur,nontech,Wieden+Kennedy CEO,,all,https://www.theverge.com/23317682/advertising-wieden-kennedy-ceo-neal-arthur-interview-decoder
+lead_decoder_volvo-ceo-interview-electric-cars-apple-carplay-google-android-auto-decoder,Decoder,Jim Rowan,nontech,Volvo CEO,,all,https://www.theverge.com/23958821/volvo-ceo-interview-electric-cars-apple-carplay-google-android-auto-decoder
+lead_decoder_rivian-ceo-rj-scaringe-ev-electric-truck-r1-tesla-model-y-competition-decoder-in,Decoder,RJ Scaringe,nontech,Rivian CEO,ambiguous,all,https://www.theverge.com/24201749/rivian-ceo-rj-scaringe-ev-electric-truck-r1-tesla-model-y-competition-decoder-interview
+lead_decoder_philips-ceo-roy-jakobs-ai-healthcare-fda-cpap-recall-decoder-podcast-interview,Decoder,Roy Jakobs,nontech,Philips CEO,,all,https://www.theverge.com/24242833/philips-ceo-roy-jakobs-ai-healthcare-fda-cpap-recall-decoder-podcast-interview
+lead_decoder_dow-jones-ceo-almar-latour-wsj-interview-ai-journalism,Decoder,Almar Latour,nontech,Dow Jones CEO,,all,https://www.theverge.com/decoder-podcast-with-nilay-patel/626229/dow-jones-ceo-almar-latour-wsj-interview-ai-journalism
+lead_decoder_sharkninja-ceo-mark-barrocas-interview-flexflame-grill-home-appliance,Decoder,Mark Barrocas,nontech,SharkNinja CEO,,all,https://www.theverge.com/decoder-podcast-with-nilay-patel/695613/sharkninja-ceo-mark-barrocas-interview-flexflame-grill-home-appliance
+lead_decoder_matt-strauss-nbc-univerisal-versant-comcast-peacock-streaming-tv,Decoder,Matt Strauss,nontech,NBCU Media Group chair,,all,https://www.theverge.com/podcast/1024228/matt-strauss-nbc-univerisal-versant-comcast-peacock-streaming-tv
+lead_decoder_riaa-mitch-glazier-napster-ai-labels-music,Decoder,Mitch Glazier,nontech,RIAA CEO,ambiguous (trade body),all,https://www.theverge.com/podcast/1029684/riaa-mitch-glazier-napster-ai-labels-music
+lead_decoder_hank-green-sam-reich-dropout-ceo-interview-decoder,Decoder,Sam Reich,nontech,Dropout CEO,,all,https://www.theverge.com/podcast/860601/hank-green-sam-reich-dropout-ceo-interview-decoder
+lead_decoder_ford-ceo-jim-farley-interview-ev-cars-china-trump-tariffs-carplay,Decoder,Jim Farley,nontech,Ford CEO,,all,https://www.theverge.com/podcast/784875/ford-ceo-jim-farley-interview-ev-cars-china-trump-tariffs-carplay
+lead_decoder_ford-ceo-jim-farley-decoder-joanna-stern-evs-china-apple-carplay,Decoder,Jim Farley,nontech,Ford CEO,,all,https://www.theverge.com/podcast/956873/ford-ceo-jim-farley-decoder-joanna-stern-evs-china-apple-carplay
+lead_decoder_gm-ceo-mary-barra-sterling-anderson-cadillac-iq-ev-autonomy-interview,Decoder,Mary Barra,nontech,GM CEO,also at ECW,all,https://www.theverge.com/podcast/803379/gm-ceo-mary-barra-sterling-anderson-cadillac-iq-ev-autonomy-interview
+lead_decoder_lexisnexis-ceo-sean-fitzpatick-ai-lawyer-legal-chatgpt-interview,Decoder,Sean Fitzpatrick,nontech,LexisNexis CEO,ambiguous,all,https://www.theverge.com/podcast/807136/lexisnexis-ceo-sean-fitzpatick-ai-lawyer-legal-chatgpt-interview
+lead_decoder_experian-ceo-alex-lintner-credit-scores-ai-privacy-interview,Decoder,Alex Lintner,nontech,Experian CEO,ambiguous,all,https://www.theverge.com/podcast/866751/experian-ceo-alex-lintner-credit-scores-ai-privacy-interview
+lead_decoder_siemens-ceo-roland-busch-ai-automation-digital-twins-nato-tariffs,Decoder,Roland Busch,nontech,Siemens CEO,,all,https://www.theverge.com/podcast/875233/siemens-ceo-roland-busch-ai-automation-digital-twins-nato-tariffs
+lead_decoder_hasbro-ceo-chris-cocks-jk-rowling-harry-potter-toys,Decoder,Chris Cocks,nontech,Hasbro CEO,,all,https://www.theverge.com/podcast/891458/hasbro-ceo-chris-cocks-jk-rowling-harry-potter-toys
+lead_decoder_weber-blackstone-ceo-roger-dahle-grilling-griddles-merger-outdoor-cooking,Decoder,Roger Dahle,nontech,Weber CEO,,all,https://www.theverge.com/podcast/958790/weber-blackstone-ceo-roger-dahle-grilling-griddles-merger-outdoor-cooking
+lead_decoder_digitas-ceo-amy-lanzi-cannes-ad-industry-marketing-ai-creators,Decoder,Amy Lanzi,nontech,Digitas CEO,,all,https://www.theverge.com/podcast/959792/digitas-ceo-amy-lanzi-cannes-ad-industry-marketing-ai-creators
+lead_decoder_bose-ceo-lila-snyder-ai-wearables-licensing-headphones-audio,Decoder,Lila Snyder,nontech,Bose CEO,ambiguous,all,https://www.theverge.com/podcast/975732/bose-ceo-lila-snyder-ai-wearables-licensing-headphones-audio
+lead_ferriss_andrew-chen-transcript,Ferriss,Andrew Chen,tech,,,yes,https://tim.blog/2021/12/01/andrew-chen-transcript/
+lead_ferriss_the-tim-ferriss-show-transcripts-astro-teller-how-to-think-10x-bigger,Ferriss,Astro Teller,tech,,,yes,https://tim.blog/2018/06/26/the-tim-ferriss-show-transcripts-astro-teller-how-to-think-10x-bigger/
+lead_ferriss_balaji-srinivasan-transcript,Ferriss,Balaji Srinivasan,tech,,,yes,https://tim.blog/2021/03/25/balaji-srinivasan-transcript/
+lead_ferriss_balaji-srinivasan-network-state-transcript,Ferriss,Balaji Srinivasan,tech,,,yes,https://tim.blog/2022/07/04/balaji-srinivasan-network-state-transcript/
+lead_ferriss_ben-horowitz-transcript,Ferriss,Ben Horowitz,tech,,,yes,https://tim.blog/2019/11/12/ben-horowitz-transcript/
+lead_ferriss_bill-gurley-transcript,Ferriss,Bill Gurley,tech,,,yes,https://tim.blog/2023/01/25/bill-gurley-transcript/
+lead_ferriss_bill-gurley-running-down-a-dream-transcript,Ferriss,Bill Gurley,tech,,,yes,https://tim.blog/2025/12/17/bill-gurley-running-down-a-dream-transcript/
+lead_ferriss_bo-shao-transcript,Ferriss,Bo Shao,tech,,,yes,https://tim.blog/2022/04/10/bo-shao-transcript/
+lead_ferriss_brad-feld-transcript,Ferriss,Brad Feld,tech,,,yes,https://tim.blog/2020/07/24/brad-feld-transcript/
+lead_ferriss_brian-armstrong-transcript,Ferriss,Brian Armstrong,tech,,,yes,https://tim.blog/2022/10/10/brian-armstrong-transcript/
+lead_ferriss_the-tim-ferriss-show-transcripts-caterina-fake-360,Ferriss,Caterina Fake,tech,,,yes,https://tim.blog/2019/02/21/the-tim-ferriss-show-transcripts-caterina-fake-360/
+lead_ferriss_chris-sacca-2-transcript,Ferriss,Chris Sacca,tech,,,yes,https://tim.blog/2025/01/24/chris-sacca-2-transcript/
+lead_ferriss_claire-hughes-johnson-transcript,Ferriss,Claire Hughes Johnson,tech,,,yes,https://tim.blog/2024/02/27/claire-hughes-johnson-transcript/
+lead_ferriss_cyan-banister-transcript,Ferriss,Cyan Banister,tech,,,yes,https://tim.blog/2024/11/29/cyan-banister-transcript/
+lead_ferriss_daniel-ek-transcript,Ferriss,Daniel Ek,tech,,,yes,https://tim.blog/2020/12/06/daniel-ek-transcript/
+lead_ferriss_david-baszucki-roblox-transcript,Ferriss,David Baszucki,tech,,,yes,https://tim.blog/2025/11/05/david-baszucki-roblox-transcript/
+lead_ferriss_the-tim-ferriss-show-transcripts-david-heinemeier-hansson-on-digital-security-co,Ferriss,David Heinemeier Hansson,tech,,,yes,https://tim.blog/2018/06/19/the-tim-ferriss-show-transcripts-david-heinemeier-hansson-on-digital-security-company-culture-and-the-value-of-schooling/
+lead_ferriss_the-tim-ferriss-show-transcripts-david-dhh-heinemeier-hansson,Ferriss,David Heinemeier Hansson,tech,,,yes,https://tim.blog/2018/06/05/the-tim-ferriss-show-transcripts-david-dhh-heinemeier-hansson/
+lead_ferriss_the-tim-ferriss-show-transcripts-drew-houston,Ferriss,Drew Houston,tech,,,yes,https://tim.blog/2018/08/29/the-tim-ferriss-show-transcripts-drew-houston/
+lead_ferriss_elad-gil-transcript,Ferriss,Elad Gil,tech,,,yes,https://tim.blog/2026/04/30/elad-gil-transcript/
+lead_ferriss_the-tim-ferriss-show-transcripts-eric-schmidt-367,Ferriss,Eric Schmidt,tech,,,yes,https://tim.blog/2019/04/11/the-tim-ferriss-show-transcripts-eric-schmidt-367/
+lead_ferriss_eric-schmidt-ai-transcript,Ferriss,Eric Schmidt,tech,,,yes,https://tim.blog/2021/10/27/eric-schmidt-ai-transcript/
+lead_ferriss_ev-williams-transcript,Ferriss,Ev Williams,tech,,,yes,https://tim.blog/2025/03/21/ev-williams-transcript/
+lead_ferriss_harley-finkelstein-transcript,Ferriss,Harley Finkelstein,tech,,,yes,https://tim.blog/2020/12/11/harley-finkelstein-transcript/
+lead_ferriss_jason-calacanis-transcript,Ferriss,Jason Calacanis,tech,,,yes,https://tim.blog/2022/11/19/jason-calacanis-transcript/
+lead_ferriss_the-tim-ferriss-show-transcripts-jason-fried,Ferriss,Jason Fried,tech,,,yes,https://tim.blog/2018/07/25/the-tim-ferriss-show-transcripts-jason-fried/
+lead_ferriss_jason-fried-2-transcript,Ferriss,Jason Fried,tech,,,yes,https://tim.blog/2026/12/04/jason-fried-2-transcript/
+lead_ferriss_jimmy-wales-transcript,Ferriss,Jimmy Wales,tech,,,yes,https://tim.blog/2021/08/24/jimmy-wales-transcript/
+lead_ferriss_tim-ferriss-show-transcript-joe-gebbia,Ferriss,Joe Gebbia,tech,,,yes,https://tim.blog/2018/03/10/tim-ferriss-show-transcript-joe-gebbia/
+lead_ferriss_john-doerr-transcript,Ferriss,John Doerr,tech,,,yes,https://tim.blog/2021/11/04/john-doerr-transcript/
+lead_ferriss_katie-haun-transcript,Ferriss,Katie Haun,tech,,,yes,https://tim.blog/2021/02/24/katie-haun-transcript/
+lead_ferriss_kevin-ryan-transcript,Ferriss,Kevin Ryan,tech,,,yes,https://tim.blog/2026/09/25/kevin-ryan-transcript/
+lead_ferriss_the-tim-ferriss-show-transcripts-kevin-systrom-369,Ferriss,Kevin Systrom,tech,,,yes,https://tim.blog/2019/04/30/the-tim-ferriss-show-transcripts-kevin-systrom-369/
+lead_ferriss_luis-von-ahn-transcript,Ferriss,Luis von Ahn,tech,,,yes,https://tim.blog/2022/07/18/luis-von-ahn-transcript/
+lead_ferriss_marc-randolph-transcript,Ferriss,Marc Randolph,tech,,,yes,https://tim.blog/2021/02/01/marc-randolph-transcript/
+lead_ferriss_mark-zuckerberg-transcript,Ferriss,Mark Zuckerberg,tech,,,yes,https://tim.blog/2022/03/24/mark-zuckerberg-transcript/
+lead_ferriss_the-tim-ferriss-show-transcripts-matt-mullenweg-on-characteristics-and-practices,Ferriss,Matt Mullenweg,tech,,,yes,https://tim.blog/2018/06/05/the-tim-ferriss-show-transcripts-matt-mullenweg-on-characteristics-and-practices-of-successful-entrepreneurs/
+lead_ferriss_matt-mullenweg-antarctica-transcript,Ferriss,Matt Mullenweg,tech,,,yes,https://tim.blog/2022/03/12/matt-mullenweg-antarctica-transcript/
+lead_ferriss_matt-mullenweg-2-transcript,Ferriss,Matt Mullenweg,tech,,,yes,https://tim.blog/2024/01/02/matt-mullenweg-2-transcript/
+lead_ferriss_max-levchin-2-transcript,Ferriss,Max Levchin,tech,,,yes,https://tim.blog/2026/06/11/max-levchin-2-transcript/
+lead_ferriss_michael-dell-transcript,Ferriss,Michael Dell,tech,,,yes,https://tim.blog/2021/09/28/michael-dell-transcript/
+lead_ferriss_the-tim-ferriss-show-transcripts-mike-maples,Ferriss,Mike Maples,tech,,,yes,https://tim.blog/2018/02/04/the-tim-ferriss-show-transcripts-mike-maples/
+lead_ferriss_mike-novogratz-transcript,Ferriss,Mike Novogratz,tech,,,yes,https://tim.blog/2020/08/08/mike-novogratz-transcript/
+lead_ferriss_naval-transcript,Ferriss,Naval Ravikant,tech,,,yes,https://tim.blog/2020/10/15/naval-transcript/
+lead_ferriss_pablos-holman-transcript,Ferriss,Pablos Holman,tech,,,yes,https://tim.blog/2025/09/17/pablos-holman-transcript/
+lead_ferriss_reed-hastings-transcript,Ferriss,Reed Hastings,tech,,,yes,https://tim.blog/2024/04/05/reed-hastings-transcript/
+lead_ferriss_rich-barton-transcript,Ferriss,Rich Barton,tech,,,yes,https://tim.blog/2025/04/19/rich-barton-transcript/
+lead_ferriss_roelof-botha-transcript,Ferriss,Roelof Botha,tech,,,yes,https://tim.blog/2022/09/01/roelof-botha-transcript/
+lead_ferriss_the-tim-ferriss-show-transcripts-scott-belsky,Ferriss,Scott Belsky,tech,,,yes,https://tim.blog/2018/09/17/the-tim-ferriss-show-transcripts-scott-belsky/
+lead_ferriss_the-tim-ferriss-show-transcripts-steve-jurvetson,Ferriss,Steve Jurvetson,tech,,,yes,https://tim.blog/2018/06/26/the-tim-ferriss-show-transcripts-steve-jurvetson/
+lead_ferriss_the-tim-ferriss-show-transcripts-tobi-lutke,Ferriss,Tobi Lütke,tech,,,yes,https://tim.blog/2019/02/11/the-tim-ferriss-show-transcripts-tobi-lutke/
+lead_ferriss_tony-fadell-transcript,Ferriss,Tony Fadell,tech,,,yes,https://tim.blog/2020/01/27/tony-fadell-transcript/
+lead_ferriss_tony-fadell-build-transcript,Ferriss,Tony Fadell,tech,,,yes,https://tim.blog/2022/04/29/tony-fadell-build-transcript/
+lead_ferriss_the-tim-ferriss-show-transcripts-whitney-wolfe-herd,Ferriss,Whitney Wolfe Herd,tech,,,yes,https://tim.blog/2018/06/26/the-tim-ferriss-show-transcripts-whitney-wolfe-herd/
+lead_ferriss_rana-el-kaliouby-transcript,Ferriss,Rana el Kaliouby,tech,,,yes,https://tim.blog/2020/05/13/rana-el-kaliouby-transcript/
+lead_ferriss_sam-corcos-transcript,Ferriss,Sam Corcos,tech,,,yes,https://tim.blog/2023/09/21/sam-corcos-transcript/
+lead_ferriss_sami-inkinen-transcript,Ferriss,Sami Inkinen,tech,,,yes,https://tim.blog/2026/05/21/sami-inkinen-transcript/
+lead_ferriss_the-tim-ferriss-show-transcripts-tim-oreilly,Ferriss,Tim O'Reilly,tech,,,yes,https://tim.blog/2018/02/03/the-tim-ferriss-show-transcripts-tim-oreilly/
+lead_ferriss_stephen-wolfram-transcript,Ferriss,Stephen Wolfram,tech,,,yes,https://tim.blog/2022/11/25/stephen-wolfram-transcript/
+lead_ferriss_the-tim-ferriss-show-transcripts-reid-hoffman-ten-commandments,Ferriss,Reid Hoffman,tech,,,yes,https://tim.blog/2018/06/01/the-tim-ferriss-show-transcripts-reid-hoffman-ten-commandments/
+lead_decoder_intuit-ceo-sasan-goodarzi-turbotax-irs-quickbooks-ai-software-decoder-interview,Decoder,Sasan Goodarzi,tech,,,yes,https://www.theverge.com/2024/10/21/24273820/intuit-ceo-sasan-goodarzi-turbotax-irs-quickbooks-ai-software-decoder-interview
+lead_decoder_bluesky-ceo-graber-federation-social-media-decoder-interview,Decoder,Jay Graber,tech,,,yes,https://www.theverge.com/2024/3/25/24108872/bluesky-ceo-graber-federation-social-media-decoder-interview
+lead_decoder_zoom-ceo-ai-clones-digital-twins-videoconferencing-decoder-interview,Decoder,Eric Yuan,tech,,,yes,https://www.theverge.com/2024/6/3/24168733/zoom-ceo-ai-clones-digital-twins-videoconferencing-decoder-interview
+lead_decoder_substack-ceo-chris-best-interview-newsletter-subscription-model-journalism-decod,Decoder,Chris Best,tech,,,yes,https://www.theverge.com/22159571/substack-ceo-chris-best-interview-newsletter-subscription-model-journalism-decoder-podcast
+lead_decoder_patreon-ceo-decoder-interview-jack-conte,Decoder,Jack Conte,tech,,,no,https://www.theverge.com/22543655/patreon-ceo-decoder-interview-jack-conte
+lead_decoder_airbnb-pandemic-ceo-brian-chesky-interview-travel-decoder-podcast,Decoder,Brian Chesky,tech,,,yes,https://www.theverge.com/22783422/airbnb-pandemic-ceo-brian-chesky-interview-travel-decoder-podcast
+lead_decoder_airbnb-ceo-brian-chesky-founder-mode-apple-steve-jobs-management-decoder-podcast,Decoder,Brian Chesky,tech,,,yes,https://www.theverge.com/24279570/airbnb-ceo-brian-chesky-founder-mode-apple-steve-jobs-management-decoder-podcast-2024
+lead_decoder_airbnb-ceo-brian-chesky-services-redesign-app-future-travel,Decoder,Brian Chesky,tech,,,yes,https://www.theverge.com/decoder-podcast-with-nilay-patel/677324/airbnb-ceo-brian-chesky-services-redesign-app-future-travel
+lead_decoder_niantic-ceo-john-hanke-metaverse-pokemon-go-ar-vr-podcast-decoder-interview,Decoder,John Hanke,tech,,,yes,https://www.theverge.com/22832490/niantic-ceo-john-hanke-metaverse-pokemon-go-ar-vr-podcast-decoder-interview
+lead_decoder_qualcomm-ceo-cristiano-amon-interview-decoder-podcast,Decoder,Cristiano Amon,tech,,,yes,https://www.theverge.com/22876511/qualcomm-ceo-cristiano-amon-interview-decoder-podcast
+lead_decoder_career-karma-ceo-ruben-harris-interview-startup-tech-linkedin-decoder,Decoder,Ruben Harris,tech,,,yes,https://www.theverge.com/22910624/career-karma-ceo-ruben-harris-interview-startup-tech-linkedin-decoder
+lead_decoder_arm-chips-chip-shortage-ceo-rene-haas-tech-intel-apple-decoder,Decoder,Rene Haas,tech,,,yes,https://www.theverge.com/23373371/arm-chips-chip-shortage-ceo-rene-haas-tech-intel-apple-decoder
+lead_decoder_amd-ceo-lisa-su-ai-chips-nvidia-supply-chain-interview-decoder,Decoder,Lisa Su,tech,,,no,https://www.theverge.com/23894647/amd-ceo-lisa-su-ai-chips-nvidia-supply-chain-interview-decoder
+lead_decoder_flexport-ceo-ryan-petersen-logistics-fired-dave-clark-return-decoder,Decoder,Ryan Petersen,tech,,,yes,https://www.theverge.com/24006936/flexport-ceo-ryan-petersen-logistics-fired-dave-clark-return-decoder
+lead_decoder_figma-ceo-adobe-deal-design-ai-web-future-regulation-sxsw-decoder-interview,Decoder,Dylan Field,tech,,,no,https://www.theverge.com/24102160/figma-ceo-adobe-deal-design-ai-web-future-regulation-sxsw-decoder-interview
+lead_decoder_intuit-mailchimp-ceo-rania-succar-acquisition-email-marketing-ai-small-business-,Decoder,Rania Succar,tech,,,yes,https://www.theverge.com/24115515/intuit-mailchimp-ceo-rania-succar-acquisition-email-marketing-ai-small-business-decoder-interview
+lead_decoder_discord-ceo-gaming-chat-teens-safety-moderation-decoder-interview,Decoder,Jason Citron,tech,,,yes,https://www.theverge.com/24134914/discord-ceo-gaming-chat-teens-safety-moderation-decoder-interview
+lead_decoder_google-ceo-sundar-pichai-ai-search-gemini-future-of-the-internet-web-openai-deco,Decoder,Sundar Pichai,tech,,,yes,https://www.theverge.com/24158374/google-ceo-sundar-pichai-ai-search-gemini-future-of-the-internet-web-openai-decoder-interview
+lead_decoder_google-ceo-sundar-pichai-interview-ai-search-web-future,Decoder,Sundar Pichai,tech,,,yes,https://www.theverge.com/decoder-podcast-with-nilay-patel/673638/google-ceo-sundar-pichai-interview-ai-search-web-future
+lead_decoder_canva-ceo-melanie-perkins-design-ai-adobe-competition-decoder-podcast-interview,Decoder,Melanie Perkins,tech,,,yes,https://www.theverge.com/24191080/canva-ceo-melanie-perkins-design-ai-adobe-competition-decoder-podcast-interview
+lead_decoder_booking-ceo-glenn-fogel-priceline-kayak-travel-ai-chatbots-decoder-podcast-inter,Decoder,Glenn Fogel,tech,,,yes,https://www.theverge.com/24212137/booking-ceo-glenn-fogel-priceline-kayak-travel-ai-chatbots-decoder-podcast-interview
+lead_decoder_replika-ceo-eugenia-kuyda-ai-companion-chatbots-dating-friendship-decoder-podcas,Decoder,Eugenia Kuyda,tech,,,yes,https://www.theverge.com/24216748/replika-ceo-eugenia-kuyda-ai-companion-chatbots-dating-friendship-decoder-podcast-interview
+lead_decoder_the-browser-company-ceo-josh-miller-arc-google-chrome-ai-search-web-decoder-inte,Decoder,Josh Miller,tech,,,no,https://www.theverge.com/24247369/the-browser-company-ceo-josh-miller-arc-google-chrome-ai-search-web-decoder-interview
+lead_decoder_meta-ceo-mark-zuckerberg-ar-glasses-orion-ray-bans-ai-decoder-interview,Decoder,Mark Zuckerberg,tech,,,yes,https://www.theverge.com/24253481/meta-ceo-mark-zuckerberg-ar-glasses-orion-ray-bans-ai-decoder-interview
+lead_decoder_mark-zuckerberg-meta-glasses-ai-teen-safety-surveillance-data-centers,Decoder,Mark Zuckerberg,tech,,,yes,https://www.theverge.com/podcast/999383/mark-zuckerberg-meta-glasses-ai-teen-safety-surveillance-data-centers
+lead_decoder_microsoft-ai-ceo-mustafa-suleyman-google-deepmind-openai-inflection-agi-decoder-,Decoder,Mustafa Suleyman,tech,,,yes,https://www.theverge.com/24314821/microsoft-ai-ceo-mustafa-suleyman-google-deepmind-openai-inflection-agi-decoder-podcast
+lead_decoder_aws-ceo-matt-garman-ai-chips-anthropic-cloud-computing-trainium-decoder-podcast-,Decoder,Matt Garman,tech,,,yes,https://www.theverge.com/24338171/aws-ceo-matt-garman-ai-chips-anthropic-cloud-computing-trainium-decoder-podcast-interview
+lead_decoder_uipath-ceo-daniel-dines-interview-ai-agents-rpa,Decoder,Daniel Dines,tech,,,yes,https://www.theverge.com/decoder-podcast-with-nilay-patel/643562/uipath-ceo-daniel-dines-interview-ai-agents-rpa
+lead_decoder_robinhood-ceo-vlad-tenev,Decoder,Vlad Tenev,tech,,,yes,https://www.theverge.com/decoder-podcast-with-nilay-patel/645822/robinhood-ceo-vlad-tenev
+lead_decoder_rent-the-runway-ceo-jennifer-hyman-fashion-rental-decoder-podcast-interview,Decoder,Cristóbal Valenzuela,tech,,,no,https://www.theverge.com/23277843/rent-the-runway-ceo-jennifer-hyman-fashion-rental-decoder-podcast-interview
+lead_decoder_taskrabbit-ceo-ania-smith-labor-gig-economy-work-ai-automation,Decoder,Ania Smith,tech,,,yes,https://www.theverge.com/decoder-podcast-with-nilay-patel/679470/taskrabbit-ceo-ania-smith-labor-gig-economy-work-ai-automation
+lead_decoder_hinge-ceo-justin-mcleod-dating-app-ai-relationships-tinder,Decoder,Justin McLeod,tech,,,yes,https://www.theverge.com/decoder-podcast-with-nilay-patel/687683/hinge-ceo-justin-mcleod-dating-app-ai-relationships-tinder
+lead_decoder_automattic-ceo-matt-mullenweg-wordpress-drama-wp-engine-open-source,Decoder,Matt Mullenweg,tech,,,no,https://www.theverge.com/decoder-podcast-with-nilay-patel/693052/automattic-ceo-matt-mullenweg-wordpress-drama-wp-engine-open-source
+lead_decoder_perplexity-ceo-decoder-aravind-srinivas-comet-browser-ai-search,Decoder,Aravind Srinivas,tech,,,yes,https://www.theverge.com/decoder-podcast-with-nilay-patel/708256/perplexity-ceo-decoder-aravind-srinivas-comet-browser-ai-search
+lead_decoder_captions-ceo-gaurav-misra-interview-deepfakes-ai-misinformation,Decoder,Gaurav Misra,tech,,,yes,https://www.theverge.com/decoder-podcast-with-nilay-patel/712542/captions-ceo-gaurav-misra-interview-deepfakes-ai-misinformation
+lead_decoder_robin-ai-ceo-richard-robinson-chatgpt-ai-lawyer-legal-interview,Decoder,Richard Robinson,tech,,,yes,https://www.theverge.com/decoder-podcast-with-nilay-patel/713303/robin-ai-ceo-richard-robinson-chatgpt-ai-lawyer-legal-interview
+lead_decoder_anysphere-ceo-michael-truell-cursor-ai-automate-programming-interview,Decoder,Michael Truell,tech,,,yes,https://www.theverge.com/decoder-podcast-with-nilay-patel/715267/anysphere-ceo-michael-truell-cursor-ai-automate-programming-interview
+lead_decoder_github-ceo-thomas-dohmke-ai-coding-copilot-openai-interview,Decoder,Thomas Dohmke,tech,,,yes,https://www.theverge.com/decoder-podcast-with-nilay-patel/720075/github-ceo-thomas-dohmke-ai-coding-copilot-openai-interview
+lead_decoder_notion-ceo-ivan-zhao-productivity-software-design-ai-interview,Decoder,Ivan Zhao,tech,,,yes,https://www.theverge.com/decoder-podcast-with-nilay-patel/756736/notion-ceo-ivan-zhao-productivity-software-design-ai-interview
+lead_decoder_obsidian-ceo-steph-ango-kepano-productivity-software-notes-app,Decoder,Steph Ango,tech,,,no,https://www.theverge.com/decoder-podcast-with-nilay-patel/760522/obsidian-ceo-steph-ango-kepano-productivity-software-notes-app
+lead_decoder_sierra-ceo-bret-taylor-ai-agents-openai-bubble-interview,Decoder,Bret Taylor,tech,,,no,https://www.theverge.com/decoder-podcast-with-nilay-patel/773904/sierra-ceo-bret-taylor-ai-agents-openai-bubble-interview
+lead_decoder_atlassian-ceo-mike-cannon-brookes-saaspocalypse-ai-enterprise-software-trello-ji,Decoder,Mike Cannon-Brookes,tech,,,yes,https://www.theverge.com/podcast/1000914/atlassian-ceo-mike-cannon-brookes-saaspocalypse-ai-enterprise-software-trello-jira
+lead_decoder_grindr-ceo-george-arison-gay-dating-lgbt-android-app-privacy-interview,Decoder,George Arison,tech,,,no,https://www.theverge.com/podcast/1041806/grindr-ceo-george-arison-gay-dating-lgbt-android-app-privacy-interview
+lead_decoder_zocdoc-ceo-oliver-kharraz-ai-medical-healthcare-doctors,Decoder,Oliver Kharraz,tech,,,yes,https://www.theverge.com/podcast/801767/zocdoc-ceo-oliver-kharraz-ai-medical-healthcare-doctors
+lead_decoder_odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation,Decoder,Oliver Cameron,tech,,,yes,https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation
+lead_decoder_cloudflare-matthew-prince-internet-free-speech-8chan-ukraine-aristotle-decoder-i,Decoder,Matthew Prince,tech,,,yes,https://www.theverge.com/24121399/cloudflare-matthew-prince-internet-free-speech-8chan-ukraine-aristotle-decoder-interview
+lead_decoder_stack-overflow-ceo-ai-coding-chatgpt-code-red-interview,Decoder,Prashanth Chandrasekar,tech,,,yes,https://www.theverge.com/podcast/844073/stack-overflow-ceo-ai-coding-chatgpt-code-red-interview
+lead_decoder_docusign-ceo-allan-thygesen-ai-contracts-e-signature-interview,Decoder,Allan Thygesen,tech,,,yes,https://www.theverge.com/podcast/871205/docusign-ceo-allan-thygesen-ai-contracts-e-signature-interview
+lead_decoder_cisco-ceo-chuck-robbins-data-centers-space-ai-elon-musk-interview,Decoder,Chuck Robbins,tech,,,yes,https://www.theverge.com/podcast/906727/cisco-ceo-chuck-robbins-data-centers-space-ai-elon-musk-interview
+lead_decoder_skydio-ceo-adam-bry-autonmous-drones-china-red-lines-military,Decoder,Adam Bry,tech,,,yes,https://www.theverge.com/podcast/949195/skydio-ceo-adam-bry-autonmous-drones-china-red-lines-military
+lead_decoder_gofundme-ceo-tim-cadogan-fundraising-healthcare-medical-expenses,Decoder,Tim Cadogan,tech,,,yes,https://www.theverge.com/podcast/982901/gofundme-ceo-tim-cadogan-fundraising-healthcare-medical-expenses
+lead_decoder_splice-ceo-kakul-srivastava-on-why-ai-will-never-replace-human-creativity,Decoder,Kakul Srivastava,tech,,,no,https://www.theverge.com/decoder-podcast-with-nilay-patel/632036/splice-ceo-kakul-srivastava-on-why-ai-will-never-replace-human-creativity
+lead_decoder_trump-tariffs-iphone-altana-ceo-evan-smith-interview,Decoder,Evan Smith,tech,,,yes,https://www.theverge.com/decoder-podcast-with-nilay-patel/631082/trump-tariffs-iphone-altana-ceo-evan-smith-interview
+lead_cwt_reid-hoffman-2,CWT,Reid Hoffman,tech,,,yes,https://conversationswithtyler.com/episodes/reid-hoffman-2/
+lead_cwt_eric-schmidt,CWT,Eric Schmidt,tech,,,yes,https://conversationswithtyler.com/episodes/eric-schmidt/
+lead_cwt_dave-baszucki,CWT,David Baszucki,tech,,,no,https://conversationswithtyler.com/episodes/dave-baszucki/
+lead_cwt_chris-dixon,CWT,Chris Dixon,tech,,,yes,https://conversationswithtyler.com/episodes/chris-dixon/
+lead_cwt_jack-clark,CWT,Jack Clark,tech,,,yes,https://conversationswithtyler.com/episodes/jack-clark/
+lead_cwt_brendan-foody,CWT,Brendan Foody,tech,,,yes,https://conversationswithtyler.com/episodes/brendan-foody/
+lead_cwt_craig-newmark,CWT,Craig Newmark,tech,,,yes,https://conversationswithtyler.com/episodes/craig-newmark/
+lead_cwt_jimmy-wales,CWT,Jimmy Wales,tech,,,yes,https://conversationswithtyler.com/episodes/jimmy-wales/
+lead_cwt_vitalik-buterin,CWT,Vitalik Buterin,tech,,,yes,https://conversationswithtyler.com/episodes/vitalik-buterin/
+lead_cwt_pierpaolo-barbieri,CWT,Pierpaolo Barbieri,tech,,,yes,https://conversationswithtyler.com/episodes/pierpaolo-barbieri/
+lead_cwt_moxie-marlinspike,CWT,Moxie Marlinspike,tech,,,yes,https://conversationswithtyler.com/episodes/moxie-marlinspike/
