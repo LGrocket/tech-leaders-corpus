@@ -1,0 +1,260 @@
+speaker,group,industry,shows,docs,tokens
+Adam Bry,tech,drones / autonomy (Skydio),Decoder,1,9524
+Allan Thygesen,tech,software (DocuSign),Decoder,1,7384
+altman,tech,AI (OpenAI) [roster],CWT/Lex,4,41945
+amodei,tech,AI (Anthropic) [roster],Lex,1,24622
+andreessen,tech,venture capital (a16z) [roster],CWT/Ferriss,3,27568
+Andrew Chen,tech,venture capital (a16z),Ferriss,1,16249
+Ania Smith,tech,internet marketplace (Taskrabbit),Decoder,1,7042
+Aravind Srinivas,tech,AI (Perplexity),Decoder/Lex,2,28091
+Astro Teller,tech,R&D lab (Google X),Ferriss,1,1652
+Balaji Srinivasan,tech,crypto / venture investing,CWT/Ferriss,3,73670
+Ben Horowitz,tech,venture capital (a16z),Ferriss,1,7847
+Bill Gurley,tech,venture capital (Benchmark),Ferriss,2,32066
+Bo Shao,tech,internet / venture investing,Ferriss,1,12059
+Brad Feld,tech,venture capital (Foundry),Ferriss,1,21758
+Brendan Foody,tech,AI (Mercor),CWT,1,8068
+Brian Armstrong,tech,crypto (Coinbase),CWT/Ferriss,2,24455
+Brian Chesky,tech,internet (Airbnb),Decoder,3,31134
+Caterina Fake,tech,internet (Flickr) / VC,Ferriss,1,9790
+Chris Best,tech,internet media (Substack),Decoder,1,7519
+Chris Dixon,tech,venture capital (a16z crypto),CWT,1,10337
+Chris Sacca,tech,venture capital (Lowercase),Ferriss,1,28555
+Chuck Robbins,tech,networking hardware (Cisco),Decoder,1,5937
+Claire Hughes Johnson,tech,fintech (Stripe),Ferriss,1,21466
+Craig Newmark,tech,internet (Craigslist),CWT,1,5989
+Cristiano Amon,tech,semiconductors (Qualcomm),Decoder,1,6357
+Cyan Banister,tech,venture investing,Ferriss,1,26923
+Daniel Dines,tech,software / automation (UiPath),Decoder,1,4925
+Daniel Ek,tech,internet (Spotify),Ferriss,1,10935
+Daniel Gross,tech,AI / venture investing,CWT,1,6125
+David Baszucki,tech,gaming platform (Roblox),Ferriss,1,10757
+David Heinemeier Hansson,tech,software (37signals),Ferriss,2,39597
+Demis Hassabis,tech,AI (Google DeepMind),Lex,1,15993
+Drew Houston,tech,software (Dropbox),Ferriss,1,13894
+Elad Gil,tech,venture investing,Ferriss,1,14842
+Eric Schmidt,tech,internet (Google),CWT/Ferriss,3,29851
+Eric Yuan,tech,software (Zoom),Decoder,1,6376
+Eugenia Kuyda,tech,AI (Replika),Decoder,1,8346
+Ev Williams,tech,internet (Twitter / Medium),Ferriss,1,6457
+Evan Smith,tech,AI / supply-chain software (Altana),Decoder,1,6652
+Glenn Fogel,tech,internet travel (Booking),Decoder,1,9772
+Harley Finkelstein,tech,e-commerce software (Shopify),Ferriss,1,17898
+Ivan Zhao,tech,software (Notion),Decoder,1,5764
+Jack Clark,tech,AI (Anthropic),CWT,1,7887
+Jason Calacanis,tech,angel investing / internet media,Ferriss,1,21252
+Jason Citron,tech,internet (Discord),Decoder,1,7139
+Jason Fried,tech,software (37signals),Ferriss,2,34693
+Jay Graber,tech,social media (Bluesky),Decoder,1,9286
+Jeff Bezos,tech,internet / e-commerce (Amazon),Lex,1,16424
+Jensen Huang,tech,semiconductors (Nvidia),Lex,1,17833
+Jimmy Wales,tech,internet (Wikipedia),CWT/Ferriss,2,25107
+Joe Gebbia,tech,internet (Airbnb),Ferriss,1,23498
+John Doerr,tech,venture capital (Kleiner Perkins),Ferriss,1,6240
+John Hanke,tech,gaming / AR (Niantic),Decoder,1,8069
+Justin McLeod,tech,internet dating (Hinge),Decoder,1,7243
+Katie Haun,tech,venture capital (crypto),Ferriss,1,16594
+Kevin Ryan,tech,"internet (MongoDB, Gilt) / AlleyCorp",Ferriss,1,9762
+Kevin Systrom,tech,internet (Instagram),Ferriss,1,10984
+Luis von Ahn,tech,edtech (Duolingo),Ferriss,1,16731
+Marc Randolph,tech,internet (Netflix),Ferriss,1,13998
+Mark Zuckerberg,tech,internet (Meta),Ferriss/Lex,2,22654
+Matt Garman,tech,cloud (AWS),Decoder,1,9612
+Matt Mullenweg,tech,software (Automattic / WordPress),Ferriss,3,34941
+Matthew Prince,tech,internet infrastructure (Cloudflare),Decoder,1,10592
+Max Levchin,tech,"fintech (PayPal, Affirm)",Ferriss,1,16813
+Melanie Perkins,tech,software (Canva),Decoder,1,7251
+Michael Dell,tech,computer hardware (Dell),Ferriss,1,4809
+Michael Moritz,tech,venture capital (Sequoia),CWT,1,5308
+Michael Truell,tech,AI coding (Cursor),Decoder,1,7465
+Mike Cannon-Brookes,tech,software (Atlassian),Decoder,1,10654
+Mike Maples,tech,venture capital (Floodgate),Ferriss,1,11265
+Mike Novogratz,tech,crypto (Galaxy Digital),Ferriss,1,11857
+moskovitz,tech,software (Asana) [roster],Ferriss,1,13645
+Moxie Marlinspike,tech,encrypted messaging (Signal),CWT,1,4975
+Mustafa Suleyman,tech,AI (Microsoft AI),Decoder,1,7756
+nadella,tech,software (Microsoft) [roster],Decoder,2,6469
+Naval Ravikant,tech,venture investing (AngelList),Ferriss,1,19270
+Oliver Cameron,tech,AI / self-driving (Odyssey),Decoder,1,6037
+Oliver Kharraz,tech,health-tech platform (Zocdoc),Decoder,1,6827
+Pablos Holman,tech,inventor / deep-tech VC,Ferriss,1,18741
+Patrick Collison,tech,fintech (Stripe),CWT,1,3134
+Paul Graham,tech,startup accelerator (Y Combinator),CWT,1,7607
+Pierpaolo Barbieri,tech,fintech (Ualá),CWT,1,8809
+Prashanth Chandrasekar,tech,software (Stack Overflow),Decoder,1,7489
+Rana el Kaliouby,tech,AI (Affectiva),Ferriss,1,8733
+Rania Succar,tech,software (Intuit Mailchimp),Decoder,1,8227
+Reed Hastings,tech,internet (Netflix),Ferriss,1,6211
+Reid Hoffman,tech,internet (LinkedIn) / VC,CWT/Ferriss,3,21286
+Rene Haas,tech,semiconductors (Arm),Decoder,1,6710
+Rich Barton,tech,"internet (Zillow, Expedia)",Ferriss,1,19116
+Richard Robinson,tech,AI legal software (Robin AI),Decoder,1,5381
+Roelof Botha,tech,venture capital (Sequoia),Ferriss,1,16497
+Ruben Harris,tech,edtech (Career Karma),Decoder,1,7402
+Ryan Petersen,tech,logistics software (Flexport),Decoder,1,9526
+Sam Corcos,tech,health-tech (Levels),Ferriss,1,22836
+Sami Inkinen,tech,internet (Trulia) / health-tech (Virta),Ferriss,1,15775
+Sasan Goodarzi,tech,software (Intuit),Decoder,1,6317
+Scott Belsky,tech,software (Adobe / Behance),Ferriss,1,14814
+Stephen Wolfram,tech,software (Wolfram Research),Ferriss,1,14296
+Steve Jurvetson,tech,venture capital (DFJ / Future Ventures),Ferriss,1,28252
+Sundar Pichai,tech,internet (Google),Decoder/Lex,3,18970
+thiel,tech,venture capital (Founders Fund) [roster],CWT,2,19331
+Tim Cadogan,tech,internet (GoFundMe),Decoder,1,8133
+Tim O'Reilly,tech,tech publishing (O'Reilly Media),Ferriss,1,18401
+Tobi Lütke,tech,e-commerce software (Shopify),Ferriss,1,12659
+Tony Fadell,tech,"hardware (iPod, Nest)",Ferriss,2,28702
+Vitalik Buterin,tech,crypto (Ethereum),CWT,1,7040
+Vlad Tenev,tech,fintech (Robinhood),Decoder,1,7461
+Whitney Wolfe Herd,tech,internet dating (Bumble),Ferriss,1,7290
+Allaire (Circle),tech,fintech / crypto (Circle),ECW,1,6152
+Ballmer (Microsoft),tech,software (Microsoft),ECW,1,6030
+Benioff (Salesforce),tech,software (Salesforce),ECW,1,6315
+Bezos (Amazon),tech,internet / e-commerce (Amazon),ECW,1,10975
+Dell (Dell),tech,computer hardware (Dell),ECW,1,3958
+Gates (Microsoft/Gates Fdn),tech,software / philanthropy (Microsoft/Gates Fdn),ECW,2,13459
+Gelsinger (Intel),tech,semiconductors (Intel),ECW,1,7521
+Khosrowshahi (Uber),tech,internet (ride-hailing) (Uber),ECW,1,6526
+Lores (HP),tech,computer hardware (HP),ECW,1,5145
+Mollenkopf (Qualcomm),tech,semiconductors (Qualcomm),ECW,1,5594
+Otellini (Intel),tech,semiconductors (Intel),ECW,1,2432
+Rometty (IBM),tech,computing (IBM),ECW,1,6279
+Schmidt (Google),tech,internet (Google),ECW,1,8243
+Tan (Y Combinator),tech,startup accelerator (Y Combinator),ECW,1,6413
+Alex Lintner,nontech,credit data (Experian),Decoder,1,7735
+Almar Latour,nontech,news media (Dow Jones),Decoder,1,6529
+Amy Lanzi,nontech,advertising (Digitas),Decoder,1,5776
+Arianna Huffington,nontech,"media / wellness (HuffPost, Thrive)",Ferriss,1,7674
+Aryeh Bourkoff,nontech,investment banking (LionTree),Ferriss,1,13381
+Barbara Corcoran,nontech,real estate (Corcoran Group),Ferriss,1,12468
+Bill Ackman,nontech,hedge fund (Pershing Square),Lex,1,31833
+Bill Rasmussen,nontech,sports media (ESPN),Ferriss,2,15234
+Blake Mycoskie,nontech,consumer goods (TOMS),Ferriss,3,27970
+Blake Scholl,nontech,aerospace (Boom Supersonic),CWT,1,6004
+Bob Iger,nontech,entertainment (Disney),Ferriss,1,8891
+Bozoma Saint John,nontech,marketing,Ferriss,1,11114
+Brian Grazer,nontech,film production,Ferriss,1,11507
+Chase Koch,nontech,industrial conglomerate (Koch),CWT,1,8480
+Chatri Sityodtong,nontech,sports media (ONE Championship),Ferriss,1,21286
+Chip Conley,nontech,hospitality (Joie de Vivre),Ferriss,1,15547
+Chip Wilson,nontech,apparel (Lululemon),Ferriss,1,13135
+Chris Cocks,nontech,toys and games (Hasbro),Decoder,1,8856
+Christian Meunier,nontech,autos (Jeep),Decoder,1,8513
+Cindy Eckert,nontech,pharma (Sprout),Ferriss,1,13780
+Cliff Asness,nontech,hedge fund (AQR),CWT,1,12771
+Danny Meyer,nontech,restaurants (Union Square Hospitality),Ferriss,1,15525
+David Kirtley,nontech,fusion energy (Helion),Lex,1,22874
+David Maisel,nontech,film (Marvel Studios),Ferriss,1,19576
+David Rubenstein,nontech,private equity (Carlyle),CWT/Ferriss,2,26871
+Ed Thorp,nontech,hedge fund,Ferriss,1,12135
+Eric Ripert,nontech,restaurants (Le Bernardin),Ferriss,1,9314
+Ethan Brown,nontech,food (Beyond Meat),Decoder,1,5642
+Frank Blake,nontech,retail (Home Depot),Ferriss,1,11247
+Gary Keller,nontech,real estate (Keller Williams),Ferriss,1,14401
+Gaurav Kapadia,nontech,investment firm (XN),CWT,1,8322
+Guy Laliberté,nontech,entertainment (Cirque du Soleil),Ferriss,1,19146
+Howard Marks,nontech,investment firm (Oaktree),Ferriss,2,18370
+Ivanka Trump,nontech,real estate / fashion,Lex,1,19838
+Jacqueline Novogratz,nontech,impact investing (Acumen),Ferriss,1,11618
+James Dyson,nontech,appliances (Dyson),Ferriss,1,11499
+Jennifer Hyman,nontech,fashion rental (Rent the Runway),Decoder,1,7520
+Jeremy Andrus,nontech,consumer goods (Traeger),Decoder,1,7979
+Jeremy Grantham,nontech,asset management (GMO),CWT,1,5360
+Jim Farley,nontech,autos (Ford),Decoder,1,6719
+Jim Rowan,nontech,autos (Volvo),Decoder,1,8720
+John Arnold,nontech,energy trading / philanthropy,CWT,1,8543
+John Crowley,nontech,biotech (Amicus),Ferriss,1,16232
+John Paul DeJoria,nontech,"consumer goods (Paul Mitchell, Patrón)",Ferriss,1,15221
+Joshua Skenes,nontech,restaurants,Ferriss,1,10195
+Julie Rice,nontech,fitness (SoulCycle),Ferriss,1,13936
+Kimbal Musk,nontech,restaurants / food,Lex,1,14146
+Lila Snyder,nontech,consumer audio (Bose),Decoder,1,7188
+Liz Lambert,nontech,hotels,Ferriss,1,13119
+Marc Rowan,nontech,private equity (Apollo),CWT,1,8105
+Mark Barrocas,nontech,appliances (SharkNinja),Decoder,1,9663
+Mark Cuban,nontech,investor / pharmacy (Cost Plus Drugs),Lex,1,18300
+Martine Rothblatt,nontech,biotech (United Therapeutics),Ferriss,1,12241
+Matt Strauss,nontech,media (NBCUniversal),Decoder,1,8101
+Mitch Glazier,nontech,music industry (RIAA),Decoder,1,7629
+Neal Arthur,nontech,advertising (Wieden+Kennedy),Decoder,1,6143
+Nick Kokonas,nontech,restaurants (Alinea Group),Ferriss,2,35409
+Noam Dworman,nontech,comedy club (Comedy Cellar),CWT,1,8764
+Noubar Afeyan,nontech,"biotech (Flagship, Moderna)",CWT,1,7843
+Peter Mallouk,nontech,wealth management (Creative Planning),Ferriss,1,14917
+Rahul Purini,nontech,media (Crunchyroll),Decoder,1,7152
+Ray Dalio,nontech,hedge fund (Bridgewater),CWT/Ferriss,2,20083
+Ricardo Semler,nontech,industrial manufacturing (Semco),Ferriss,1,17017
+Rich Paul,nontech,sports agency (Klutch),Ferriss,1,7879
+Richard Branson,nontech,conglomerate (Virgin),Ferriss,1,8437
+Richard Koch,nontech,investing / consulting,Ferriss,2,39591
+RJ Scaringe,nontech,autos (Rivian),Decoder,1,8958
+Roger Dahle,nontech,consumer goods (Weber),Decoder,1,8111
+Roland Busch,nontech,industrial (Siemens),Decoder,1,7244
+Roy Jakobs,nontech,health technology (Philips),Decoder,1,9052
+Sam Reich,nontech,media (Dropout),Decoder,1,5238
+Sam Zell,nontech,real estate (Equity Group),Ferriss,1,14869
+Sean Fitzpatrick,nontech,legal information (LexisNexis),Decoder,1,5216
+Shelli Taylor,nontech,cinemas (Alamo Drafthouse),Decoder,1,4600
+Shep Gordon,nontech,talent management,Ferriss,1,11445
+Stephen Jennings,nontech,"investing / city development (Renaissance, Tatu City)",CWT,1,7050
+Thomas Ingenlath,nontech,autos (Polestar),Decoder,2,11913
+Akerson (GM),nontech,autos (GM),ECW,1,5968
+Anderson (Bayer),nontech,pharma / agriculture (Bayer),ECW,1,4546
+Barra (GM),nontech,autos (GM),ECW,2,10488
+Bastian (Delta),nontech,airline (Delta),ECW,2,15479
+Bewkes (Time Warner),nontech,media (Time Warner),ECW,1,5899
+Blankfein (Goldman Sachs),nontech,banking (Goldman Sachs),ECW,1,5862
+Brewer (Walgreens),nontech,pharmacy retail (Walgreens),ECW,1,5188
+Buffett (Berkshire),nontech,conglomerate (Berkshire),ECW,1,5809
+Bush (Northrop Grumman),nontech,defense (Northrop Grumman),ECW,1,5089
+Capuano (Marriott),nontech,hotels (Marriott),ECW,1,5368
+Chenault (American Express),nontech,financial services (American Express),ECW,1,5056
+Clouse (Campbell),nontech,food (Campbell),ECW,1,7068
+Corbat (Citigroup),nontech,banking (Citigroup),ECW,1,4147
+Cordani (Cigna),nontech,health insurance (Cigna),ECW,1,7481
+Crane (Exelon),nontech,utilities (Exelon),ECW,1,4098
+Culp (GE),nontech,industrial (GE),ECW,1,4809
+Dimon (JPMorgan),nontech,banking (JPMorgan),ECW,1,9333
+Duato (J&J),nontech,pharma / consumer health (J&J),ECW,1,5269
+Dudley (BP),nontech,oil and gas (BP),ECW,1,3807
+Fink (BlackRock),nontech,asset management (BlackRock),ECW,1,5957
+Ford (Ford),nontech,autos (Ford),ECW,1,5368
+Fraser (Citigroup),nontech,banking (Citigroup),ECW,1,6454
+Frazier (Merck),nontech,pharma (Merck),ECW,1,5864
+Friedman (Nasdaq),nontech,exchange (Nasdaq),ECW,2,10810
+Gilbert (Quicken Loans),nontech,mortgage lending (Quicken Loans),ECW,1,7708
+Gorman (Morgan Stanley),nontech,banking (Morgan Stanley),ECW,1,6177
+Gorsky (J&J),nontech,pharma / consumer health (J&J),ECW,1,6638
+Greenberg (Chubb),nontech,insurance (Chubb),ECW,1,3605
+Hayes (JetBlue),nontech,airline (JetBlue),ECW,1,4773
+Hayes (Raytheon),nontech,defense (Raytheon),ECW,1,7026
+Hewson (Lockheed Martin),nontech,defense (Lockheed Martin),ECW,1,6028
+Hobson (Ariel),nontech,asset management (Ariel),ECW,1,7509
+Hollub (Occidental),nontech,oil and gas (Occidental),ECW,1,7725
+Immelt (GE),nontech,industrial (GE),ECW,2,9380
+Joyner (CVS),nontech,pharmacy / health (CVS),ECW,1,5502
+Kirby (United),nontech,airline (United),ECW,1,7702
+Kullman (DuPont),nontech,chemicals (DuPont),ECW,1,5646
+Looney (BP),nontech,oil and gas (BP),ECW,1,5860
+Marriott (Marriott),nontech,hotels (Marriott),ECW,1,4933
+Mcnerney (Boeing),nontech,aerospace (Boeing),ECW,1,4976
+Merlo (CVS),nontech,pharmacy / health (CVS),ECW,1,5566
+Moonves (CBS),nontech,media (CBS),ECW,1,5736
+Moynihan (Bank of America),nontech,banking (Bank of America),ECW,2,16967
+Muilenburg (Boeing),nontech,aerospace (Boeing),ECW,1,6859
+Munoz (United),nontech,airline (United),ECW,1,7850
+Novakovic (General Dynamics),nontech,defense (General Dynamics),ECW,1,3637
+Oberhelman (Caterpillar),nontech,industrial machinery (Caterpillar),ECW,1,4726
+Plank (Under Armour),nontech,apparel (Under Armour),ECW,1,7360
+Ricks (Eli Lilly),nontech,pharma (Eli Lilly),ECW,1,6853
+Roman (3M),nontech,industrial (3M),ECW,1,6649
+Rowan (Apollo),nontech,private equity (Apollo),ECW,1,5804
+Scharf (Wells Fargo),nontech,banking (Wells Fargo),ECW,1,8449
+Schwarzman (Blackstone),nontech,private equity (Blackstone),ECW,1,7822
+Smith (FedEx),nontech,logistics (FedEx),ECW,1,3950
+Solomon (Goldman Sachs),nontech,banking (Goldman Sachs),ECW,1,7306
+Subramaniam (FedEx),nontech,logistics (FedEx),ECW,1,6859
+Tillerson (ExxonMobil),nontech,oil and gas (ExxonMobil),ECW,2,8292
+Vince (BNY),nontech,banking (BNY),ECW,1,5276
+Warden (Northrop Grumman),nontech,defense (Northrop Grumman),ECW,1,4538
+Watson (Chevron),nontech,oil and gas (Chevron),ECW,1,5064
