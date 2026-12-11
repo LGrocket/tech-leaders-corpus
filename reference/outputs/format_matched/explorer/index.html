@@ -2,8 +2,8 @@
 <meta name="dash-form" content="freeform">
 <style>
 .tv{--tech:#257de0;--non:#ec4647;font-family:var(--font-anthropic-sans);color:var(--color-fg)}
-.tv h1{font-family:var(--font-anthropic-serif);font-weight:400;font-size:clamp(30px,4.6vw,46px);line-height:1.06;margin:0 0 var(--cds-gap-sm);max-width:none}
-.tv h2{font-family:var(--font-anthropic-serif);font-weight:400;font-size:clamp(24px,3vw,32px);line-height:1.1;margin:0 0 var(--cds-gap-xs)}
+.tv h1{font-family:var(--font-anthropic-serif);font-weight:700;letter-spacing:-0.02em;font-size:clamp(30px,4.6vw,46px);line-height:1.06;margin:0 0 var(--cds-gap-sm);max-width:none}
+.tv h2{font-family:var(--font-anthropic-serif);font-weight:700;letter-spacing:-0.01em;font-size:clamp(24px,3vw,32px);line-height:1.1;margin:0 0 var(--cds-gap-xs)}
 .tv h3{font-size:var(--cds-font-size-heading);margin:0 0 var(--cds-gap-xs);font-weight:var(--cds-font-weight-medium)}
 .tv p,.tv li{max-width:68ch}
 .tv article ul{list-style:disc;padding-inline-start:1.4em;margin:var(--cds-gap-md) 0}
@@ -58,7 +58,7 @@
 .tv dl{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr);gap:6px 14px;font-size:14px}
 .tv dt{font-weight:var(--cds-font-weight-medium)}
 .tv dd{margin:0;color:var(--color-fg-muted)}
-.tv article h3{font-family:var(--font-anthropic-serif);font-weight:400;font-size:clamp(25px,3vw,32px);line-height:1.12;margin:0 0 var(--cds-gap-sm);padding:2px 0 2px 14px;border-inline-start:5px solid var(--tech);max-width:26ch}
+.tv article h3{font-family:var(--font-anthropic-serif);font-weight:700;letter-spacing:-0.01em;font-size:clamp(25px,3vw,32px);line-height:1.12;margin:0 0 var(--cds-gap-sm);padding:2px 0 2px 14px;border-inline-start:5px solid var(--tech);max-width:26ch}
 .tv article h3 .fn{display:block;font-family:var(--font-anthropic-sans);font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--color-fg-muted);margin-bottom:2px}
 .tv .tbl-scroll{overflow:auto;max-height:520px;border:1px solid var(--color-border-line);border-radius:var(--cds-radius)}
 .tv .tbl-scroll thead th{position:sticky;top:0;background:var(--color-panel)}
@@ -211,7 +211,7 @@
   <h2>Seven findings at a glance</h2>
   <p class="muted">Each dot is how often tech leaders use a kind of language compared with non-tech leaders (×1 = the same). The line is the 95% interval. Click a row to open that finding above.</p>
   <div class="card"><div class="chart" data-draw="forest" data-source="findings" style="min-height:420px"></div>
-  <div class="legend"><span><i class="t"></i>Blue: more in tech speech</span><span><i class="n"></i>Red: less in tech speech</span></div><div class="legend"><span><i class="full"></i>Solid: holds under both corrections</span><span><i class="half"></i>Half: holds under the usual correction only</span><span><i></i>Hollow: not significant (or the null reference)</span><span>Smaller grey rows: context measures</span></div></div>
+  <div class="legend"><span><i class="t"></i>More in tech speech</span><span><i class="n"></i>Less in tech speech</span></div><div class="legend"><span><i class="full"></i>Solid: holds under both corrections</span><span><i class="half"></i>Half: holds under the usual correction only</span><span><i></i>Hollow: not significant (or the null reference)</span><span>Smaller grey rows: context measures</span></div></div>
 </section>
 
 <section id="speaker">
@@ -531,7 +531,7 @@ dash.draw('profile', (box) => {
   const mk = (field, txt) => { const s = el('span', 'num', txt); s.dataset.source = 'pooled'; s.dataset.where = 'speaker=' + me.speaker; s.dataset.field = field; return s; };
   meta.append(mk('industry', me.industry), ' · ', mk('shows', me.shows), ' · ', mk('tokens', me.tokens.toLocaleString()), ' words in ', mk('docs', String(me.docs)), me.docs === 1 ? ' episode' : ' episodes');
   box.appendChild(meta);
-  box.appendChild(el('p', 'small muted', `Each row: all ${all.length} podcast speakers (blue ticks tech, red ticks non-tech) and ${me.name} as the large dot. Right: their rate.`));
+  box.appendChild(el('p', 'small muted', `Each row: all ${all.length} podcast speakers (top ticks tech, bottom ticks non-tech) and ${me.name} as the large dot. Right: their rate.`));
   for (const m of MAIN) {
     const r = F[m]; if (!r) continue;
     const row = el('div', 'strip');
