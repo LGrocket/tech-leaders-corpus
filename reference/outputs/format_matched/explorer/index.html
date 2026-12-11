@@ -400,7 +400,7 @@ dash.draw('forest', (box) => {
   list.forEach((m, i) => {
     const r = F[m], y = top + i * rh + rh / 2, ctx = r.part === 'context';
     const g = svg.append('g').style('cursor', 'pointer').attr('tabindex', 0).attr('role', 'button').attr('aria-label', r.label);
-    g.append('rect').attr('x', 0).attr('y', y - rh / 2).attr('width', W).attr('height', rh).style('fill', TV.f === r.finding ? 'var(--color-bg)' : i % 2 ? 'transparent' : 'color-mix(in oklab, var(--color-fg) 3%, transparent)');
+    g.append('rect').attr('x', 0).attr('y', y - rh / 2).attr('width', W).attr('height', rh).style('fill', i % 2 ? 'transparent' : 'color-mix(in oklab, var(--color-fg) 3%, transparent)');
     const lab = (r.part === '1b' ? '1b ' : ctx ? '   ' : r.finding + '  ') + r.label;
     g.append('text').attr('x', ctx ? 18 : 0).attr('y', y + 4).text(lab).style('fill', ctx ? 'var(--color-fg-muted)' : 'var(--color-fg)').style('font-size', ctx ? '12px' : '13.5px')
       .each(function () { let s = lab; while (this.getComputedTextLength() > left - 26 && s.length > 4) { s = s.slice(0, -2); this.textContent = s + '…'; } });
