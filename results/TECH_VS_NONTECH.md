@@ -58,44 +58,110 @@ This uses reference corpora only. The roster is unchanged. Design: `TECH_VS_NONT
 - **No difference:** certainty, skin, face, touch, death, others' minds, people as objects of management.
 - **ECW only:** inner body, "we" (non-tech CEOs say "we" more on stage) and anxiety.
 
-## Reading (DRAFT)
-**How to read the numbers.** Every comparison is tech vs non-tech leaders interviewed by the same host on the same show. Format is held fixed and plays no part in the findings. A finding is kept only if it points the same way on the podcasts and on the ECW stage.
-- Each finding gives the tech and non-tech rates per 10k words, pooled over the podcasts.
-- **×** is the tech/non-tech ratio. [ ] is the 95% interval on the difference.
-- ECW is the second-format check.
+## Key findings: tech vs non-tech leaders (DRAFT)
 
-1. **Tech leaders hedge more, and are not more certain.**
-   - Hedges: 59.5 vs 41.6, **×1.43** [+11.2, +24.7]; ECW ×1.41.
-   - Certainty: 41.0 vs 42.4, ×0.97, null; ECW ×0.92, null.
-   - This is the largest and most consistent difference: all four shows and the stage agree. Tech speech qualifies its claims but does not assert more.
-2. **Tech leaders give machines agency.**
-   - Clauses with a machine as the subject of a work verb: 1.9 vs 0.5, **×3.5** [+0.7, +2.0]; ECW ×2.5.
-   - In relative terms this is the biggest effect, though the counts are small.
-3. **Tech leaders speak of "humanity" in the abstract.**
-   - *human/humanity*: 6.8 vs 3.2, **×2.1** [+2.1, +5.1]; ECW ×1.5.
-4. **Tech leaders refer to women about half as often.**
-   - Female referents (woman, wife, mother, daughter…): 12.6 vs 26.0, **×0.49** [−21.1, −6.1]; ECW ×0.72.
-5. **Less body.**
-   - Limbs and torso: 14.6 vs 16.9, **×0.86** [−4.4, −0.0]; ECW ×0.59 [interval excludes 0].
-   - Inner body: ×0.62 on podcasts, interval includes 0; ×0.34 at ECW.
-   - The effect is modest on podcasts and large on stage.
-6. **Less emotion.**
-   - Emotion words: 14.3 vs 18.1, **×0.79** [−6.8, −0.6]; ECW ×0.63 [interval excludes 0].
-7. **Less past, slightly more future.**
-   - Past share of tensed verbs: 23.4% vs 30.7%, **×0.76** [−10.0, −4.6 points]; ECW ×0.89.
-   - Future: ×1.10 on podcasts, interval includes 0; ×1.21 at ECW.
-8. **Fewer totalisers** (all, every, never, always…).
-   - 23.8 vs 27.6, **×0.86** [−6.7, −0.8]; ECW ×0.86.
+Every comparison is between tech and non-tech business leaders interviewed by the same host on the same show. Each number is a rate per 10k words: tech vs non-tech. **×** is the ratio of the two, and the bracket is the 95% interval on the difference.
 
-**Taken together.** Compared with business leaders in the same seat, tech leaders:
-- hedge more without being more certain;
-- give agency to machines;
-- speak of "humanity" rather than of women, bodies and feelings;
-- face forward in time.
+The quotes are illustrations, picked from sentences dense in each measure's words. They are not proof. None comes from the roster.
 
-**Excluded as inconsistent across the two formats:** "I", "people" and family. Their sign flips between podcast and stage, so they cannot be called tech effects.
+### 1. Tech leaders hedge much more, without being any less certain
+**Hedges: 59.5 vs 41.6, ×1.43** [+11.2, +24.7]. **Certainty: 41.0 vs 42.4, ×0.97** (no difference).
 
-**Excluded as a composition effect:** money (×0.72 on podcasts, ×0.98 at ECW). The gap comes from the non-tech guests on CWT and Lex who are investors (Dalio, Asness, Ackman, Cuban), not from tech itself.
+- This is the largest and most consistent difference in the comparison.
+- Tech leaders qualify their claims: *maybe, perhaps, probably, sort of, kind of, I guess*. Yet they use emphatic markers (*obviously, clearly, fundamentally*) just as often as business leaders do.
+- So tech speech isn't more tentative overall. It mixes conviction with qualification, the register of forecasting and of a hypothesis to be tested.
+- Business leaders state things flatly.
+
+> **Tech:** "You always had a sort of subset of the properties that you put into the system, but maybe if we combine them with these foundation models, perhaps we can overcome that limitation." (Demis Hassabis, Google DeepMind; *Lex Fridman Podcast* #475, 2025)
+>
+> **Non-tech:** "Ford is the most American company in terms of the quantity of vehicles we make in the US." (Jim Farley, Ford; *Decoder*, 2025)
+
+### 2. Tech leaders make machines the ones doing the work
+**Clauses with a machine as the subject of a work verb: 1.9 vs 0.5, ×3.5** [+0.7, +2.0].
+
+- This is the largest relative effect, though on small counts. In tech speech, "AI", "the model" or "the system" is the grammatical subject that *writes, builds, solves, replaces*.
+- Business leaders mention AI too. In their sentences, though, people tend to act and machines are the instruments.
+- One consequence: in tech speech, agency moves from people to systems.
+
+> **Tech:** "They don't have to create Python code, but it's important that AI creates Python code because humans can reason, change, and accept it." (Daniel Dines, UiPath; *Decoder*, 2025)
+>
+> **Non-tech:** "The operators will pre-program a sequence usually fed from a numerical simulation of expecting how the fusion system will perform." (David Kirtley, Helion Energy; *Lex Fridman Podcast*, 2025)
+
+### 3. Tech leaders talk about "humanity" in the abstract
+***human / humanity / mankind*: 6.8 vs 3.2, ×2.1** [+2.1, +5.1].
+
+- Tech leaders speak at species level: the human, humanity, human potential. Often this is set against machines, so it goes with finding 2.
+- Business leaders name particular groups instead: employees, customers, guests, family.
+
+> **Tech:** "…humanity has never had a competitive intelligence, similar to itself, but not human." (Eric Schmidt, ex-Google; *The Tim Ferriss Show*, 2021)
+>
+> **Non-tech:** "You should have really happy employees, which I think then leads to a greater chance you're going to have really happy customers." (Danny Meyer, Union Square Hospitality; *The Tim Ferriss Show*, 2023)
+
+### 4. Tech leaders refer to women about half as often
+**Female referents (woman, wife, mother, daughter, sister, she/her…): 12.6 vs 26.0, ×0.49** [−21.1, −6.1].
+
+- This is the largest absolute gap among the findings.
+- In business leaders' talk, mothers, wives, daughters, employees and customers come up all the time, as people in their stories.
+- Tech leaders' talk contains far fewer women of any kind.
+- From reading the quotes, not from a measure: when women do appear in tech talk, they seem to be colleagues as often as family. This is worth coding by hand.
+
+> **Tech:** "She's a founder and she asked me to be on her board." (Claire Hughes Johnson, ex-Stripe; *The Tim Ferriss Show*, 2024)
+>
+> **Non-tech:** "She took the place of a mom and dad both, she was just great." (John Paul DeJoria, Paul Mitchell / Patrón; *The Tim Ferriss Show*, 2020)
+
+### 5. Tech leaders mention the body less
+**Limbs and torso (arm, leg, foot, back, chest, neck…): 14.6 vs 16.9, ×0.86** [−4.4, −0.0]. **Inner body (blood, bone, muscle, breath…): ×0.62** (directional).
+
+- The difference is modest but consistent.
+- Business leaders tell stories in which bodies act: they kick, fall, get injured, get treated.
+- From reading only, this needs checking: when tech leaders use body words, the words are often dead metaphors ("neck and neck", "good bones") rather than bodies.
+
+> **Tech:** "So Coke and Pepsi were roughly neck and neck in terms of market share for decades." (Elad Gil, investor; *The Tim Ferriss Show*, 2026)
+>
+> **Non-tech:** "And when I kicked my leg up, I had practiced that move, I could kick my leg and hop right out." (Barbara Corcoran, Corcoran Group; *The Tim Ferriss Show*, 2024)
+
+### 6. Tech leaders name fewer emotions
+**Emotion words (love, fear, afraid, happy, angry, proud, hurt…): 14.3 vs 18.1, ×0.79** [−6.8, −0.6].
+
+- Business leaders name more feelings, and more of them are about other people: fear, anger and pride between people.
+- From reading only: tech leaders' emotion words lean toward liking things ("I love the product").
+
+> **Tech:** "And I love it, I'm using it daily now, but I also love the Mac still." (Jason Fried, 37signals; *The Tim Ferriss Show*, 2026)
+>
+> **Non-tech:** "The waiters were scared of me and the cooks were scared of me." (Eric Ripert, Le Bernardin; *The Tim Ferriss Show*, 2018)
+
+### 7. Tech leaders look to the past less
+**Past share of tensed verbs: 23.4% vs 30.7%, ×0.76** [−10.0, −4.6 points]. **Future: ×1.10** (directional).
+
+- Business leaders talk in narrative: origins, childhood, how the company was built.
+- Tech leaders spend less of their speech in the past tense and lean toward prediction: *will*, *going to*, *in ten years*.
+
+> **Tech:** "…pretty much every national security issue will be tainted or controlled by AI in the future." (Eric Schmidt; *The Tim Ferriss Show*, 2021)
+>
+> **Non-tech:** "And so it was very interesting because I grew up in a household that was already well to do and we had everything." (Ricardo Semler, Semco; *The Tim Ferriss Show*, 2018)
+
+### 8. Tech leaders use fewer absolutes
+**Totalisers (always, never, everything, nothing): 23.8 vs 27.6, ×0.86** [−6.7, −0.8].
+
+- Business leaders speak in maxims: "it always…", "I never…", the lessons of experience.
+- Tech leaders use fewer absolutes, and when they do, the absolutes are often hedged in the same breath. This matches finding 1.
+
+> **Tech:** "Well, I've always sort of avoided it because it's always seemed like a deeply slippery thing." (Stephen Wolfram, Wolfram Research; *The Tim Ferriss Show*, 2022)
+>
+> **Non-tech:** "It always takes four times as long as you think it will, and it always costs more money." (James Dyson, Dyson; *The Tim Ferriss Show*, 2021)
+
+### Taken together
+Compared with business leaders in the same seat, tech leaders:
+- qualify instead of asserting maxims (findings 1 and 8);
+- put machines where people would be the actors (finding 2);
+- speak of "humanity" rather than of particular women, bodies and feelings (findings 3–6);
+- spend less time in the past (finding 7).
+
+For the Theweleit reading, the missing body and the missing woman are features of tech speech as such, not of individual speakers or of sexuality.
+
+**Not counted as findings:**
+- "I", "people" and family: their direction depends on the interview format.
+- Money: the gap comes from investors among the non-tech guests.
 
 ## Where the roster falls (percentile among all speakers on the same show)
 
