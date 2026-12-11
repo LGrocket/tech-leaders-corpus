@@ -68,9 +68,7 @@
 .tv .sortbtn .arr{display:inline-block;width:1em;color:var(--color-fg-muted)}
 .tv tr[data-click]:hover td{background:var(--color-bg)}
 .tv .appendix h3{margin-top:var(--cds-gap-lg)}
-.tv .howto{background:var(--color-panel);border:1px solid var(--color-border-line);border-inline-start:4px solid var(--tech);border-radius:var(--cds-radius);padding:var(--cds-pad-md) var(--cds-pad-lg);margin:0 0 var(--cds-gap-lg);font-size:15px}
-.tv .howto p,.tv .howto li{max-width:none;margin:0 0 6px}
-.tv .howto ul{list-style:disc;padding-inline-start:1.4em;margin:4px 0 8px}
+.tv .readas{font-size:13px;color:var(--color-fg-muted);margin:0 0 var(--cds-gap-xs)}
 .tv .appendix p,.tv .appendix li{max-width:none}
 </style>
 
@@ -85,20 +83,11 @@
   <div class="tabs" role="group" aria-label="Finding">
     <button data-f="1" aria-pressed="true">1 Qualify</button><button data-f="2" aria-pressed="false">2 Machines</button><button data-f="3" aria-pressed="false">3 Humanity</button><button data-f="4" aria-pressed="false">4 Women</button><button data-f="5" aria-pressed="false">5 Body</button><button data-f="6" aria-pressed="false">6 Emotion</button><button data-f="7" aria-pressed="false">7 Past</button>
   </div>
-  <div class="howto">
-    <p><b>How to read a finding.</b> Each finding's headline numbers take the form <b>Measure: tech rate vs non-tech rate per 10k words, ×ratio</b>.</p>
-    <p>For example, "Machine as subject of a work verb: <span class="num" data-draw="v" data-source="findings" data-where="measure=machine_work" data-field="tech">—</span> vs <span class="num" data-draw="v" data-source="findings" data-where="measure=machine_work" data-field="nontech">—</span> per 10k words, <span class="num" data-draw="v" data-source="findings" data-where="measure=machine_work" data-field="ratio">—</span>" means:</p>
-    <ul>
-      <li>in every 10,000 words, tech leaders make a machine the subject of a work verb <span class="num" data-draw="v" data-source="findings" data-where="measure=machine_work" data-field="tech">—</span> times on average and non-tech leaders <span class="num" data-draw="v" data-source="findings" data-where="measure=machine_work" data-field="nontech">—</span> times;</li>
-      <li>the ratio, <span class="num" data-draw="v" data-source="findings" data-where="measure=machine_work" data-field="ratio">—</span>, is tech rate ÷ non-tech rate: tech leaders do it that many times as often;</li>
-      <li>×1 would mean no difference, and a ratio below 1 means less often (×0.49 is about half as often).</li>
-    </ul>
-    <p class="small muted">Past share is the exception: it is a percentage of tensed verbs, not a rate per 10k words. p and d under each headline say how sure we can be and how big the gap is (see the appendix).</p>
-  </div>
   <div class="grid2">
   <div>
   <article data-fa="1">
     <h3><span class="fn">Finding 1</span>Tech leaders hedge more while remaining equally as certain</h3>
+    <p class="readas">How to read: <b>measure: tech rate vs non-tech rate per 10k words, ×ratio</b> (tech ÷ non-tech; ×1 = no difference, below 1 = less often in tech speech).</p>
     <p class="stat">Hedges: <b class="num" data-draw="v" data-source="findings" data-where="measure=hedges" data-field="tech">—</b> vs <b class="num" data-draw="v" data-source="findings" data-where="measure=hedges" data-field="nontech">—</b> per 10k words, <b class="num" data-draw="v" data-source="findings" data-where="measure=hedges" data-field="ratio">—</b></p>
     <p class="stat">1b. Absolutes: <b class="num" data-draw="v" data-source="findings" data-where="measure=totalisers" data-field="tech">—</b> vs <b class="num" data-draw="v" data-source="findings" data-where="measure=totalisers" data-field="nontech">—</b>, <b class="num" data-draw="v" data-source="findings" data-where="measure=totalisers" data-field="ratio">—</b></p>
     <p class="sig">Hedges: p = <span data-draw="v" data-source="findings" data-where="measure=hedges" data-field="p">—</span>, d = <span data-draw="v" data-source="findings" data-where="measure=hedges" data-field="d">—</span>, holds under both corrections. Absolutes: p = <span data-draw="v" data-source="findings" data-where="measure=totalisers" data-field="p">—</span>, d = <span data-draw="v" data-source="findings" data-where="measure=totalisers" data-field="d">—</span>, holds under the usual correction only.</p>
@@ -119,6 +108,7 @@
 
   <article data-fa="2" hidden="">
     <h3><span class="fn">Finding 2</span>Tech leaders make machines the agents</h3>
+    <p class="readas">How to read: <b>measure: tech rate vs non-tech rate per 10k words, ×ratio</b> (tech ÷ non-tech; ×1 = no difference, below 1 = less often in tech speech).</p>
     <p class="stat">Machine as subject of a work verb: <b class="num" data-draw="v" data-source="findings" data-where="measure=machine_work" data-field="tech">—</b> vs <b class="num" data-draw="v" data-source="findings" data-where="measure=machine_work" data-field="nontech">—</b> per 10k words, <b class="num" data-draw="v" data-source="findings" data-where="measure=machine_work" data-field="ratio">—</b></p>
     <p class="sig">p = <span data-draw="v" data-source="findings" data-where="measure=machine_work" data-field="p">—</span>, d = <span data-draw="v" data-source="findings" data-where="measure=machine_work" data-field="d">—</span>, holds under both corrections.</p>
     <ul>
@@ -131,6 +121,7 @@
 
   <article data-fa="3" hidden="">
     <h3><span class="fn">Finding 3</span>Tech leaders talk about "humanity" at the species level</h3>
+    <p class="readas">How to read: <b>measure: tech rate vs non-tech rate per 10k words, ×ratio</b> (tech ÷ non-tech; ×1 = no difference, below 1 = less often in tech speech).</p>
     <p class="stat">Human / humanity / mankind: <b class="num" data-draw="v" data-source="findings" data-where="measure=human" data-field="tech">—</b> vs <b class="num" data-draw="v" data-source="findings" data-where="measure=human" data-field="nontech">—</b> per 10k words, <b class="num" data-draw="v" data-source="findings" data-where="measure=human" data-field="ratio">—</b></p>
     <p class="sig">p = <span data-draw="v" data-source="findings" data-where="measure=human" data-field="p">—</span>, d = <span data-draw="v" data-source="findings" data-where="measure=human" data-field="d">—</span>, holds under both corrections.</p>
     <ul>
@@ -143,6 +134,7 @@
 
   <article data-fa="4" hidden="">
     <h3><span class="fn">Finding 4</span>Tech leaders refer to women about half as often</h3>
+    <p class="readas">How to read: <b>measure: tech rate vs non-tech rate per 10k words, ×ratio</b> (tech ÷ non-tech; ×1 = no difference, below 1 = less often in tech speech).</p>
     <p class="stat">Female referents: <b class="num" data-draw="v" data-source="findings" data-where="measure=female" data-field="tech">—</b> vs <b class="num" data-draw="v" data-source="findings" data-where="measure=female" data-field="nontech">—</b> per 10k words, <b class="num" data-draw="v" data-source="findings" data-where="measure=female" data-field="ratio">—</b></p>
     <p class="sig">p = <span data-draw="v" data-source="findings" data-where="measure=female" data-field="p">—</span>, d = <span data-draw="v" data-source="findings" data-where="measure=female" data-field="d">—</span>, holds under both corrections.</p>
     <ul>
@@ -156,6 +148,7 @@
 
   <article data-fa="5" hidden="">
     <h3><span class="fn">Finding 5</span>Tech leaders mention the body less (suggestive)</h3>
+    <p class="readas">How to read: <b>measure: tech rate vs non-tech rate per 10k words, ×ratio</b> (tech ÷ non-tech; ×1 = no difference, below 1 = less often in tech speech).</p>
     <p class="stat">Limbs and torso: <b class="num" data-draw="v" data-source="findings" data-where="measure=limbs_torso" data-field="tech">—</b> vs <b class="num" data-draw="v" data-source="findings" data-where="measure=limbs_torso" data-field="nontech">—</b> per 10k words, <b class="num" data-draw="v" data-source="findings" data-where="measure=limbs_torso" data-field="ratio">—</b></p>
     <p class="stat">Inner body: <b class="num" data-draw="v" data-source="findings" data-where="measure=inner_body" data-field="tech">—</b> vs <b class="num" data-draw="v" data-source="findings" data-where="measure=inner_body" data-field="nontech">—</b>, <b class="num" data-draw="v" data-source="findings" data-where="measure=inner_body" data-field="ratio">—</b>, same direction, not significant (p = <span data-draw="v" data-source="findings" data-where="measure=inner_body" data-field="p">—</span>)</p>
     <p class="sig">Limbs and torso: p = <span data-draw="v" data-source="findings" data-where="measure=limbs_torso" data-field="p">—</span>, d = <span data-draw="v" data-source="findings" data-where="measure=limbs_torso" data-field="d">—</span>: not significant on the podcasts.</p>
@@ -170,6 +163,7 @@
 
   <article data-fa="6" hidden="">
     <h3><span class="fn">Finding 6</span>Tech leaders name fewer emotions</h3>
+    <p class="readas">How to read: <b>measure: tech rate vs non-tech rate per 10k words, ×ratio</b> (tech ÷ non-tech; ×1 = no difference, below 1 = less often in tech speech).</p>
     <p class="stat">Emotion words: <b class="num" data-draw="v" data-source="findings" data-where="measure=emotion" data-field="tech">—</b> vs <b class="num" data-draw="v" data-source="findings" data-where="measure=emotion" data-field="nontech">—</b> per 10k words, <b class="num" data-draw="v" data-source="findings" data-where="measure=emotion" data-field="ratio">—</b></p>
     <p class="sig">p = <span data-draw="v" data-source="findings" data-where="measure=emotion" data-field="p">—</span>, d = <span data-draw="v" data-source="findings" data-where="measure=emotion" data-field="d">—</span>, holds under the usual correction, not the strictest.</p>
     <ul>
@@ -182,6 +176,7 @@
 
   <article data-fa="7" hidden="">
     <h3><span class="fn">Finding 7</span>Tech leaders look back less</h3>
+    <p class="readas">How to read: <b>measure: tech % vs non-tech %, ×ratio</b> (tech ÷ non-tech; ×1 = no difference, below 1 = less often in tech speech).</p>
     <p class="stat">Past share of tensed verbs: <b class="num" data-draw="v" data-source="findings" data-where="measure=past_share" data-field="tech">—</b>% vs <b class="num" data-draw="v" data-source="findings" data-where="measure=past_share" data-field="nontech">—</b>%, <b class="num" data-draw="v" data-source="findings" data-where="measure=past_share" data-field="ratio">—</b></p>
     <p class="stat">Future-tense forms: <b class="num" data-draw="v" data-source="findings" data-where="measure=future" data-field="tech">—</b> vs <b class="num" data-draw="v" data-source="findings" data-where="measure=future" data-field="nontech">—</b> per 10k words, <b class="num" data-draw="v" data-source="findings" data-where="measure=future" data-field="ratio">—</b>, same direction, not significant (p = <span data-draw="v" data-source="findings" data-where="measure=future" data-field="p">—</span>)</p>
     <p class="sig">Past share: p = <span data-draw="v" data-source="findings" data-where="measure=past_share" data-field="p">—</span>, d = <span data-draw="v" data-source="findings" data-where="measure=past_share" data-field="d">—</span>, holds under both corrections.</p>
