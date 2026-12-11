@@ -42,6 +42,11 @@ BOUND = ROOT / "reference" / "checks" / "boundaries_leaders.txt"
 
 # tech pool entries removed by hand: compilations / multi-guest episodes
 POOL_DROP = ("investing-wisdom-from", "random-show-threesome")
+# excluded after reading the page: two guests whose answers cannot be separated (bold = host only)
+EXCLUDE = {"lead_decoder_gm-ceo-mary-barra-sterling-anderson-cadillac-iq-ev-autonomy-interview":
+           "two guests (Barra + Sterling Anderson); turns not separable",
+           "lead_decoder_meta-ceo-mark-zuckerberg-ar-glasses-orion-ray-bans-ai-decoder-interview":
+           "guest-hosted recap: Alex Heath narration mixed into plain paragraphs"}
 # already collected in reference/guests (reused, not refetched); show -> speakers
 EXISTING = {
     "CWT": {"nontech": ["Ray Dalio", "David Rubenstein", "Cliff Asness"],
@@ -56,7 +61,7 @@ PARSER = {
     "Lex": {"parser": "lex"},
     "Ferriss": {"parser": "labels", "selector": "div.entry-content"},
     "Decoder": {"parser": "nadella_boldqa", "para_selector": "p.duet--article--standard-paragraph",
-                "stop_regex": r"^Questions or comments\?", "skip_regex": r"^Listen to Decoder",
+                "stop_regex": r"^Questions or comments", "skip_regex": r"^Listen to Decoder",
                 "host": "Nilay Patel", "guest": "Guest"},
 }
 FIELDS = ["doc_id", "show", "speaker", "cls", "role", "flag", "sampled", "url"]
@@ -148,6 +153,12 @@ def build(show):
             if re.search(r"\b(429|403)\b", msg):
                 print(f"BLOCKER: {show} returned {msg[:60]}; stopping this show's batch")
                 break
+            continue
+        if did in EXCLUDE:
+            print(f"SKIP {did}: {EXCLUDE[did]}")
+            (TXT / f"{did}.txt").unlink(missing_ok=True)
+            man[did] = row | {"status": f"skip: {EXCLUDE[did]}", "raw_sha256": hashlib.sha256(raw).hexdigest(),
+                              "retrieved_at": retrieved}
             continue
         gt = guest_turns_of(show, res, c["speaker"])
         gt, n_teaser = drop_teasers(gt)

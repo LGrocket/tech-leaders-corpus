@@ -149,3 +149,531 @@
   LAST  [MARLINSPIKE] No Starlink.
   LAST  [MARLINSPIKE] Yes. I’m anchoring off the coast of Malibu. Anyone who can get there can use it for free. The cost of admission is the difficulty of getting there. I guess a few other art projects that I can’t really talk about yet.
   LAST  [MARLINSPIKE] Thank you.
+
+=== lead_decoder_gm-ceo-mary-barra-sterling-anderson-cadillac-iq-ev-autonomy-interview (Mary Barra, 8315 words, labels ['Guest', 'Nilay Patel'])
+  FIRST [Guest] Sterling Anderson: Thanks.
+  FIRST [Guest] Mary Barra: It’s great to be here.
+  FIRST [Guest] MB: We’ve been pretty busy. I think you captured most of it, but I would say in the midst of all of that, we have a great product portfolio of both internal combustion engine vehicles and electric vehicles, and the custo
+  LAST  [Guest] We are open to customer feedback and we love the fact that you’re driving a Vistiq.
+  LAST  [Guest] SA: Thanks Nilay.
+  LAST  [Guest] Questions or comments about this episode? Hit us up at decoder@theverge.com. We really do read every email!
+
+=== lead_decoder_meta-ceo-mark-zuckerberg-ar-glasses-orion-ray-bans-ai-decoder-interview (Mark Zuckerberg, 9313 words, labels ['Guest', 'Nilay Patel'])
+  FIRST [Guest] Alex Heath: Thanks for having me. It’s good to be back.
+  FIRST [Guest] AH: So the big headline this year out of Connect is Orion, which are AR glasses that Meta has been building for a really long time. Some important context up front is right before we started this interview, we had just d
+  FIRST [Guest] We had just come fresh off that demo, walked into the podcast studio, sat down, and hit record. It was fresh in our minds, and that’s where we started. Orion is very much the story of AR as a category. It’s something tha
+  LAST  [Guest] I think we’re going to basically have this world in the future that is increasingly, call it half physical, half digital — or I don’t know, 60 percent physical, 40 percent digital. And it’s going to be blended together. 
+  LAST  [Guest] These will all be very interesting questions that we will have a perspective on. I’m sure we’re not going to be right about every single thing. I think the world will need to sort out where it wants to land. Different co
+  LAST  [Guest] A lot more to come.
+
+=== lead_decoder_crunchyroll-president-purini-anime-funimation-shutdown-sony-merger-decoder-inter (Rahul Purini, 6956 words, labels ['Guest', 'Nilay Patel'])
+  FIRST [Guest] Thank you, Nilay.
+  FIRST [Guest] Crunchyroll is a media and entertainment company focused on serving a very particular audience, which is the anime fan. So anime, for your audience, is animation that’s conceived and created in Japan. It is a very dynami
+  FIRST [Guest] The way we think about anime, we believe it is something that is conceived and / or created in Japan. And the reason we believe that is because when anime fans are asked why they gravitate toward anime, what makes it som
+  LAST  [Guest] I do think the industry is going through a disruption. So there will be players that will succeed and there will be players that will not and will get consolidated and will not exist. The good thing, though, is consumers
+  LAST  [Guest] I don’t think anime is small right now, and I think the influence of anime is going to only get better. It is already mainstream. You’re seeing anime in the top 10 on Netflix shows almost every week in some country or an
+  LAST  [Guest] Thank you for having me, Nilay. Great conversation, appreciate it.
+
+=== lead_decoder_alamo-drafthouse-ceo-interview-shelli-taylor-decoder-podcast (Shelli Taylor, 4370 words, labels ['Guest', 'Nilay Patel'])
+  FIRST [Guest] Yeah, it does feel wild, but it was in the works at Christmas when Tim [League, founder of Alamo Drafthouse] and I met and started talking. I was just drawn to this incredible brand and this opportunity to help take some
+  FIRST [Guest] A little of both, right? I mean, you do talk about just really wanting to listen and to get to know people. You don’t have the advantage of the water cooler in the office and that proximity. But at the same time, there’s
+  FIRST [Guest] I think it’s a couple of things. One is just knowing who and what you are. The beauty of everywhere I’ve worked [has been] a really clear sense of their purpose and values and the problems that they’re trying to solve in
+  LAST  [Guest] Yeah, I agree, this is a hard one, but I think there’s a couple. First of all, I do think the announcement of the vaccine gives me incredible hope. What’s not being talked about a lot are the therapeuticals. I think that
+  LAST  [Guest] It’s not [that] one movie pulls out, but rather the whole thing moves. If it needs to move out to April, it all moves out to April, but one studio doesn’t leave another studio hanging or whatever. That can’t continue. So
+  LAST  [Guest] Thank you, and it was a pleasure to be here.
+
+=== lead_decoder_beyond-meat-ceo-interview-ethan-brown-decoder-podcast (Ethan Brown, 5354 words, labels ['Guest', 'Nilay Patel'])
+  FIRST [Guest] Oh, it’s great to be here, thank you so much for having us.
+  FIRST [Guest] Thanks for the opportunity to explain our background. I began thinking about this brand and idea a long time ago. We’ve been in business 12 years now, but even before that,
+  FIRST [Guest] I was trying to refine it. I had a wonderful opportunity as a kid to grow up in the city and spend a lot of time in the countryside. My father’s a professor and at the time he was teaching at Maryland and did not like be
+  LAST  [Guest] I think where I would be slightly different from a traditional CEO on this is that because we’re so mission-oriented, I actually do appreciate that Impossible’s doing what they’re doing. If we’re growing a market, someon
+  LAST  [Guest] But we’re both going after the meat share itself. This idea that we’re going to make meat obsolete in 10 years is foolish. [Meat’s] been around for a long time. We’ve got a lot of miles ahead of us in terms of making thi
+  LAST  [Guest] It’s come up and been incredibly successful as a challenger to beef, so there’s going to be changes over time. I think the one mistake people make is to assume that the way life is today is the way it’ll be tomorrow. It’
+
+=== lead_decoder_polestar-decoder-interview-thomas-ingenlath-ev-cars (Thomas Ingenlath, 5456 words, labels ['Guest', 'Nilay Patel'])
+  FIRST [Guest] The relationship to Volvo is very simply put into a picture. It’s a parent company, it was born there and it raised its baby and it’s growing up and becoming an adult, and we are on the progress of moving out, earning ou
+  FIRST [Guest] Size-wise, we are still not at all [a] big fat OEM, despite the fact that we have two cars in production. We are still around 1,000 people. The trick here, and that is where the main business idea behind Polestar lies, [
+  FIRST [Guest] Of course, hundreds and thousands of engineers and workers are working there, but they’re not employed by Polestar. We do contract engineering, contract manufacturing, and have that type of asset-light approach to it.
+  LAST  [Guest] It was always a challenge to the designers to actually dare to not just simply continue on a path [where] your experience was successful in the past. I mean, that always has been the challenge that you have to dare to do
+  LAST  [Guest] So, of course you have to embrace it and really dare to take it, but at the same time, not do it superficially and just create a fancy new look to look different. It has to be rooted in the technology and the need for it
+  LAST  [Guest] It was a pleasure. Thanks a lot.
+
+=== lead_decoder_polestar-ceo-volvo-geely-evs-electric-car-slowdown-decoder-interview (Thomas Ingenlath, 6122 words, labels ['Guest', 'Nilay Patel'])
+  FIRST [Guest] Hi, Nilay. Great to be back here.
+  FIRST [Guest] Yeah, and that seems like a long time ago now.
+  FIRST [Guest] Well, it’s still a relationship. It’s still a family. You can do whatever you want. Once you’re family, you’re family. But you grow up and you move out and you become more independent. That happens in families. There are
+  LAST  [Guest] We started with the beast edition of the BST edition of the Polestar 2. I call it now, cheekily, that fun of having electric cars — the culture of a fun, desirable car. That’s the element we want to embrace when we have 
+  LAST  [Guest] Never say never. Having said that, technology is moving, and we definitely would have to embrace innovation to a much bigger extent, and we can’t just do the hybrid as it was. I believe as well, if we want to do somethin
+  LAST  [Guest] Pleasure, and thanks a lot for the time you gave me here.
+
+=== lead_decoder_jeep-ceo-decoder-wrangler-interview-electric-ev-car-grand-cherokee (Christian Meunier, 8134 words, labels ['Guest', 'Nilay Patel'])
+  FIRST [Guest] Thank you for the invitation. It’s an honor and a pleasure for me to talk about the brand I’m leading. I’m very excited to have this opportunity to share everything and the technology in the pipeline for Jeep.
+  FIRST [Guest] So it’s an amazing company that was created only a few months ago — at the beginning of this year in January. And since then, a lot has been accomplished. This is a company that incorporates 14 brands: 12 automotive bran
+  FIRST [Guest] So the way it works within Stellantis is pretty simple. It’s a metrics organization where you have, basically, the regions, the functions, and the brand. And within the executive committee, the executives report to Mr. T
+  LAST  [Guest] I promise it will come.
+  LAST  [Guest] We’re very connected to what people want and we will release that trim because we know that’s very popular and a lot of customers want it, so we’ll do it.
+  LAST  [Guest] Thank you. It’s been a pleasure.
+
+=== lead_decoder_traeger-smart-grills-decoder-company-culture-private-equity-ceo-andrus (Jeremy Andrus, 7871 words, labels ['Guest', 'Nilay Patel'])
+  FIRST [Guest] It is great to be here.
+  FIRST [Guest] A Traeger grill is a backyard grill that uses all-natural hardwood pellets as both the fuel and the flavor. The pellets, interestingly, are a byproduct of a different manufacturing operation. We set up sawmills and take 
+  FIRST [Guest] It’s like you can go from zero to hero, king of the cul-de-sac. You could be terrible at cooking, but when you get a Traeger, not only do you become great at creating this delicious wood-fired food, you also love the pro
+  LAST  [Guest] Ask me that question 12 months from now.
+  LAST  [Guest] I sure hope so.
+  LAST  [Guest] I enjoyed it. It was a ton of fun. Thanks.
+
+=== lead_decoder_rent-the-runway-ceo-jennifer-hyman-fashion-rental-decoder-podcast-interview (Jennifer Hyman, 7462 words, labels ['Guest', 'Nilay Patel'])
+  FIRST [Guest] Thanks for having me.
+  FIRST [Guest] The simple idea is that we rent clothes to women, and we do that in two ways. We started by renting designer clothing à la carte to women before special events. If a woman is going to a wedding or a holiday party, she ca
+  FIRST [Guest] We also offer a subscription to fashion, which has become the majority of our revenue. Users pay a monthly fee to receive access to a basically unlimited closet in the cloud of designer clothing, and they can wear that c
+  LAST  [Guest] We have this challenge that renting clothes is amazing — you are getting $40,000 worth of clothes per year, which is incredible and magical — but it also is a lot of work. You have to receive the clothes, return the clot
+  LAST  [Guest] On the brand side, it is going to be about fostering an even better discovery platform for them, to ensure we are helping them acquire new customers earlier in the journey and becoming a massive partner around customer a
+  LAST  [Guest] Well, thank you so much and thanks for the thoughtful questions. I really appreciate it.
+
+=== lead_decoder_advertising-wieden-kennedy-ceo-neal-arthur-interview-decoder (Neal Arthur, 6013 words, labels ['Guest', 'Nilay Patel'])
+  FIRST [Guest] Thanks, Nilay. It’s awesome to be here.
+  FIRST [Guest] In some ways — and this is semi-controversial — it is not that dissimilar to Mad Men, in the sense that people sit around in a room and talk about ideas that can capture the collective imagination of people. It’s similar
+  FIRST [Guest] In 1960s advertising, I might have three months to figure out a TV spot that goes on the air for brand X. Now you have social posts, you have down-funnel direct marketing and advertising, you have a million things that n
+  LAST  [Guest] We just spend a ton of time thinking about all the different ways that creativity can manifest itself differently. I think that the canvas has gotten broader. How do you do interesting stuff? What is interesting to us is
+  LAST  [Guest] People are dominating social media, and brands need to act and feel more like people. They need to be able to take more risk and be able to do things that feel more genuinely interesting, to take more of the edges off of
+  LAST  [Guest] This was really great. Thank you.
+
+=== lead_decoder_volvo-ceo-interview-electric-cars-apple-carplay-google-android-auto-decoder (Jim Rowan, 8325 words, labels ['Guest', 'Nilay Patel'])
+  FIRST [Guest] Thank you.
+  FIRST [Guest] Yeah, for sure. Lots of things [are] going on at the same time. On one side, you have this huge transformation in terms of the technical transformation, but at the same time, you have a massive transformation on the comm
+  FIRST [Guest] You know, the attraction for me, I’m an engineer, and the amount of technology that’s been poured into the industry simultaneously, it just makes for a really appealing place to be right now, just simply as an engineer a
+  LAST  [Guest] I think what you’ll see is a younger demographic want a smaller car. They don’t have kids. They don’t have dogs. They don’t have the same lifestyle needs of a big car. So the EX30, which we did, is still an SUV but it’s 
+  LAST  [Guest] So I think you’re going to see people who are in the city drive, certainly a younger demographic as well. It’s more affordable. It’s smaller. It suits a lifestyle. Then I think you’re going to see a lot more smaller SUVs
+  LAST  [Guest] You bet. Take care. Have a great day.
+
+=== lead_decoder_rivian-ceo-rj-scaringe-ev-electric-truck-r1-tesla-model-y-competition-decoder-in (RJ Scaringe, 8525 words, labels ['Guest', 'Nilay Patel'])
+  FIRST [Guest] Thanks, Nilay. Good to be with you here.
+  FIRST [Guest] We’ve taken the approach of really approaching the software and the electronics in the vehicle from a clean sheet and developing those systems entirely in-house. So, even in our Gen 1 vehicle, the computers that were use
+  FIRST [Guest] That platform is more than just the computers and the network architecture, of course. It’s also the software that sits on top of them, and it’s something that allows thousands of dollars in cost savings. It makes it far
+  LAST  [Guest] So, what we’re doing with this new platform is we’re launching R2 first, allowing some time to get that stable, and then launching R3. I will say this: The first R3 that we’re launching, it’s going to start with R3X, and
+  LAST  [Guest] Yeah, that’s news. We haven’t announced exactly when. But everyone at Rivian is highly incentivized because we all want so bad and to get the R3X in as soon as possible.
+  LAST  [Guest] Yeah, this was fun. Thanks so much.
+
+=== lead_decoder_philips-ceo-roy-jakobs-ai-healthcare-fda-cpap-recall-decoder-podcast-interview (Roy Jakobs, 8885 words, labels ['Guest', 'Nilay Patel'])
+  FIRST [Guest] Great to be here. Thank you for having me.
+  FIRST [Guest] Philips is a health technology company. At heart, it’s an innovation company. What we are good at is solving problems in the world based upon our deep technology insights and capabilities, and over the recent years, we l
+  FIRST [Guest] Healthcare is an area of major challenge, significant increase in demand. The amount of patients keeps growing, patients are getting more chronic diseases, and they also age longer. So, the world and every country has to
+  LAST  [Guest] There will be a line that will be growing in terms of what it is that you can do yourself to actually make sure you keep healthy. The moment you start to go into diagnosis, there’s very quickly the point that you need to
+  LAST  [Guest] But that kind of line where we can propel people to actually take more proactive care of their health, I think, is a very important one to make sure we have a sustainable healthcare system for the future.
+  LAST  [Guest] Thank you for having me.
+
+=== lead_decoder_dow-jones-ceo-almar-latour-wsj-interview-ai-journalism (Almar Latour, 6246 words, labels ['Guest', 'Nilay Patel'])
+  FIRST [Guest] Great to be here. Thank you.
+  FIRST [Guest] First, this is a newsroom decision, so this is squarely in the terrain of [editor-in-chief] Emma Tucker, who’s a new editor, relatively speaking. She’s in year two, moving into year three. Emma was hired with a remit of 
+  FIRST [Guest] Her consistent message, and this is one that I subscribe to, is that distinctive journalism is what makes the difference. It’s about knowing the interesting story, the story behind the story, and to have exclusive journa
+  LAST  [Guest] I think the industry should shoulder a lot of this together in a loosely formed coalition or through solidarity. I’m focused on Dow Jones’ success, but I certainly share our findings with colleagues all the time, and the
+  LAST  [Guest] Well, it’s tomorrow’s news, so I want you to tune in. Definitely come to The Wall Street Journal every day. For us, you’ll see us focus on international rebalancing. We’re rebalancing our portfolio to make sure that we a
+  LAST  [Guest] Thank you so much for having me.
+
+=== lead_decoder_sharkninja-ceo-mark-barrocas-interview-flexflame-grill-home-appliance (Mark Barrocas, 9270 words, labels ['Guest', 'Nilay Patel'])
+  FIRST [Guest] Thanks so much for having me.
+  FIRST [Guest] Great, really happy to be here.
+  FIRST [Guest] As you said, the business behind these two great brands is SharkNinja. People know the Shark brand. We built Shark into an over $3 billion [a year] global business. We have the Ninja brand, which is over a $3 billion [a 
+  LAST  [Guest] On the Ninja side, I’m really excited about what we’re doing in the kitchen to bring things to consumers that make their homes and lives better. I think what we’re doing with the Luxe Café is incredible. The consumer can
+  LAST  [Guest] Look forward to it. Maybe fan season.
+  LAST  [Guest] Great. Thanks so much.
+
+=== lead_decoder_matt-strauss-nbc-univerisal-versant-comcast-peacock-streaming-tv (Matt Strauss, 7746 words, labels ['Guest', 'Nilay Patel'])
+  FIRST [Guest] Thank you so much, Nilay. It’s great to be back.
+  FIRST [Guest] NBCUniversal Media Group is comprised of certain services within NBC. It’s the broadcast network, it’s Bravo, it’s Peacock, it’s NBC Sports. We also have NBC News and Telemundo. One of the things that we recognized, espe
+  FIRST [Guest] But actually, Peacock was also finding new audiences, like cord cutters or people who maybe didn’t grow up watching NBC or some of our cable networks. So, Peacock’s also been really strategic in reaching and driving peop
+  LAST  [Guest] I think what’s next for NBCUniversal Media Group is, as we talked about, we will likely be a separate company as part of the new NBC this time next year.
+  LAST  [Guest] I will definitely come back. I’m really looking forward to it. I think the other piece, as you know, is that we had our Q3 earnings last week. We talked a lot about Peacock and how we had a very different strategy with P
+  LAST  [Guest] Thank you so much.
+
+=== lead_decoder_riaa-mitch-glazier-napster-ai-labels-music (Mitch Glazier, 7285 words, labels ['Guest', 'Nilay Patel'])
+  FIRST [Guest] Thank you. Thank you, Nilay. I’m excited to be here.
+  FIRST [Guest] Good. Well then, I’m no longer sorry for the policies that we forced your school to implement because it made you a copyright lawyer. So the world benefited at the end of the day. It had some silver linings to it.
+  FIRST [Guest] When I first started at the RIAA, Napster was obviously the big issue. Nobody had seen anything like it before. The last technological change had really been CDs. I mean, it had been a long time, a much more gradual chan
+  LAST  [Guest] Me too. I mean, honestly, this has been awesome. You freaked me out a little bit because you... It’s so great to see, though, because the stuff that you’re focused on is exactly what we are trying to grapple with every s
+  LAST  [Guest] I agree with you that we’re ahead of the game and that we are the future. We’re sort of living it. And the lessons that we learned from the music industry, we can apply to a lot of other things. So this has been awesome.
+  LAST  [Guest] You got it. Take care.
+
+=== lead_decoder_ford-ceo-jim-farley-interview-ev-cars-china-trump-tariffs-carplay (Jim Farley, 6383 words, labels ['Guest', 'Nilay Patel'])
+  FIRST [Guest] Great to be here with you, Joanna.
+  FIRST [Guest] I see.
+  FIRST [Guest] Thank you.
+  LAST  [Guest] I don’t think you’re driving a dinosaur either. I think you’re driving a fantastic automobile. I love my Mach-E. Frankly, we’re really proud to have you as the owner, and thank you for being on the podcast. I always enjo
+  LAST  [Guest] Oh good.
+  LAST  [Guest] We are. That you for the time, Joanna. All the best to you.
+
+=== lead_decoder_lexisnexis-ceo-sean-fitzpatick-ai-lawyer-legal-chatgpt-interview (Sean Fitzpatrick, 4972 words, labels ['Guest', 'Nilay Patel'])
+  FIRST [Guest] Thank you. Great to be here.
+  FIRST [Guest] Congratulations!
+  FIRST [Guest] LexisNexis is an AI-powered provider of information, analytics, and drafting solutions for lawyers that work in law firms, corporations, and government entities.
+  LAST  [Guest] Our vision remains the same, which is that we want to help attorneys. We want to provide them with a personalized, AI-powered product that understands their practice area, their jurisdiction. It has access to our authori
+  LAST  [Guest] We will continue to take that latest available technology, show it to our customers, and have them help us understand how we can use that technology to serve them in more modern and relevant ways. That’s really what’s go
+  LAST  [Guest] Thank you so much. I really enjoyed our time today. Take care.
+
+=== lead_decoder_experian-ceo-alex-lintner-credit-scores-ai-privacy-interview (Alex Lintner, 7471 words, labels ['Guest', 'Nilay Patel'])
+  FIRST [Guest] Thank you, Nilay, for having me.
+  FIRST [Guest] Experian is a global data and technology company. We help consumers and businesses to make financial decisions and protect their data and identities. On the B2B [business-to-business] side, we have four verticals: financ
+  FIRST [Guest] My favorite example is they’re getting their first mortgage, which is a hard thing to do in America, but a major wealth builder for Americans. We give them access to comparing financial products so they can lower their b
+  LAST  [Guest] I don’t want to make any political statements, but that is... Unfortunately, I would say you’re correct with that. We try to have our own compass of what’s right and what’s wrong, and we try to empower consumers. So opti
+  LAST  [Guest] So we allow you to lock your data away and we should make that easy. We should make that easy in whichever way you want to contact us, whether you want to do it online — which is economically better for us, it costs us l
+  LAST  [Guest] Nilay, thank you so much for the invite. It’s good to talk to you.
+
+=== lead_decoder_siemens-ceo-roland-busch-ai-automation-digital-twins-nato-tariffs (Roland Busch, 7073 words, labels ['Guest', 'Nilay Patel'])
+  FIRST [Guest] Thank you, Nilay. Nice to meet you.
+  FIRST [Guest] Indeed, it’s not that easy. We have come a long way. It’s been more than 170 years since the company was founded, and we made so many changes in our portfolio and in our company. Actually, when people talk about it, I sa
+  FIRST [Guest] And actually, it’s not that easy to describe. Siemens Healthineers has the task in its name. It’s about healthcare. Siemens Energy has the task in its name; it’s about energy. But Siemens is not that clear. So here is ho
+  LAST  [Guest] I think the next thing is that we are walking the talk. We talk about that we are building this industrial AI operating system, that we are using AI now for the next level to really not only validate, but also create, th
+  LAST  [Guest] I know. I know.
+  LAST  [Guest] Nilay, thank you.
+
+=== lead_decoder_weber-blackstone-ceo-roger-dahle-grilling-griddles-merger-outdoor-cooking (Roger Dahle, 7698 words, labels ['Guest', 'Nilay Patel'])
+  FIRST [Guest] Thank you. Good to be back.
+  FIRST [Guest] I didn’t see that coming when we talked a couple of years ago.
+  FIRST [Guest] So, it’s interesting. I have to go back to 2015. Blackstone was growing so fast that I needed to get a manufacturing partner that I could rely on and trust, and I knew a family from Taiwan that had facilities in mainland
+  LAST  [Guest] I like the product. I love delighting my end-user customers, coming up with innovative, cool ideas, and expanding beyond outdoor cooking. I have way too many ideas in my brain. That makes my board a little nervous at tim
+  LAST  [Guest] All right. Yeah. I enjoy your show, so I’d be happy to come back.
+  LAST  [Guest] That we will do for sure. Thank you so much.
+
+=== lead_decoder_digitas-ceo-amy-lanzi-cannes-ad-industry-marketing-ai-creators (Amy Lanzi, 5549 words, labels ['Guest', 'Nilay Patel'])
+  FIRST [Guest] Hi. Amy Lanzi, CEO of Digitas, part of Publicis Groupe.
+  FIRST [Guest] I know. We do. We have to do this more. We both live in New York. We should get together more IRL.
+  FIRST [Guest] Yes.
+  LAST  [Guest] People are lonely and isolated. The more you’re just in your doomscroll, it will be terrible. We need shared community. One of the things that’s really interesting and a bright spot about creators is creators show up and
+  LAST  [Guest] I think it’s people switching away. When brands stop putting media dollars there, and all of those things come together, you might realize, “Wow, they’re not buying what I’m selling and this is not going to work for me.”
+  LAST  [Guest] What’s next for Digitas? We are very much focused on marketing systems and how we are helping brands build out their growth engines so that it’s not just about your media needs, your creative needs, your CRM needs. It’s 
+
+=== lead_decoder_bose-ceo-lila-snyder-ai-wearables-licensing-headphones-audio (Lila Snyder, 6842 words, labels ['Guest', 'Nilay Patel'])
+  FIRST [Guest] Thank you so much.
+  FIRST [Guest] We are having a lot of fun in what I would describe as our second chapter of the transformation of Bose since I joined. In some ways, many things are the same. We’re still making amazing products for our customers. We’re
+  FIRST [Guest] For 60 years, it was all Bose, and we’re now a multi-brand company. So as you said, we’ve made a couple of acquisitions. One of those was the McIntosh brand, a legendary 75-year-old audiophile brand that we absolutely lo
+  LAST  [Guest] We’ve been sponsoring an event, the Chris Brickley Invitational, which is this amazing basketball event for high school basketball players. It is becoming the place to go if you’re an All-American type high school basket
+  LAST  [Guest] We also like this idea of up-and-coming creators who need support to launch their careers. At Bose, we say fiercely independent. There’s something so unique about our structure and the independence that we have. We kind 
+  LAST  [Guest] Thank you for having me back.
+
+=== lead_decoder_intuit-ceo-sasan-goodarzi-turbotax-irs-quickbooks-ai-software-decoder-interview (Sasan Goodarzi, 6093 words, labels ['Guest', 'Nilay Patel'])
+  FIRST [Guest] Thank you for having me.
+  FIRST [Guest] First of all, with our 40 years young, I’ve been with the company for half that time, and when I stepped into this role, the decision we made was to play a far more meaningful role in the lives of consumers and businesse
+  FIRST [Guest] But most importantly, we said, “Hey, we have to create experiences that, in essence, are done for customers, rather than creating workflows where people have to do the work to run their business, and manage their cash fl
+  LAST  [Guest] You have to think about the cohort of customers. There will always be customers that have a simple tax situation where free may be the right thing for them. There’s also a lot of customers that no matter what their tax s
+  LAST  [Guest] So they’ll always want to have an expert do their taxes for them. So we believe that over time we’ll still have a mix of free, we’ll have a mix of paying customers, but I think over time our largest growth will come from
+  LAST  [Guest] Yeah, absolutely. My pleasure. Great to see you. Talk to you soon.
+
+=== lead_decoder_bluesky-ceo-graber-federation-social-media-decoder-interview (Jay Graber, 8960 words, labels ['Guest', 'Nilay Patel'])
+  FIRST [Guest] Thanks for having me.
+  FIRST [Guest] Bluesky is an open social network. It’s open-source. It’s built on an open protocol, but it looks and works very much like Twitter. And so it’s a project that was actually originally founded by Twitter back in 2019. Jack
+  FIRST [Guest] Yes, Jack Dorsey.
+  LAST  [Guest] Yeah, I do, and I’ve accepted it to some extent, and I’ve also told people I am sort of the steward of this ecosystem right now and the creator of… let’s think of it as a city-state in an ecosystem we’re trying to build.
+  LAST  [Guest] Something we joke about on the app is that “posters madness” is a real thing that people can get on social media. We try to do some internal awareness on becoming audience captured by our own audience and stay aware of t
+  LAST  [Guest] Thank you.
+
+=== lead_decoder_zoom-ceo-ai-clones-digital-twins-videoconferencing-decoder-interview (Eric Yuan, 6177 words, labels ['Guest', 'Nilay Patel'])
+  FIRST [Guest] Thank you for having me. Appreciate it.
+  FIRST [Guest] I think, for now, we are embarking on a 2.0 journey. You are right on. Looking back at 1.0, it was more about building some applications; videoconferencing is one of them. Our slogan was “Work Happy.” Right now, [when] y
+  FIRST [Guest] You’re so right. That’s probably the same for almost every enterprise software-as-a-service company. Remember, they all offer a service, right? However, given the AI era, everyone is thinking about how to leverage AI mor
+  LAST  [Guest] I want the end user to realize that Zoom is a workplace collaboration platform. It’s more than just videoconferencing. That’s one thing. Another thing is the Zoom AI Companion is there, has great features, and is very ac
+  LAST  [Guest] Or maybe in person.
+  LAST  [Guest] Yes. Thank you, my friend. I really appreciate it.
+
+=== lead_decoder_substack-ceo-chris-best-interview-newsletter-subscription-model-journalism-decod (Chris Best, 7174 words, labels ['Guest', 'Nilay Patel'])
+  FIRST [Guest] I’m sort of a programmer and technologist. Before Substack, I was a co-founder of a company called Kik Messenger. We made a messenger that’s kind of like WhatsApp that went through a wild ride. After I left there, I was 
+  FIRST [Guest] And yet, everything we read is dictated by the economics of social media platforms that have gobbled up all of our attention in the first phase of internet adoption. And we also killed a lot of the business models for tr
+  FIRST [Guest] But also, “If you’re so smart, how could this even be different, right? What is the alternative to having our hyperaddictive Twitter feed determine everything we read?”
+  LAST  [Guest] And so, I don’t think that it’s necessarily the case that we, the platform, will be at odds with the creators. I think that’s true on YouTube because the creators are not how YouTube makes money. They’re not the customer
+  LAST  [Guest] Because Substack is readers who are paying for writers, and we’re taking a percentage of that, we are much more aligned with actual success. There are much fewer forces that are making us have business reasons to do nefa
+  LAST  [Guest] Check out the reader beta when it lands.
+
+=== lead_decoder_airbnb-pandemic-ceo-brian-chesky-interview-travel-decoder-podcast (Brian Chesky, 9585 words, labels ['Guest', 'Nilay Patel'])
+  FIRST [Guest] Thank you very much for having me today.
+  FIRST [Guest] It is kind of interesting. To take you back to right before the pandemic: I remember coming back from the holidays in early 2020, thinking — like probably most people in the world — that my life was going to go in a cert
+  FIRST [Guest] By March, our business started dropping precipitously and we lost 80 percent of our business in eight weeks. Losing that much business in eight weeks when you’re Airbnb’s size — it’s like driving an 18-wheeler at 80 mile
+  LAST  [Guest] People with kids aren’t going to be nomadic year-round because their kids have to go to school. I do think that schooling will primarily still be in person. I’m not an expert in education, but that seems inevitable. In t
+  LAST  [Guest] If people don’t have kids, many of those people will be significantly more mobile. You’re going to see a whole generation of people being nomadic, maybe even at a global level. To answer your question: I don’t think the 
+  LAST  [Guest] Thank you very much.
+
+=== lead_decoder_airbnb-ceo-brian-chesky-founder-mode-apple-steve-jobs-management-decoder-podcast (Brian Chesky, 10003 words, labels ['Guest', 'Nilay Patel'])
+  FIRST [Guest] Thank you for having me again.
+  FIRST [Guest] Oh, wow. This is really good company.
+  FIRST [Guest] It’s the first time I’ve been in the studio with you, so thank you for having me here.
+  LAST  [Guest] Satya [Nadella, Microsoft CEO] is more technical. I think that has afforded them more, but he mostly just got them back to Bill Gates’ primacy. I think Apple should go back to having a CEO that’s the chief product office
+  LAST  [Guest] I think Airbnb is the right job for me, and they definitely need somebody who has hardware experience.
+  LAST  [Guest] Thank you, Nilay. I love this.
+
+=== lead_decoder_airbnb-ceo-brian-chesky-services-redesign-app-future-travel (Brian Chesky, 10142 words, labels ['Guest', 'Nilay Patel'])
+  FIRST [Guest] I love being here.
+  FIRST [Guest] The story, just the short version, started 17 years ago when we hosted three guests that first weekend, and that really inspired the creation of this company. Something remarkable happened. These three strangers came int
+  FIRST [Guest] I started thinking to myself, I don’t believe the biggest asset in people’s lives is their home. It’s their time. There was a book written about Amazon called The Everything Store, but it probably should be parenthetical
+  LAST  [Guest] I think this is going to lead to a Cambrian explosion. My intuition is there’s going to be so many companies that are so powerful rising up and all of us that are big, we’re not as big as Apple, but we’re all like cars o
+  LAST  [Guest] I know. I just love these.
+  LAST  [Guest] Thank you so much for having me.
+
+=== lead_decoder_niantic-ceo-john-hanke-metaverse-pokemon-go-ar-vr-podcast-decoder-interview (John Hanke, 7794 words, labels ['Guest', 'Nilay Patel'])
+  FIRST [Guest] Thanks, Nilay. Great to be here.
+  FIRST [Guest] Niantic is a company that is building some really fun, innovative entertainment products: Pokémon Go, Pikmin Bloom, Ingress, and lots of others in development. Niantic is also building a platform so other people can buil
+  FIRST [Guest] I think it’s fair. Our overall goal is to turn the world into a game board — to turn the world itself into a more magical, fun place. Pokémon Go is a great example of that. It allows all of us who love this series to liv
+  LAST  [Guest] I do think there’s a high creepiness factor to having that sort of data in the ether. There’s potentially a high abuse factor. If you read cyberpunk — William Gibson, etc. — those writers imagine a future where such tech
+  LAST  [Guest] The next big project is Pikmin Bloom. Check it out if you haven’t. It will make your daily walk a lot more fun. We have a ton of cool games coming, so if you keep your eyes on Niantic, you will see some really awesome st
+  LAST  [Guest] I enjoyed it, Nilay. Thank you.
+
+=== lead_decoder_qualcomm-ceo-cristiano-amon-interview-decoder-podcast (Cristiano Amon, 6129 words, labels ['Guest', 'Nilay Patel'])
+  FIRST [Guest] Very happy to be here and good talking to you. I think it’s been over a year.
+  FIRST [Guest] Oh, very good. Thanks for the question. Nice to see you too.
+  FIRST [Guest] Look, here’s the situation: this is one of the biggest supply chain crises we have had in chips, but also it’s because of something else; chips are now going everywhere. The percentage of digital in the economy is signif
+  LAST  [Guest] It’s not a silly question at all. One of the incredible things that we announced: the new Snapdragon 8 Gen 1 now has the ability to mint and generate NFTs. We always believe in smartphone technology’s ability to enable t
+  LAST  [Guest] No, I haven’t had time to do it. I’ve been busy.
+  LAST  [Guest] I love doing it. Thank you for the opportunity.
+
+=== lead_decoder_career-karma-ceo-ruben-harris-interview-startup-tech-linkedin-decoder (Ruben Harris, 7126 words, labels ['Guest', 'Nilay Patel'])
+  FIRST [Guest] Yes, sir. Thank you, brother.
+  FIRST [Guest] Career Karma is the easiest way to find a job training program online. We serve blue-collar workers — usually ages 25 to 35 years old — who want to get a job in tech. They can be younger or older, but that tends to be th
+  FIRST [Guest] Before we started Career Karma, we had a podcast like this one; it was called Breaking Into Startups. We still have it. I used to work in radio: we’ve always been bullish on audio because most people that come from this 
+  LAST  [Guest] I can set that up. I’ll figure it out.
+  LAST  [Guest] On the ideal side of things, I think that’ll be the recorded live audio rooms. I think that’s going to be a really big deal. I think up until this point, you’ve only had students and schools hosting rooms, and some compa
+  LAST  [Guest] Thank you, brother.
+
+=== lead_decoder_arm-chips-chip-shortage-ceo-rene-haas-tech-intel-apple-decoder (Rene Haas, 6567 words, labels ['Guest', 'Nilay Patel'])
+  FIRST [Guest] Thank you very much, Nilay.
+  FIRST [Guest] I am definitely new. It’s been six months, but it’s been a very fast six months. I am not new to Arm; I have been with Arm for almost nine years now, but certainly, this is the latest new role for me.
+  FIRST [Guest] Arm is not a well-known company, as you said, and not well understood, but we like to think we’re extremely important. Starting off, we sit inside the semiconductor world in the semiconductor value chain. You can essenti
+  LAST  [Guest] Unfortunately, we are now in the part of the process where I can’t say much.
+  LAST  [Guest] We are going to keep investing in the areas that I mentioned. We think there is really strong growth there with some of the themes that we talked about earlier: those complex systems on packages and complex designs. We a
+  LAST  [Guest] That will be PTSD for me.
+
+=== lead_decoder_flexport-ceo-ryan-petersen-logistics-fired-dave-clark-return-decoder (Ryan Petersen, 9024 words, labels ['Guest', 'Nilay Patel'])
+  FIRST [Guest] Thanks for having me back.
+  FIRST [Guest] Man, that last part, the world needs to move containers around. There’s been a crazy volatility in the freight market, so it’s definitely interesting for companies out there to understand what is happening, what to expec
+  FIRST [Guest] Flexport’s a global logistics provider. So we make it easy for companies to ship anything anywhere, in any quantity really, any product, whether it’s a small parcel to multiple containers or hundreds of containers, thous
+  LAST  [Guest] I mean, it has to be the best use of machine learning in shipping. Maybe the best use of technology in shipping. And we just launched that in July of this year. So a huge potential, and you can do this at every single jo
+  LAST  [Guest] Alright, I’m happy to.
+  LAST  [Guest] My pleasure. Thanks for having me.
+
+=== lead_decoder_intuit-mailchimp-ceo-rania-succar-acquisition-email-marketing-ai-small-business- (Rania Succar, 7879 words, labels ['Guest', 'Nilay Patel'])
+  FIRST [Guest] Thank you for having me.
+  FIRST [Guest] I love that you talk about how Mailchimp has been around for a while and has this incredible storied history. It’s been a company that’s been around for 20 years; one of the earliest players in small business [software-a
+  FIRST [Guest] It’s more growth-oriented. The problem that small businesses face is a lot more complicated than that. We know that 50 percent of small businesses fail in the first five years. The number one reason they fail is they can
+  LAST  [Guest] Well, I’ll tell you, this is an incredibly exciting time and space. I’ve never seen the pace of innovation be faster than it is today. And it’s been pretty rapid in my time and technology. And so, what’s incredible with 
+  LAST  [Guest] It’s very much part of the vision we have for what’s possible.
+  LAST  [Guest] Thanks for the great discussion.
+
+=== lead_decoder_discord-ceo-gaming-chat-teens-safety-moderation-decoder-interview (Jason Citron, 6900 words, labels ['Guest', 'Nilay Patel'])
+  FIRST [Guest] Thanks for having me, Nilay.
+  FIRST [Guest] Now, I think Discord is a place where people talk and hang out with their friends online.
+  FIRST [Guest] We have always focused on Discord as a service and tool for consumers to come together and talk and hang out. And it is used in many different ways, to your point. A lot of companies use Discord almost as a new way to co
+  LAST  [Guest] Yes, we do. And we’ve actually… Okay, this is one of those things where I was about to say something, and if I say it, then our users are going to hold me to it.
+  LAST  [Guest] No. I’ll just say that I understand that there’s a lot of really important information in public Discord communities that people are worried about being stocked and locked in there. And we understand that. And we intend 
+  LAST  [Guest] Thanks for having me.
+
+=== lead_decoder_google-ceo-sundar-pichai-ai-search-gemini-future-of-the-internet-web-openai-deco (Sundar Pichai, 3831 words, labels ['Guest', 'Nilay Patel'])
+  FIRST [Guest] Nilay, good to be here.
+  FIRST [Guest] Wow, that’s not an easy question! I don’t think I’m the expert on it. I think language does encode a lot of intelligence, probably more than people thought. It explains the successes of large language models to a great e
+  FIRST [Guest] Yeah, it’s a great question. Part of the reason we made Gemini natively multimodal — and you’re beginning to see glimpses of it now but it hasn’t made its way fully into products yet — is so that with audio, video, text,
+  LAST  [Guest] Look, not everything is in Google’s control. I wish I could influence what the single toughest experience when I go to websites today as a user is — you have a lot of cookie dialogues to accept, etc. So I would argue the
+  LAST  [Guest] But what are the incentives we would like to create? I think, and this is a complex question, which is how do you reward originality, creativity, and independent voice at whatever scale at which you’re able to and give a
+  LAST  [Guest] Thanks, Nilay. I greatly enjoyed it.
+
+=== lead_decoder_google-ceo-sundar-pichai-interview-ai-search-web-future (Sundar Pichai, 4703 words, labels ['Guest', 'Nilay Patel'])
+  FIRST [Guest] Nilay, good to be back. Feels like a nice tradition post-I/O to be talking to you. So good to be back.
+  FIRST [Guest] I think it comes from the depth and breadth of the AI frontier we are pushing in a more fundamental and foundational way. We spoke a lot about this theme called research becomes reality, but it is… We’ve always felt we a
+  FIRST [Guest] Yeah, you are right. Each of these platform shifts changes many things on the I/O front. Nothing to do with Google I/O, just I/O in the traditional computer science sense. You could feel it. Yesterday, when I watched the
+  LAST  [Guest] So that aha moment of robotics, I think, when it happens, that’s going to be the next big thing we will all grapple with. Today they’re all online and you’re doing things with it, but on one hand… Today, I think of Waymo
+  LAST  [Guest] [Laughs] We’ll give it a shot.
+  LAST  [Guest] All right. Thanks, Nilay. I appreciate it.
+
+=== lead_decoder_canva-ceo-melanie-perkins-design-ai-adobe-competition-decoder-podcast-interview (Melanie Perkins, 7004 words, labels ['Guest', 'Nilay Patel'])
+  FIRST [Guest] Thank you so much for having me. Excited to be here.
+  FIRST [Guest] Yeah, we had our 10th year since launch last year.
+  FIRST [Guest] Canva is an online design platform. Many years ago, I was at university teaching design, and it was really complicated and hard. I thought it was ridiculous that people had to spend so much time learning the very basics 
+  LAST  [Guest] Our first decade was about empowering every person. We’re extraordinarily excited about being able to empower every organization over this decade to continue to make strides toward our mission of empowering the world to 
+  LAST  [Guest] [Laughs] Oh dear.
+  LAST  [Guest] Thank you so much. Really appreciate it.
+
+=== lead_decoder_booking-ceo-glenn-fogel-priceline-kayak-travel-ai-chatbots-decoder-podcast-inter (Glenn Fogel, 9327 words, labels ['Guest', 'Nilay Patel'])
+  FIRST [Guest] Thanks for having me.
+  FIRST [Guest] It can be confusing, especially depending on where you live. If you live in the US, you may know, I hope you know Booking.com, but you may know Kayak better, or you may know OpenTable, or you may know Priceline. And if y
+  FIRST [Guest] Booking.com is probably about 90 percent, approximately, rounding off of the total amount of profits coming out of Booking, and people are surprised. They say, “Wait a minute, you mean OpenTable, Priceline, Kayak, altoge
+  LAST  [Guest] Well, what’s next is remembering these truisms: people will always want to travel. One of the first things people do when they go from poverty to lower middle class is take a trip. People will always want to see new plac
+  LAST  [Guest] The question is, how will we come up with what the fair way is so that we can best decide on how we handle all the different stakeholders in travel? Because it’s not just the suppliers, it’s not just the travelers, and n
+  LAST  [Guest] Thank you so much for having me.
+
+=== lead_decoder_replika-ceo-eugenia-kuyda-ai-companion-chatbots-dating-friendship-decoder-podcas (Eugenia Kuyda, 7921 words, labels ['Guest', 'Nilay Patel'])
+  FIRST [Guest] Thank you so much for inviting me.
+  FIRST [Guest] Replika is an AI friend. You can create and talk to it anytime you need to talk to someone. It’s there for you. It’s there to bring a little positivity to your life to talk about anything that’s on your mind.
+  FIRST [Guest] It’s an app for iOS and Android. You can also use Replika on your desktop computer, and we have an AVR application for the Meta Quest.
+  LAST  [Guest] We’re doing a really big product relaunch by the end of the year. Internally, we’re calling it Replika 2.0. We’re really changing the look and feel of the app and the capabilities. We’re moving to very realistic avatars,
+  LAST  [Guest] There will be all sorts of amazing activities, like the ones I mentioned in this conversation, being able to do stuff together, being a lot more ingrained in your life, knowing about your life in a very different way tha
+  LAST  [Guest] Thank you so much. That was a great conversation. Thanks for all your questions.
+
+=== lead_decoder_microsoft-ai-ceo-mustafa-suleyman-google-deepmind-openai-inflection-agi-decoder- (Mustafa Suleyman, 7444 words, labels ['Guest', 'Nilay Patel'])
+  FIRST [Guest] Great to be with you.
+  FIRST [Guest] What does current hardware mean?
+  FIRST [Guest] I don’t think it can be done on [Nvidia] GB200s. I do think it is going to be plausible at some point in the next two to five generations. I don’t want to say I think it’s a high probability that it’s two years away, but
+  LAST  [Guest] I have. I played with all of them, yeah. And I’ve actually just come back from an extended trip to China where I visited all the big manufacturing companies, and got to know those guys. Very impressive what they’re doing
+  LAST  [Guest] Not anytime soon, but I think we are a huge company. We’re keeping an open mind about lots of things and we will see how things go.
+  LAST  [Guest] This has been a lot of fun. Thanks, Nilay. I really appreciate it. Talk to you soon.
+
+=== lead_decoder_aws-ceo-matt-garman-ai-chips-anthropic-cloud-computing-trainium-decoder-podcast- (Matt Garman, 9234 words, labels ['Guest', 'Nilay Patel'])
+  FIRST [Guest] Thanks for having me.
+  FIRST [Guest] I’m ready for it. Shoot, fire away. I’m happy to go wherever you want.
+  FIRST [Guest] Great. Fire away.
+  LAST  [Guest] That’s a good question. I don’t know if there was any one product that I got excited about. The first product that I ever used that I said, “Hey, I think this is real,” is just like everybody else. I think ChatGPT was ju
+  LAST  [Guest] Now it’s hard because I use thousands of them and I think all of them are really cool. And I think there are a lot of startups from people that are building AI products. People who are making new proteins — which is incr
+  LAST  [Guest] Great. Thanks for having me.
+
+=== lead_decoder_uipath-ceo-daniel-dines-interview-ai-agents-rpa (Daniel Dines, 4775 words, labels ['Guest', 'Nilay Patel'])
+  FIRST [Guest] Thank you so much for having me, Nilay.
+  FIRST [Guest] Well, roller coaster is a good word. Sometimes people exaggerate with it, but in our case, it’s really what happened. Why? Look, I was always trying to do what’s best for this company. This company is, in a way, my baby.
+  FIRST [Guest] In 2023, I had my own time for reflection, especially after I moved a lot of my responsibilities to Rob. I spent that summer in reflection mode, honestly, with a bit of soul searching around “what do I want?” I would say
+  LAST  [Guest] I personally write my emails because everybody in the company and clients knows my own tone and my broken English. So I cannot use LLMs. But yes, I’ve seen many instances where it looks like LLMs are talking to each othe
+  LAST  [Guest] I think to a certain extent we want to achieve that with our product. We want to facilitate agents talking to each other, but in a more controlled environment.
+  LAST  [Guest] Thank you so much.
+
+=== lead_decoder_robinhood-ceo-vlad-tenev (Vlad Tenev, 7113 words, labels ['Guest', 'Nilay Patel'])
+  FIRST [Guest] Thanks for having me, Nilay.
+  FIRST [Guest] Yeah. I’ll try to be brief.
+  FIRST [Guest] Yeah, I think we technically started as co-CEOs as well, although in the early stages things are always a little bit murky. And then what happened was in the early days of the company, roles don’t really matter because y
+  LAST  [Guest] Well, probably not for a small amount, but if you think about it people already get iPhones delivered, and an iPhone is an expensive item — $1,000, give or take. It’s a small, expensive item, and a high-ticket charge. My
+  LAST  [Guest] I think if you wanted to get a quarter million dollars delivered, you would need an armored truck, and we’d like to facilitate that as well. But for your typical ATM-like transaction, the idea is that that would be a sma
+  LAST  [Guest] Thanks so much for the time.
+
+=== lead_decoder_taskrabbit-ceo-ania-smith-labor-gig-economy-work-ai-automation (Ania Smith, 6786 words, labels ['Guest', 'Nilay Patel'])
+  FIRST [Guest] Thank you for having me. Excited to be here.
+  FIRST [Guest] So it’s pretty similar to what it has been. We connect people who need help around the home with a vast network of highly skilled and reliable Taskers who can help you with cleaning, mounting your TV, assembling your fur
+  FIRST [Guest] Today it is, and that’s really our focus. It is our vision to become the number one marketplace for home services specifically. There’s a lot of things to get done around the home, everything from putting down mulch and 
+  LAST  [Guest] The other thing that’s really big is the continued evolution of how we match a client and a Tasker. The way you may see that as a client or a Tasker on our apps is just a more seamless way to know that you’re getting the
+  LAST  [Guest] If you love doing it, you should absolutely be doing it. You live in a neighborhood where I think there’s a lot of people mounting TVs.
+  LAST  [Guest] Thanks so much. I really enjoyed our conversation.
+
+=== lead_decoder_hinge-ceo-justin-mcleod-dating-app-ai-relationships-tinder (Justin McLeod, 6964 words, labels ['Guest', 'Nilay Patel'])
+  FIRST [Guest] Thanks for having me.
+  FIRST [Guest] Great. Excited to hear those.
+  FIRST [Guest] Over a decade ago.
+  LAST  [Guest] It really is the evolution of the product. I think that the shift to AI is going to be bigger than the shift to mobile for the industry. If you think about the big picture of what mobile did, it just made the process mor
+  LAST  [Guest] We’re moving much closer to a world of really deep understanding of compatibility. Being able to zero in on the right person very quickly. It’s going to be a very transformative experience that I think is going to very m
+  LAST  [Guest] Great. Thank you.
+
+=== lead_decoder_perplexity-ceo-decoder-aravind-srinivas-comet-browser-ai-search (Aravind Srinivas, 5939 words, labels ['Guest', 'Nilay Patel'])
+  FIRST [Guest] Sure. What is an AI agent? Let’s start from there. A rough description of what people want out of an AI agent is something that can actually go and do stuff for you. It’s very vague, obviously, just like how an AI chatbo
+  FIRST [Guest] So you need logged in versions of your third-party apps. You need to access your data from those third-party apps, but do it in a way where it doesn’t actually constantly ask you to auth again and again. It doesn’t actua
+  FIRST [Guest] So you want this one interface that the agent and the human can both operate in the same manner: their logins are actually seamless, client-side data is easy to use, and controlling it is pretty natural, and nothing’s go
+  LAST  [Guest] But I don’t think it makes sense to IPO before hitting $1 billion in revenue and some profitability along the way. So that’s definitely something we want to get to in the next four or three years. But I don’t want to stu
+  LAST  [Guest] I hope it becomes the one tool you think of when you want to actually get anything done. And it has a lot of deep connection to you because it synchronizes with all your context and proactively thinks on your behalf and 
+  LAST  [Guest] Thank you.
+
+=== lead_decoder_robin-ai-ceo-richard-robinson-chatgpt-ai-lawyer-legal-interview (Richard Robinson, 5128 words, labels ['Guest', 'Nilay Patel'])
+  FIRST [Guest] Thanks for having me. I really appreciate it. It’s great to be here. I’m a big listener of the show.
+  FIRST [Guest] Well, we’re building an AI lawyer, and we’re starting by helping solve problems for businesses. Our goal is to essentially help businesses grow because one of the biggest impediments to business growth is not revenue, an
+  FIRST [Guest] We’ve built a system that helps a business understand all of the laws and regulations that apply to them, and also all the commitments that they’ve made, their rights, their obligations, and their policies. We use AI to 
+  LAST  [Guest] I do have to think about it, but if you do it enough, it does become second nature. I would say that whenever I’m speaking to someone like you, who in these types of settings, I think a lot more. The pressure’s on and yo
+  LAST  [Guest] Yes. I know exactly what you mean.
+  LAST  [Guest] Thank you very, very much for having me.
+
+=== lead_decoder_anysphere-ceo-michael-truell-cursor-ai-automate-programming-interview (Michael Truell, 7246 words, labels ['Guest', 'Nilay Patel'])
+  FIRST [Guest] Our intention with Cursor is to have it be the best way to build software and, specifically, the best way to code with AI. For people who are nontechnical, I think the best way to think about Cursor, as it exists today, 
+  FIRST [Guest] There’s two different ways Cursor does this right now. One is that as Cursor watches you do your work, it tries to predict the next set of things you’re going to do within Cursor. So this is the autocomplete form factor,
+  FIRST [Guest] The other way people work with Cursor is by increasingly delegating to it, as if they’re working with a pair programmer, another human. They’re handing off small tasks to Cursor and having Cursor tend to them.
+  LAST  [Guest] I think that the vision of you entirely building software by just typing into a chat box is powerful. I think that that’s a really simple UI. You can get very far with that, but I don’t think it can be the end state. You
+  LAST  [Guest] You also need to be able to point at parts of the logic and understand exactly how the software works and be able to edit something very, very fine-grained. That requires rethinking new UIs for these things, and the UI f
+  LAST  [Guest] Thank you for having me.
+
+=== lead_decoder_notion-ceo-ivan-zhao-productivity-software-design-ai-interview (Ivan Zhao, 5534 words, labels ['Guest', 'Nilay Patel'])
+  FIRST [Guest] Thanks for having me.
+  FIRST [Guest] Well, we make all-in-one productivity software. People use Notion for all kinds of things, from taking notes, collaborating on projects, managing documents, managing their knowledge base, and, most recently, we launched 
+  FIRST [Guest] Perfect.
+  LAST  [Guest] I think, to go back to what we just talked about, that the nature of software is changing. It’s changing and evolving from just a set of tools to this organic matter, to a tool that can do some work for you, right? The h
+  LAST  [Guest] Because the nature of that software is changing, what we care about allows you to create AI teammates to help you take some of the most repetitive knowledge work you don’t like to do. If we can realize that, there are a 
+  LAST  [Guest] Thank you for having me.
+
+=== lead_decoder_atlassian-ceo-mike-cannon-brookes-saaspocalypse-ai-enterprise-software-trello-ji (Mike Cannon-Brookes, 10201 words, labels ['Guest', 'Nilay Patel'])
+  FIRST [Guest] Thanks for having me, man.
+  FIRST [Guest] Yes.
+  FIRST [Guest] It’s tonight. It’s a great day here. It looks beautiful. It looks like it’s going to be an amazing day.
+  LAST  [Guest] That’s consistent, but it’s not going to be necessarily knowable that I’m using AI. It’s just going to be an amazing product experience like Dia that says, “Here are the three things you got to do today.” And it gets it 
+  LAST  [Guest] We have a massive set of announcements in, I’m scared to say, a bit over a week, 10 days. We have a biannual conference, our Team 26 EU in Amsterdam in 10 days’ time, announcements in every collection. You will no doubt 
+  LAST  [Guest] Thank you for having me. Thanks, man.
+
+=== lead_decoder_zocdoc-ceo-oliver-kharraz-ai-medical-healthcare-doctors (Oliver Kharraz, 6587 words, labels ['Guest', 'Nilay Patel'])
+  FIRST [Guest] Good to be here. Thanks.
+  FIRST [Guest] Zocdoc is really a platform that connects patients and doctors wherever they are. Obviously, as you point out, the marketplace and the app are really well-known, where people can just do that self-directed. But we are ma
+  FIRST [Guest] We have a partnership with some health insurance companies, like Blue Shield of California, for example. When you go to their website, you can get access to care. We help veterans get care. We have other services that ar
+  LAST  [Guest] If I knew that, I could make a lot more money on the stock market than sitting here. I think there’s always a risk. I think it’s a big bet, and as bets go, they can go in two directions. I think this is also one of those
+  LAST  [Guest] I think in either scenario, AI is a useful technology that will endure. Whether we’re paying the right prices for certain assets right now, who am I to judge?
+  LAST  [Guest] Nilay, thank you.
+
+=== lead_decoder_odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation (Oliver Cameron, 5780 words, labels ['Guest', 'Nilay Patel'])
+  FIRST [Guest] It’s great to see you.
+  FIRST [Guest] Let’s begin.
+  FIRST [Guest] When are the robots going to take all of our jobs? Hard to put a timeline. I come from driverless cars.
+  LAST  [Guest] I think the true test of this is a humanoid in the home. It’s trust, it’s intelligence, all these things. In less than a year, you’ll have people in pockets of the country with a humanoid in their house, unloading dishwa
+  LAST  [Guest] Please do.
+  LAST  [Guest] Thank you so much.
+
+=== lead_decoder_cloudflare-matthew-prince-internet-free-speech-8chan-ukraine-aristotle-decoder-i (Matthew Prince, 10187 words, labels ['Guest', 'Nilay Patel'])
+  FIRST [Guest] Thank you so much for having me.
+  FIRST [Guest] At the absolute simplest level, Cloudflare is a service that makes the internet faster and protects it from bad guys. How we do that is we run today one of the world’s largest networks. Our customers are anyone who’s try
+  FIRST [Guest] Today, we operate that network in over 300 cities worldwide, in over 120 countries, and we’re within milliseconds of the vast majority of the users on Earth. And when we’re doing our job right, you don’t even know that w
+  LAST  [Guest] We’ve done that for a long time now. We’ve done that for 13, 14 years. Over that time, I think we’ve built a lot of trust with the investing community. If you look at, even as a public company, who our top 10 shareholder
+  LAST  [Guest] I’m not saying it won’t come at some point, but I think both a combination of doing what we say and saying what we do, being incredibly consistent, really focusing on long-term value creation for every one of the stakeho
+  LAST  [Guest] Thanks for having me.
+
+=== lead_decoder_stack-overflow-ceo-ai-coding-chatgpt-code-red-interview (Prashanth Chandrasekar, 7163 words, labels ['Guest', 'Nilay Patel'])
+  FIRST [Guest] Wonderful to see you again. It’s been a hot minute. It has been three years since the last time we spoke, so it’s great to see you again.
+  FIRST [Guest] [Laughs] That was an interestingly timed interview, right before the world changed.
+  FIRST [Guest] It was definitely a very, very surprising moment. It wasn’t an unexpected moment in many ways because here came this technology that obviously some people knew about but not in a way that captured everybody’s imagination
+  LAST  [Guest] Our biggest focus will be making sure that we build this enterprise knowledge intelligence layer for companies to truly use AI agents in a trustworthy way. We are very, very excited about our Stack Internal product on th
+  LAST  [Guest] There are going to be so many avenues and new entry points, like our AI Assist, our subjective content, chat, and other things that people hopefully find useful as things change around them very rapidly. They can be part
+  LAST  [Guest] Thank you, Nilay. I appreciate it.
+
+=== lead_decoder_docusign-ceo-allan-thygesen-ai-contracts-e-signature-interview (Allan Thygesen, 7088 words, labels ['Guest', 'Nilay Patel'])
+  FIRST [Guest] Thank you, Nilay. Good to be here.
+  FIRST [Guest] This morning.
+  FIRST [Guest] I signed an agreement for our procurement team, but yesterday I signed your appearance release form.
+  LAST  [Guest] [Laughs] Hopefully we’re providing more value than that.
+  LAST  [Guest] I don’t think our mobile experience is good enough. I would expect that everything should automatically flow. We should predict the next steps. It all works. Obviously millions of people sign with Docusign daily and ofte
+  LAST  [Guest] Thank you, Nilay. I really appreciate you having me.
+
+=== lead_decoder_cisco-ceo-chuck-robbins-data-centers-space-ai-elon-musk-interview (Chuck Robbins, 5584 words, labels ['Guest', 'Nilay Patel'])
+  FIRST [Guest] It’s great to be here. Thank you.
+  FIRST [Guest] Absolutely.
+  FIRST [Guest] And we will.
+  LAST  [Guest] It’s hard to predict what’s going to happen. As I said earlier, we had a high degree of luck with the optics and silicon investments that we made. We had some smart people who were suggesting that we make them, but they’
+  LAST  [Guest] For the next three to five years, we’re going to be spending every ounce of our energy on secure connectivity in this agentic era. But I mean, I don’t know what we’ll need to do three years from now because things are ch
+  LAST  [Guest] Thanks, man.
+
+=== lead_decoder_skydio-ceo-adam-bry-autonmous-drones-china-red-lines-military (Adam Bry, 9107 words, labels ['Guest', 'Nilay Patel'])
+  FIRST [Guest] I’m very excited to be here with you.
+  FIRST [Guest] We are the largest US drone manufacturer. We make drones that are essentially flying sensor platforms. We started in 2014, and at this point, we serve what we think of as the critical industries our civilization depends 
+  FIRST [Guest] The common thread between all of our customers is that they have hardcore, oftentimes high-risk physical operations, where putting sensors in the right place at the right time to get better information can fundamentally 
+  LAST  [Guest] I actually think some of the biggest value we can provide to our defense customers, especially in our space, is by being incredibly successful in civilian markets so that when they go head-to-head against adversaries usi
+  LAST  [Guest] This is probably the hardest question to end on because I would love to do it. I think we could do it, but we’re still so early in these markets with massive potential, and there’s still so much left to build. I can’t ju
+  LAST  [Guest] All right. Thank you. This was great.
+
+=== lead_decoder_gofundme-ceo-tim-cadogan-fundraising-healthcare-medical-expenses (Tim Cadogan, 7796 words, labels ['Guest', 'Nilay Patel'])
+  FIRST [Guest] Hey, thank you very much for having me, Nilay.
+  FIRST [Guest] Well, yes, there’s a lot in there. So I started on March the 2nd, 2020, which was about a week before it became very clear in the US that the pandemic was going to have major implications, but it was already becoming cle
+  FIRST [Guest] We operate in 20 countries, and we did back then. For instance, Italy is an important country for us, and that was probably the first European country that experienced a big impact. So it was just becoming evident; in fa
+  LAST  [Guest] We are focused very heavily on evolving the coach. Just to give you a sense, very quickly, it’s helped people be more successful. We thought it would help raise about $125 million more this year, but it’s on track to dou
+  LAST  [Guest] It’s making people feel better. Two-thirds of the folks who are using it feel less stressed, more confident, and critically less alone. So from a consumer point of view, we are leaning very heavily into that. And we hope
+  LAST  [Guest] I would love to. Great conversation. Good, really searching questions. Thank you for that.
+
+=== lead_decoder_trump-tariffs-iphone-altana-ceo-evan-smith-interview (Evan Smith, 6371 words, labels ['Guest', 'Nilay Patel'])
+  FIRST [Guest] Thank you for having me.
+  FIRST [Guest] The premise was that the side effects and the unintended consequences of globalization since World War II were creating its demise. That breaks down into a few dimensions, principally around geopolitics. So it’s the US a
+  FIRST [Guest] The third one was around the destabilization of the middle class of the West. So if you have a rapid sort of outsourcing and a collapse of manufacturing, then the point of view was you’re going to have a populist respons
+  LAST  [Guest] I want to know more about your law school thesis. I think China’s doing the same thing with open source and AI that they did with open source back then. But anyway, maybe that’s for another one.
+  LAST  [Guest] All right, I’m going to be a regular.
+  LAST  [Guest] Thanks for having me.
+
+=== lead_decoder_hasbro-toys-games-magic-exodus-ai-tariffs (Chris Cocks, 8464 words, labels ['Guest', 'Nilay Patel'])
+  FIRST [Guest] Thanks for having me!
+  FIRST [Guest] If we talked about it at all, we talked about it too much.
+  FIRST [Guest] Yeah, I’d say, largely, that form of the technology came to nothing. Collectibles have taken off. I’m sure there’s going to be a digital collectible, I’m just not quite sure we found the right version of it yet.
+  LAST  [Guest] I definitely think you have to be cognizant of it, and I think you have to make a business decision. You have to balance... Again, I tend to focus more on the art than the artist, but obviously, you have to think about b
+  LAST  [Guest] Oh gosh. Well, I think you’re going to see some cool aged-up properties or toys and collectibles from brands that you wouldn’t expect. We have a new Play-Doh line called Blooms, which takes the whole flower mystique and 
+  LAST  [Guest] Thanks so much for having me.
+
+=== lead_decoder_hank-green-sam-reich-dropout-collegehumor-game-changer (Sam Reich, 5043 words, labels ['Guest', 'Nilay Patel'])
+  FIRST [Guest] Thank you so much for having me, Hank. I’m flattered to be here.
+  FIRST [Guest] Sometimes, some people call me the founder of Dropout, which is actually not true.
+  FIRST [Guest] You beg to differ.
+  LAST  [Guest] [Laughs] But a sincere thank you for being both the friend and the inspiration that you are.
+  LAST  [Guest] [Laughs] I look forward to that day.
+  LAST  [Guest] Thank you, man.
