@@ -1,0 +1,195 @@
+corpus,doc_id,show,cls,speaker,roster,tokens
+leaders_ref,lead_cwt_blake-scholl,CWT,nontech,Blake Scholl,,6004
+leaders_ref,lead_cwt_chase-koch,CWT,nontech,Chase Koch,,8480
+guests_investor,cwt_cliff-asness,CWT,nontech,Cliff Asness,,12771
+guests_investor,cwt_david-rubenstein,CWT,nontech,David Rubenstein,,10678
+leaders_ref,lead_cwt_gaurav-kapadia,CWT,nontech,Gaurav Kapadia,,8322
+leaders_ref,lead_cwt_jeremy-grantham,CWT,nontech,Jeremy Grantham,,5360
+leaders_ref,lead_cwt_john-arnold,CWT,nontech,John Arnold,,8543
+leaders_ref,lead_cwt_marc-rowan,CWT,nontech,Marc Rowan,,8105
+leaders_ref,lead_cwt_noam-dworman,CWT,nontech,Noam Dworman,,8764
+leaders_ref,lead_cwt_noubar-afeyan,CWT,nontech,Noubar Afeyan,,7843
+guests_investor,cwt_ray-dalio,CWT,nontech,Ray Dalio,,7823
+leaders_ref,lead_cwt_stephen-jennings,CWT,nontech,Stephen Jennings,,7050
+guests_investor,cwt_balaji-srinivasan,CWT,tech,Balaji Srinivasan,,8492
+leaders_ref,lead_cwt_brendan-foody,CWT,tech,Brendan Foody,,8068
+guests_techceo,cwt_brian-armstrong,CWT,tech,Brian Armstrong,,8539
+leaders_ref,lead_cwt_chris-dixon,CWT,tech,Chris Dixon,,10337
+leaders_ref,lead_cwt_craig-newmark,CWT,tech,Craig Newmark,,5989
+guests_investor,cwt_daniel-gross,CWT,tech,Daniel Gross,,6125
+leaders_ref,lead_cwt_eric-schmidt,CWT,tech,Eric Schmidt,,8246
+leaders_ref,lead_cwt_jack-clark,CWT,tech,Jack Clark,,7887
+leaders_ref,lead_cwt_jimmy-wales,CWT,tech,Jimmy Wales,,9285
+guests_investor,cwt_michael-moritz,CWT,tech,Michael Moritz,,5308
+leaders_ref,lead_cwt_moxie-marlinspike,CWT,tech,Moxie Marlinspike,,4975
+guests_techceo,cwt_patrick-collison,CWT,tech,Patrick Collison,,3134
+guests_investor,cwt_paul-graham,CWT,tech,Paul Graham,,7607
+leaders_ref,lead_cwt_pierpaolo-barbieri,CWT,tech,Pierpaolo Barbieri,,8809
+leaders_ref,lead_cwt_reid-hoffman-2,CWT,tech,Reid Hoffman,,7662
+guests_investor,cwt_reid-hoffman,CWT,tech,Reid Hoffman,,8515
+leaders_ref,lead_cwt_vitalik-buterin,CWT,tech,Vitalik Buterin,,7040
+tech_leaders,altman_cwt061,CWT,tech,altman,altman,9826
+tech_leaders,altman_cwt259,CWT,tech,altman,altman,6677
+tech_leaders,andreessen_cwt152,CWT,tech,andreessen,andreessen,9952
+tech_leaders,andreessen_cwt206,CWT,tech,andreessen,andreessen,5279
+tech_leaders,thiel_cwt001,CWT,tech,thiel,thiel,9191
+tech_leaders,thiel_cwt210,CWT,tech,thiel,thiel,10140
+leaders_ref,lead_decoder_experian-ceo-alex-lintner-credit-scores-ai-privacy-interview,Decoder,nontech,Alex Lintner,,7735
+leaders_ref,lead_decoder_dow-jones-ceo-almar-latour-wsj-interview-ai-journalism,Decoder,nontech,Almar Latour,,6529
+leaders_ref,lead_decoder_digitas-ceo-amy-lanzi-cannes-ad-industry-marketing-ai-creators,Decoder,nontech,Amy Lanzi,,5776
+leaders_ref,lead_decoder_hasbro-toys-games-magic-exodus-ai-tariffs,Decoder,nontech,Chris Cocks,,8856
+leaders_ref,lead_decoder_jeep-ceo-decoder-wrangler-interview-electric-ev-car-grand-cherokee,Decoder,nontech,Christian Meunier,,8513
+leaders_ref,lead_decoder_beyond-meat-ceo-interview-ethan-brown-decoder-podcast,Decoder,nontech,Ethan Brown,,5642
+leaders_ref,lead_decoder_rent-the-runway-ceo-jennifer-hyman-fashion-rental-decoder-podcast-interview,Decoder,nontech,Jennifer Hyman,,7520
+leaders_ref,lead_decoder_traeger-smart-grills-decoder-company-culture-private-equity-ceo-andrus,Decoder,nontech,Jeremy Andrus,,7979
+leaders_ref,lead_decoder_ford-ceo-jim-farley-interview-ev-cars-china-trump-tariffs-carplay,Decoder,nontech,Jim Farley,,6719
+leaders_ref,lead_decoder_volvo-ceo-interview-electric-cars-apple-carplay-google-android-auto-decoder,Decoder,nontech,Jim Rowan,,8720
+leaders_ref,lead_decoder_bose-ceo-lila-snyder-ai-wearables-licensing-headphones-audio,Decoder,nontech,Lila Snyder,,7188
+leaders_ref,lead_decoder_sharkninja-ceo-mark-barrocas-interview-flexflame-grill-home-appliance,Decoder,nontech,Mark Barrocas,,9663
+leaders_ref,lead_decoder_matt-strauss-nbc-univerisal-versant-comcast-peacock-streaming-tv,Decoder,nontech,Matt Strauss,,8101
+leaders_ref,lead_decoder_riaa-mitch-glazier-napster-ai-labels-music,Decoder,nontech,Mitch Glazier,,7629
+leaders_ref,lead_decoder_advertising-wieden-kennedy-ceo-neal-arthur-interview-decoder,Decoder,nontech,Neal Arthur,,6143
+leaders_ref,lead_decoder_rivian-ceo-rj-scaringe-ev-electric-truck-r1-tesla-model-y-competition-decoder-in,Decoder,nontech,RJ Scaringe,,8958
+leaders_ref,lead_decoder_crunchyroll-president-purini-anime-funimation-shutdown-sony-merger-decoder-inter,Decoder,nontech,Rahul Purini,,7152
+leaders_ref,lead_decoder_weber-blackstone-ceo-roger-dahle-grilling-griddles-merger-outdoor-cooking,Decoder,nontech,Roger Dahle,,8111
+leaders_ref,lead_decoder_siemens-ceo-roland-busch-ai-automation-digital-twins-nato-tariffs,Decoder,nontech,Roland Busch,,7244
+leaders_ref,lead_decoder_philips-ceo-roy-jakobs-ai-healthcare-fda-cpap-recall-decoder-podcast-interview,Decoder,nontech,Roy Jakobs,,9052
+leaders_ref,lead_decoder_hank-green-sam-reich-dropout-collegehumor-game-changer,Decoder,nontech,Sam Reich,,5238
+leaders_ref,lead_decoder_lexisnexis-ceo-sean-fitzpatick-ai-lawyer-legal-chatgpt-interview,Decoder,nontech,Sean Fitzpatrick,,5216
+leaders_ref,lead_decoder_alamo-drafthouse-ceo-interview-shelli-taylor-decoder-podcast,Decoder,nontech,Shelli Taylor,,4600
+leaders_ref,lead_decoder_polestar-ceo-volvo-geely-evs-electric-car-slowdown-decoder-interview,Decoder,nontech,Thomas Ingenlath,,6306
+leaders_ref,lead_decoder_polestar-decoder-interview-thomas-ingenlath-ev-cars,Decoder,nontech,Thomas Ingenlath,,5607
+leaders_ref,lead_decoder_skydio-ceo-adam-bry-autonmous-drones-china-red-lines-military,Decoder,tech,Adam Bry,,9524
+leaders_ref,lead_decoder_docusign-ceo-allan-thygesen-ai-contracts-e-signature-interview,Decoder,tech,Allan Thygesen,,7384
+leaders_ref,lead_decoder_taskrabbit-ceo-ania-smith-labor-gig-economy-work-ai-automation,Decoder,tech,Ania Smith,,7042
+leaders_ref,lead_decoder_perplexity-ceo-decoder-aravind-srinivas-comet-browser-ai-search,Decoder,tech,Aravind Srinivas,,6193
+leaders_ref,lead_decoder_airbnb-ceo-brian-chesky-founder-mode-apple-steve-jobs-management-decoder-podcast,Decoder,tech,Brian Chesky,,10558
+leaders_ref,lead_decoder_airbnb-ceo-brian-chesky-services-redesign-app-future-travel,Decoder,tech,Brian Chesky,,10625
+leaders_ref,lead_decoder_airbnb-pandemic-ceo-brian-chesky-interview-travel-decoder-podcast,Decoder,tech,Brian Chesky,,9951
+leaders_ref,lead_decoder_substack-ceo-chris-best-interview-newsletter-subscription-model-journalism-decod,Decoder,tech,Chris Best,,7519
+leaders_ref,lead_decoder_cisco-ceo-chuck-robbins-data-centers-space-ai-elon-musk-interview,Decoder,tech,Chuck Robbins,,5937
+leaders_ref,lead_decoder_qualcomm-ceo-cristiano-amon-interview-decoder-podcast,Decoder,tech,Cristiano Amon,,6357
+leaders_ref,lead_decoder_uipath-ceo-daniel-dines-interview-ai-agents-rpa,Decoder,tech,Daniel Dines,,4925
+leaders_ref,lead_decoder_zoom-ceo-ai-clones-digital-twins-videoconferencing-decoder-interview,Decoder,tech,Eric Yuan,,6376
+leaders_ref,lead_decoder_replika-ceo-eugenia-kuyda-ai-companion-chatbots-dating-friendship-decoder-podcas,Decoder,tech,Eugenia Kuyda,,8346
+leaders_ref,lead_decoder_trump-tariffs-iphone-altana-ceo-evan-smith-interview,Decoder,tech,Evan Smith,,6652
+leaders_ref,lead_decoder_booking-ceo-glenn-fogel-priceline-kayak-travel-ai-chatbots-decoder-podcast-inter,Decoder,tech,Glenn Fogel,,9772
+leaders_ref,lead_decoder_notion-ceo-ivan-zhao-productivity-software-design-ai-interview,Decoder,tech,Ivan Zhao,,5764
+leaders_ref,lead_decoder_discord-ceo-gaming-chat-teens-safety-moderation-decoder-interview,Decoder,tech,Jason Citron,,7139
+leaders_ref,lead_decoder_bluesky-ceo-graber-federation-social-media-decoder-interview,Decoder,tech,Jay Graber,,9286
+leaders_ref,lead_decoder_niantic-ceo-john-hanke-metaverse-pokemon-go-ar-vr-podcast-decoder-interview,Decoder,tech,John Hanke,,8069
+leaders_ref,lead_decoder_hinge-ceo-justin-mcleod-dating-app-ai-relationships-tinder,Decoder,tech,Justin McLeod,,7243
+leaders_ref,lead_decoder_aws-ceo-matt-garman-ai-chips-anthropic-cloud-computing-trainium-decoder-podcast-,Decoder,tech,Matt Garman,,9612
+leaders_ref,lead_decoder_cloudflare-matthew-prince-internet-free-speech-8chan-ukraine-aristotle-decoder-i,Decoder,tech,Matthew Prince,,10592
+leaders_ref,lead_decoder_canva-ceo-melanie-perkins-design-ai-adobe-competition-decoder-podcast-interview,Decoder,tech,Melanie Perkins,,7251
+leaders_ref,lead_decoder_anysphere-ceo-michael-truell-cursor-ai-automate-programming-interview,Decoder,tech,Michael Truell,,7465
+leaders_ref,lead_decoder_atlassian-ceo-mike-cannon-brookes-saaspocalypse-ai-enterprise-software-trello-ji,Decoder,tech,Mike Cannon-Brookes,,10654
+leaders_ref,lead_decoder_microsoft-ai-ceo-mustafa-suleyman-google-deepmind-openai-inflection-agi-decoder-,Decoder,tech,Mustafa Suleyman,,7756
+leaders_ref,lead_decoder_odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation,Decoder,tech,Oliver Cameron,,6037
+leaders_ref,lead_decoder_zocdoc-ceo-oliver-kharraz-ai-medical-healthcare-doctors,Decoder,tech,Oliver Kharraz,,6827
+leaders_ref,lead_decoder_stack-overflow-ceo-ai-coding-chatgpt-code-red-interview,Decoder,tech,Prashanth Chandrasekar,,7489
+leaders_ref,lead_decoder_intuit-mailchimp-ceo-rania-succar-acquisition-email-marketing-ai-small-business-,Decoder,tech,Rania Succar,,8227
+leaders_ref,lead_decoder_arm-chips-chip-shortage-ceo-rene-haas-tech-intel-apple-decoder,Decoder,tech,Rene Haas,,6710
+leaders_ref,lead_decoder_robin-ai-ceo-richard-robinson-chatgpt-ai-lawyer-legal-interview,Decoder,tech,Richard Robinson,,5381
+leaders_ref,lead_decoder_career-karma-ceo-ruben-harris-interview-startup-tech-linkedin-decoder,Decoder,tech,Ruben Harris,,7402
+leaders_ref,lead_decoder_flexport-ceo-ryan-petersen-logistics-fired-dave-clark-return-decoder,Decoder,tech,Ryan Petersen,,9526
+leaders_ref,lead_decoder_intuit-ceo-sasan-goodarzi-turbotax-irs-quickbooks-ai-software-decoder-interview,Decoder,tech,Sasan Goodarzi,,6317
+leaders_ref,lead_decoder_google-ceo-sundar-pichai-ai-search-gemini-future-of-the-internet-web-openai-deco,Decoder,tech,Sundar Pichai,,3994
+leaders_ref,lead_decoder_google-ceo-sundar-pichai-interview-ai-search-web-future,Decoder,tech,Sundar Pichai,,4918
+leaders_ref,lead_decoder_gofundme-ceo-tim-cadogan-fundraising-healthcare-medical-expenses,Decoder,tech,Tim Cadogan,,8133
+leaders_ref,lead_decoder_robinhood-ceo-vlad-tenev,Decoder,tech,Vlad Tenev,,7461
+tech_leaders,nadella_decoder2021,Decoder,tech,nadella,nadella,3658
+tech_leaders,nadella_decoder2023,Decoder,tech,nadella,nadella,2811
+ceo_nontech_ecw,ecw_daniel-f-akerson,ECW,nontech,Akerson (GM),,5968
+ceo_nontech_ecw,ecw_bill-anderson,ECW,nontech,Anderson (Bayer),,4546
+ceo_nontech_ecw,ecw_mary-t-barra,ECW,nontech,Barra (GM),,5421
+ceo_nontech_ecw,ecw_mary-t-barra-0,ECW,nontech,Barra (GM),,5067
+ceo_nontech_ecw,ecw_ed-bastian,ECW,nontech,Bastian (Delta),,8172
+ceo_nontech_ecw,ecw_edward-h-bastian,ECW,nontech,Bastian (Delta),,7307
+ceo_nontech_ecw,ecw_jeffrey-l-bewkes,ECW,nontech,Bewkes (Time Warner),,5899
+ceo_nontech_ecw,ecw_lloyd-blankfein,ECW,nontech,Blankfein (Goldman Sachs),,5862
+ceo_nontech_ecw,ecw_rosalind-brewer,ECW,nontech,Brewer (Walgreens),,5188
+ceo_nontech_ecw,ecw_warren-e-buffett,ECW,nontech,Buffett (Berkshire),,5809
+ceo_nontech_ecw,ecw_wes-bush,ECW,nontech,Bush (Northrop Grumman),,5089
+ceo_nontech_ecw,ecw_anthony-capuano,ECW,nontech,Capuano (Marriott),,5368
+ceo_nontech_ecw,ecw_kenneth-i-chenault,ECW,nontech,Chenault (American Express),,5056
+ceo_nontech_ecw,ecw_mark-clouse,ECW,nontech,Clouse (Campbell),,7068
+ceo_nontech_ecw,ecw_michael-l-corbat,ECW,nontech,Corbat (Citigroup),,4147
+ceo_nontech_ecw,ecw_david-cordani,ECW,nontech,Cordani (Cigna),,7481
+ceo_nontech_ecw,ecw_christopher-m-crane,ECW,nontech,Crane (Exelon),,4098
+ceo_nontech_ecw,ecw_h-lawrence-culp-jr,ECW,nontech,Culp (GE),,4809
+ceo_nontech_ecw,ecw_james-dimon,ECW,nontech,Dimon (JPMorgan),,9333
+ceo_nontech_ecw,ecw_joaquin-duato,ECW,nontech,Duato (J&J),,5269
+ceo_nontech_ecw,ecw_bob-dudley,ECW,nontech,Dudley (BP),,3807
+ceo_nontech_ecw,ecw_laurence-d-fink,ECW,nontech,Fink (BlackRock),,5957
+ceo_nontech_ecw,ecw_william-c-ford-jr,ECW,nontech,Ford (Ford),,5368
+ceo_nontech_ecw,ecw_jane-fraser,ECW,nontech,Fraser (Citigroup),,6454
+ceo_nontech_ecw,ecw_kenneth-c-frazier,ECW,nontech,Frazier (Merck),,5864
+ceo_nontech_ecw,ecw_adena-t-friedman,ECW,nontech,Friedman (Nasdaq),,5299
+ceo_nontech_ecw,ecw_adena-t-friedman-0,ECW,nontech,Friedman (Nasdaq),,5511
+ceo_nontech_ecw,ecw_dan-gilbert,ECW,nontech,Gilbert (Quicken Loans),,7708
+ceo_nontech_ecw,ecw_james-gorman,ECW,nontech,Gorman (Morgan Stanley),,6177
+ceo_nontech_ecw,ecw_alex-gorsky,ECW,nontech,Gorsky (J&J),,6638
+ceo_nontech_ecw,ecw_evan-g-greenberg,ECW,nontech,Greenberg (Chubb),,3605
+ceo_nontech_ecw,ecw_robin-hayes,ECW,nontech,Hayes (JetBlue),,4773
+ceo_nontech_ecw,ecw_gregory-j-hayes,ECW,nontech,Hayes (Raytheon),,7026
+ceo_nontech_ecw,ecw_marillyn-hewson,ECW,nontech,Hewson (Lockheed Martin),,6028
+ceo_nontech_ecw,ecw_mellody-hobson,ECW,nontech,Hobson (Ariel),,7509
+ceo_nontech_ecw,ecw_vicki-hollub,ECW,nontech,Hollub (Occidental),,7725
+ceo_nontech_ecw,ecw_jeffrey-r-immelt,ECW,nontech,Immelt (GE),,5040
+ceo_nontech_ecw,ecw_jeffrey-r-immelt-0,ECW,nontech,Immelt (GE),,4340
+ceo_nontech_ecw,ecw_david-joyner,ECW,nontech,Joyner (CVS),,5502
+ceo_nontech_ecw,ecw_scott-kirby,ECW,nontech,Kirby (United),,7702
+ceo_nontech_ecw,ecw_ellen-kullman,ECW,nontech,Kullman (DuPont),,5646
+ceo_nontech_ecw,ecw_bernard-looney,ECW,nontech,Looney (BP),,5860
+ceo_nontech_ecw,ecw_jw-marriott-jr,ECW,nontech,Marriott (Marriott),,4933
+ceo_nontech_ecw,ecw_w-james-mcnerney-jr,ECW,nontech,Mcnerney (Boeing),,4976
+ceo_nontech_ecw,ecw_larry-merlo,ECW,nontech,Merlo (CVS),,5566
+ceo_nontech_ecw,ecw_leslie-moonves,ECW,nontech,Moonves (CBS),,5736
+ceo_nontech_ecw,ecw_brian-moynihan,ECW,nontech,Moynihan (Bank of America),,8054
+ceo_nontech_ecw,ecw_brian-moynihan-0,ECW,nontech,Moynihan (Bank of America),,8913
+ceo_nontech_ecw,ecw_dennis-muilenburg,ECW,nontech,Muilenburg (Boeing),,6859
+ceo_nontech_ecw,ecw_oscar-munoz,ECW,nontech,Munoz (United),,7850
+ceo_nontech_ecw,ecw_phebe-novakovic,ECW,nontech,Novakovic (General Dynamics),,3637
+ceo_nontech_ecw,ecw_doug-oberhelman,ECW,nontech,Oberhelman (Caterpillar),,4726
+ceo_nontech_ecw,ecw_kevin-plank,ECW,nontech,Plank (Under Armour),,7360
+ceo_nontech_ecw,ecw_david-ricks,ECW,nontech,Ricks (Eli Lilly),,6853
+ceo_nontech_ecw,ecw_mike-roman,ECW,nontech,Roman (3M),,6649
+ceo_nontech_ecw,ecw_marc-rowan,ECW,nontech,Rowan (Apollo),,5804
+ceo_nontech_ecw,ecw_charlie-scharf,ECW,nontech,Scharf (Wells Fargo),,8449
+ceo_nontech_ecw,ecw_stephen-schwarzman,ECW,nontech,Schwarzman (Blackstone),,7822
+ceo_nontech_ecw,ecw_frederick-w-smith,ECW,nontech,Smith (FedEx),,3950
+ceo_nontech_ecw,ecw_david-m-solomon,ECW,nontech,Solomon (Goldman Sachs),,7306
+ceo_nontech_ecw,ecw_raj-subramaniam,ECW,nontech,Subramaniam (FedEx),,6859
+ceo_nontech_ecw,ecw_rex-w-tillerson,ECW,nontech,Tillerson (ExxonMobil),,4405
+ceo_nontech_ecw,ecw_rex-tillerson,ECW,nontech,Tillerson (ExxonMobil),,3887
+ceo_nontech_ecw,ecw_robin-vince,ECW,nontech,Vince (BNY),,5276
+ceo_nontech_ecw,ecw_kathy-warden,ECW,nontech,Warden (Northrop Grumman),,4538
+ceo_nontech_ecw,ecw_john-s-watson,ECW,nontech,Watson (Chevron),,5064
+ceo_tech_ecw,ecw_jeremy-allaire,ECW,tech,Allaire (Circle),,6152
+ceo_tech_ecw,ecw_steve-ballmer,ECW,tech,Ballmer (Microsoft),,6030
+ceo_tech_ecw,ecw_marc-benioff,ECW,tech,Benioff (Salesforce),,6315
+ceo_tech_ecw,ecw_jeff-bezos,ECW,tech,Bezos (Amazon),,10975
+ceo_tech_ecw,ecw_michael-dell,ECW,tech,Dell (Dell),,3958
+ceo_tech_ecw,ecw_bill-gates,ECW,tech,Gates (Microsoft/Gates Fdn),,7595
+ceo_tech_ecw,ecw_bill-gates-0,ECW,tech,Gates (Microsoft/Gates Fdn),,5864
+ceo_tech_ecw,ecw_patrick-gelsinger,ECW,tech,Gelsinger (Intel),,7521
+ceo_tech_ecw,ecw_dara-khosrowshahi,ECW,tech,Khosrowshahi (Uber),,6526
+ceo_tech_ecw,ecw_enrique-lores,ECW,tech,Lores (HP),,5145
+ceo_tech_ecw,ecw_steve-mollenkopf,ECW,tech,Mollenkopf (Qualcomm),,5594
+ceo_tech_ecw,ecw_paul-s-otellini,ECW,tech,Otellini (Intel),,2432
+ceo_tech_ecw,ecw_ginni-rometty,ECW,tech,Rometty (IBM),,6279
+ceo_tech_ecw,ecw_eric-e-schmidt,ECW,tech,Schmidt (Google),,8243
+ceo_tech_ecw,ecw_garry-tan,ECW,tech,Tan (Y Combinator),,6413
+tech_leaders,andreessen_ferriss163,Ferriss,tech,andreessen,andreessen,12337
+tech_leaders,moskovitz_ferriss686,Ferriss,tech,moskovitz,moskovitz,13645
+guests_investor,lex_bill-ackman,Lex,nontech,Bill Ackman,,31833
+guests_techceo,lex_aravind-srinivas,Lex,tech,Aravind Srinivas,,21898
+guests_techceo,lex_demis-hassabis-2,Lex,tech,Demis Hassabis,,15993
+guests_techceo,lex_jeff-bezos,Lex,tech,Jeff Bezos,,16424
+guests_techceo,lex_jensen-huang,Lex,tech,Jensen Huang,,17833
+guests_techceo,lex_mark-zuckerberg-3,Lex,tech,Mark Zuckerberg,,8513
+guests_techceo,lex_sundar-pichai,Lex,tech,Sundar Pichai,,10058
+tech_leaders,altman_sj_lex367_thirdparty,Lex,tech,altman,altman,13223
+tech_leaders,altman_lex419,Lex,tech,altman,altman,12219
+tech_leaders,amodei_lex452,Lex,tech,amodei,amodei,24622

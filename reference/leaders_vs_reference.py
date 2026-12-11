@@ -88,6 +88,12 @@ def load_corpora():
         if r["status"] == "ok":
             docs.append((f"ceo_{r['cls']}_ecw", r["doc_id"], r["doc_id"],
                          (ROOT / "reference" / "text" / "ceos" / f"{r['doc_id']}.txt").read_text(encoding="utf-8")))
+    lm = ROOT / "reference" / "leaders_manifest.csv"   # tech vs non-tech leaders on the same shows (2026-12-11)
+    if lm.exists():
+        for r in csv.DictReader(open(lm, encoding="utf-8")):
+            if r["status"] == "ok":
+                docs.append(("leaders_ref", r["speaker"], r["doc_id"],
+                             (ROOT / "reference" / "text" / "leaders" / f"{r['doc_id']}.txt").read_text(encoding="utf-8")))
     for l in open(ROOT / "reference" / "cache" / "mediasum_guests.jsonl", encoding="utf-8"):
         d = json.loads(l)
         docs.append((d["source"].lower(), d["doc_id"], d["doc_id"], d["text"]))

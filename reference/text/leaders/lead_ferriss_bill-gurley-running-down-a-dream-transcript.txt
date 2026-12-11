@@ -1,0 +1,428 @@
+Good to see you.
+
+I’m holding a book called The Last Laugh by Phil Berger. The reason it’s tattered is I think it may be out of print, like I bought it used because I wanted to see it and have it.
+
+The Last Laugh: The World of the Stand-up Comics.
+
+No. No. No. No. So as part of researching my new book, Runnin’ Down a Dream, my co-writer and I were, we spent six years just diving through stories because I had done this speech at the University of Texas and we wanted to enhance it when we went to the printed form. And one of the stories we came across was Jerry Seinfeld and his decision to pursue a career as a comedian. And he was in New York. He wasn’t sure what he wanted to do with his life. He had an inkling, an inkling that he might want to be a standup comic, but he didn’t know what that meant. He didn’t know if it was a real career. He didn’t know that you could make money. And he read this book and it profiles, I don’t know, it looks like 15 different — it’s got Woody Allen, Bill Cosby, George Carlin, Lily Tomlin, Robert Klein.
+It profiled them in a way that was very disinhibiting to him. It gave him permission to go do this career that’s not a typical career. When you go to college, they don’t list standup comedian as something that you can go do.
+
+Exactly. But this book served as something that granted him permission to go do that.
+
+Yeah. So I think this is super interesting. My partner, Peter, reminded me of a book that we had seen a while ago by Carlota Perez. It has this very benign title, Technological Revolutions and Financial Capital. It was written in like 2002. And what Perez simplifies and notices, which I just find perfect for trying to understand whether there’s a bubble or not, is that every time there’s been a technology wave that leads to wealth creation, especially fast wealth creation, that will inherently invite speculators, carpetbaggers, interlopers that want to come take advantage of it, think of the Gold Rush. And so people want to make it a debate. Do you believe in AI or is it a bubble? And if you say you think it’s a bubble, they say, “Oh, you don’t believe in AI.” Like, this “Got you!” kind of thing. And if you study Perez, and I think this is absolutely correct, if the wave is real, then you’re going to have bubble-like behavior.
+They come together as a pair, precisely because any time there’s very quick wealth creation, you’re going to get a lot of people that want to come try and take advantage of that or participate in it. So you get a flood of those types of people coming at it. And so it’s odd. There’s a real technology wave that’s fundamentally changing the world and there’s also massive speculation simultaneously.
+
+Just a quick comment on that industrial bubble thing. One thing that is surprising to me is that even though I fundamentally believe this is an important real technology wave, the big players, even the Mag Seven, have all decided to do things from a deal perspective. You’ve read about these circular deals and whatnot.
+
+Yeah. There’s a lot of talk out there, but it all started when Microsoft invested in OpenAI. OpenAI agreed to buy services from Microsoft, which is called a circular deal because you’re giving them money they wouldn’t have otherwise.
+And when Dario was on stage at DealBook last week, he said, “Oh, I can explain this. It’s not that hard.” Amazon wanted us to spend money we didn’t have, so they gave us even more money. And I’m like, “Well, that’s precisely why this is a questionable behavior.” But it’s gotten bigger. NVIDIA’s handed out money and then NVIDIA gave CoreWeave money, but then also agreed to buy any services they have left over. This stuff’s not ideal. Like if you were to say, “What’s crisp, clean accounting?” You wouldn’t do these things. And some of them say, “Well, it’s not material.” And which I would say, “Well, then why are you doing it?” And I’ve asked other people to try and understand how even big, sophisticated companies might get speculative using a word from previous discussion. And I hear things like, “Well, loss aversion tends to go down when you’re winning.” Like if you’re on a hot streak in a casino, you take more risk, things like that.
+But it is surprising to me. So when it comes to retail investors, I would be particularly concerned for them at this stage in the AI game because there is a plethora of SPV vehicles, but you’ve heard that phrase, I’m sure, SPV. This is where someone has an in on an investment and they do a one-off VC fund, if you will.
+
+Yeah. It’s a single entity just for that one —
+
+And they take a rake on it. And there’s people promoting SPVs in situations where they don’t even actually have the underlying stock, or maybe they hope to get it. It’s the wild, wild west. And most of the people on that edge, I would put in the category of interloper carpet bagger. These are people that have come to this thing, and I just think you got to be quite careful. The investments that were made that have already had 100 X plus returns were made a while ago before this thing started. And that’s not to say there won’t be an incremental AI investment that makes money, I think there will, but your odds right now of that being the case are really, really low.
+
+There’s a lot of people, and I think this comes from a very good place. I think they’re very well intentioned who look at the world and say — well, first of all, rising inequality, why can’t everyone have access to the same things? And then companies are staying private longer. So they say, we need to institutionalize the generic public’s ability to invest in private companies. And the problem, I think there’s two problems. One you just hinted at, which is most private company VC backed even go to zero, like the majority, which is not something people really — they sense that they want the lottery ticket, they want the Uber, they want the one that goes to the moon, but they don’t understand that that comes along with it.
+
+Right. Right. Exactly. And the second problem is the information transparency in the private company game is just low. And I think the institutional investors have come to understand that and know what they’re getting into and know how to evaluate things. But if you come at it with a public market mindset thinking, “Oh, every set of financials I’ve been handed is audited and is correct.” And that’s just not the case. It’s super loosey-goosey.
+
+I’ll tell you a funny story. When I decided to hang up my gloves, if you will, and stop making institutional venture capital investments, I had a whole bunch of ideas about what I wanted to do next. And one of them was, “Oh, I’ll do a bunch of angel investing.” Bezos did it on the side. This would be fantastic.
+
+I was explaining this to a, I won’t say who it is, but a Silicon Valley CEO, very successful. And he said, “What are you going to do now?” And I said, “I was thinking of doing angel investing.” He goes, “Why would you do that?” He said, “I got 50 of these things. People don’t return my calls.” He goes, “I wish I’d never done it.” So there’s a unglamorous side to it as much as there is a glamorous side. And you’ve participated in this world before. So what would I say? I think if I were doing angel investments, I’d try and find in an intersection of people that are super curious and are playing with all these AI tools, but bring a perspective from a particular industry that gives them an advantage in that area where they could simultaneously be maybe the smartest user of AI in their genre, in their vertical.
+
+Yeah. There’s a weird reality out there right now, and this could end if ever a bubble has popped or whatever, but the institutional investors have zero interest in non-AI deals. Zero. It’s more black and white than I could be successful in —
+
+People who are paid both a salary and a piece of the return to be active investors of other people’s money, using other people’s money. But the reason that kind of matters is if you angel fund a deal and have any hope of it raising money in the future, if it’s not AI related, right now —
+
+There is no interest. I can’t state clearly enough how there’s zero interest. And I could simultaneously make fun of that reality, but I could also justify that reality, but it is the reality right now.
+And by the way, while I mention that, I feel obligated for your audience. I don’t care what field you’re in, you should be playing with this stuff. It has the potential to impact your role in your career, and the best way to protect against any risk of your career being obfuscated or eliminated from AI is to be the most AI-enabled version of yourself you can possibly be.
+PREROLL
+
+From a career perspective or —
+
+Yeah. The key is just to stay pretty far away from the edge of whatever. You can go online and see interviews with the people at Anthropic or OpenAI and what they’re working on. If it’s the next thing they’re going to do, I don’t think you’re going to be protected.
+But as I think about founders and angel investors, you’re talking about a pretty broad array of things. At this point, as I mentioned earlier, you’re not going to back the next big model company. Besides, if you were, you need a billion dollar angel investment to go make that happen. It’s just really, the game’s changed. There’s so much money involved. And so I think you’re going to want to be off the beaten path anyway. When I think about these deeper verticals, I don’t think it will make sense for OpenAI to go crush every little vertical.
+
+And even if the model’s capable of understanding that subject matter, there are workflows, there are data sets that are local to your customer, and that stuff has to be stitched together. So I think having an understanding of a particular industry and one that’s not going to be on the next thing to do list at OpenAI, it would probably be your best bet.
+
+Proprietary datasets, the more workflows that exist are better because you can build software around those things that —
+
+The thing that popped into my head, I’m on the board of Zillow. Zillow’s been investing for the past five years in tools that help the realtor do their day-to-day job. They have a tool called Showing Time that helps you book in person tours at houses as an example, but there’s putting the mortgage together, getting the sign-offs on. There’s just all these tasks that have to be happened that can be automated in the —
+And so tasks that can be automated, that can be integrated with AI, the more of that stuff you can build into a system, the better off you’re going to be protecting yourself from a model that just answers questions, which is why I brought it up.
+
+Yeah. I’d been about six times before, so this is like my seventh trip. It was one thing that was different. My daughter is an Asian studies major, as you were, and she spent the summer in Hong Kong. So we picked her up and then we toured six cities in 10 days. And my objective with this trip, in the past trips, it was mostly just to meet with entrepreneurs and founders and mutual sharing of information, that thing. This time I was more interested in just kind of being eyes wide open and learning. And so we took two of the high speed trains just as an experience that I got a tour of the Xiaomi factory with their new car, the SU7, and was trying to get a feel for what’s most recent there. And we went to Shenzhen, the overnight city, which has gone from, I think, less than 100,000 people in 1980 to 20 million people.
+And just to see the scale and scope of the whole thing, there’s a lot of rhetoric in the US about what is or isn’t happening in China. And I just wanted to have a better feel for it. And we’re making policy decisions that are going to impact the global footprint, and God forbid, end up in a World War three situation. So anyway, I just wanted a better understanding. I was aided by the fact that Dan Wang shared his book Breakneck with me right before I left, and I read it while I was there, which was interesting. And then it came out, and of course it ended up on the bestseller list.
+But I think China’s misperceived in a lot of ways.
+
+The biggest one is that people who have a rudimentary understanding of what is happening there, you use this word communism to infer a lot of other things. And one of the things that’s inferred by communism is top down state run system. And I think they think of Russia and they assume, “Well, that’ll always lead to bad capital allocation, no innovation.” Because they have this picture in their mind of these, I don’t know, brick buildings, like with snow all around them and not much happening.
+And the reality there is just far, far different from that. I think Dan Wang did a great job of explaining how the country puts out this five-year plan, but then the provinces, which they’re a lot bigger than a US state, but they’re the equivalent, like it’s how the country segment and they compete with each other. And the effective mayor of the province, if he does well, has a chance to move up in the system, which is not a reality in the US system. But what that leads to is just a massive amount of competition and —
+
+I’m guessing probably we could go talk to AI and get a better answer than I have right now.
+But yeah, I would think that’s part of it, prosperity, employment, those things. By the way, this provincial competition has also led to overbuild of buildings. It’s not always positive, bridges that aren’t used, there’s a Go cities. Go cities, yes. But you end up with hyper competition. So I think the thing that a lot of people in Silicon Valley love about capitalism is this notion of the invisible hand and competition that leads to innovation and best practice, and the winners rise up and they’re better for it. That is happening there. And if you read about the solar industry or the EV industry or now the robotics industry, they have hundreds of different companies competing in these fields and it’s brutal competition. And as a result of that, they’re ending up with very innovative companies, which once again, I think people wouldn’t prescribe to being possible in a communist world and remarkable execution from an industrial standpoint.
+So the price points of the products that will be sold around the globe are well below anything that could be done in the US.
+
+I don’t know if you saw this going around the internet yesterday, but they shipped a car to this YouTuber.
+
+Which is brilliant. And he did like a 15 — that’s the SG7, that’s the factory I went to. As I mentioned, I’d been there before, so I met Lei Jun, who’s the Founder of Xiaomi in 2005 when he was chairman of Joyo, which was a E-commerce company that Amazon bought. So he’s been around a while. He has evolved into, the best thing I could say is he’s the Steve Jobs of China right now. When he quit doing Joyo and he had this other company as well, he declared 10 years ago he was going to build a smartphone. Just out of the blue, I’m going to build a smartphone. He didn’t have any smartphone experience, but Xiaomi’s now the third-largest manufacturer of handsets in the globe. And about four or five years ago, at about the exact same time Apple hinted they were interested in building a car, he said, “I’m going to build a car.”
+
+But that talk is unbelievable, and it’s translated on YouTube, and I would encourage people to watch from about minute 30 to about an hour 15, which is where he talks about his process for designing the car. I don’t know if you saw that part.
+
+But it’s crazy. He says, he put a note on any car in his parking lot that he had never drove, and he would ask each employee to give him three positives, three negatives and loan them the car. Said he drove 200 of his employees cars. When you hear that stuff, you’re like, “Wow, I wonder if anyone at Apple did that.” It’s just such a bottom up, just ground truth way to start the process. But even still, even if he did that, a bunch of people could do that. How do you have the wherewithal to build a factory? He’d never built a factory before. And I’ve been in other car factories here in the US. It was phenomenal. Anyway, back to your question why I could get in. I knew Lei Jun from way back when.
+
+I don’t think we went through the whole factory, but no, it wasn’t that. They’re a public company. I think they’re interested in being well understood, which I think hints at why they enabled this. I think they had to send a car to this guy, the YouTuber.
+
+And by the way, the President of Ford went over there about six months before I did, went on the same tour, so they let him go there. And he had an SU7 shipped to Michigan, and he drove it for several weeks and he’s talked about how incredible it is.
+
+Well, the first one that’s I think been well publicized is when an entrepreneur has risen to a level of success and then uses that as a platform, the government seems uninterested in that.
+
+The Jack Ma.
+
+Yeah, exactly. And there’s a saying that I think I heard while I was over there, “Don’t be the tallest tree.”
+
+The other entrepreneur outside of Lei Jun is the ByteDance CEO. And ByteDance is probably got the leading position for the consumer AI, like Open AI, but over there right now, in addition to just incredible revenue growth. This is the company that owned TikTok and whatnot, but they’re not going public and you don’t see him at all, which may get to this tallest tree thing.
+
+No doubt.
+
+Yes. Well, and business people.
+
+So yes, that does happen.
+
+No, no, no. I think let’s come to that. Let me make one point and then let’s come to that. So there’s two other things I wanted to mention. Obviously, infrastructure. So they are building new nuclear fission plants. So fission being old school, not new school, at one fourth the price that we do it here in the US. So is South Korea, by the way.
+
+But when we sit here and say, “Oh, we want to re-shore manufacturing, and they can build things at one fourth the price we can.” If you don’t solve that, you’re going to re-shore something and we’re going to not be price competitive globally. And then because you won’t import what they have, and you’re going to make our citizens buy from this new factory where we’re making things way more expensive, it doesn’t work.
+
+It doesn’t work. And by the way, I’m not sure it brings jobs. The Xiaomi factory was a third based on some numbers I was able to acquire, a third the number of employees per car output. And I got to believe in 10 years it’ll be a sixth. And so you could calculate the total number of jobs that you’d be bringing back if you brought back all this car production and it’d be hundreds of thousands. It’s not millions and millions of jobs. So anyway, that infrastructure thing’s for real. And I think Dan Wong does a good job of saying that America’s run by lawyers.
+
+Our country’s run by lawyers and theirs is run by engineers. Engineers. And so when you try and build something here, the lawyers just get in the way and try and block it, which certainly when you hear Elon talks about why the Gigafactory is here in Austin and not in California, it all relates to those things. So anyway, that’s infrastructure. There’s another thing that’s I think quite interesting, which is the government may not care about whether or not their companies have really big market caps.
+And when I first realized this, you saw what happened when they took down Alibaba when they went after Jack Ma, and Amp Financial could have been this big thing and it got a haircut, and you question, well, do they care? And if you are pushing your companies to be low cost providers, maybe that’s at odds with them being hyper profitable and really big. And then you can turn around and ask the question. Hearing that caused me to ask the question, does America really benefit by the fact that the Mag Seven have $3 trillion market caps? I know the employees of those companies do, but is that a sign of our competitive capitalistic society not being truly competitive?
+
+No, even within. There’s a notion you learn about in economics classes called pure competition. And in pure competition, no one has an intellectual property advantage. Marginal profits are whittled down just to the cost of capital, and the consumer benefits because there’s no excessive profit capture. If we have all these companies that are able to have excessive profits, is that a form of market failure? And does the fact that they exist help America in any way? At first, of course I’m a venture capitalist. I want to think, yes, of course. But then as I think about it, I don’t know that our government, or our society, or our people are better off because these six companies have $3 trillion market caps. It’s not that many people that — the percentage of the country that’s employed by those companies is small on an overall basis.
+And so anyway, I think they have a different perspective on whether big market caps matter, and I think that is somewhat intriguing.
+
+I’m not in a good place to know.
+
+Yeah. I think it’s certainly well known that they do surveillance of their own people. I know that would be particularly upsetting to people like Greg Luciano that runs FIRE and is very interested in free speech. The flip side is there’s very little street crime. You walk around, you don’t worry about that when you’re there.
+
+It doesn’t make it right or wrong. It is what it is. And I don’t know that we have this ability to tell them how they have to do it. Now, to the extent that the Huawei stuff where their products are being shipped out, and then those are used to gather intelligence out of their country and the rest of the world, of course that’s a problem.
+But I think the way to deal with it, I’m not a politician, but I think the way to deal with it — I’m more of a believer of the engage. Engage, talk about what you don’t like and what you do like, and try and negotiate that problem away like we’re trying to do with the fentanyl precursors.
+
+I get that. But look, so first of all, I do get accused of being like an agent of the CCP or something, even by some of the people that responded to your Twitter thing. I’m not. I’ve only visited a few times. I don’t know anybody in the government, but I worry greatly that we make bad policy decisions if we misunderstand what’s really going on.
+
+I think you’re overthinking it. I think the odds that Tim Ferriss would disappear in China is really [inaudible 00:44:26].
+
+There are companies that may not speak with you. When I was there, DeepSeek and Unitree, the word was out on the street that they’re not meeting with Westerners for reasons that are —
+
+Yes. Oh, yeah. Yeah. I’m sure that’s — and by the way, I think that reflective lens, when you think about the country is helpful. When Alex Karp was just on stage at DealBook last week, he was talking about surveillance and he says, “Well, of course our tools are used to surveil the enemy.” And I’m like, “Okay, well, my God, the Chinese are surveilling us, but obviously we’re surveilling them too. Let’s be honest about these things.”
+
+By the way, to put a bow on this part, I would say there’s two other things. One, you hinted at. One, the supply chains are so integrated in China down to the raw material level, that even if you brought a factory back here, it’d be more of an assembly shop and you’d still be sourcing from there, which isn’t necessarily cost competitive. And to replicate all of it would take a very, very, very long time.
+
+One is make it easier to build.
+
+I think build infrastructure. If you’re going to build semiconductor plants, if you’re going to build nuclear plants on time and on budget, that’s very hard to do in the US right now. And the glimmer of hope I would say is that a few states seem to have governors that want to get stuff out of the way. And I think it’s red tape and bureaucracy, and lawyers, and litigation that make this stuff so expensive. And so Texas and Arizona seem to be getting their unfair share of data centers and semiconductor plants. And I think because of that attitude, I’ve seen a similar attitude in Pennsylvania where they repaired I-95 in 12 days, but they literally had to take a bunch of statutes that are on the books and say that they don’t apply right now. So that mindset I think needs a lot more momentum.
+That’d be one thing. There’s another thing that I think is important for people to understand on the China front. There are numerous people with a loud microphone that will say, “Oh, they know how to scale out plants, but they don’t know how to do any innovation.” And that’s just flat wrong. Whoever’s saying that just hasn’t been there. They don’t know the facts on the ground. These entrepreneurs are every bit as good as the entrepreneurs they are here. There are examples like in LIDAR, they built a MEMS LiDAR product that’s like $130 a car.
+
+It’s solid state. It uses solid state semiconductor technology instead of that big spinning radar. And so the LiDAR on a Waymo is $5,000. And it’s $130 for MEMS LIDAR. They’re putting it on every car. You can go into ChatGPT and say, “Tell me about MEMS LiDAR innovation in China.” But it’s a great example. Le Jun’s another one, but anybody that thinks there’s no innovation is just —
+
+They got blinders on.
+
+Did I say that?
+
+I do love that.
+
+Well, ironically, Matt Ridley was in town a few weeks ago in Austin.
+
+I love his stuff, but he would say that I would be dead wrong on that. Things aren’t going well there. And he lives there. So I’ll just take that as I got that one wrong.
+
+One of the things that’s been impressive about China is since Deng Xiaoping brought back capitalism, 500 million people have come out of poverty. And you look at countries that have a very strong work ethic, and a high education, and a currently low per populate income, and you would think more jobs would come their way. So two that would pop for me are Vietnam and Turkey, who check all those boxes.
+
+Hopefully I do better then.
+
+Yeah. As I was preparing, as I was wrapping up the book, I started listening to Greenlights, and I was told you had to listen to it because of course he reads it. So you get all the great McConaughey affectations as you read it. But there’s a story in it that just popped in my brain and summarized exactly what I’m trying to accomplish with this book, Runnin’ Down a Dream. And he had spent the vast majority of his young adult life—so this anecdote is from when he was like 20, 21—telling his family he was going to be a lawyer. And so he’d gotten into the University of Texas. He was Pre-Law. Every time he went home, he talked about, “Yeah, I’m going to be a lawyer.” And he had met some people at Texas that had convinced him that he should switch to film school.
+And he had immense anxiety about sharing this with his father. This is all in the book, but his father’s a very tough individual. And so reason to be fearful when you’re going to drop some news. “I’m no longer going to be a lawyer. I’m going to go to film school.” And he builds it up a lot in the book. I didn’t know when I was going to talk to him. You can imagine being in that situation, you’re delaying, delaying, delaying. But he finally tells his dad and his dad utters this very simple phrase, “Well, don’t half ass it.” And he says, “Of all the reactions he could have had, don’t half ass it were the last words I expected to hear and the best words he could have ever said to me.” And he said in that single moment, he gave him blessing, consent, approval, validation, privilege, honor, freedom, and responsibility, called it rocket fuel.
+And I’d like to believe there are a number of people out there, young adults, maybe even some midlife career who have this notion that they should be doing something else, but society has put them on a path, or just the way they matriculated through college, put them into a career that they just don’t love and that they have this inkling that they could go do this thing. Or maybe you’re a young kid and you really want to do X, but everybody else is telling you to do A, B and C. I want to help them have the confidence and permission to go do X, to go chase this dream. And as you hinted at from our last call, I think the amount of your ability to make connections and to gather information and learn on your own pace, has never been better. You can literally just sit there and talk to ChatGPT six hours a day if you so choose, and learn so much about any particular field.
+And so your ability to take things into your own hands, and to go try and be successful in this thing that you feel passionate about, I think has never been better.
+
+Well, I think we’ve built a society, like nobody’s fault. We just have built a society where we love to celebrate people that are successful in a lot of different fields, but when it comes to our own children, we tend to think way more pragmatically about what they should be doing. Lawyers, consultants, doctors, computer scientists, it’s all these jobs that have certainty to the financial component. And I think that’s so well intended. I don’t think there’s mal intent of anyone in the system. And I’m a parent of three, I’ve been through this. You just feel this obligation to try and push them towards prosperity, but it’s not intellectual prosperity, it’s not happiness, it’s financial.
+
+Yes, that most people are guiding children towards. And this isn’t that complicated math, but most people end up working 80,000 hours in their life. It’s a third of your life. Why do something you don’t like? There’s Gallup poll data on career engagement and 59% of people say they’re not engaged at work. And this is that whole quiet quitting thing that we hear so much about. And some of these numbers are at an all-time low. It just seems horrific that people are sauntering through life.
+
+I think in the book, one of the things that we tie together very early on is the interplay between passion, or fascination, or curiosity and learning. And the way to be most successful in any endeavor, but certainly if you’re going to go tilt it something that’s less pragmatic, is to be the smartest, most knowledgeable person you can possibly be. And knowledge is free now, as we’ve talked about. And I have this test for whether or not you’re actually truly passionate about what you’re trying to do, which is do you self-learn on your own time? Would you not watch Breaking Bad and read about this field and be energized by that activity? If you are, and we have 20, 30 different stories in the book of people that have been successful, almost all of them check that box. You just have this amazing ability to gain knowledge so much faster than everyone else you would be competing with. And that’s going to be useful. That’s unquestionably going to be useful.
+
+No doubt.
+
+I had the opportunity to talk to Angela Duckworth when I was working on this and her book, Grit, talks about two components, passion and perseverance. And I heard a podcast she had done recently where she said if she could go back, she would put far more weight on the passion and the perseverance because she says, “We’ve taught our children to grind.” And so once again, starting in sixth grade, they’re told to learn the flute and take lacrosse and do all this stuff and crush the SATs and take the extra credit classes and all this. And they all do it and they all do it. And then they go to college and, “Oh, how are you doing?” They take six hours of class instead of four and they’re just going. But eventually she says, “If you don’t have that passion, you just burn out.” And so you’re right about the energy part. I think it’s both knowledge and you’ve put in more cycles.
+
+No doubt.
+
+And by the way, that’s another advantage of going to the epicenter is there’s more people doing that all the time.
+
+When this idea popped in my head, I had finished a third biography and contrasted it with these other two and I just saw all these patterns. VC is a game of pattern recognition I guess my brain has just developed. I was like, “Oh, my God, it’s all this lock thing where these three people had all done the same thing.” And one was a basketball coach, one was a restaurateur and the other was Bob Dylan, not people you would, not industry, “Oh, this is where you should get career development advice.” There’s a part of the Dylan story that most people wouldn’t know unless they had read all the biographies or maybe seen the Scorsese documentary. But the new movie misses the whole thing, which is the pre-New York Bob Dylan was hanging out in Minnesota studying folk music at such a deep level that I feel confident in saying when he left, he knew more about folk music than any other human in Minnesota.
+And he was borrowing, and maybe that’s even a euphemism. He was stealing his friends albums, he was going into the record store, into these listening booths. He knew all there was to know and had studied every bit of it. And he’s referred to by Scorsese as a music expeditionary. And the people that knew him in New York said he could mimic any one song. It’s not what you would think of when you hear a Dylan song that he had mastered the bedrock underneath and then started innovating. Picasso, by the way, the same thing, perfect realist painter at age 14. If you go to the Barcelona Picasso Museum, it’s in geographic order and you’re shocked at how good a realist this kid was before he went and did this other thing. That bedrock knowledge I think is so differentiating for someone to have all the history and then to start doing the innovation.
+
+By the way, and just to even pile on more on this studious part of Bob Dylan, he did a podcast series for a while where he just walks through all these different genres of music and he’s —
+
+Yes.
+
+Yes, yes. You can go find it. He stopped, but he’s — and then that book he put out of the 50 best songs, the coffee table book that came out two years ago, it’s incredible the amount of knowledge he has about songs outside of his genre, everything. He’s a clear student of what he’s doing. I think this is well known and is covered at the beginning of the movie. He went to New York to find Woody Guthrie, probably the single most deterministic and ambitious mentor pursuit story that I’ve ever heard of. He hitchhiked there with no money and found him and became friends with him.
+
+Oh, no doubt. And by the way, he landed in Manhattan at the center of the folk music scene and all those people he was studying when he was listening in Minnesota, they were all there and he got to know them all. If that doesn’t happen, I don’t think Dylan happens.
+
+You could certainly have the type of peer and mentor experiences that are remote. I have a great anecdote about MrBeast in the book that we could talk about that was a remote one, but the benefits of being in and around a whole bunch of people that are chasing the same thing is so high. And I think the intuition is, “Oh, well, it’s going to be even more competitive, so why would I go? Wouldn’t it be better to try and do this in a town where it’s less of a big deal?” But the problem is your learning is impacted, your access to peers and mentors is drastically reduced, and then probably most importantly, your optionality gets cut so dramatically. People think that a lot of success stories, they attribute it to luck, but there’s that famous saying, luck is when preparation meets opportunity. And when you’re in the epicenter, both your preparation and your opportunity go up 10 X. And so your ability to just have that lucky moment where you get brought into something is so much higher.
+
+Yeah, and same for me. I had thought about the notion of venture capital and practicing it and probably would have jumped at any job I could have got. Like when I was at McCombs here in Austin, I tried to get an interview at Austin Ventures. I didn’t get one, but had they said yes, maybe I practiced there. And I’m glad that didn’t happen. Going and practicing it where I did was the exact right place to do it. I do think if you can, if you can, because there are financial constraints, and if you want to be great at a field and that field has an epicenter, I think you should go.
+
+Yeah. I actually heard it on a podcast, but I also got a chance to talk to Jimmy Donaldson, so we got it firsthand. When he was infatuated with YouTube, he was one of the first people that was infatuated with YouTube, his parents were rightfully trying to get him to go to school and college, which he wasn’t doing because he was playing around on YouTube all day. He met three other people who were equally fascinated with YouTube. And this is a virtual epicenter story, but it’s really a peer story. One of my six principles is embrace your peers. And I think far too many people have sharp elbows to peers because they think they’re climbing the ladder and they’ve got to beat these people. And the world’s just way too prosperous to have that mindset. You can learn so much and get so much value from co-climbing that you should definitely do that. And I think it’s not taught enough and people don’t do it enough, but Jimmy happened on these three people and they got on a Skype call, he said 20 hours a day and for years —
+
+For years, they shared best practices on this call, which apparently in that world, the color of the icon on the post you do on Instagram to send them to YouTube, like all these little bitty esoteric things can impact conversion. And he said when he was talking about this, that they all became millionaires. And he said, “If you or any random individual had been a fifth person on those calls, you would have too, because of that.” And it’s just a wonderful example of how peers — he on this podcast said something that was very clever. He took the 10,000 hours thing from Gladwell and said, “Well, there were four of us spending 10,000 hours and then sharing ideas so you get 40,000 hours of expertise.”
+
+See, that’s the thing. I would say, first of all, I would practice it wherever you are. I would practice it virtually. I’d practice it locally. And if you can move to the epicenter, I’d practice it there. I don’t know that it’s an either or thing. You can have multiple groups of peers. You can have multiple circles of peers. But I think there’s only two tests, and one is trust. There are people in this world who view everything as a zero-sum game and they will elbow you out the first chance they can get. And so those shouldn’t be your peers. Those people you should quickly push to the side. Trust and then this shared interest in learning. And if they are equally learning on their own dime in their free time, which is my test for whether you actually truly are passionate about something, if they are doing that also, that’s perfect. And those experiences you’ve talked about, I’ve had so many of them myself, they get excited to tell you what they just learned, right?
+
+Yeah. And then you reciprocate. And by the way, Mike’s a great example. I really have both a passion and a lot of respect for people that are writers in their industry, and Buffett did it and Howard Marks did it, who I benefited greatly from. I tried my entire career to write quite a bit, but Mike does this. Mike’s very — he’s a huge sharer when it comes to his knowledge about the subject matter and it’s so great —
+
+So great.
+
+It’s funny —
+
+He was just interviewed at DealBook also, and his mother was in the front row who apparently works for him now. He was telling the story about when he went to tell her he was dropping out of college, similar to the McConaughey story, not quite as abrupt, or Jimmy’s being more abrupt, but of course she’s happy now.
+
+No doubt, no doubt.
+
+It’s funny, when someone asks me who is Danny Meyer, I feel compelled the first thing to say he’s one of the most genuine humans on the planet.
+
+Just a wonderful human.
+
+But he is also one of the most celebrated restaurateurs of our time. He was working for a company that sold these devices to clip onto clothes so you can’t steal them from a retail store, and he was making good money. He was making about $200,000 a year, and this is —
+
+— 40 years ago.
+
+Real, real money. And he had convinced himself he was going to be a lawyer. I guess a lot of people convinced themselves of that. And he was about to take the LSAT and he was out to dinner with his uncle and his uncle was probing him and probing him and, “Oh, yeah, he’s going to take the LSAT.” And I think his uncle sensed a lack of real conviction about this thing, this person, this human was going to do. And he literally said to him, “Why are you doing this? You know you want to be a restaurateur.” And when you read Danny’s book, he did spend a ton of time in his youth being fascinated with restaurants and to the point where he would take copious notes prior to even doing this.
+His family had a reason to know that he had this deep passion, but it’s interesting it’s an uncle. I don’t know that a parent is going to jump in and say that, and maybe that’s an advantage I have not knowing the readers of my book and giving him this permission to do things that aren’t necessarily pragmatic. But anyway, his uncle said, “You should start a restaurant.” And he took the test. He never submitted the scores to a university and very soon thereafter enrolled in some vocational restaurant courses and took a job. He took the first job you could get, which was a front office job at a restaurant that was making about a 10th the salary that he was making in the sales job.
+
+Yeah, and we walked through in detail his path once he made this intention, and one of the variables that my co-writer and I were looking for as we added stories to the book was this moment of intentionality. We didn’t want people that fell into a job and were successful. We wanted people that had made a decision, usually a pivot to say, “I’m going to go do this now.” And once he had made that decision, not only did he take that job, but he took advantage of being in that restaurant to learn about the multiple functions, but then he set up a tour through Europe as a stage in multiple places where he’s working for free, basically.
+
+Oh, yeah, yeah, yeah. [inaudible 01:22:33].
+
+There’s a story in the book that’s actually hard to believe. We profiled this woman, Jen Atkins, who’s a hairstylist. It’s an incredible story, but the one anecdote, she’s rising in her career and things are starting to work and she has jobs and she’s getting paid. She would go to Fashion Week in Paris and sneak in the back door and volunteer to do the hair of the models on stage. Snuck in. Not supposed to be there, just to get reps with these top models in this environment.
+
+It sounds unfathomable that someone would do that. She did it multiple times.
+
+Yes.
+
+Oh, she’s become probably the most successful hairstylist of our time. It’s an incredible story.
+
+Yeah.
+
+It’s interesting that I think any of those approaches is realistic. We profile Sal Khan in the book of Khan Academy and he told his wife he wanted to go try it for a year. He had also, he worked at a hedge fund just like Danny Meyer. He was making real money.
+
+And started working with his cousins across the globe online doing these tutorial exercises and ended up posting a few on YouTube. They started working and he told his wife, “I really want to go tilt at this.” He didn’t even know what the business model was and he went and changed it. Look, I think the real test comes back to this passion element, or we use a lot of different words because passion’s been considered trite, but fascination, curiosity. If you have this deep desire to know so much about this one thing that that curiosity is so high, I think the odds that that’s not apparent to whoever these people are you’re trying to convince is pretty low. And if you can show that you’re — because if you’re going to tilt at something that hard and if you’re going to really differentiate yourself by being that learned in that field, I think it’d be hard for someone to tell you not to go do it.
+
+It’s not going to be easy. I don’t want anyone to think that, “Oh, just read this book and magic happens.” It requires effort. And that’s why this test matters so much, this test of whether you would learn about this thing on your free time.
+
+Are you already learning about it on your free time?
+
+Yes. No doubt.
+
+You should be. You should be. I doubt you’re going to turn it on.
+
+Yeah. Well, actually, I have an example of someone who just turned it on. We have a chapter called Never Too Late, which is where the [inaudible 01:27:32] thing is because that happened when he was close to 40. Another local Austinite, Bert Tito Beveridge started his endeavor in the spirit business.
+
+At the age of 40.
+
+He’s watching a PBS special. This is also hard to believe. He’s watching a PBS special. And back probably when there were only four channels or whatever, but they said on the screen, they said, “Take a blank sheet of paper, draw a line down it, put what you love to do on the left and what you’re really good at on the right. Just a list of those things and then contemplate what might be in the middle.” And he had studied chemistry and a lot of stuff and he liked going out to bars and socializing. And he was making flavored vodka as Christmas presents in his spare time.
+
+His first career was in seismetology and the oil field and that dragged him to South America. And then when that became dangerous, both in Midland and in South America, he became a mortgage broker.
+
+But he didn’t love either. He didn’t love either of them. But the reason I brought it up when you said, “already.” I don’t know that he was already studying the spirit business, but once he made that intentionality to go do this, then he studied it writ large.
+
+Yeah.
+
+He first started by just studying the distilling process writ large, like read everything he possibly could. And then it turns out there were no distilleries in the state of Texas and there were laws on the books that made it nearly impossible. So then he had to study that and literally rewrite regulation to make it possible. Interestingly, he did the whole thing on credit cards, so he owns 100% of the business, which is a huge business. It’s the single largest spirit sold in America today.
+
+Yes.
+
+It’s huge.
+
+Yes.
+
+Well, the first thing I would note is that many of those pragmatic jobs that the well-intentioned parents have been pushing their children towards are at risk.
+
+So comp-sci.
+
+Comp-sci went from being the most least risky major you could possibly get to one that’s somewhat risky overnight. And so that’d be my first notion. And the second thing I would add to that, which I already said is, no matter what your endeavor is, you need to be playing with this tool. It’s a modern tool. It’s the equivalent of a laptop and Microsoft Word was, it’s equivalent of what a calculator was. You don’t want to go out in the world and play without the modern tool set. It’s a part of what you need. If you’re playing with those things and you’re curious, you know where the edge is of whatever you’re passionate about and what the technology’s capable of.
+
+And look, I think in any field, one thing I love to suggest on the learning side is, know the history and know the new innovative edge. If you bring both of those things to the table, you are highly compelling. That could be true even if you’re not chasing your dream job. Even if you’re just a marketing major, if you walk into an interview at Clorox and you can simultaneously show that you’ve studied all the historical best marketers and you also understand how TikTok works, that’s heavily differentiating in that interview. Like you’re going to get the job, I would argue, versus someone else, if you can portray those things.
+
+No. Yeah. Well, I think AI is the leading edge of almost any industry. So yeah, I’m saying you should just study what it’s capable of. Look, the thing that LLMs are most capable of, it’s a large language model. The language type stuff, like your copy editing example, things that were just rote moving words around, yeah, it’s really good at that stuff. But it doesn’t mean that you can’t be the person that really understands what it’s capable of and then superpower yourself to go attack a particular interest.
+The other thing, you had started a question by saying warnings. I think there are a lot of fields where talent really does matter. I don’t know that I can make you a singer or I certainly can’t make you an NBA basketball player, but in all those fields, whether it be Hollywood or sports or even Danny Meyer at one time thought he was going to be a chef and he just became a restaurateur. He wasn’t a chef. I would say that for any artistic field, there are way more jobs that support those artists than there are the jobs of the artist.
+
+I mean, we have an example in the book of a Hollywood agent and that individual had not thought about a job in Hollywood when they were growing up because they felt they couldn’t act. So they’re like, “Oh, I can’t go do that.” But there’s tons of jobs —
+
+— in Hollywood that aren’t —
+
+— that aren’t the talent itself. So if you’re passionate about basketball or you’re passionate about the chef example of a restaurant, like there’s tons of jobs you can go do, music industry, without being that particular person.
+
+I think a lot of the service industries, I think humans enjoy experiences and I don’t think that changes personally that much. And so restaurateurs or hoteliers, I think all those things are going to thrive and people that know how to really differentiate experiences in that way, I think are — I personally doubt that — I don’t share this thought that we’re all going to go watch movies that we’ve imagined that are made just for ourselves. I find that hard to believe.
+I think people enjoy great art in many different forms. They enjoy talking about it and they enjoy the community element of having seen the same thing. And so it may be that if you’re a movie maker, you’re using AI instead of this expensive CGI tool set, but I think the storytelling and the imagination and the writing, I think all those things will still be real. I really do.
+And obviously just general business, entrepreneurship. I took my dad, who’s 93, fly-fishing in Montana this summer and we were at a lodge and one of the other guests that was staying there is a 28-year-old entrepreneur from the tip of Texas down near Corpus Christi area. And he had started three or four businesses and was well off, like I’m not saying — but he was so enamored with AI. He said, “And then I needed this, and then it did this, and then I needed this, and then I did this. And then I wanted to know where to put the next one of these. And I just ask it, where would you put it in the city? And it immediately gave me answers.”
+This guy was already successful, but he was running triple speed because he had tipped into this stuff and he was learning what was possible because he had an open mind towards it solving problems. And I thought, “Holy shit, if other people just leaned at it the way he’s leaning at it, they would become super powered themselves.” I was really blown away by that.
+
+Sam Hinkie is a gentleman that about, I don’t know, six years ago became maybe the youngest GM in the history of the NBA. He became the general manager of the Philadelphia 76ers.
+
+He was a amazing student. He grew up in Oklahoma. His father worked for Halliburton. He made good grades, good students, kind of classic, did everything right, became a consultant. I think he was working for McKinsey, and they moved him to Australia. And he’s sitting there and he’s reading other things in his spare time. He’s not reading about how to be a better consultant. And he reads a book called Moneyball, which we all know of, the Michael Lewis book about the Oakland A’s.
+And in almost what seems like an instant decided, “I really need to be in sports analytics.” And I mentioned that a lot of the stories we found have this intentionality. So that book, just like The Last Laugh did for Seinfeld, that book told him, “I’m going to go do this.” And from the day he read that book to getting the job as the head of GM of the 76ers was about 10 years. So no experience whatsoever in the field to youngest GM of all time in 10 years.
+
+I think so. He played — this gets back to what I said about maybe your original obsession came from participating or being the talent, but then he’s not particularly big. And so yeah, he was successful in high school, but there was no path to keep going down that field. So yeah, he had immense passion for the category, but had never imagined himself in the field in one of these other roles until that book disinhibited him and gave him permission to think, “Well, you know what? I could be differentiated on this dimension, on this dimension of understanding analytics.”
+He immediately was applying to business school, and he used that as a pivot point. For those that have the needs and the resources, I think in MBA programs can be a great place to switch careers and go chase a different dream. And there’s a great interesting anecdote in the book where he’s trying to decide between Harvard and Stanford, which is a choice for most humans [inaudible 01:41:42].
+
+Yeah, exactly. But he went and told them both what he wanted to do and Harvard basically said, “Well, we don’t really have any programs like that.” And Stanford, to give Stanford a lot of credit, said, “You know what? That’s super interesting. We have this person associated with the school that does this. We’ll introduce you to these four people.” And were a lot like McConaughey’s dad when Sam brought them that challenge.
+
+Yeah. Based on what you know of the two institutions.
+
+Yeah. And then he just started, he ended up meeting Michael Lewis because he was in the Bay Area and some of the Stanford people knew Michael. And so he talked to the guy that wrote the book that inspired him. He hustled his ass off. I don’t want to make it sound like — he kind of built his own curriculum, but it worked.
+
+Unquestionably.
+
+Anyone that’s going to do anything in business should read that book.
+
+By the way, at the back of the book, it lists about 50 books. At the very end.
+
+Well, I think you did the same thing. I’ve gone through your —
+
+In fact, I looked at yours for the structure when I wanted to see how to lay it out.
+
+Yeah.
+
+It’s in my note.
+
+I get it.
+
+Yeah certainly.
+
+Yeah. It’s funny. I’ll take a short diversion in answering the question.
+
+Because people often ask me, “How do you use AI?” When I was wrapping up the book, my publisher and editor said, “I want you to write the concluding chapter.” And I wrote what I think most people would do, which is I just summarized the whole book and I submitted it to him and he said, “No, this is no good.” And so then I went to ChatGPT deep research mode and I said, “Tell me about the 10 best nonfiction concluding chapters that you know of.” And it went and did like a 20-page report and sent it to me. And what I noticed in reading that was that most of these great concluding chapters were orthogonal. They weren’t a summary. They were a different take on the whole thing. Well, my concluding chapter is now titled It Ain’t Easy, to your point.
+And I went through all of the stories that we have in the book and I pulled out the darkest hour moments for each one of those people and included it at the end, because I didn’t want to leave people with the impression that it’s just all smiles and babies and hugs. I don’t think that’s true in any field.
+And I guess my answer would be, do you still feel this natural curiosity to learn the entire time? Is the impediment something that truly means you should stop like, “I can’t get around it. I can’t…” Or is it something that maybe can be avoided, something I can get around? I push heavily on the peer thing because one of the things a peer group can do is help you in those moments, both just from emotional support, but also to put perspective on whatever this speed bump is and whether it’s insurmountable or not. Mentors can help with that too, but I think peers are better for that because you worry about being judged in disclosing this.
+
+And so peers don’t judge. That’s why that trust thing really matters also, another reason why it matters. And they can help you. I think they can help you determine whether that is as big a blocker as it may seem like. But there’s going to be some of that in any field. I don’t think there’s any run that’s just without paying.
+
+I’m sure that’ll work. It’ll also give you five answers on how to deal with it, how to get around it.
+
+But by the way, one thing that’s important when we’re talking about this is, Daniel Pink has this great book on regret, and he talks about it as a valid motivator to get you to make good decisions. And there is a reality that that anxiety you may feel may mean you’re not in the right lane. And so when you were at that sales job, you got to the point where you’re like, “Holy shit, I don’t want to be doing this anymore.”
+And I had two careers before I became a VC, one as an engineer and one as a sell-side analyst. I enjoyed both. I think I was good at both, but I reached a point about three years in with each where I was like, “I don’t want to do this the rest of my life.” And so I would say, equally with like, don’t give up too early, but if the signal is really telling you, I don’t want to do this the rest of my life, jump out. That’s the precise moment to move on and try something new.
+And I spend a ton of time in the early chapters trying to get people to understand that’s okay. Most people don’t end up in a career that their major was. I think one of the reasons people grind too long is because they think they’re supposed to. They just think they’re supposed to stay in this lane they’re in.
+
+I’m sure I’ve overplayed it in my brain, but they feel like very concrete moments where I had almost near certainty. The first one was, I started my third project at Compact Computer Corporation where I was an engineer and the projects were these computers we were releasing and the third one was another computer with a little faster clock speed and a better Intel chip, but the rest of it was all the same and we were going to do it again. I’m like, “That doesn’t seem that interesting to me.” And I’d become curious about other things. So when I was doing external learning, which is what I refer to as this kind of spare time learning, it wasn’t that.
+
+It was something else. I was reading Peter Lynch’s book on stocks and stuff like that.
+
+Yes. The thing that happened as a sell-side analyst, and and I may parlay this into something from the Daniel Pink book, but this notion of, do you want to do this the rest of your life? The sell-side job is wonderful. You get access so early in your life to so many amazing people, but you have to work really hard. And this classic thing where you’re in your 20s and you’re working on Wall Street, they serve dinner at the office. The cafeteria is open, that’ll tell you something.
+And it was like 10:30 or 11:00 PM and the entire research department was on the 36th floor of Park Avenue Plaza and I did a loop. The four corner offices were the most senior analysts. And for whatever reason, I popped my head in each of their office and they were career sell-side analysts. I said, “Do I want to be this person when I’m 60?” It just stuck in my head. I went to the next one, went to the next one. Hopefully — I don’t know who those people were, but I was like, “No, I don’t.” Like that night, I made the decision that I got to go do something else.
+
+If you don’t mind.
+
+In Daniel Pink’s book, he talks a lot about boldness regrets. And this is where I say, “Do you want to do this for the rest of your life?” He says, “One of the most robust findings in the academic research and my own is that over time we are much more likely to regret the chances we didn’t take than the chances we did.” What haunts us is the inaction itself. Foregone opportunities all linger in the same way.”
+And he says that they’ve studied this across China, Russia, Japan, it’s common across all of them. And you may have heard of this YouTube video where Bezos talks about his regret minimization framework. And so he had the same thing. He’s walking around Central Park, “Should I stay in this incredible job at D.E. Shaw,” where he’s making tons of money, “or should I take this flyer on this online bookstore I want to do?” And he put it in his mind that test, which is when I’m 80 and looking back, am I going to regret not doing this?
+
+Yes.
+
+It’s the same thing.
+
+It is.
+
+Because you’ve had two successful careers as, not just a podcaster and influencer, but as an angel investor, I would encourage you to read Arthur Brooks’ book, Strength to Strength.
+
+Okay. You already read it?
+
+I think it gives great perspective for a later career shift.
+
+No. And as I mentioned, when I made the decision to stop the venture career, which I think we talked about on the last podcast —
+
+— where I read the Steve Martin book. But I didn’t know. I knew I wanted to do something else. And I went on a listening tour and I talked to all these people that had —
+
+Oh, I identified several people who had successfully—retired is a strong word—but made a decision to stop doing a job they were very successful at. And then what do you do now? It’s similar to the Arthur Brooks book, but it was just a personal life. A lot of people angel invest, a lot of people go on boards, a lot of people manage their own money. I had this list that people teach and I slowly was checking them off.
+
+Scratch them out, yeah. I don’t really want to manage my own money. I don’t really want to angel invest. I don’t want to start my own venture firm. I’ve done that. I found myself crossing them all off and I couldn’t discover something that got me excited and tied into this what are you doing with your external learning thing. Slowly, I’ve come around to an idea that I made up.
+It’s not a career that other people have, but I think I’d like to start a policy institute. I’ve come up with a name P3, which stands for Purpose, Progress, and Prosperity. When I was doing the BG2 podcast, which I recently stepped away from, we did a episode at the Diablo Canyon Nuclear Facility. Before I did that episode, I spent three or four weeks calling everyone I knew to make sure that I was prepared for that.
+That was one of our more successful episodes and I just really enjoyed that. I look at the shifting mindset around the globe on nuclear energy in the past five years as an example of what’s possible with really great policy work. It wasn’t one person. I think the fact that Steve Pinker was banging the drum was super important, but Andreessen and Elon and all these people started pounding that same drum. Joe Gebbia’s wife made this a big life passion project of hers. But it’s shocking how quick we went from, “This stuff’s bad,” to, “Oh, no, we made a mistake. It’s actually good.”
+That could have a powerful impact on the planet. I don’t know how many of those type things there are to find. I don’t want to go grind on state by state legislation. I don’t have any interest in that. But looking at big problems, looking at US-China relations, US healthcare system has some massive problems. Can you come up with ideas that help shift these things? I’ve already got to know some really innovative professors who are thinking in very innovative ways and I look to use my financial capabilities to do grant writing through people like that and see what we can go do, see what we can go change. Regulatory capture is another one that I’ve spent time tilting at.
+
+We’re at day one, but I’ll give you —
+
+Yeah, here’s an example. A professor approached me on the regulatory capture front. “What if we put —
+
+Yeah. There’s a Nobel Prize winner from the University of Chicago named George Stigler. He’s passed away but who made the very strong argument that regulation is the friend of the incumbent, that large businesses learn how to lobby Washington. No matter how well intention the policy is that’s passed, it ends up benefiting the incumbent more than restricting the incumbent. He won a Nobel Prize for that work. I gave a speech at the All-In Summit that you can go watch on YouTube. It has five million views on this topic, but I think this happens in the majority of the time rather than — anyway, this —
+
+Yes, yes, yes, yes, but stablecoin may solve that. But this professor approached me about making maybe a global database that scores countries on how captured they are and that identifies the best practices from the countries that have the best scores. That kind of thing, like investing in that type of data and transparency, is pretty compelling to me. That’s an example of what I might go do.
+
+The hope would be that you can shine a light on the best practices and try to get those implemented —
+
+— here in the US.
+
+That would be the hope. Also, I think just shining a light on them is — I’ll give you an example that relates to regulatory capture. After you’ve been a senator or congressman for a while, you get invited onto committees. The minute you’re on a committee, you are in charge of regulation that affects different industries. I don’t even know if most humans know this.
+What happens is your local senator or your local congressman who you think is representing your district now starts raising money nationally. They go around and meet with businesses because they’re on that committee and have influence and they’re raising money nationally. I think that’s ridiculous personally. You could imagine restrictions against that, transparency towards it. If your congressman represents this zip code in Austin, wouldn’t you want to know if they’re raising money in Minnesota? Isn’t that a little unusual?
+
+Yes, yes, yes, yes. Yeah. Our mutual friend, Rich Barton, talks about shining flashlights in dark places. This technology that we have access to should — I think donations should be on the blockchain, quite frankly. There’s no reason why this information needs to be in the dark. I think there’s a lot of opportunity around data aggregation.
+
+I’m enamored by state versus state competition. Part of it pops into my brain from the China experience and the provincial competition, but you see Newsom and Abbott fighting back and forth, and maybe there can be a positive outcome from this. I think some of the Federalist Papers envisioned that different states could try different experiments and we could see what happens as a result of that.
+
+We are seeing something. I think it could be pretty interesting and provocative and could lead to positive change. I have this dream that some state, and maybe this state that we’re sitting in that has a surplus, would do something crazy with teacher salaries. What if a state just all of a sudden said, “We’re going to pay 50% more for teachers”?
+
+Think about the dynamic that would create. It’d be pretty wild.
+
+Maybe I’ll go tilt it that one, too.
+
+I’ve got to be a top 10,000% supporter of open source. This gets back to Ridley’s book, The Rational Optimist, but he talks about prosperity comes when ideas have sex. Just the sharing of information, in my mind, should be free, that it shouldn’t cost anything. It’s very unclear to me that the patent system actually adds value. I’m quite doubtful that the human mind wouldn’t innovate if it didn’t come with a 17-year financial protection. I’m doubtful of that. I think there’s great scientists at every university working on problems that aren’t necessarily being patented. Your ability for hyper competition and innovation is so much higher when there aren’t restrictions in place. Anyway, I think the world’s a better place when ideas are shared and not protected.
+
+Well, here’s an interesting thing. The NIH gives out $40 billion a year and a lot of that money goes to companies that end up getting venture capital backing.
+
+Yeah. Why doesn’t an NIH grant come with an open source rider?
+
+Yeah. If the VCs want to fund —
+
+Yeah, it’s federal funding.
+
+Right now, there’s a big fight over whether just their research papers have to go on non-private networks instead of the private ones they’re on today. I mean, they just want the information out there. That’s a minor step I would consider a major step. You don’t have to take the money, but why is the US government giving people money that ends up becoming proprietary inventions? That makes no sense to me.
+
+They all cry. The VCs will tell you, “It’ll never work. No one will have any incentive if we don’t have a 17-year protection.” The entire Silicon Valley —
+
+I know. I’ve lived in a world where if someone comes into our office and talks about patents, we roll our eyes because none of the types of businesses that we’ve backed at Benchmark in Silicon Valley are ever about patents. Elon has famously open sourced all his Tesla patents. It’s such a bold thing to do and so gracious, I think, really to society, but his point is — oddly, I was talking to Ted Cruz about this and he said, “Yeah, Elon thinks the same thing.” He views the edge of competition is how fast are you moving, how great are your products, the consumers love them, not, “Can I defend them in a court of law?” The protection that the drug guys get is so much — no one can really use software patents to get protection, an algorithm, or something. No one even tries.
+
+But with drugs, if I have this particular genome sequence, all of a sudden I get this huge proprietary window in the market. It’s just nutty.
+
+Well, there’s an interesting example right there. The original paper they wrote was open source and OpenAI doesn’t exist without that discovery, which happened at Google in an open source. They just exploited it the fastest.
+
+And by the way, I mean, not to divert too much back, but right now China has 10 open source AI models that are all in hyper competition with each other. That is a dangerously effective primordial soup for innovation compared to what we have here.
+
+Well, interestingly, I found a document online that someone had put together a PowerPoint about the history of open source at China and it’s 20 years old. It’s not like they just stumbled into it. Go back 20 years ago, one of the primary criticisms of China was that they stole IP. If you’re the Chinese government and there’s this new thing called open source, you’re going to embrace it because there’s no fault there because everyone’s sharing and everyone —
+If you look at the big open source projects, Linux, MySQL, and you go on the webpages, you’ll see Alibaba, Tencent — these companies have been supporting these technologies for a while. Every five years, they write this five year plan, the Chinese government puts it out. Five years ago, they had a huge section on open source. They’re clearly suggesting to the entrepreneurs that the government favors that approach. Going back to Ridley’s book and the notion of pure competition, I think the society —
+
+Yeah, I think the society benefits from that. I use this example. Imagine there’s two feudal societies that are all agricultural based. There’s two of them, though. And in one, once a week the farmers come to market and just trade goods and then they leave. And the other one, the farmers come to market and they’re required to share their best practices with everybody else and then they leave. Going back to this peer example in the book, that one’s going to be much more performant than the other one. This gets to Ridley’s point about ideas having sex.
+
+I think that using open source as a defensive tool instead of an offensive tool is one of the most sophisticated corporate strategies a company can possibly do. It’s very hard to do because it goes against all of your instincts. But I would suggest that Amazon and Apple and maybe Meta who has toyed with it should run at the idea of jointly supporting an open source model. I don’t think they’re doing it, but I think they should, because their incumbency is at risk if someone else has a massive proprietary advantage.
+
+I’ve been tilting against this insider’s game of the IPO market for some time and I’m very passionate that when you bring a company public —
+
+Maybe. I mean, yeah, if you tilt against the investment banks, you got to be comfortable not going to conferences, that’s for sure. They owe some really nice funds. You fall off the invite real quick. But the way that an IPO’s price is so God awful stupid, they pick who gets the stock and they pick the price. I’ve said it over and over again, but a freshman comp size student and a freshman finance student, if you told them to design the IPO, they would just match supply and demand anonymously. It’s how every bond is priced. It’s interestingly how every initial coin offering works. I’ve become a late to the game crypto enthusiast because I’m so sick of this damn IPO process being broken.
+
+Yeah. When a company’s coming public, the bankers — literally, they ask everyone for orders, but then they pick who gets the stock and they pick the price. They don’t let supply and demand pick. Supply and demand can automagically pick the allocation and the price. Automagically is the wrong word, can algorithmically. This is super easy. It’s not hard.
+
+Because they’re handing free money to their clients.
+
+Yeah. No, it’s been known for a long time. I uncovered an email from 1999 at Goldman Sachs, which I’ve posted on Twitter several times where they’re like saying, “Oh, we can use this hot stock to reward our top clients.” They know what’s going on. The fact that the SEC doesn’t get involved really bothers me, but this tokenization thing is a real way to get around it because the crypto community’s already decided to use algoriththms to allocate and determine price. The price and the allocation should just be determined. It’s how direct listing work. Everyone knows how to do it. They just don’t do it. It’s horrible. But there’s other things too in this category.
+The long prevalence of Visa and MasterCard is just ridiculous, 2.5%, and stablecoins have so much momentum right now. I think those two companies are going to be in real trouble within a five-year window. Most of the financial problems are pure regulatory capture, like the reason that there’s a problem.
+
+After ’09, we wrote this thing Dodd-Frank and we thought, “Oh, we’re going to make things better,” and all you’ve had is consolidation and banking since then.
+
+If you look at the offering, especially at the low end for the poorest citizens of the US, free checking went away. The poor people have a hard time paying their bills, so they don’t even have the tools to do it because free checking went away. Free checking went away after Dodd-Frank.
+
+Oh, it’s horrible for consumers. I mean, the US healthcare situation, which seems to be getting worse on a daily basis, is a huge example of regulatory cap. Somewhere in the past 10 years, they just told physicians they can’t run hospitals. They just eliminated probably — I mean, who other than a doctor is going to go start a new hospital? The amount of competition you eliminated in this one swoop is enormous, just enormous. That’s just a single example, but there’s hundreds of them in that area.
+
+It really started as a passion project and I have no financial goals for whatsoever. In fact, as we get to book launch, I’m going to launch a foundation that gives grants to people who want to chase their dream job but don’t have the financial wherewithal to do it. I’m going to start working on that in addition to P3.
+For me, it’s all about how many people do I affect in the way that McConaughey’s dad did or that this book did for Seinfeld. Some of them saw the talk on YouTube from the UT presentation that I gave and I’ve already reached out and said thank you and they’ve shared how it changed their life. But the more people I can do that for, I will just be tickled pink. I’d just be so excited, because I think when people get out of this pragmatic lane and go do these types of things, they tend to be unusually successful, which I think then has a bigger impact than just on them themselves.
+
+The number of humans positively impacted by Danny Meyer’s success is in the thousands, I’m certain.
+
+And I’m not counting customers of Shake Shack.
+
+No, I’m good. Thank you so much for your time.

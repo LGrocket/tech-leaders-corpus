@@ -1,0 +1,670 @@
+Miles of it.
+
+Ah Glenmeringue.
+
+It’s a little embarrassing.
+
+Oh, wow. Strong open, Tim.
+
+Does that need to be on the table?
+
+Cheers.
+
+And thanks for coming to Antarctica.
+
+This is our fifth continent, so we got two more [crosstalk 00:02:34] and Australia, and then we’ll have hat trick —
+
+Yeah, we’re we’re day nine now in Antarctica.
+
+We’ve been off the internet for a while, which I’m a little shaky because —
+
+It’s like 98 percent of my brain.
+
+Yeah.
+
+Downloaded a good chunk of the Wikipedia.
+
+The Wikipedia. Yes.
+
+And, well, I remember last, I downloaded the Scrabble dictionary too. I remember last time I was Antarctica in 2014, it was really just looking stuff up that I missed the most. And I’ve used it a number of times here. And also might have the fullest copy of the Wikipedia of our group. So that’s like —
+
+Yeah.
+
+There it was.
+
+24 hours a day.
+
+It feels very timeless when we’ve been here, and day of the week, everything has been lost. We also had a very special morning.
+
+Friend of Tim, but probably better known for a co-founding open source software called WordPress, which is blogging CMS, content management system, has over 50,000 plugins and themes. And I’m the CEO of a company — it was a lot smaller last time we talked — called Automattic. There’s a Matt in there. That’s a little pun and we make wordpress.com, easiest place to get WordPress, WooCommerce, which is e-commerce built on top of WordPress, Tumblr, Jetpack, all sorts of — Day One, awesome journaling app, Simplenote, Pocket Casts for podcasting. So check out Pocket Casts.
+
+Basically we try to make the open web, make the web more open.
+
+[According to] the W3Techs, WordPress is now up to 42 percent. It was probably 10 last time we talked.
+
+It’s coming up.
+
+Then we were a couple hundred and now we’re a couple thousand. We’re coming up on 2,000 people, which has been really amazing.
+
+Yeah.
+
+That was a funny thing as well, as I even started at a podcast called Distributed, and I was like, okay. My goal for the 2020s, basically the next 10 years, was to get more remote work happening,
+
+It happened. Sorry about the virus, guys. So it just woke up one day and people who could, the numbers were incredible how many people switch to distributor work. But yeah, we’ve been distributed since the beginning. We’re about 2,000 people, 92 countries, majority of the company’s first language is not English, and we communicate primarily asynchronously through blogging.
+
+Yeah. We have this tool called P2, the letter P as in penguin and the number two, and it’s basically an internal blog and we have no email in the company. The only email I get is HR stuff and everything.
+
+No I work a lot with HR and stuff, so that’ll happen privately but everything else instead of sending email, we’ll just blog to each other. And so everything has a permalink, everything is archived, everything is searchable and you can have rich embeds like Figma embeds, YouTube embeds.
+
+Figma?
+
+Figma is actually an awesome tool you should check out. Imagine a way to coordinate design online and in real time. So you and I could be working on the same wire frames or interaction design. And —
+
+Actually it’s the latest episode of the Distributed podcast. And I didn’t actually interview the founder, Dylan, but Connie Yang did — mutual friend of ours who’s a designer.
+
+Yeah. Latest episode. It’s a cool tool. You might enjoy checking it out actually.
+
+Yeah.
+
+61.
+
+Had pretty long hair. I tried to change it up every year or two.
+
+Dragones Joven. Yeah, that was —
+
+So part of the reason we’re in Antarctica besides the penguins, which I know you talked a lot about with Sue — check out that episode with Sue Flood — is the total solar eclipse that happened here in Antarctica. And it’s only one in the country — in the continent — until 2039, I think.
+
+So you and I at the wee hours of the morning —
+
+We got to see what was my first visible total solar eclipse —
+
+And it was incredible. And just the landscape in Antarctica is so dramatic.
+
+It’s a place that really makes you feel. It’s a very patient landscape and it makes you feel like your size in the cosmos.
+
+There’s something to me about Antarctica that feels really timeless and also just unconcerned with —
+
+Human welfare and timescales.
+
+Things here happen over huge timescales and it’s so cool to see mountains buried by glaciers, essentially. They look like they have a blanket over them.
+
+And that was over how many tens or hundreds of thousands of years? It’s pretty incredible.
+
+We’ve lived lifetimes.
+
+“Cool story, bro!”
+
+Stunning.
+
+Did you see the wavy ones?
+
+That was so surreal.
+
+There’s been some cool historical moments.
+
+Where predicting eclipse or not predicting eclipse or I think two kings died after seeing them. And then that was part of the creation of Europe.
+
+[Louis] the Pious or something.
+
+What became France, what became Italy, and what became Germany to his three sons.
+
+What’s more reliable than the sun?
+
+And for that to be blotted out for a moment is awe-inspiring.
+
+Let’s do it again?
+
+This is the driest desert in the world.
+
+I know that.
+
+We’re in a really good freezer!
+
+It’s also interesting that where we are on Union Glacier, there’s no birds, no animals, no insects, literally nothing living except us.
+
+And especially after we spent seven days with the penguins.
+
+Which have a constant din.
+
+And it was really cute, they would walk into camp and just walk past your tent. The tents have no noise isolation —
+
+Right up to the tent and go “BWAR!” Actually, you’re better at the noises.
+
+That was pretty good.
+
+Tim has been practicing this.
+
+If you can cut in some of that field audio you took, it would be pretty cool.
+
+Oh.
+
+It’s true.
+
+Makes me think of that essay, the great one from Tim Urban.
+Tim Ferriss: “The Tail End.”
+Yeah.
+
+Yeah. That was one of the big things since our last episode was my father passing.
+
+And you were a great friend through all that, so thank you. But that taught me a lot about grief and the ephemerality of life and everything. That was a big one. Yeah. Pretty much everything in my life has changed a lot in the past five years. I don’t even think we, we hadn’t even acquired WooCommerce when we last spoke. In this year, it’s going to do, what’s the number that we say, I think 21 billion of transactions.
+
+We’re hoping to do for e-commerce what we did for websites, and I think there’s a chance. The web wants an open source thing out there for commerce. I think what’s been exciting for me is everything is always changing. I’m not good at staying still.
+
+Yeah. You asked me the other day, do I have a weekly routine where Mondays are staff meetings, Tuesdays are design —
+
+Every day is different.
+
+And that’s part of what keeps it super exciting for me because I feel like I’m always learning, I know nothing about podcasting software or journaling software or e-commerce software or anything, but I love making tools that people use. It’s very satisfying.
+
+Yeah.
+
+Yeah. The book that I found most helpful during that was co-authored by Elisabeth Kübler-Ross, who came up with the Kübler-Ross scale. I think that’s the five stages, denial, anger, acceptance of the five stages of grief. And the book was called Grief and Grieving.
+
+On Grief and Grieving. That one was really powerful.
+
+Yeah. So that one was very helpful for me. But one of the things I learned was how personal the process is and how different it is. For example, for me and my sister grieved completely differently. And I’ve seen other friends go through this since then. And so I were to say, one thing I really learned is just that everyone has their own way of processing and it’ll happen at different times. And it’s very easy to get annoyed or mad or angry or disappointed at how someone else is grieving if it’s different from yours.
+
+I had heard of those five stages, but I thought they happen serially. Like you are in an order.
+
+And it turns out you can have them out of order and multiple ones at the same time and in the same day, in the same hour. And so that was really helpful. Pre grieving was something I learned a lot from the book, this idea that if you have a sense that someone’s going to pass, it’s actually a whole grieving process that happens before then. And my father was in the hospital for about five weeks. That was one of the most intense periods of my life. And that pre-grieving I hadn’t really understood. Those are some big ones.
+
+And it’s been helpful as well. I think, especially in American culture, we don’t talk about death.
+
+We don’t think about it and we like to pretend it doesn’t happen, but it’s the one thing that for certain is going to happen to every single one of us. And we’re all going to lose someone we love and we’ll pass some day and very much like the Stoics, I think that you can think about it or if you, the more you think about it, the better you are able to handle it yourself and help others when they’re going through it. I have an app for my phone that I think it’s, what is it Bhutanese, It’s called MyCroak — or WeCroak?
+
+And five times a day, it just sends you a notification, it’s like, “Just a reminder: we’re all going to die.”
+
+And then it gives you a quote that you can open the app. And that one’s been — I’ve kept that going.
+
+I think we might have talked about this before, but on my Chrome new tab, I calculated the average number of days I’m probably going to live. So every time I open a new tab, it has a countdown.
+
+Yeah. I use a tab thing called Momentum, which allows you to customize your new tab screen, and it can do countdowns. And I think the dates were something like 2060, 2000, January 11th. I picked my birthday and then it just counts down. And so that’s also really interesting and I find also a good interrupt to remind me when I’m starting a new tab, which is usually the beginning of distraction or something, so —
+
+It just says Memento Mori and the countdown.
+
+Totally. Yeah I’ve definitely developed like a selective blindness to it.
+
+I was actually just thinking today, if I just used every app on my home screen regularly?
+
+My life would probably be much better. I’ve got Calm and Fitbod and all these sorts of things. I put on there Smart Matts, Thoughtful Matts. I put that on the home screen of Twitter.
+
+Yeah. But I’ll still scroll the four screens over to get the Twitter, Instagram, or something.
+
+The browser.
+
+It’s amazing how much chocolate-covered almonds Tim has consumed.
+
+A good reminder we’re all human. Even like 4-Hour Body Tim Ferriss.
+
+Yeah. One more thing on the parents is one thing I wish is that had more recordings of my dad, I just remembering his voice or, or even some video though, people more self-conscious about video. So I think it’s great if there’s people you love, do something like this, have a conversation with them. Yeah. Record it. I think it’s something you’ll both probably appreciate.
+
+Yeah. And just what our parents, our loved ones might remember about our life is so different from sometimes what we remember.
+
+And could be really enlightening sometimes.
+
+Because memory’s so fallible, right?
+
+So it’s interesting to see the different perspectives on it and triangulate how we turned out the way we did or things that might have been very influential on us.
+
+This is where being offline is going to get us. What’s the project it’s like on NPR, where they interview people, there’s an app for it, StoryCorps, Story and then C O R P S.
+
+And I think they even have an app with question. And part of what they do is try to get an oral history of Americans, people around the country, maybe around the world.
+
+But people can record their own and they have a really great set of questions that walk people through —
+
+— their life history. So I would StoryCorps. Those would be the experts and check it out. Maybe some things that a good framework.
+
+Oh, cool.
+
+And you can record anywhere. You’ve now recorded, too, in Antarctica, which is amazing.
+
+That’s super hot.
+
+Wow.
+
+I think you were saying it was -35 last night and this morning.
+
+Oh, yeah, that’s right.
+
+Why didn’t you close the door of the tent?
+
+Gotcha.
+
+I took a picture of you. I’ll have to share it.
+
+It’s come a long way from Casa Dragones. Cheers, by the way.
+
+I like you too much, Tim. I wouldn’t do that to you.
+
+You can’t spell Tim without TMI.
+
+But you did it so others don’t have to.
+
+Go for it.
+
+Hey, would you say your recordings in Antarctica have been in tents?
+
+Sorry. I apologize.
+
+Hmm. You’re going to answer the same one?
+
+Yeah. I think that’d be fun if we both answer it.
+
+Because maybe we’ll inspire a different way of thinking about it in each other.
+
+You know, I have a hangup around body issues and exercise and stuff. And it kind of got bigger in the past six months and as I’m 37 now.
+
+And yeah, I think that’s a fear I’d like to conquer because it’s totally irrational.
+
+I don’t know how to articulate it, but there’s something where — I don’t know how to articulate it. Because it’s a fear. It’s not rational. It’s not something I put into words.
+
+I think this is probably an irrational one. Yeah, it’s something around —
+
+I think it’s something — yeah, something about — I’m sorry. I don’t know how to go deeper.
+
+The resistance I feel around sort of exercise. That’s been growing I would say. It shows up like a fear in that I can think of so many excuses why, including I’m going to injure myself again or I’m going to hurt my knee or my wrists are bad right now so I shouldn’t be doing this or things like that. But which really just add up to be a bunch of excuses.
+
+What do you think it is?
+
+Yeah.
+
+How about for you? What’s a fear you would like to overcome?
+
+That actually locked in something about mine, which is, I think a fear of being bigger.
+
+Yeah. My family is bigger.
+
+Yeah. I have some prebuilt settings with a proclivity towards that.
+
+Do you believe that? Can you overcome that?
+
+Have you tracked it?
+
+That’d be interesting to do.
+
+Some data around it.
+
+What’s a stat you feel a dollar you lose seven times more than a dollar you gain or keep? They’ve done studies around this.
+
+Yeah.
+
+A macro fear that’s related.
+
+Wow.
+
+Do you think people who listen to your podcast would guess that about you?
+
+Yeah. Yeah.
+
+You know, you did share with me, I don’t know if you’re willing to share here or want to share here, that you got a lot of comfort from a revelation.
+
+Yeah.
+
+More Hobbesian.
+
+Nasty, brutish, short.
+
+And I’m a little more Pinker-esque, Better Angels of Our Nature.
+
+Thank you.
+
+Sunshine Tim.
+
+That’s something I always find interesting is sometimes relief from what seems like existential problems can come from the most unusual places. And so I was surprised that this came for you. That was a comforting thought.
+But I do believe in the cosmic insignificance. It’s very humbling to think our time span, even all of human recorded history, is just a speck of dust of the universe’s time span.
+One thing I really appreciate about you, Tim, is that you engage with work and thinkers that some people might assume are the opposite of you or advocate for different things, but it’s all part of your growth and your journey and firming up things. So I like that you went and read this book and how cool that it provided this relief for you.
+
+People who have read the book in the first place.
+
+It’s okay. He apparently punched The 4-Hour Workweek.
+
+So you punched back a little bit.
+
+So how many years has it been since 4-Hour Workweek?
+
+14. It’s a teenager.
+
+It’s going to college. It’s starting high school. It’s going to college in a few years.
+
+Let’s try another card.
+
+So you want me to read this one first?
+
+All right, let’s see.
+
+Dealer’s choice. And what’s the light and dark side mean? Is one a tougher question?
+
+If a crystal ball could tell you the truth about your life, the world, or anything else, what would you want to know?
+
+What would I want to know? I’d want to know what is before life and after life.
+
+Really?
+
+Yeah. It’s one of those things I think it’s very difficult to truly know.
+
+It’s something humanity has grappled with in a million different ways for probably as long as we’ve been conscious and yeah, curious about that.
+
+Wait. More about what’s interesting about the afterlife or the prelife?
+
+Well, it’s why I thought of that is because I’ve done meditations before where they say feel what it was like before you were born. That’s what it’ll be like after you’re done. So meditations on death. And so yeah, in theory, there’s something before if there’s something after, right?
+
+I’m going to plug two books here.
+
+Annaka Harris’ Conscious. Four theories of consciousness.
+
+A great book and I think it kind of gets to this question of prelife and afterlife as well because where does the consciousness come from? When does it start? Where does it go? How is it suspended when we’re under —
+
+Under anesthesia. Yeah. It’s so interesting. What turns it on and off and what does it even really mean? And this book is a fantastic kind of, and brief, so very densely packed or very valuable, I would say, not longer than it needs to be book.
+And then David Eagleman, who —
+
+Yeah.
+
+Was it?
+
+It might have been. I think I did one of your “Books I Recommend” thing.
+
+And forty tales of afterlives and each one starts basically at the moment of death and then it’s kind of something that happens afterwards and they’re hilarious and it’s a great bedtime read.
+
+So I like to read —
+
+Yeah. And it’s nice to break it up nightly. And some of them I’ve even read aloud to friends. When you’re at Burning Man, I did that as a gift. I would read one of these short stories to people.
+Some of my favorites are “The Scent of Species.” It was really great. And the opening one of Sum is actually pretty fun.
+
+So the opener, Sum, and I’ll tell a little without giving away the amazing ending, but you relive life, but serially. So all the things that you did at different points broken up in your life, you do all at the same time. So you shower for 80 hours, you sleep for 30 years. You cut your nails for — you’re trying to remember a word for two days. You’re standing in line for 14 days. And so it kind of goes through this almost laundry list of it, beautiful ending.
+
+I’m looking forward to finding out someday. Not too soon, but you said you had the same answer.
+Wait, which answer? The crystal ball?
+
+I think the interesting thing was would humans truly be different?
+
+How would they act differently if we had a definitive answer? A lot of people think they do have a definitive answer. It’s kind of the basis of many religions and things. So it’s not unusual. And a lot of people, you could say that — how would Anthony de Mello put it? They’re not truly living. They need to wake up. They need to pay attention, even though they might think there’s this happening in the afterlife.
+
+Purgatory.
+
+Insert coin.
+
+But would that make people less responsible with the lives they have right now?
+
+Reckless, careless, because they thought they could just insert another coin and play again.
+
+I think that’s an interesting area of thought. And it also reminds me of something, I think, which I hope expands a lot in the coming years is — what’s the word for ethical assisted euthanasia? People, end of life with waiting periods, and all these sorts of things. I know Hawaii is a place where you can do it, and in a few different countries. Going back to seeing people pass away the past five years, I understand why some people might choose to do that if they had a terminal illness or something.
+
+Can I tell you what I’d like it to be?
+
+Yeah.
+
+The afterlife —
+
+I think it’d be kind of cool if our brains are antennas to some deeper consciousness and we reconnected with it, sort of went back to that non-dual nature of enlightenment.
+
+Yeah. I find that comforting.
+
+Which is nicely related to our previous conversation.
+
+What I would change, well, what I did change after that “Tail End” essay was spending more time with loved ones. If I knew I had one year, gosh, I’ve got so much left to do. What’s funny is —
+
+Yeah. I think I would — this is kind of a funny answer. I wouldn’t have thought of this before, but I’d write more.
+
+It brings up for me what’s the legacy? How do I pass on the things I care about? Democratizing publishing in the web to the generations that are going to carry the torch. And how much of what motivates me towards that lifelong mission around open source is — I don’t know if I’ve written about particularly well or articulated well that in a way that might inspire others. WordPress is open source, has tens of thousands of contributors. So there are a good number of people involved, but I feel for open source to truly win, we need millions of contributors. We need most of the world working on it, because the alternative is proprietary, bad-for-humanity things. So I think I’d write and really try to write something that, or write as much as possible things to bring more people contributing to open source.
+
+I think that’s really, because that’s my life mission. It really is. And so if my life was ending, I think how do I get that mission, keep that mission going?
+
+Thank you.
+
+I feel very lucky —
+
+It does really help. It really helps clarify things. You know that in the Memento Mori, I do feel I have —
+
+I call it 14,000 days, give or take a couple hundred, left to try to move this mission forward as much as possible.
+
+Yeah. I feel I’m going to keep working until I croak. It also — sometimes it’s really hard and there’s days and weeks and months where the job, WordPress, Automattic, everything could be very, very challenging and it also helps keep it going. But I would say that it probably, I think you do have that actually.
+
+Well, how do you spend your time?
+
+Doing things like this. And why do you do it? Why do you share it? Why don’t you keep all this amazing information for yourself?
+
+We’ve had lots of these.
+
+I think that drive to share, to learn and share, which I’ve seen in the entire 10 plus years I’ve known you, it is a life mission. I can’t imagine you ever stopping that.
+
+You’re going to be in an old person’s home and be like, “I figured out this new way to move the wheelchair. Look what I can do.” This is just something that — so I think you do have that and I think you should play with that to maybe find what words resonate for you and describing that around that learning and sharing. Because I do think — do you think you’ll do this the rest of your life, some form of this? Maybe not a podcast, but —
+
+And you would do it even if you made no money?
+
+You would pay to do it. You do pay to do it.
+
+So this is something around that I think would be interesting fear to find out because I can’t imagine never growing, stopping learning, and then not sharing it to whoever will listen.
+
+So you do that. I’ll democratize publishing in the web and commerce and I think that’ll be fun.
+
+It’s incredible how strong that drive is.
+
+And it’s interesting you bring that up because that’s something that changed for me in the past five years actually.
+
+After my father passed, I really decided I went down the path of, okay, have a kid. And I think part of that was just thinking, “I wish he had known a grandchild or something.” And part of that process was later deciding that’s not going to be how I leave an impact on the world. And so I decided to not have kids. Made that a very explicit communication and everything like that because WordPress and this other work I’m doing, I want to be the thing that I leave. And I don’t feel there’s anything particularly good about my genetics that needs to be passed on or that I would be a world-unique parent. But I do think I’m one of the people in the world that does have a chance to shape the future of the web. And so I just want to focus all of my energy into that.
+
+I think you had an answer in mind when you asked me that.
+
+And as a guy, we do have some more optionality around these things. Never say never, but that is my working software and firmware right now.
+
+I’ll say 20 percent chance. 20 percent chance.
+
+Maybe less. Maybe less than — I’d say eight percent chance.
+
+Yeah. Let’s see.
+
+Wow. This is actually a question you ask all the time, which is kind of funny. We won’t do that one.
+
+Let’s see.
+Tim Ferriss: “Don’t drink your piss because I said it on a podcast.” That’s what I would put on my billboard.
+Okay. Here we go. What are two things still on your bucket list?
+
+Yeah. You know what one comes to mind?
+
+That could be a fun trip for us to do actually is the Aurora Borealis.
+
+I was actually looking for it this morning because while the totality is happening, you can actually see stars when the sun’s totally covered by the moon. And there’s a different word for the Southern Borealis, I think, or Southern Aurora. But there’s a chance we could have seen it.
+
+We don’t have the internet.
+
+Because that’d be one thing on the bucket list. Did that remind you of anything on your bucket list?
+
+What’s a wall dive?
+
+Just hang out there.
+
+What’s the line about a universe in a grain of sand or something? And so I think part of that is what is there to wonder that’s all around us all the time in your backyard, on a tree and that’s one of those things that we sometimes get reminded of. And it always feels like the most obvious trite thing, but also the most profound and meaningful.
+
+That’s cool.
+
+I just love that floating. So for me, the buoyancy. I actually got certified with another one of your guests, Adam Gazzaley.
+
+That point when, if you breathe in, you notice a little bit —
+
+And new father.
+
+Yeah. When you breathe in and you float up a little bit and you breathe out and you go down a little bit, when you can kind of control your buoyancy with the air in your lungs, that’s so meditative. And I’ve actually gone to that space sometimes while meditating or sometimes in dreams. And I really, really appreciate it. But it also reminds me, I wish we had an Elon Musk of the ocean, some crazy awesome billionaire who was exploring the ocean as much as Bezos and Musk are going to space.
+
+I was going to say, but that’s all we got.
+
+We need two billionaires fighting and competing. And then that will — we’ll finally map the oceans and understand things.
+
+Hopefully one of your listeners can — two of your listeners can start competing for conquering the ocean.
+
+The power of the mind.
+
+Tell me more.
+
+Give me a hard time, I’m going to turn it around. I’m not going to let you get away with that.
+
+It’s a journey, not an end point.
+
+It was kind of cool, we saw a little presentation from one of the people here on different cultures, and I think in China, it was a dragon eating the sun. In Vietnam, it was a frog. There was like different sort of myths, and every culture had a version of it, which is pretty cool.
+
+But, how’s that connected to —
+
+Radio waves, germs.
+
+I mean, like so many invisible things happening all around us all the time.
+
+Yeah. That’s why I think it’s so important to make space for people to update their views. I think it’s so silly when we get mad at someone for they something said 30 years ago, it’s like, yeah.
+
+Yeah, I’m sure there’s things on your early podcast, maybe our last podcast, I no longer agree with that one of us said, and that’s beautiful.
+In programming, we talk about, “If you’re not embarrassed by your old code, you’re not learning.” You should feel bad when you look at your old code. If you think it’s better than you can do now or great, that means you haven’t grown as a developer.
+I think it’s really important to always be evolving in that way. But what you brought up does make me think about how much communication is happening all around us, all the time.
+
+That we don’t understand.
+
+Whether that’s bird calls, or what we heard with the penguins, how they’re able to connect with each other and identify each other. I just saw the documentary Fantastic Fungi.
+
+Paul Stamets.
+
+Yeah. Louie Schwartzberg.
+Yeah, and the mycelium networks. There’s so much communication that’s happening all around us, and that’s another thing that I think is so interesting to explore.
+
+How are we ever going to understand aliens if we can’t understand dogs? Although I heard there’s a startup around this that’s trying to do like machine learning around dog barks.
+
+Yeah.
+
+When I was AI, you can raise more money.
+
+I’ll send my second bucket list, and then we’ll do another question.
+
+Oh.
+
+Would you clone Molly?
+
+I might know something about cloning. You can clone cats, dogs, and horses now in America.
+
+I think the company’s called ViaGen, and you can pay, and they take a skin sample from the living animal, and they make an embryo from it, and embed it in a surrogate. Do you know anything about this?
+
+Yeah, yeah. I was party to this, a person who wanted to do the cloning. I was very, very surprised.
+
+I was incredibly surprised that this person wanted to do it.
+
+Religious backgrounds. She’s Catholic.
+
+I don’t know if for sure, but it seems like it should be on that list. I don’t know.
+
+I was surprised, but it’s been — I now have met this clone, the first of the clones.
+
+A beautiful thing about it is that the previous dog, who has passed, was a rescue and had a difficult early life. And so, even though I knew this dog for 15 years, she would be pretty skittish with me or any men in the room, which is just so heartbreaking to think, like what happened to her when she was younger.
+This new dog with the same genetic material, the genetic twin, is so excited to see me. It’s like a six sigma event when I walk through the door, and it’s kind of amazing, but completely different. I would say that it’s just like a twin, a genetic twin. The coloring will be different, personalities totally different. I think it really shows you nature versus nurture, as well.
+
+Which I think for dogs can be huge, although, you know way more about dogs than I do.
+
+Yeah. They’ll pass on good and bad behavior, right?
+
+Oh, yeah. Trees will privilege ones that are closely related to —
+
+Yeah.
+
+Pretty cool.
+
+Wow.
+
+A lot to learn. Yeah. I think my second bucket, I mean, honestly, this trip has been a bucket list item, the emperor penguins. We were going to, hopefully, see the totality over them, but it was too cloudy, so that’s why we came to this Union Glacier Camp, seeing the totality.
+I’ll put a travel thing as the second one, which is I’d love to go to Egypt with my sister.
+
+She wants to go, and I think it would be pretty incredible.
+
+Is it showing up on the levels?
+
+Well, which is funny, because you always make fun of me for not cursing.
+
+We don’t have the internet, so I can’t confirm, but I think the English language has more words than any other language.
+
+I just love finding that really great word to match things.
+
+Except for curse words.
+
+Actually, I had one of the first WordPress blogs, actually, it was a private blog myself and four friends had at a high school, and I was looking back at an entry from like ’99 or something, and it had a curse word in it.
+
+From me.
+
+I don’t remember which one, nor could I say it if I did.
+
+But I was so shocked because I don’t.
+
+I think I’d forgotten when I stopped, but I think it was influenced by reading someone or something around just the expressions of the English language, finding the right word for things. In other ways, I don’t exclaim much.
+
+Gosh, darn it.
+
+Yeah, I don’t exclaim much.
+
+Like an exclamation would be like, if I stub my toe, or something, I’m not going to —
+
+I’d probably just make a noise, like a yelp.
+
+I like to tell myself that they are doing something urgent, or have something in their life that they really need to get that spots.
+
+Oh, Matt triggers.
+
+I know where I’m not Zen at all is I get upset on behalf of others.
+
+You’ve seen it, yeah.
+
+I’m more likely to be, probably to a fault, like overly protective sometimes. A person, themselves, might not be mad, but I’ll get mad on their behalf. Injustice really bugs me.
+
+Get even.
+
+It’s better than Mulletwig, which I used to get in school. You’re welcome.
+
+Mulley Legs, yeah.
+
+Sometimes I get Mullenweb, which I actually kind of like.
+
+Get some web in there.
+
+Yeah, what’s the legal word for this? mens rea, or something?
+
+Yes. I think they do.
+
+Do intentions matter more? What I like about intentions is the intentionality. It’s a choosing, it’s the deliberateness of a decision.
+
+To do something, and I think that’s super important for us to do. Maybe that sounded a little abstract, like what you choose to do, I think, is more important than what necessarily happens along the way, which you have less control over.
+You have complete control over your choice, so I’m going to say intentions matter more than actions, but I’m defining actions in a certain way.
+
+Things that happen.
+
+Yeah. For example, you intend to give me a present, but your action on the way is you stumble and step on my foot.
+
+Your intention to me matters more than the fact you stepped on my foot and broke a toe.
+
+I’ll take it.
+
+I think doing the right thing for the wrong reason is still the right thing, which I guess takes us more to actions and intention.
+
+What’s your answer to that one?
+
+Yeah, so it’s the right thing for the wrong reason would still be the right thing, and that matters more?
+
+Yeah.
+
+I think you missed a few.
+
+I’m glad that we disagreed on it, too.
+
+Find the points where we disagree to be interesting things to mind.
+
+Tim is sharing, again, a lot.
+
+I’ll give you an easy answer and a harder answer. I mean, I’m so grateful for the time we spend together.
+
+The bigger and harder answer I would say is I’m so astounded at the creation and roll out of the vaccines, and it gives me hope for maybe humanity solving other big problems if we can all kind of focus on the same thing at the same time. Yeah, so everyone who worked on COVID, I’m really grateful for.
+
+We’ve been disconnected, which has been twitchy for me. I tried to download and scroll half the internet before we went offline for Wikipedia.
+
+That’s a good thing to look for in a partner, I would say, is like where you are different in many ways, but then, exactly the same on a few key values, goals, fighting, style communication.
+
+Good influence on you, too.
+
+Oh, my goodness. It is now almost 11, so it’s probably a good time for the camp.
+
+Hey, also, thank you. We both shared a lot of personal stuff on this one.
+
+Thanks for that vulnerability.
+
+All righty.
+
+No problem.

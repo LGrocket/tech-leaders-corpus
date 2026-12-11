@@ -1,0 +1,910 @@
+Yep.
+
+Not a doctor. At all.
+
+I think in Argentina I got an honorary degree, actually.
+
+In that country.
+
+Yeah, I hope to hear some.
+
+Sure. Matt Mullenweg, domain ma.tt, which is pretty fun.
+
+I got my domain at .TT sometimes. Born and raised in Houston, Texas, a few hours from here, in Austin. At the age of 19, I co-founded open source software called WordPress, which is a blogging content management system. Fast-forward 20 years, it’s been 20 years now, and runs over a third of all websites in the world. A few years after that, I co-founded or founded a company called Automattic, which is kind of like the for-profit side of commercializing things around WordPress.
+
+Yes. It’s like any egotistical founder, I snuck my name into the company and we started with just sort of Akismet anti-spam and wordpress.com kind of easy ways to get going with WordPress, but since have expanded to e-commerce with WooCommerce, one I’ll talk about with messaging, we’ve done a number, over 25 acquisitions, so we’re trying to be a digital Berkshire Hathaway, like a buyer of first resort for amazing things on the internet. Pretty much everything we do is open source or open web. Oh, we bought Tumblr, so we’re running Tumblr for the last few years, basically trying to — I would like future generations to grow up with a web that is more open, more free, gives more liberty, and so open source is really my life’s work, even above WordPress and anything else. I hope to work on it the rest of my life.
+
+I think it’s because the open source freedom and liberty’s somewhat abstract, so there could be lots of things under that. In fact I just mentioned probably too many things. Some people will call me very unfocused, but you have that too. We talked about it on the last podcast around teaching, learning, education, lifelong — that’s the rest of your life. I think if you can find those principles, you can keep them and then the job might change, other things might change. I’m lucky to work at the same job because I’m probably unemployable anywhere else at this point, but it’s been a lot of fun. Oh, Automattic’s now over 1,900 people in 97 countries. We were fully remote and distributed since 2005, so we’ve been kind of early on a few of those trends, open source, distributed, et cetera.
+
+Normally when you sign up for software, you click through that license that no one ever reads. Ours actually has Easter eggs in it just to see if anyone will find them. Most of those licenses are about all the rights you don’t have. Sometimes you’re not even allowed to look at the thing and see how it works. There’s a whole right to repair movement right now where you can buy things that you’re not even allowed to repair yourself. Open source is the opposite. It’s all about almost like a bill of rights for you as the user. WordPress belongs just as much to Tim Ferriss as it does to me, which is kind of amazing. There’s rights and freedoms you have to use it for any purpose, to modify it, to see how it works, all these sorts of things that no one can take away from you.
+Even myself as a co-founder, or even if all the other developers got together, and we all agreed to become evil, we couldn’t take it away from you. It’s that bill of rights, those inalienable rights is the core of open source and there’s lots of examples. Wikipedia is open source applied to an encyclopedia. It used to be really bad and Encarta, Encyclopedia Britannica were way better, but then over time lots of people working together made it better and better. Why did they work on it? For free, for fun, and also because it belongs to them. WordPress has many thousands, probably tens of thousands of contributors at this point. Why do they do that? Is it Tom Sawyer painting the fence or is it the other guy?
+
+We should both know that. Wow, I’m embarrassed for both of us. Tom Sawyer, and — it’ll be the first thing in the comments.
+
+Huckleberry Finn, yeah. It’s because it actually belongs to people. Sometimes people come in and just fix one bug that’s annoying them. Or sometimes you have the pride of knowing that code you wrote is running on a third of all websites in the world, which is actually a real thrill as an engineer developer, and that’s just a lot of fun.
+
+Two weeks later, yeah. I love that story because I know so many on the spectrum of engineers that would totally do that. It’s a beautiful hack, right, where, “Oh, I’ve just got to get this fixed.” There’s actually companies I would do that. One thing I have considered is secret shopping, seeing if I could get hired by my own company under a fake identity or just something like that. It would be kind of fun.
+
+One, to experience the hiring process, which is difficult for me to debug. It’s set by secondhand accounts. Two, to see how my code still is.
+
+It probably does, but I’m a big believer in, especially executives, going and doing the work themselves. Engaging with the customers, doing customer support, trying out the product, building a website, whatever it is that your thing is. I think that’s so key.
+
+No matter the job you’re hired for at Automattic, you start with two weeks of support, and then every single person rotates back in one week per year, and I’m running out of year, so I’m actually squeezing mine in at the very end here.
+If you go to wordpress.com support in the next two weeks, you might get me. I talked to executives at Salesforce, I was really impressed. They were saying they spend 50 percent of their time with customers. This was a top executive running an organization of thousands of people. I was like, wow, that’s inspiring to me. I’m probably 25 or 30 percent right now. So it really made me think, am I spending enough time with customers? Also, we might have some executives that are spending closer to zero percent time. How do we make this a cultural thing throughout the company?
+
+Yeah, currently. Why do I go into it? Well, it’s a global community, so one, I have a global company and a global community. Our hack for Automattic, because we’re apart most of the year, is the teams get together a couple times a year. If you’re an individual contributor, you might travel two, three times a year. But as CEO, this means that every week there’s a couple of meetups happening and I try to hit the bigger ones and sometimes the small ones too, but mostly the really big ones where there’s a couple hundred people there, but that’s happening at least once a month. Then for WordPress, there’s three major work camps per year that have thousands of people. There’s all these different — I just did State of the Word in Madrid. You just take those, you’re traveling a week out of the month already, and then you got to add in some fun.
+
+Yeah, it really adds up. But, it does take more of a toll than it used to, I’ve got to be totally honest. There were years I did well over 400,000 miles and looking back I was like, I don’t know if I still have some of the energy or I’m getting more radiation in the plane. I don’t know, maybe I’m just getting older.
+
+40 in a few weeks.
+
+Well, I mentioned messaging. If you look at Automattic’s history, it was like 2005. Blogging CMS, 2016 Commerce, Blue Commerce, it’s grown to over 30 billion of sales or GMV. We entered our third major area this year, which was messaging. We acquired this company called Texts. You might remember these sorts of programs, but we all have 20 different messaging apps. Texts currently takes 10 of them. It’ll take more in the future. Signal, WhatsApp, Telegram, Facebook Messenger, Instagram Messenger, Twitter DMs, all these sorts of things, some of which have terrible interfaces. It brings them into one power user app right now, desktop only because it’s all ultra secure so it doesn’t break any encryption or run anything in the cloud. It’s all on your device, which is I think very, very important.
+Engineers, you have a code of ethics. I think we need to build things extra secure now. It brings them all together. It’s really nice. I often acquire apps or invest in things to make up for my own deficiencies. Like investing in Calm in 2012 or whatever it was, I felt like I needed to meditate. I was so behind on messages. I’m like, “Okay, we’ve got to buy this company and make it available.”
+
+A small team, really, really exciting. I’d love for you to try it, actually.
+
+That’s right. [BLEEP] actually told me about this even before I had heard about it myself. Some credit there.
+
+Texts.com. T-E-X-T-S dot com.
+
+If you go on desktop and it’s a paid product right now, so 15 bucks a month, five bucks a month if you’re a student or pretend to be a student, but we’re also going to explore some different things. Mobile app is coming out next year in the early part and we’re going to explore some different pricing as well. Maybe making it free for one or two networks paid for more. That’s some very exciting stuff there.
+
+I do think about it for a long time. We’ve been thinking about messaging and actually making investments in this space for four or five years. I think a lot about environment and incentives. The reason there used to be these multi-messaging apps 15 years ago and they all stopped working was the networks all blocked them. There is a political environment now which I think is more conducive to being more customer and user-centric. This is our data, this is our messages, it’s all secure, it’s not breaking security or anything, so why shouldn’t we be able to run this.
+
+Yeah, it happened last week. There was another one called Beeper that supported iMessage and Apple decided to just shut it down. They broke it all and Beeper actually charged its users. They had to refund everyone. It’s also more subtle things they could do. They could just subtly degrade if they make it so your messages don’t go through five percent of the time, it’s not blocking you, but you’re going to stop using it.
+
+They don’t need to block you, which might draw attention. They can just make you a little wobbly.
+
+It doesn’t take a lot of friction for people to move away, especially in messaging. The regulatory framework, both with the EU doing a lot of sometimes misguided, but also sometimes really smart, they have an act coming in called the DMA that requires some interop between messaging services. We will talk about USB-C, which I’m very excited about. Thank you EU, for forcing Apple to finally drop lightning and give us USB-C. Then in the US I think there is bipartisan, this I actually don’t agree with, but it is a reality, some extra scrutiny on big tech. I think it’s actually good for them. Again, what are their incentives? I think it’s actually really good for them to show that they’re open right now. I don’t want to fight these folks. They’ve got more money than most countries. They could squash us like a bug if they really, really wanted to, but we’re always doing things open source, user-centric, and so it’s —
+
+If you have the people on your side, I feel like that’s what truly matters in long-term. People are what, short-term, lobbying, et cetera, but long-term in the US, functioning democracy, politics is accountable to its people.
+
+Chocolates.
+
+Which Berkshire navigates beautifully in highly regulated industries, including insurance, railways. How I think about it, I like to study these people. I know you love doing that too. Study high performers, that’s your thing, right?
+
+I mean, Charlie Munger, rest in peace, 99 years old. Warren Buffett, I don’t know exactly. I think up there as well. I try to think if Warren Buffett and Charlie Munger were hackers in their 30s or 40s today, what would they build versus what they built in their time with the opportunities in technology afforded? I like to think they do some open source because it’s, obviously, the future. I like the Berkshire for atoms companies versus — atoms versus bits — and in the industries, they’re in —
+
+I think there would be a lot of coordination costs and they try to optimize for giving the companies under them as much autonomy as possible. They find great leaders and they also try to find great businesses. I think Warren Buffett said something like, “We try to find a business a monkey could run, because someday they will,” something like that. What business is so good, it would survive even bad leadership. What we do with a digital version of that is we lower coordination costs between the different products by open source. They don’t need, like For WooCommerce, to build on top of WordPress. It doesn’t need a meeting, doesn’t need to talk, doesn’t even to know the people developing WordPress. There’s open APIs, open source, there’s a plugin framework, et cetera. That removes a lot of the coordination costs that you normally get in a multi division company.
+
+In proprietary software, if you want to integrate with something, like if I wanted to add a new feature to Mac OS or something like that, I can’t do that. Now, they have APIs, they have operating systems. Smart companies like Slack or Shopify will create marketplaces that you can extend them. However, you’re subject to their terms so they can change their mind. Remember Twitter used to have all those clients, or Facebook did too. They were like, “Oh, we don’t want this anymore. You’re all kicked off.”
+
+Don’t build on proprietary platforms. They can pull the rug and will pull the rug at any point. In open source, one, the rug can’t be pulled. Two, typically they’re ultra pluggable. You can really change every line of WordPress.
+
+Yeah. Let’s talk about a company like Salesforce, which has done a ton of acquisitions. One criticism of a Salesforce or Cisco or even Google: sometimes their own products don’t integrate with each other as well. Sometimes even external things do. So even with the best acquisitions, and most acquisitions fail by the way, even when you do a really good one, maybe say YouTube, sometimes the integrations aren’t as strong. Remember when YouTube tried to do the Google+ thing?
+
+Every single division in Google was incentivized by how much adoption Google+ got. They really tried to push it into everything. A lot of coordination costs, maybe not as responsive to users. That was ultimately an unsuccessful push. Google’s another example. All the messaging platforms they have, you need text just to work with the five messaging platforms at Google. There’s examples like that where you get duplication, you get different incentives of executives, maybe they’re more rewarded for launching new things versus integrating things. Those are coordination costs. This comes up in economics terms where why shouldn’t everyone just be a freelancer?
+Well, there’s some coordination costs there. It’s nice to have people employed full-time by a company. Then you don’t need to rehire them every time. They’re not going to be poached by someone else. Maybe you have a gap in the gig and they just take another gig, that sort of thing. I feel like for us, the common platform of open source, particularly WordPress, allows us to plug things in and do acquisitions in a way that is more set up for success. We have a set of products that run directly on WordPress or get distribution from WordPress and Tumblr. That’s, I would say, our core area. There are some which are, I would call, philosophically adjacent. It’s the same philosophy. Day One is a great example. Day One doesn’t share any technology with Tumblr or WordPress, but it’s a fully encrypted local journaling app. Journaling is another word for blogging. You can use it like I do as a local blog. I posted every day for the past 200 or 300 days.
+
+Well, this is why people usually call it a journal. But when you think about it, like a “notes” app, like the Notes app, I don’t know, typically things are undated, right? The metadata associated with them is somewhat loose. Often the list is ordered by most recently modified. That’s kind of a UI. In a blog, it’s reverse chronological. We have a lot of metadata associated. Day One attaches a date, location, we can store the weather when you post it. All these different things that kind of make it a bit richer. When it’s local, we usually call it a journal, just because that’s the concept. Apple just launched a built-in journaling app.
+I call it a blog because fundamentally if you kind of look at those principles, it’s got all the same ingredients as you post a blog reverse chronological. Now why do I really like it? I prefer dated entries because I’m usually taking notes each day. Kind of like Benjamin Franklin. He would log everything he does every day. I do that as well. I love the search, I love tagging, I love all those metadata things. Help me find stuff. You can also interlink the notes, which is actually pretty cool. Not unlike a Roam Research or some of these other — Obsidian. You can interlink things.
+
+I didn’t actually answer your question on messaging.
+
+So why messaging? It is not built on top of WordPress and it’s not part of our publishing kind of thing, but I do believe it is fundamental human right to have private and hopefully in the future, open source messaging. Again, I only want to work on things I feel like I can work on potentially the rest of my life. So publishing commerce and messaging, that covers a lot of human activity.
+
+And if you have those things truly free, I think you have a free society. And that’s also exciting to me because how do we help bend the long arc towards more freedom, more liberty across the world? And technology does that better than, I think, any sort of diplomacy or anything else that at least I could work on.
+
+Oh, yeah. Well, one, there’s a lot more open source companies now. GitLab is a really great one led by Sid. They’re actually even more open than we are. They publish like everything and they’re a public company now, like nine or $10 billion. So that’s pretty cool to have those examples. I think Element, which is built on the Matrix ecosystem, so open source messaging, actually the competitor to text Beeper, really awesome company, I think philosophically very aligned.
+So what’s cool is more and more of this is happening. Also, there’s a fun trend where sometimes people who did proprietary companies and then made a ton of money off them, what they do next is often open source. So Jack Dorsey made him a ton of money off Twitter, Square. One, he’s taken Square to more of a crypto direction. He wants to enable that. And two, what’s he funding? Something called Nostr and Bluesky, which are two competing open source Twitters, which is really cool. Brian Acton, co-founder of WhatsApp. What’s he doing today? He’s running Signal, which is an open source nonprofit messaging app, which is amazing. Signal, very philosophically aligned. So Wikipedia, Mozilla, there’s a lot out there both for-profit and nonprofit.
+
+The messaging apps are tops.
+
+I think Instagram was a pretty good size with 13 or 14 when they sold. Telegram’s actually pretty amazing today. Signal is pretty small team. I’m not sure the size of the WhatsApp team now, but they were very, very small when they were acquired. It’s actually pretty incredible because messaging — there’s not really any user support. It’s all self-serve. And so those businesses can scale quite a bit with very few people and it also attracts really amazing engineer. The Texts team is incredible. And so their aspiration is to remain a sub-20, sub-30 team, even as they grow to tens of millions or hundreds of millions of users.
+
+Oh, people do reach out sometimes, which is always nice. But yeah, I guess fundamentally it’s usually just driven by me as a user. I’m always trying out new products, friends recommend it. My colleagues actually, of the people we employ, they tend to be very early adopters and very digitally savvy. So I mean, that’s why we launched Bitcoin in 2012 when it was $12. I wish I could say that that was me being brilliant. No, it was one of my colleagues who was like, “Oh, this thing’s so cool, we can add support.” And I think he hacked it over a weekend, and so, all right, cool.
+
+Oh, my goodness.
+
+He had just started doing podcasts for the first time.
+
+He did the one with the Collisons, right? John Patrick — or Invest Like the Best, I think.
+
+But we’ll link it up. It was a really great episode.
+
+I appreciated that when he passed, for someone who I’ve been so obsessed with for many years, when he passed, I actually had a feeling of wow, what a life well lived and so appreciative how much he’s published over the years. So even though he hadn’t done a lot of these podcasts or modern stuff, he has been doing the meetings and speeches and other things for decades now. So you don’t always have to meet your mentors. I think you talk about that as well. Sometimes it’s really great to just have the book or the speech or something like that and it can really live with you. You can grow up with it, you can reread it over the years, like rereading Siddhartha. I know you have some things that you read. Is it Zorba the Greek?
+
+When you found that book.
+
+Siddhartha.
+
+Yeah, just an interesting story of enlightenment and journey and it’s actually my Twitter bio is, “I can think, I can wait, I can fast.”
+
+I probably have it out of order, but I do them out of order too, so it works. What else do I like to reread? Essays for sure, Paul Graham.
+
+“Acceleration of Addictiveness” is a really good one.
+
+He has one on speed. He just published what I consider his magnum opus, apparently worked on it for a year. I think it’s called “How to Do Great Work” or something like that. Man, that one’s really good. That could be a book. Yeah, it’s interesting that there is authors now blogging essentially, publishing these essays like Slate Star Codex, Scott Alexander, Shane Parrish, Knowledge Project. There’s these writers now that really drive a lot of folks. I mean, your WordPress blog started that genre in a lot of ways, like the longer form, like super essays.
+
+Yeah.
+
+Wow.
+
+Wow.
+
+Yeah, yeah. Pretty early.
+
+Ridiculous intensity.
+
+Yeah. Yeah.
+
+Bay Area.
+
+Although some cool companies like Shopify or us, which were not really Bay Area companies.
+
+That’s hilarious actually.
+
+I’ll interject here if I can.
+
+Also, I felt like your writing process had a lot of solitary.
+
+And what I observed as you got more into podcasting, other things is you really loved the —
+
+— social piece of it, yeah.
+
+It’s more of a team doing it. Also, there’s this with the guest and —
+
+— that’s actually a pretty cool element of the format.
+
+No, I love that. I love psychoanalyzing Tim. It’s one of my pastimes. That is a good question. And I think how you laid out how the market changes and becomes crowded is very, very true. So the thoughts that come to mind is first, also just as your friend, I would love to see you focus on things where it’s not just outcome based. Because as you talked about this, you’re like, “What about the traffic?” Those are my outcomes. So where are there things? And I think actually podcasting is true for this, where the journey itself is very rewarding for you.
+
+If no one listened to this, this was still a fun afternoon.
+
+And we’re just recording what we might do anyway, which is neat.
+
+So I think that’s nice. So I would say, I think actually I find writing, although it can be unfun at the time, so rewarding afterwards.
+
+Yeah, type two fun. And so I wonder as well if that’s — I’m not sure how much you’re writing right now. I know you did some fiction stuff and some comic stuff and so that’s interesting.
+
+Those questions of creativity.
+
+Some constraints.
+
+How do you make it social? So if I were to brainstorm about your blog, some things I’d recommend trying are like what would a really amazing comment section look like? If that were really jazzed up, maybe more like forums, maybe more like building community. You’ve experimented with events before and I think that’s actually pretty exciting. I found a lot of value because I’ve been blogging now for 20 years, and some gardening, so meaning returning to some older pieces, some of which still get traffic. And do the links work? What’s the update to it? At the top, do I link to a new thing? Does this inspire me to write a new version of this?
+
+Really lovely, actually. It feels like you’re creating a corpus, you’re creating a body of work that even the old stuff reflects some of your best today thinking and being able to return to the old Tim or when I return to the old Matt, it’s often sometimes surprising. I’m like, “Wow, I said this?” Sometimes I’m pleasantly surprised. Sometimes I’m like, “Ah, I was young.” But then maybe that’s a cool grist for something new.
+
+Like, “Hey, I said this 15 years ago.” I’m like, “Wow, I’ve learned so much since then,” and maybe you’re at my 15 ago version. And here’s what changed my mind.
+
+I guess we have a list of things to change your mind on, community and also I think multimodal formats. It’s like you’re going to take this podcast and slice it up for TikTok, Shorts, Reels, whatever you’re putting it on. I think people don’t do that enough into blog posts.
+
+No, I think every podcast you do has 10 to 15 blog posts worth of stuff in it.
+
+Easily.
+
+And so —
+
+Yeah.
+
+We’ve actually talked about this. We brainstormed a bit on your site around if you imagined Tim.blog, almost like a Wikipedia where each guest was like a topic and that could be referred to in many episodes. And so I think that might be the antidote to this, to where the content, the transcripts, everything. How this works on blogs, it’s kind of clunky right now. I think you have a post for the show and then a post for the —
+
+— notes script or transcript. And that should honestly be one URL, like it should be —
+
+They’re long.
+
+I would love if the transcript tied to a player, video and/or audio, so you can click on it and listen. You could listen and read at the same time, sort of like a karaoke scrolling through.
+
+Yeah, they have some cool features there. Yeah.
+
+I would love for everything to be linked, auto linked. So any time a book is mentioned, anytime an essay is mentioned, that goes to a page which pivots. I want to see every time Paul Graham’s been mentioned across all of your — how many episodes now?
+
+Yeah. That’s interesting.
+
+I don’t think he does that many.
+
+I love that one, it was hilarious.
+
+The rapid-fire question.
+
+Of different things, yeah, I’m kind of terrified about going on a show. He’s the reason I started blogging. He was a big influence.
+
+Because he’s been doing Marginal Revolutions for, I think, over 20 years.
+
+And when I was in high school, one of the super cool things I did, you did wrestling, I did this economics competition run by the Federal Reserve Bank.
+
+I know. Let me tell you.
+
+Somewhat. My macroeconomic insights were not quite driving the interest I hoped for since beginning the computers and jazz and stuff. So —
+
+But we did this economics competition and it provided, it really opened a lot of opportunities for me. I got to go to Washington DC, meet Alan Greenspan.
+
+Yeah, it was an interesting format. So have you heard of the FOMC, the Federal Open Market Committee?
+
+So that is the committee of bank presidents and Federal Reserve leaders that come together to determine what’s called the Fed Funds Rate, which basically trickles down to be the interest rates.
+
+It’s a pretty cool meeting.
+
+And they’re basically —
+
+And they’ve been doing an amazing job too. Think of all the recessions we’ve avoided and all the problems they don’t have. So it was, I think Volker who said their job is to take the punch bowl away as the party starts going and by turning up the interest rates slows down the economy. So they have a lot of levers and some new ones as well. So the first 15 minutes is we would do a mock meeting. So you would be Greenspan, I’d be Ben Bernanke, like we pretend role play the different presidents and we’d read their essays and speeches and things to try to have their style or their point of view and based on data up to when the competition started. So if new economic data was released that morning, we might incorporate it into the presentation. So do 15 minutes of that. And then the second 15 minutes is they can ask you any question about economics they want.
+
+No, this is more that they’re quizzing you as like the five high school students. And that part was really fun because it’s a little more improvisational. I love Q and A. And Houston just weirdly ended up being one of the most competitive districts in the country. So the first year we just got creamed. By the way, I went to arts high school. So we had never won an academic competition, ever. Like, Beyoncé went there, Robert Glasper. We weren’t known for academics. But had this awesome teacher, Scott Roman, who was an economics teacher. He was like, “Hey, let’s do this.” So first year we got creamed. Second year we won Houston, won the region.
+
+And then —
+
+Yeah, I credit the teacher a lot.
+
+It was first period, so it was the same class every morning. We all picked different newspapers like Financial Times, Wall Street Journal. We’d read them every morning. We discussed things.
+
+It was high school, so it’s —
+
+— 17, 18 probably.
+
+Or 16, 17. He had us teach each other a lot of things and you really learn something when you have to teach it. So he’d be like, “Scott or Iram, teach about some macroeconomics concept,” and we’d rotate through that. And then a lot of practicing. We’d get together on weekends. Over the summer we went to DC as a summer program.
+
+But anyway, got to meet Alan Greenspan, which is pretty cool.
+
+The follow-up to that is the year after there was a conference hosted by the Dallas Federal Reserve Bank honoring Milton Friedman. And because one of my teammates had gone to intern for the Federal Reserve — and actually maybe Mr. Roman might’ve started consulting for them or something like that. I got an invite as a kid. At this point I haven’t done WordPress, I’m just going to University of Houston, barely passing my political science major. So I got to go to this and Tyler Cowen was there, and his blog actually was one of the big — I mentioned the newspapers, I probably learned more from Marginal Revolutions than I did from Financial Times textbooks, etc. And he has textbooks and stuff. So he was there, and this is actually, I blogged about this and so it’s on my blog, a post about meeting him. And I asked him for advice and he said, “Write every day.” And I’ve basically been doing that ever since.
+
+And it’s kind of cool also now that I can look up this history.
+
+I have 14 more things I’m excited about.
+
+This format —
+
+Well, at one point I got kicked off the team, which —
+
+Which was, it really worked. I get it now, the psychology of it. So I think by a lot of ways you would rank things or look at strengths I definitely should have been on this five-person team. However, as actually you experienced today, I’m not always the most timely person. This was the first class of the day.
+
+So I was late a lot to school. And at one point this teacher kicked me off the team and I was like, “This is ridiculous. What do you mean? We’ve got to win. What’s happening?” And then he made the challenge to me. So his other thing, which was actually true, I didn’t really appreciate this until my 20s, but he was like, “You have no physical tone,” or, “You don’t…” I just thought I was a brain in a vat. It didn’t work out. And by the way, the school had no gym, we had no sports. So he was like, “To get back on the team, you need to run two miles with me,” because he was a jogger. And I think he got me a book called Body for Life or something, one of these really —
+
+And so that was what I had to do to get back on the team. I had two months to run these two miles or whatever and I had to show up on time. So I started showing up on time. And then we did the run. By the way, I really had not trained, but I just made it through sheer force of will because when you’re 17 you could just destroy your body anyway. And so I did that and I was back on the team. We went on to win all these competitions and everything. But that was motivating to me, the harsh consequences, getting kicked off.
+
+Yeah. And also my day thing at the school was jazz saxophone. And I think music, all performances can be very rigorous. You get first, second, third, fourth chair. You get ranked, you compete. I feel like that feedback loop and also the performing, so being on stage, breath control.
+
+Yeah, you have to perform.
+
+When I look back at what set me up for business later, especially at a young age, I think it was musical theater, jazz, performance, that sort of stuff was really huge.
+
+Sure.
+
+We can go through some quickly too.
+
+This is a quick one, and I mentioned already USB-C. If you know me, you know how much I love cables.
+
+Yeah.
+
+And gifting the cables.
+
+I like to give someone a good cable. They think of you every time they charge up.
+
+What do you get the guy who does that has everything the coolest battery pack, because I’ve tested 20 of them. So it’s those things.
+
+Everything’s growing USB-C now. iPhone is USB-C, I’m down to, I think, one or two things in my life that are not USB-C and it’s glorious. So I’m very excited about that. I’m really excited about AI, honestly, it’s the programming of AI, like the prompt engineering, you can’t really call it programming.
+
+It’s like casting spells. It’s ridiculous. And when you hear a good prompt like you just said, it’s like, oh, that’s so cool. And it’s kind of open source-ish in that it’s not really, I guess you could have prepared your prompts. People do, but there’s actually sites now where people buy and sell prompts.
+
+So it’s kind of like a new form of programming coming online that, for me, is as exciting as when I first learned to program. It unlocks these superpowers and it’s also just fascinating the things you think would be easy like driving the cars turns out to be really hard. Stuff you thought would be really hard, like writing poetry like Shakespeare, it just kind of spits off in seconds.
+
+Turn this podcast, make it all rhyme. It could do that and that’s kind of ridiculous.
+
+That’s hard. I don’t know what 50 people would tell you, but I’ll tell you one thing —
+
+I’ll tell you what I kind of hate about it, which is that it’s gotten me addicted to Twitter again, which I’d broken.
+
+AI, because there’s the folks you hear of the Sam Altmans, the Greg Brockmans, etc. And there’s just as interesting and good stuff on random anonymous Twitter accounts with an anime avatar. And so it’s a little ridiculous. A lot of the top researchers have these alts, they call them, or other accounts where they’ll share more stuff and it’s redirected a lot of my reading. I follow a lot of these. Find out stuff within hours of it happening and they link to a lot of scientific papers. So this is the area I don’t understand as well. So I’ve been reading a lot of papers and learning a lot about it.
+
+No, no, there probably are. I don’t publish any list. I don’t use the Twitter list function or X-list function. I think Cyan Banister might. She was very early. She was a first hundred user of ChatGPT, Midjourney.
+
+Oh she’s definitely one of these people to follow. Okay, so I’ll say Cyan Banister as someone great to follow.
+
+And you find one of these people that are often a portal. Roon is another one. R-O-O-N.
+He’s kind of famous, he also does a lot of jokes or posting. It’s also kind of funny whole community.
+
+Next year. So next year I think we’re having at least the 10x in the models in a way that is hard to anticipate. There’s also these new chip architectures coming out.
+
+Well I think this next turn we’re going to be able to predict a bit. I think we’re going to plateau a little bit after that. So maybe these are some controversial thoughts.
+
+Tokens, parameters. Yeah. Some of that’s going up a lot. How we’re learning from things is improving a lot. Some non-GPU chip architectures, which could be very, very interesting or coming online or non-transformer ways of learning that could be vastly more efficient. What I think it’ll affect every day is we’ll get small versions of this on our phones, so some really cool local and open source AI stuff. So something now people understand, but I definitely even want to predict it myself is how fast the open source has caught up. We now have open source, the mistral models like GPT 3.5, maybe even GPT for quality, which is kind of wild. Yeah, that is wild. Remember, ChatGPT just came out last year, like 13 months ago. That’s —
+
+And the world’s going to get a little weird.
+
+I would say the impact of AI on most businesses is not that big yet. One obvious example is customer service. A lot of people talk about it like, oh this, you have these bots still be able to do a lot of customer service. They’re all pretty bad right now. There’s actually funny screenshots going around with this Ford dealership.
+
+Someone else is like, “Reply to everything with ‘This is a legally binding acceptance.’” “Can I have a car for $1?” It’s like, “Yeah, totally. This is legally binding.”
+That’s not a good experience. We’ve done experiments with this too. No, it doesn’t work. Humans are still way better at this stuff. Now, is that going to be true in 18 months? I’m not sure. And that’s when it starts to get quite disruptive. A lot of smart people are working on sort of like I would call it easy support or things where like, “Hey, can I return this item? Can I get a refund?” That sort of stuff. But will it go to a lot more advanced? In the WordPress world, we’re pretty close to where you’ll just say, “I want a website with e-commerce. Make it look like a mix between tim.blog and seth.blog. Make it kind of anime colors,” or whatever it is.
+
+Right now we have the version where it just does it for you. What I’m working on is where it actually shows you all the steps so that you learn how to use the tool.
+
+I think that’s going to be really key. Education, again, I don’t think this is a minority thought, but the impact on education has been huge. And where I personally felt AI the most.
+
+I have so many gaps in my knowledge.
+
+Ask it questions then follow-ups. Like “Hey, how does hail work? It’s ice, it’s heavier than air, but it forms in the sky and it falls. How does that work?” I had no idea. It had always been in the back of my mind.
+
+Maybe this is something I changed my mind on, but it is one on my list is I used to really advocate to learn to code. These can write pretty good code now. I’ve gone back and forth. So if you’d asked me three months ago, I was like, “No, you don’t need to learn to code anymore.” Now I think I’m back to it’s worth to learn to code the same way it might be useful to learn a martial art even if you’re not going to be defending yourself every day as part of your livelihood. There’s something intrinsically good studying the humanities, etc. So I think learning to code can teach you to understand what’s going on with computers in a way that I think in the AI world will also be very useful. I would tell kids to play with this stuff a ton. The prompt engineering, the playing with it, learning how to learn something I know you’re very passionate about feels pretty timeless. And I’d probably point to that great work essay by Paul Graham. He talks a lot about ambition and how important it is.
+No matter what you’re doing, what’s your drive, how are you going to leave a dent in the universe or do your best trying? And I feel like that’s really, really, really important. I’m actually very optimistic about future generations. I’ll tell you something I changed my mind on.
+
+We’ll jump around a little bit. It’s kind of two parts. One, I used to be worried that we were going to have too many people on Earth. Read this great book Kevin Kelly recommended called Empty Planet, [which] basically says we’re not going to have enough people. Population has already peaked in most developed countries. I think the US is the only nuclear superpower with a growing population over the next 30 years.
+
+For us it’s just immigration. So if we mess that up, we’re going to lose this whole —
+
+It’s a big competitive advantage for us when you think about when the best people in the world want to send their kids to school here and stay here. If we mess that up, I think we have some other advantage, geographic and resource wise. But yeah, that’s a really important one. I had personally chosen not to have kids. I think it was seven years ago now. I decided six years ago. It’s like I’m not going to have kids. The rest of my life sort of built my life around that. I’ve been rethinking that somewhat. Maybe it’s the ripe old age of 40.
+
+Maybe it’s also knowing that we’re not going to have enough people in the world. I think also I’m a bit more optimistic about the future, especially with the AI stuff that it’s kind of exciting to think someone born today, in 18 years, what are they doing? For most of the past hundred years, you could predict a few things. There’s colleges which have been around for many hundreds of years. There’s a few things that have worked. I don’t know if in 18 years, you have a really super smart precocious kid, you’re going to want to send them to a Harvard or Princeton or any of these things. I think the world might have shifted so much that that’s just a radically different thing. That kind of makes me a little optimistic and curious about it.
+
+I lean that way.
+
+But I sometimes —
+
+That’s why I told you I had some new stuff for you.
+
+For this as well, has just been inspired. I’ve now 13 or 15 godchildren, and so seeing some of them and being able to be in their lives a bit has been just so rewarding, so cool to see them download new information, the whole thing. I mean, this is not novel at all by the way. Every person I know as a parent has been saying this, “Matt, you don’t understand.” I’m like, okay, maybe I’m starting to get it through my thick head a little bit. Why optimistic? I know that technology is somewhat neutral or could be a double-edged sword. Could be used for good and bad. I guess I have a core assumption to my optimism, which is a fundamental goodness of human nature. And this is actually a big split. Some people think humans are the Hobbesian life is nasty, brutish, and short. Or what’s the survival stuff we read, Neil Strauss’ book.
+
+We’re two weeks of food away from everyone just going crazy. And I think growing up in Houston through hurricanes and stuff, I saw some of these disaster situations, including when there was no power and how people came together was quite inspiring. So is there evil in the world? Yes. I mean we see this with some of the autocratic leaders and things, but I would, especially of regular people, not these crazy, evil, terrible people. I would feel pretty good about being teleported to any place in the world and talking to someone. That’s kind of cool. And then especially when we figure out economic stuff and can remove some of these base level issues, survival issues, which we largely have in the developed world. And arguably even in the whole world, the blockers are typically political or these autocrats, we could feed everyone in the world easily right now.
+The blockers are usually political. That’s exciting. And then the final thing is just working on it. The best way to predict a future is to invent it. So there’s a way I want the web to work and I work on it and it’s worked. We got a third of the websites on this thing. That’s cool. And that’s forcing the proprietary people to open up more other stuff. You have a world view and you interview people who you want your readers and listeners to listen to because they’ll get influenced by it. I don’t think you’d bring someone on here that you thought was going to mess up their mind or head them down the —
+
+And so that’s part of changing how the world works.
+
+And the books and everything. How many people have you met that are “My life changed somehow?” Yeah. That’s inventing the future. You’ve just been passive. That wouldn’t have been a ripple in the pond.
+
+I want to say Alan Kay.
+
+I know. We’ll talk about it more. It’s developing. I say, I don’t know what that looks like for me if it’s traditional, non-traditional. But yeah, we just announced, I just did my State of the Word, which is the annual speech I do. It’s like State of the Union and it’s something I’m very, very excited about. Next year we’re working on, we’re calling it Data Liberation Front.
+So basically one reason I think proprietary services have gotten a lot more popular is they do subtle things to lock people in. Remember we talked about the messaging earlier and some of the CMS spaces like Wix don’t even provide an export. So they really, it’s like a roach motel, you’ll check in, you can’t check out. So what we’re doing with this Data Liberation Front is creating an open source directory that provides two-way like import of all this data. So whether that’s an e-commerce in another page builder, because of all these different page builders for WordPress besides Gutenberg, everything. And then once it’s in WordPress, you can get it into anything else that you want because WordPress is kind of universally supported our formats.
+We’re also improving the WordPress to WordPress migration format. So we have an export, but it actually isn’t great in that it doesn’t, moving the files and the plugins and everything is still a pain in the butt. So we’re going to make that really, really easy. And so my hope is by radically lowering the friction, it’ll help make the web kind of force everything to be a bit more open.
+
+Technology.
+
+It increases competition. This also means that if you’re in WordPress, everyone else is going to do this too. But I think this is ultimately really good for users. And when you think a lock-in like music services, how hard is it to move your playlist in between the music services? Someone actually built something for this, but yeah, that lock-in is, I think, not user friendly.
+
+We’ve talked about messaging. App stores are opening up now. There’s been some judgments against Google around billing systems and other things. A big reason I think the world’s strong proprietary in the past 15 years has been mobile platforms, which are way more locked down than desktops. Everything has to go through their app store. You can’t just run arbitrary software on your phone. You’ll be able to do more stuff like that over the next few years.
+
+Sure.
+
+So today, every app on your phone has to go through the app store. So they go through an approval process.
+Sometimes Apple is slow at approving things, sometimes they kick stuff out. Tumblr got kicked out. They typically take a pretty big cut of payments. They force you to use their subscription systems and they take 15 or 30 percent of it, which breaks some business models. So that’s why for a while I think they made exceptions. But when you subscribe to Spotify or Netflix through your phone, it would cost more. If you did it on the web, because they have to pay that cut. And the exceptions they make are somewhat arbitrary. So for example, if you buy a book on Amazon, they don’t make you use their payments or take a 15 or 30 percent cut because the margins or when you order an Uber, they’re not doing that. When you’re tipping through Uber, they don’t take a cut, it just goes direct to the driver. But we added a tipping feature on Tumblr, which again, we’re not taking any money from it, it’s just money going direct between the people. And they made us charge a fee on it.
+
+For a subscription. It was like a subscription thing and they made us charge a fee and it’s like, wow, if you’re charging a $6 a month subscription to your blog, that becomes four bucks a month. And then I still have to process the credit card even or do something else over that. So it just got very messy. So that’s an example.
+
+Yeah, I think so. I think regulatory pressure is going to forced them to open up. You’ve always been able to jailbreak your phone or you might sideload things using something like TestFlight and you can do testing apps.
+
+But it’s not really a broad commercial thing. I’m also thinking about this for text. Texts, the multi-messaging app they might not like. So what would it look like if it’s blocked by the app stores? How can we still get it in the hands of the people?
+
+Well, plan A is working with the networks and just saying, “Hey, we want to support your business model. We’re not trying to change any of that. We’re just trying to provide this power user tool.” And there’s a lot of prior art for this. And email clients, you can use Gmail with Mac mail or with Superhuman or any of the other things and their business is fine. And then two, I guess carrot stick, I don’t know if we have a stick against these companies, but working with politicians, working with our user base to do petitions. I don’t know, maybe I’ll camp outside Apple’s office, do a hunger strike at One Infinity Way. I really believe in this stuff because it’s user centric.
+So what’s the thing that gets them to do the thing that is really right by their users? What could change? What company could change this all is Apple. And the reason I talk about them a lot isn’t because I don’t like them. I hold them in the very highest esteem. I love Apple a lot and they’re like a $3 trillion company now, but they still act like an underdog sometimes. And so I think a lot about what would a benevolence, elder statesman of Apple look like if they acted like, “Hey, we won. We have hundreds of billions dollars in bank.” There’s very little that could hurt them except hubris.
+Companies don’t die from competition. They usually die from suicide. And so whether it’s flying too close to the sun or trying to optimize the last penny from everything in ways that lock in users aren’t freedom promoting, I could see that hurting them majorly. So I want to see the opposite. I want to see a really vibrant Google, Apple, Microsoft, et cetera. And actually Microsoft is probably the best example of this. Used to be quite competitive, quite anti-competitive obviously, and has become quite benevolent over the past decade and one of the most amazing turnarounds and runs. Yeah.
+
+Embrace of open source making things super user centric. They did a lot of really cool stuff there. And I think that’s the playbook for all these big tech companies.
+
+There’s a lot of dials. Yeah. So I’ll talk about things that are publicly known and people have been caught about versus all the secret things we did. No, I’m kidding. X/Twitter under Elon Musk got caught. Every single link you click on Twitter goes through t.co, a redirect service to certain media sites and other things. They were inserting like a five- to ten-second delay. Again, every little bit of friction, particularly on mobile.
+People just press the back button. They go back to the tweet list. So it’s incredible. And there’s studies around this like every a hundred milliseconds, a page takes to load, lower conversion, etc. What else has been caught? Google got caught for, they created this format called AMP, Accelerated Mobile Pages. It was designed to compete, make mobile faster. We actually supported it wholeheartedly and they did it kind of open source and everything like that. Some documents leaked that basically said that, and it’s funny, I think the people who were working on AMP didn’t even know this. I think they were actually true believers in sort of improving the web type of thing. Certainly we didn’t know this, but there was something in AMP that also blocked, I’m not going to get this right, but blocked header bidding or something basically made it harder for other advertising networks to run on these pages in a way that benefited Google. And I think Google particularly has sharp elbows around advertising stuff.
+
+I get why they, yeah. And the duopoly there of them and Facebook, them and Meta is entrenched by regulation as well. So Bill Gurley has this amazing presentation, have you seen this?
+
+He has a new one. It’s basically about regulatory capture. The name is a number of miles, like 27 91. And he goes through a number of examples. Whether it’s COVID test — this is one example. You go to a Walgreens or CVS here, there’s three COVID test brands and each one costs like 21.99. This is a couple of years later. In Europe, they’re like five bucks for two. And apparently the US blocks all the European manufacturers. And again, these assay tests are very basic technologies, like nothing new what’s happening there. And he kind of digs into it and oh, the regulator used to work at two of these companies. Actually that’s interesting. How does this all work? So how regulatory capture, and he tells his story of he was trying to lobby around something and then the politician was like, “Can I have a meeting?” He’s like, “Oh, yeah, I’ll come to you.” He’s like, “Wow, I’m on the West Coast.” He’s like, “No, no, I’ll come to you.” Set up a conference room and someone calls, I’m like, “Hey, we do these like a fundraiser. It’s usually like five grand a seat.” And he is like, “Okay.” Then they call him back, he gets six people together, and then they’re like, “You need a bigger room.” All of a sudden it becomes 10 people. Then the next thing was something like, “We’d love all the people who are married, for their partners to donate as well.” And he’s like, “Well, I don’t have enough seats in the room.” He’s like, “Oh, they don’t need to come to the meeting.” This is a literal story that happened to him.
+
+He was fighting for something really good. It was around municipal Wi-Fi, and it was being blocked by the telecom companies. The Comcasts and Verizons of the world were blocking this. So it’s a great presentation. I would say that’s a follow-up for everyone listening.
+
+I think that’s also something that companies can do. I know for a fact they hire opposition research. They publish. They sponsor academics and things to publish. This company’s tied up in China or this. It’s all happening to each other all the time. Mostly among big tech. I would say startups don’t do this at all. Medium tech doesn’t do this at all.
+
+I would say yeah, maybe they don’t have the resources. My steel man for why the bigger companies do this is they also get attacked a lot in probably really underhanded ways. So it’s as much defense as offense. So that would be my sort of charitable interpretation of why they do some of these things.
+
+The easy stuff. Make sure your apps and operating system are always up-to-date. I actually get really excited. It’s one of the first things I do in the morning is load the app updates. So make yourself excited about it.
+
+Yeah, there’s a lot of actively exploited stuff out there. Two, good passwords. Think you’ve talked about this. I like password managers, like 1Password. There’s also this new thing coming out called passkeys.
+
+This is kind of a new thing for your audience. If a service supports passkeys, you should switch to it. So basically it’s a technology which eliminates passwords, use a secure key exchange, and as a user what you’ll see is that you just log in with scanning your face or something and it’s kind of built into the OS in a really secure way. It’s unique. The thing that breaks my heart is when people use the same password on multiple services. Never do that. All my passwords are super random, like 40 character. I couldn’t tell you if I wanted to, but you generate them and that’s kind of what this does in a better way.
+
+PGP stands for pretty good privacy. This is a key exchange. Yeah.
+
+This is actually, I’m not sure the exact length of the key or anything like that, but imagine it like you have a really unique super long password, maybe a couple of thousand characters that is then stored in the secure enclave on your device. So 1Password can also support these, but basically it kind of gets people to use random passwords and it creates a better UI because they’re logging in with their face or their fingerprint or something. So I’d say that’s probably the best way to describe it.
+What the protocol is doing is the browsers now support this as a standard, and so they do a challenge response effectively. You’ve used, like, SSH before, probably.
+
+You can do that with a key. So you can type in a password or you can have a public key stored on the server, which is not sensitive. Someone could have access to your public key and not get to anything. Then your private key, which is secret, and there’s a calculation done between those which says, oh, this is really Tim or the person with the key.
+
+WordCamp Asia. This is actually a joint thing.
+
+We’ve had some pretty epic travel adventures.
+
+It’s been a while.
+
+We’ve hung out more in home bases and things, but the camp traveling.
+
+Yeah, Greece.
+
+Actually the only time I’ve set foot in Taiwan, which is where WordCamp Asia is this year, was we were connecting to Vietnam. Actually an amazing story there. A cool Tim story as well. There was something wrong with our tickets and they weren’t letting us board. I remember, and this was kind of early, not everyone spoke English or something, and you started breaking out some Mandarin.
+
+And somehow got us on the plane. I still don’t know what you said.
+
+Oh, nice.
+
+Yes. I’ve never been to Taiwan. So WordCamp Asia, March seventh through ninth, you graciously agreed to come. And part of the pitch, which also I want to do is take a few days off afterwards and explore the country. So yeah, we’ll probably get you in on the last day or something because I’ll do a few days with all the WordPress stuff and then just explore the food. I’ve heard so many good things about Taiwan. It’s also one of those places that, kind of like Hong Kong 15 years ago, maybe you could visit. This is a geographic geopolitical hotspot.
+
+Especially over the next few years. So I think it’s kind of a perfect time to be there. I would say we got to figure out what you’re doing at WordCamp Asia. If you want to do a Q&A, I can interview you or give a talk on something you’ve learned. It’s a cool audience.
+
+No way.
+
+Oh, cool.
+
+Physical or online?
+
+Wow.
+
+This is where your back got messed up.
+
+That’s amazing. People are fundamentally good.
+
+Balance each other out.
+
+I love that.
+
+In a while.
+
+That was fun.
+
+Oh, yeah, that’s a real trip. That was the last podcast. That was a pretty deliberate trip. That was a long one, too.
+
+Two weeks, yeah. Was about two weeks.
+
+Just a random wanderer.
+
+March seventh to ninth.
+
+And yeah, Tim’s going to be speaking, so that’s exciting.
+
+It kind of ties into that.
+
+It’s something I haven’t told you.
+
+Which is I am taking a sabbatical in 2024.
+
+Yeah. So Automattic has this benefit where every five years you get two to three months fully paid time off.
+
+A hack on it, to encourage people to take it, is if you don’t take it until year seven, you don’t get another one until year 12. The clock starts when you come back from the previous one. I extol the benefits of this, have literally hundreds and hundreds of people take them, maybe over a thousand at this point. I talk about why it’s so amazing. I’m the biggest hypocrite. In 18 years, I have not taken one myself. Luckily almost every other executive has. So the example gets set, but I finally was like, I just need to pull the trigger. So February, March, April, including during this WordCamp, I’m going to be officially on sabbatical. So I’m honestly terrified.
+
+I don’t know how to unplug for that. You saw me in Antarctica. I got weird after eight days of no internet.
+
+So I’m going to try to do some detox, maybe some silent retreats working on hobbies, chess, sailing, ping pong. Just fun to unplug stuff. But honestly, I’m kind of scared too. So I’ve got one or two dates that are in there, a friend’s surgery, this WordCamp, but I’m just going to show up a attendee. I’ll speak or something, but I’m not going to help plan it or do anything like that. So even we’re going to have a board meeting in there and it’s going to be a good practice. I talked about this with the team. What are we going to do about this? It’s like, well, I’ll go to the board meeting, but I’ll go to it like a board member.
+
+Not like someone who planned out the agenda and everything like that. So I’ll get the material when the other board members get it versus the multi-week period planning process and everything.
+
+Leaders in the company.
+
+Our chief financial officer or general counsel are always really big in the board meetings.
+
+Things that are in there.
+
+Two things.
+
+And it’s partially, I guess I could skip the board meeting. I’m kind of curious though, for this experience. So it’s driven right now by curiosity. So the benefit, a lot of people think obviously the benefits to the person. You get the three months paid time off. So that’s pretty cool. We now have people who’ve done multiple because they’ve been in Automattic 10 or 15 years and some of the testimonials are amazing. Someone was like, “Yeah, I get to take a summer with my kids,” and I think they’re doing their second or third one. They’re like, “This is the last one.”
+So after this, they’re going to be in college. I’ll never get this amount of time with them probably again for a long time. But there’s also a benefit to the organization. It’s funny. One thing people ask because they say, well, do people just take these and never come back? That’s basically never happened. We’ve had people resign maybe once or twice out of the thousand, but it’s very rare. But two, if someone’s out for two weeks or three weeks, you just wait for them to come back. You don’t actually look at the systems to what they’re in the critical path for.
+
+When it’s two or three months, the organization needs to figure out how to work without that person. So it’s a great opportunity to identify those bottlenecks. Actually, some financial service firms require this for auditing reasons. If someone’s in a critical path, if some financial thing, it’s actually a good practice to have someone else do that for a while. That’s not really our primary concern, but —
+
+It also gives great leadership opportunities. So this was inspired by the former CEO of Automattic, Toni Schneider. He just did this because he’s cool. And he did a three-month road trip with his family. At the time he was CEO, I was president and it gave me an opportunity to practice being the CEO. We saw what worked well and what didn’t. Then also led like, “Oh, we need to do this executive hire because Toni’s really good at something and I’m not, so we need to hire someone to fill that in.” So these are part of the reasons I think it’s awesome for organizations.
+
+It’s so funny because, as of today, no, but probably by the time this gets published at automattic.com/sabbatical, we started working on a page. So a lot of people blog their experience.
+
+Yeah, it’d be just /sabbatical. So a lot of people blog about their experience and there’s really all types. Some people have walked the El Camino for a couple months or done the Pacific Coast Crest thing. Some people just stay at home and chill out. It’s all over the map. I don’t think there’s a right way to do it except hopefully not just do what you were doing before. We do kind of really strongly encourage people to unplug. Actually, someone just who’s on sabbatical pinged me on Slack and I was like, “Don’t make me turn off your access.”
+
+Put a child lock on my phone or something and I’ll give you the code.
+
+Although it is good to be consistent.
+
+Oh, that would be pretty terrible.
+
+Actually something I’m debating is I do love coding and computer stuff, and so playing around with LED programming or something is maybe a sabbatical project. But I’m also like, I’m on the computer all day. So just for a health reason, I think I should really get off. So what’s success? Well, it’s kind of what we talked about for the organization should come back a lot stronger and people should get a lot more robust.
+
+I think for me is that I’m recharged. The funny thing is people come back really wanting to work, and a typical thing I hear is it kind of takes a month to unplug for your brain to reset. Month two, you just enjoy things. Like month three, people start to get antsy to return. I don’t know if that’ll happen to me, but that’s a pretty common arc. So I hope I come back with a renewed energy. To be honest, this last two years has been really, really hard. We had lots of business ups and downs. There’s been all sorts of crazy stuff, the AI stuff, and I am a little toasty, to be honest. Not burnt out, but definitely at times a little more stressed than normal where it’s really getting to me. You always talk about how I’m so calm and thank you. But also I’m human too, so it gets to me.
+
+So I think that’s the thing I’m looking forward to. What am I scared of? It’s a weird thing, also being scared of people not needing you or irrelevance, which I think is a really core fear for me. It’s maybe not practical at Automattic, but there’s something there.
+
+They’re probably different versions. Relevance is maybe in a global context or in the company context and needing you is maybe interpersonal. So when I’ve done some meditations or some other work, that can be a core fear of mine. Then maybe how have I designed organizations to need me in a way that’s not healthy? That’s one of the questions I ask myself. Or if you get a lot of benefit, and I do sometimes — you came in and saved the thing that feels really nice, especially in a CEO job or a job, which is very amorphous. People are like, what do you actually do? Oh, I saved the thing. But then are you hiring people that need saving a lot? Or what’s the sort of shadow side of that? Jerry Colonna, who I think you’ve had on, right?
+
+My favorite is “How am I complicit in creating the conditions I say I don’t want?”
+
+It’s one of the best ones. So I think success for me is also just come back really energized, excited, hopefully with a lot of inspiration and ideas. I get a lot of inspiration from art or stuff outside of WordPress.
+
+Yeah, definitely want to dial on health stuff.
+
+Sunlight, nature, nothing novel. This is all like the basic stuff you talked about.
+
+And it’s so effective. I’ll probably experiment with some stuff. They just started to be this Blueprint delivery service in San Francisco.
+
+Bryan Johnson?
+
+The Blueprint system. There’s the weird food that’s like a gel or something. There’s now a delivery service for that.
+
+I’m actually pretty excited about it. It looks —
+
+Yeah, I’m not really going to cook this stuff. So yeah, just do some experiments there.
+
+Well, if somehow my health got worse over it.
+
+So a lot of the things we’ve talked about and where I find a lot of joy and happiness is typically in being generative, making things, not consuming things. But I think it’s very easy to fall into a consumption.
+
+Like a hedonistic treadmill type thing. It’s nice sometimes. We’re about to do the holidays all times. I consume some stuff, or it’s nice to take a nice meal on vacation, but if that becomes all the time, we’ve seen that happen to friends who’ve been successful and typically does not look great. The brief history of the world guy, the amazing historian, has a great quote about that.
+
+Yeah, Durant. I’m going to read it, actually.
+
+Yeah, social media. I think I need to be careful about that. Particularly my Twitter/X addiction, news consumption. My most dangerous is where something is sometimes productive or has some positive, but it’s probably net negative on a whole. Or if I spend too many hours on it. Phone time in general, I’d love to get down. Screen time in general.
+
+It’d be interesting.
+
+Yeah.
+
+“Can you give Twitter to me?”
+
+That’s a good idea.
+
+I like these ideas. Keep them coming. Will Durant. This is from Fallen Leaves, which is that posthumous book. “Health lies in action. So what graces youth to be busy is the secret of grace and half the secret of content. Let us ask the gods not for possessions, but for things to do. Happiness is in making things rather than in consuming them.”
+
+Isn’t that beautiful?
+
+Yeah.
+
+Yeah.
+
+Did you read the Fallen Leaves book?
+
+It’s neat. It’s on life, right? So it’s kind of his — and I guess it was discovered after he passed, the manuscript.
+
+Many years, like 30 years after he passed or something.
+
+So I’m calling it the sa-Matt-ical.
+
+Yeah, I’ve got some changed and I’ve got some absurd.
+
+Changed, changed my mind on nuclear, actually.
+
+Well, I think even when I was a baby, my mom took me to a nuclear protest or something and so as someone caring about the environment, I sort of assumed nuclear was not — I was kind of anti-nuclear, Chernobyl, et cetera. And now I’m pretty fully convinced that it is necessary, we should be building as many of these plants as possible and it’s going to be an amazing part of the bridge to a more carbon-free future.
+
+Yeah, all of the above. Let’s take the things that work. They’re expensive. We need to get better at building stuff, China’s really kicking our butt here. We need to stop turning ones off that we’re running. So that sort of stuff, like stop shooting ourselves in the foot, we saw what happened with Germany when they turned a bunch of stuff off, but they’re now turning it back on. So this is going the right way and there’s a lot of investment in the tech here and so let the Bill Gates startup and the other ones, and the Sam Altman, sort of let them ship.
+
+Yes. And there could be breakthroughs around other things, but I mean people are scared of this, but also the US military has nuclear-powered submarines and aircraft carriers that are going around underwater. We’ve done this very reliably for many decades now. So I feel like that was a wrong turn in history. Some theorize it might’ve been influenced actually by countries or companies with a lot of sort of —
+
+Interest in fossil fuel. But sometimes we do the wrong thing, then we figure it out so nuclear is one of them, psychedelics.
+
+Thanks to you, we were very early supporters of a lot of research around this.
+
+And I felt like especially during that period where everything was outlawed really sillily, been very for legalization in a lot of ways for weed, for example. I think there’s some interesting stuff coming out around marijuana, which I had kind of not heard any bad stuff about where like, oh, this can actually create some risk for psychosis. I used to make fun of these things, right? The old documentaries were like, “You smoke one blunt, you go crazy.”
+
+Reefer Madness, all this stuff, it was so dumb. But we funded a lot of research and I like that people are researching these things so we can understand the good and the bad of these molecules and how to use them safely. Because we see the impact is so incredible and I have now seen, I think you have as well, where it can go wrong. Super rare, but there’s other stuff, maybe confounding factors.
+
+Yeah, I think it used to be very super pro just open legalization of everything. If you’re 18 or above or 21 or above, you can just get it at any store, whatever you want, whenever you want, and now questioning that.
+
+What’s your thoughts there? You’ve always been pretty cautious when you talk about it publicly.
+
+Where the best other alternative is like 15 percent or something.
+
+Well, and so many of these things are X, Y, Z assisted therapy. And so the assisted therapy part is really important.
+
+I see both sides of this actually because I want some new molecules.
+
+Can they engineer something that maybe doesn’t have some of the downsides?
+
+Maybe shorter.
+
+And I think maybe overly so because people who went through the winter are like, “Hey, let’s not…”
+
+And I think I kind of fell for that a little bit.
+
+It’s just enough people do anything, like people die at Disney World every day.
+
+That’s generous.
+
+It’s a good analogy. It can be radioactive, it can be healing, chemotherapy, and it can also be very harmful.
+
+That was my big fear. I’m like, “Hey, I like my mind. I like my life. I don’t want to stir anything up.”
+
+Right? So that’s a lot of my particularly successful friends, their nervousness around it. And I’ve also seen huge positive impacts on many, many people.
+
+Wow, you took it there.
+
+It could be a shot out of there.
+
+It kind of brings me to my next changed mind thing, which is perhaps an antidote to some of this, which is breathwork.
+
+So I think I thought breathwork was just kind of whatever.
+
+There’s a million versions of it and there’s apps for other shit, there’s the Wim Hof stuff, there’s all these sorts of different things. Also, we had a friend from Esalen who’s like, “Oh yeah, all the hippies who did a ton of stuff in the ’70s don’t actually take stuff anymore. They just do breathwork now.” And so some of these things came in from different areas. I’ve just started explore it a lot more, it’s incredibly powerful. We’ve been playing with a shift wave chair, which kind of coordinates the pulses on the chair with breathwork. The breathwork is, I would say, a lot of the benefit of that. And so it’s also a tool you can have with you at all times, you could travel to any country in the world with it.
+
+It’s literally the most basic element of living is breath. And so something cool if that’s perhaps an unlock to a more calm inner state or access to different things.
+
+Oh, I feel like there’s breathwork that can make me sleepy, I feel like there’s breathwork that helps me focus. I feel like there’s breathwork, it’s a Tony Robbins thing, you do like this. There’s stuff to give you energy. So particularly I’m very interested in, let me get these words right, endogenous solutions versus —
+
+Exogenous, yeah. So instead of having another green tea or something if I’m tired in the afternoon, maybe what’s a movement of breath I could do?
+
+Endoskeleton?
+
+So good.
+
+It’s a good course just for anyone to follow.
+
+It’s always with you.
+
+What would you recommend for someone going through a deep depression? Because one of the things about depression is it can be hard to take a shower, to do that 30 days of the thing. So do you have breakouts or things you recommend to interrupt that cycle?
+
+I actually this year experienced it for the first time.
+
+A very close loved one was going through chemotherapy. And it was interesting, it hit me quite hard, which felt dumb as well because I’m not going through it myself. But what really woke me up is usually you hear me talk about WordPress Automattic, I’m so excited about it. There was a day I just looked at my computer, I was like, “Wow, I don’t care about this,” and that had never happened before. And that was the wake-up, I was like, “Oh man, everything seems kind of grayscale. I feel this apathy.” And it really gave me a lot of empathy for things you’ve described before, but I had an experience personally.
+
+I don’t know if my example was good, because I do want to know your answer.
+
+For me, some of the external conditions changing, so the chemo getting better and better and ending was part of it. That’s not a great answer because sometimes your external conditions still suck or bad things happen. You can lose loved ones. I got really strict about exercise, I cut out all alcohol. It’s like, “Okay, I just need to detox, clean up, be kind of monk mode.” And I think that’s all I know how to do. Sleep, I probably uninstalled Twitter at that point. It’s kind of things that are on my list anyway, but day to day I would say I try to hit a lot of these things and I’m casual about some of them.
+
+Closer to that first one for me.
+
+That was tough for me.
+
+It’s way faster too, because the old treatments take like 30 days, an hour a day or something like that. The new ones are way faster.
+
+I think about it as well because we have friends that won’t ever take a psychedelic or some of these things, or actually there’s whole religions, there’s Mormons of this LDS, et cetera. So some of this stuff I think is a really cool accessibility, kind of like the same way breathwork can be.
+
+I’ll check out those posts.
+
+I’ve got to give credit to my mom, too. She gave me a list of three things that I found really helpful. She was like, “Did you sleep? Are you drinking water?” So sleep, water, and then “Have you been in nature?”
+
+I like that because it’s three. Sometimes I just do a check. I’m be like, “Ah, man, this morning is so tough. I felt like I wasn’t grading that meeting.” Then I’ll just like can run that.
+
+Sometimes the body scan, I also ask myself, “Am I hangry?”
+
+Because our body emotions come from our system and sometimes it’s saying, “I’m hungry, I’m hungry,” and it’s coming through as something else. Our brain interprets it.
+
+With some examples.
+
+I like that a lot. Thing about Charlie Munger, he says you should be able to argue the opposite just as well as you can argue your case.
+
+Got a couple more.
+
+I saw the most incredible horrifying stat, which made me change my mind on TikTok.
+
+I’m just going to read this. It was ridiculous. “20 percent of 18- to 29-year-olds,” did you hear this?
+
+Said, “Do you agree with the statement the Holocaust was a myth?”
+
+Agreed with it and they had the chart of the different eras and like 65 plus it was like zero percent or 0.1 or something, and then it goes up to this 18 to 29, 20 percent. That’s horrifying. Like, oh, my goodness, whatever has led to that sort of misinformation and there’s some indicators that it could be sort of TikTok related.
+
+Makes me really question is this an adversarial thing? Is this another country goofing the algorithm a little bit in a way that is very scary misinformation.
+
+Yeah.
+
+Our social networks are not allowed in China.
+
+There’s no Facebook, there’s no Twitter/X. There’s no Instagram. I think there’s a reason for that. I think if you’d asked me earlier this year or something, I would’ve been like, “Whatever, we’re a free society, we should have everything, that’s dumb. Trump tried to get rid of it.” I was like, “All right, all right,” you know.
+
+Now I’m like, “Huh,” and it was that stat that kind of blew my mind. Got some absurd things.
+
+Blogging. I think it’s absurd and it’s beautiful.
+
+It feels that way sometimes.
+
+Everyone’s on to something else. I guess newsletters are kind of like blogging, but you know what, there’s something so beautiful about doing it. I’ve been doing a lot more this year and it’s one of the most rewarding things of my year.
+
+The comments, the interaction, the follow-up. It’s all that. The writing. Well, the act of writing forces you to clarify your thinking. It activates something different in your brain. I mean you know this, I’m preaching to a writer, a real writer. That’s incredible. The act of publishing is incredibly vulnerable, scary. Then all the stuff that happens afterwards, you learn so much from.
+
+Mm-hmm.
+
+Awesome.
+
+Pretty good. Although mixed, there’s a lot of —
+
+He moderates it and he participates himself.
+
+I think that’s the secret. You have to participate yourself.
+
+I don’t know. I think he’s pretty open. But you set an example.
+
+By the behavior that you do in the comments and that what you allow, that sets the standard and people follow that.
+
+Also, SEO kind of screws it up, because you get people just trying to get links.
+
+You really have to be careful about that.
+
+I changed my mind. Oh, this is my last change mind. It’s a little happier than the last one. Vienna sausages.
+
+You know the sausages in the can?
+
+Oh, wow. There’s this thing called Vienna sausages.
+
+I have no idea if they’re from Vienna, but it’s kind of like — how many? Six or seven sausages and a little can this.
+
+Pops open. It’s one of those — I used to do it, have it as a kid.
+
+I usually am not allowed to shop for myself because I am basically like a kid with a credit card, my parent’s credit card.
+
+I bought a bunch of Vienna sausages, because I was like, “Oh, this is going to be healthy.” I brought it home.
+
+Oh, this was like last month.
+
+Because I was like, “I’ll put it in my desk drawer.” I like to keep healthy snacks by my desk and where I work and I just assumed it’s sausage must be like — you know the punchline that’s coming. It’s terrible for you.
+
+You read the ingredients, the sodium, the everything. It’s like the meat is mystery meat.
+
+I really thought I had changed my mind on that. I was saying, “Oh yeah, I had a healthy lunch in Vienna sausage,” and someone was a very close loved one, was like, “Oh, that’s not healthy.” I was like, “Yeah, it is,” and we Googled it and I was so wrong.
+
+Absurd stuff. Oh, this is a fun food one as well.
+
+There’s so much good fancy pizza in San Francisco, like Flour + Water, et cetera. One that I really like is called Delfina.
+
+Another thing perhaps with my Texas upbringing that I’m obsessed with is the sauce known as ranch.
+
+Yeah. Ranch sauce.
+
+Ranch dressing. Yeah, yeah, yeah.
+
+Sauce/dressing. You see, this is why you’re the chef.
+
+I asked for a ranch in Delfina and they just scoffed.
+
+I have not been scoffed to like that in a while. Then I tried this overseas where there was something, I asked for some ranch and it did not go well. Now contrast at a restaurant called Connessa in San Francisco, a new one.
+
+La Conessa.
+
+They have a lot of ex-Saison people. It’s a casual restaurant, but it’s really good service. They served an amazing pizza. I had the crust, I like to dip the crust in the ranch. I was like, “Do you have any ranch?” I was ready to be disappointed or scoffed at, and he said, “Hold on,” and they actually ran to another restaurant next door to get me some.
+
+That was amazing. But then I realized, because how do you take more agency in your life? I keep asking for ranch and being shut down. How am I creating the conditions I say I don’t want? I was like, “Oh, you just get those packets.” I went on Amazon and I got like 200 ranch packets for $16 or something.
+
+These have now arrived to my place in San Francisco. It’s going to be in my next “What’s In My Bag,” is some pocket ranch.
+
+I’m so curious what I’m going to put ranch on in the future, having it available at all times.
+
+The absurd — I still insist on looking at every tab and email and I’m tens of thousands, not hundreds of thousands behind at this point. I think I have 500 tabs open right now.
+
+This is an absurd thing.
+
+Yeah.
+
+The email thing is like — I’ll even reply to emails from seven or eight years ago. I have that folder and I go through it almost masochistically. The sad thing is on a third of them, it just bounces, because people don’t have the email address anymore.
+
+There’s probably some of that.
+
+Wow. I also, like —
+
+I fully appreciated people who have replied to me when I was nobody or anything like that.
+
+I kind of want to pay that forward a little bit. I also just am really impressed. I feel like there’s folks who —
+
+What’s that?
+
+I didn’t say this was a good idea. You asked for absurd things.
+
+This is absurd.
+
+I’m still doing that and yeah, maybe I’ll work on that on my sabbatical.
+
+I’ll just answer emails the whole time.
+
+Oh, I’m kidding. I’m kidding. I think you might have some of this as well. I have a very ultra-critical eye.
+
+I’ve been constantly remodeling things instead of just enjoying.
+
+They’re pretty decent and fine already.
+
+This is one of those things that there’s a superpower as well. I can open a web app or a design and immediately spot things down to the pixel.
+
+But the downside is sometimes I go in an apartment that’s beautiful and I’m like, “Oh, next to that speaker, there’s a little divot in your ceiling.”
+
+That now you’re going to see every time. No, I’m kidding.
+
+I just cursed your apartment.
+
+That is a curse as well. I’d like to be able to turn it off to just enjoy things as they are. The wabi-sabi.
+
+No idea. Maybe someone can leave a comment.
+
+Mm-hmm.
+
+It’s actually, that’s very different from my experience of meditation.
+
+This is actually — it’s something I’ve changed my mind on. We’re going to have to talk at dinner, because I —
+
+Well, no. I think meditation can actually be dangerous at certain levels. That’s something we have to explore.
+
+But for me, and maybe it’s how I’m meditating as well, my system gets very sensitive and very observant.
+
+I also probably try to use meditation a little bit as a mental exercise, improve my cognition, my focus, other things.
+
+That focus as well, can sometimes or just the sensitivity to the system, talking about downsides of meditation, I know someone who loved blueberries and they got so sensitive to their system they can’t eat blueberries anymore.
+
+That’s what they claim.
+
+There’s the pursuit of the Jhanas, which is really big in San Francisco now. I’ve got to catch you up on a bunch of weird San Francisco stuff.
+
+Oh, cool. I’ll check that out.
+
+I believe that, yeah.
+
+Don’t do it.
+
+Not so that — the dose of that is, I think extremely low risk.
+
+I’m thinking more like, yeah, many hundreds of hours.
+
+That’s cool.
+
+Well, and if or when we have kids, I think kids also break it up.
+
+Any obsession you have with keeping your house perfect I think goes out the window.
+
+I’m almost done.
+
+This last one is really weird and then I have a funny one.
+
+The weirdest thing I’ve been exposed to recently, Scott Alexander actually wrote about it, but have you heard about this bacteria you put in your mouth and it eliminates cavities?
+
+Okay, so we have bacteria in our mouth. It’s a whole microbiome, right?
+
+I guess there’s a mutation on one of the bacteria that they have essentially GMOed a replacement.
+
+The bacteria, I guess, normally produces lactate acid.
+
+The lactic acid is what breaks down your teeth, creates cavities.
+
+In the ’80s, I guess the scientists discovered this in one of his student’s mouth. It had two mutations and they genetically modified it to add a few more. Basically one, instead of lactic acid, it’ll produce alcohol.
+
+Really trace amount.
+
+This is not even one drop, but it’s —
+
+You’re not getting drunk from having this bacteria. I forget the second one. The third one was basically something where it won’t share this mutation with other bacteria. It takes out the thing that usually allows bacteria to trade stuff. There was a fourth one. I don’t know, we’re going to have to look it up now, because I’ve forgot two of the four things.
+But you get a one-time treatment of this. You basically scrub your teeth a lot. You put in this new thing, it takes over. Oh, it takes over from the old version of this bacteria, and that becomes the dominant bacteria in your mouth. It doesn’t, if you kiss the friend or something, doesn’t spread because they would need to have their mouth existing stuff removed first before the new thing could take hold.
+
+The parking spots are full. I guess the story is this guy tried to get it FDA approved, a scientist, and he created a company around it. The FDA was like, “You need to test this on 100 children or 100 people who live more than — 100 people under 30 who have dentures, who live more than five miles from a school or something like that.
+
+They created this really messed up thing.
+
+It was basically impossible.
+
+Some hackers heard about this story. First they tried to clone it, then they partnered with the guy to get the formulation, and they’re doing it down in Central America someplace.
+
+There’s this libertarian. What’s the name of that city that they created?
+
+The crypto libertarian one.
+
+It’s called Lantern Bioworks.
+
+I have no association, not an investor or anything.
+
+I’m thinking about trying this. It’s a little absurd.
+
+You go down, you get the treatment, a one-time thing. I guess when they’re bootstrapping, the company will be expensive, like $20 grand.
+
+The goal is to make this a couple of hundred dollars. Oh, because this libertarian city has anything a consenting adult wants to do for a biotreatment, you do.
+
+As long as you’re informed of the risk. The other thing, they’re going to hopefully commercialize it so they can make it $200.
+
+Then finally they’ll try to bring it back to the US. I guess it’s different regulations around probiotics. Have you tried ZBiotic?
+
+Yeah.
+
+Yeah. It helps metabolize the alcohol in your stomach.
+
+Yeah.
+
+Yeah, so same idea. That’s A GMO biotic.
+
+I brought some just in case this was going to be one of those podcasts.
+
+Yeah, there’s a different regulation around these probiotics.
+
+If they can kind of get it reclassified as a probiotic, I think they can maybe bring it to the US. But how cool that may be in the future, we won’t have cavities anymore? Because this will just be something we give to kids as soon as they start to develop teeth.
+
+Then how cool would that be?
+
+That’s my weird thing. Then my funny thing is, this is also my “What’s In My Bag” post, but it’s a little device, USB-C of course. You never know when you’re going to need a party, so it plugs in.
+
+USB-C.
+
+You can get adapters for lightning and different stuff. But yeah, especially with the holidays coming up, New Year’s.
+
+Just a little pocket party.
+
+This is so fun.
+
+This is $3 or something.
+
+It’s on my post. The “What’s In My Bag” post.
+
+And I think this was like USB disco light that I saw.
+
+That one’s now for you.
+
+Merry Christmas.
+
+Likewise. This has been a lot of fun.
+
+No. Photomatt, P-H-O-T-O-M-A-T-T.
+
+All the socials. But really check out my blog, ma.tt.

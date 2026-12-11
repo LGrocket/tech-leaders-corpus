@@ -1,0 +1,633 @@
+Schlage.
+
+It was wild times.
+
+Oh, man.
+
+Oh man,
+
+I mean, there’s —
+
+There’s something factual about all of them, but certainly something must be exaggerated, I guess. Yeah.
+
+All right.
+
+Well, I’m a hacker because my early life was all around reverse engineering a computer. And that was out of necessity because I grew up in Alaska and there was nobody around who’d ever seen a computer. But I got one when I was like nine years old, one of the first couple thousand Apple IIs ever made. So I had a computer in the cold, in the dark, in the basement, in Alaska, and nobody to show me anything about how it worked. So I had to learn by reverse engineering, what we would call reverse engineering. You break things and see what they do and then try to learn from that. And so I learned the hard way.
+And then for the first, I don’t know, couple decades of my career, it was all about trying to do new things with computers and advanced computers. And I didn’t have any formal training. I didn’t go to college. Software development was invented long after I got started. So there’s a lot I didn’t get that most people get. And so a hacker is somebody who I think is attracted to puzzles. They are attracted to computer security, because it’s a bottomless pit of puzzles. And I am trying, at this point, hack everything but computers, and I’m trying to rescue hackers out of the computer security department and get them into helping go attack bigger problems.
+
+So my dad had put some of the first mainframes in the oil industry in the early 70s, let’s say. And so he wasn’t really a computer guy, but he had a notion that these things might be interesting. And when Apple needed customers, at the beginning of Apple, they went to the oil industry, because that was the big rich industry at the time. My dad said, “Sure, we’ll take one.” So I got one of the first Apple IIs. So I’m like nine, 10, 11 years old. I had an Apple II, I had a skateboard. People were sure that neither of them was a good waste of time, but it was a fair fight. It was just too early.
+And I was lit up about this thing. Apple II isn’t very powerful, and in those days computers weren’t useful. It didn’t have hardly any memory. It was super slow. But I was lit up. And so I tried to convince everyone around me that this computer was going to be amazing someday, and no one believed me. They’d never seen a computer, but they were sure they weren’t cool. And so, I was inviting girls over to my basement to show them my computer and —
+
+It made an impression, just not the one that maybe I was going for. So I’m still doing that. I’m still trying to convince people that these technologies are important.
+
+All right.
+
+Way to go.
+
+The way I described that before, in the book, is just a simple way of thinking about the mindset of a hacker. Most people, if you get a new gadget, like your phone, and give it to your mom, she’ll ask you, “What does this do?” That’s a totally normal question. “iPhone, Mom. Says on the box.” If you give a new gadget to a hacker, then the question is, “What can I make this do?” And they’re starting from a completely different position. They’re going to take out the screws, break it into a lot of the pieces. You’ve met Samy, he’s the poster child for this. He’s violating the warranty before he got the shrink wrap off.
+
+Oh yeah.
+
+Samy is just —
+
+He’s just the most delightful hacker.
+
+Oh, Google Maps is one of my favorite things he did. Early on, Samy was finally allowed to use computers again. Google colors the roads for traffic, based on where everybody’s phone is, just reporting to Google when you’re stuck in traffic. And so Samy figured out he could just lie to Google. He just sent a bunch of fake data to Google. And he figured out how to structure it so that he could make all the roads he’s about to drive on, just clear out, because they look like they’re all log jammed.
+
+Yeah, they all look like traffic jams. And so Samy could manipulate the traffic. I mean, Google’s since fixed this. But I often like to show off Samy on stage, and so I’ve shown his exploits a bunch of times and that’s one of them.
+
+So I think the hackers have one way or another ended up being the people who start from that position I described. They’re the ones who don’t take the conventional wisdom of what something is for.
+
+Yeah, off-label. And so they’re creative, in a sense. They are the people who figure out what is possible. You can’t invent a new technology by reading the directions. That’s just never happened, ever. So a hacker, I’m interested in their minds as inventors. I’m interested in their minds as creative people who are going to figure out how to elevate what humans can do. And so a good hacker is somebody who is willing to do that.
+I learned a little bit about hackers, because I was, like you described, I was doing this bizarre kind of hacker magic show stealing people’s passwords. But some magicians, actual magicians, showed up in my audience one time. And they explained to me like, “Hey, you kind of suck as a magician.” And I’m like, “Oh, yeah, you could probably tell me what I should do.” And what I realized is magicians, getting to know them, are like these people who will spend an obscene amount of time, more than anyone can imagine, focused on the most useless thing. And they’ll figure it out. They’ll figure out something no one else could imagine ever figuring out. And that’s part of how their capabilities, their tricks come together, the things they invent.
+And you could say maybe what magicians are inventing is useless. And you could argue that a lot of what hackers are inventing is useless. It’s like, why are you spending all of your time trying to figure out how to fuck with Google Maps? They’re just going to fix that bug and then it’ll be useless. But to Samy, it’s no problem at all. That is what he wants to do with his time.
+And so I think a big part of it too is this, you could say as a class, maybe hackers have ADHD, but they can focus on what they’re interested in. And when they get interested in a puzzle, they’ll just go deep. And so you have to do that as well to get somewhere that no one’s gotten before. This is actually the reason I think I’m here is because I want you to know that you are the hacker. You’re like a very important hacker. And you don’t think of yourself that way, but the reason is you are the one who showed people that what hackers are doing can be taken places that are not computers. And you did that with all the things in your books. That’s what the Tango thing is, and the wrestling thing is, and all those examples, swimming and all the things that you showed in your books, that’s the exact same thing hackers are doing. And you’re showing them that it can go somewhere else. And that means a lot to me because I’m trying to get hackers to see that they could go somewhere else besides computers.
+
+Yeah.
+
+Oh, man. So Rodney Mullen, I don’t have to describe for anyone who ever touched a skateboard, because Rodney is the godfather of street skating. He’s the guy who invented every single thing you’ve ever seen a kid do on a skateboard, and including he’s the first one to ollie a skateboard, which is the fundamental basis of all street skating. I’m a shitty skateboarder. But Rodney is one of my favorite people on earth. He’s such a delightful human. And we spend all night hanging out together talking about everything but skateboarding. But I’ve used him as an example of an inventor, again, because I’m trying to show people that an inventor is a valuable and important thing. Hackers are one source of inventor, but skateboarder is inventor. There’s a difference between Rodney and every other skateboarder. And that difference is that Rodney will imagine something in his mind that’s never been done before, maybe impossible. He can spend months every night trying to make it happen on a skateboard and then finally get it.
+
+No. He grew up in rural Florida. So we have this kind of odd parallel childhood. I mean, Rodney is way more important than me. But Rodney’s childhood was in rural Florida, no neighbors, like a farm. And he had a little patch of cement in the driveway. His entire skateboarding life started there. No one around him could skateboard. He didn’t have any influences. He just had his brain and the skateboard. So he invented what was possible. And so I think that is so important. So it’s analogous to my Apple II in Alaska thing.
+But what’s so cool about it is that once Rodney does a new trick, puts it on YouTube, two weeks later, kids in Kazakhstan are doing it better than him. And so it’s a very important contrast, I think, to show people the difference between what an inventor does the first time. The zero to one, that first time is incredibly hard. It takes lifetimes, it takes careers, it takes everything you’ve got to do something the first time that humans have never seen before. Every time after that, the second time to the nth time, that’s craft. That is not invention, that’s not art, that’s craft. You need a skill to do it. Rodney needed to be able to skate to invent. But I want people to understand how important inventors are. And we throw them under the bus. You don’t know anybody, probably besides me, whose business card says inventor. It’s not a legitimate career choice.
+
+Okay, cool. You know one.
+
+But how many music artists could you name?
+
+Or painters, or —
+
+Yeah. Or actors. I mean, and it’s just the contrast is extreme. It’s our most important creative class, inventor, and they don’t count. And I think we got to fix that.
+
+Sure.
+
+It’s okay.
+
+Oh, the Hackerbot.
+
+Oh, yeah.
+
+No, it had a screen, not a printer.
+
+Okay. So —
+
+So, it’s like a long time ago. So Eric Johanson is my co-conspirator on a lot of hacking stuff. He and I were hanging out. We went to one of those first robotics competitions, which are huge now it’s teenagers making robots that they turned into a spectator sport. And we realized, like, oh, these kids are making robots. If they can do it, we should be able to do it, because super geniuses with a machine shop. I had the Blue Origin machine shop. So I figured we could build a robot. So we started — Eric is amazing. You come up with an idea, he’ll smoke cigarettes and stay up all night and get it done while I go to sleep. And so Eric —
+
+Yeah, great friend to have. So Eric starts trying to get PWM controllers and all this stuff to build a robot. I bought the wheels, because I’m good at buying wheels. So we started building this thing, assembling it as it goes. And then —
+
+No, we just were making a robot for no good reason.
+
+And eventually, we figured out it should have a reason. So we’re like, “Well, what should our robot do?” Neither of us drink beer, so it didn’t need to fetch beer. We’re like, “Well, we could make it do some hacking since that’s what we’re normally doing.” So it became the Hackerbot. And everything that robot can do, a nerd with a Linux t-shirt and a laptop can do. So we made the robot, so it would drive around and it would find people, kind of like triangulate Wi-Fi users —
+
+Anywhere.
+
+Yeah. It’d drive up to them and then show them their passwords on the screen. Because we had all the tools for cracking Wi-Fi.
+
+Yeah, we’re cracking Wi-Fi at the time. One of our buddies had made a tool called AirSnort to crack Wi-Fi, and we were cracking Wi-Fi and stealing passwords for fun. But the cool thing about the Hackerbot was it was just this insanely mediagenic kind of thing where everybody thought it was cute. It’s a nefarious robot stealing your passwords, but people thought it was cute. So we realized we could — in those days, we were just trying to raise the alarm about how insecure everything was, and nobody gave a shit about it. No one wanted to hear from hackers. But the Hackerbot got on television and that kind of thing. So we learned something from that, how to contextualize the lesson. I made a lot of friends stealing passwords too.
+
+I came unarmed.
+
+Fair enough.
+
+You’re not the only one.
+
+Yeah. You’ve heard them all.
+
+Yeah, that’s true. The problem is it is a moving target. So there’s this war of escalation between attackers and defenders. And a lot of what people are familiar with, it’s just kids in Romania screwing around trying to try an attack against every IP address of the internet and see what falls in their lap. That’s stealing credit cards and Bitcoin wallets and stuff. So that you could say it doesn’t really count. I mean, it sucks, but that’s all the recommendations you’ve heard of, use a password manager and stuff, will help you with that.
+But if you are the target of a sophisticated, mostly nation state actor, it would just be an extreme lifestyle change to insulate yourself against that. And there’s a very sophisticated game of finding new exploits, selling them mostly to governments, and then they sit on them. They don’t use them. Because every time you use a new exploit, like say I’ve got a way of hacking an iPhone, that is so valuable, I’m going to save it for a really, really, really good use. The day I use it, I risk someone figuring out that it exists. So I want it to be what’s called zero-day. So you don’t use those lightly. So most people don’t have anything to worry about because governments don’t give a shit about you. And so I think you’re fine. If they start to, then you’re going to have a problem.
+
+Well, so I don’t play this game anymore, but friends do. Say I were to discover a way to make a zero-click exploit for iPhone, that’s probably the most valuable thing in the world right now.
+
+Right. It means I send you a text message or something and I’m in and I control your phone. That is very hard to do. Apple’s trying to keep that from happening. But if I have that, then I sell it to a broker. And so there are certain hackers whose job is to vet these things.
+
+Yeah, the brokers.
+
+Actually some of them, I think these days they’ll hang out a shingle. I’m not going to name any here. But the point is hackers who are finding exploits know who they are. And so then you sell it to a broker. And those guys have relationships with the shady folks at governments around the world. And that’s only people they’ll sell to, because otherwise they risk getting prosecuted in different jurisdictions. So you can get away with selling to a three-letter agency in the US, but you can’t get away with selling it to even a corporation in the US. Because to use an exploit like that for corporate espionage, you’re getting into very risky turf.
+American hackers don’t want to play that game because they can make more money doing legit stuff. If you’re a Romanian hacker, there’s no six-figure job for you, so you might play with seeing how I can use that to get Bitcoin wallets or something. Love Romania, by the way.
+
+Amazing.
+
+Amazing hackers.
+
+Not compared to where I come from, but —
+
+Their bears are little, though.
+
+Yeah, there’s —
+
+Yeah. Well, there’s two things that caused that. So one is a center of gravity of technical excellence. And so you could say places like Hungary put out amazing mathematicians, which translates to pretty good understanding of computers. Some of those Eastern European places had that and/or still do. And so there’s a center of gravity there. Germany had these extraordinary hackers that would blow our minds. We would go over there and just wonder why we were —
+
+I don’t know now, because again, I’m hacking other things. But I used to go to the Chaos Computer Congress in Germany, which is the big hacker convention. And we could blow their minds a little, but they could blow our minds a lot. So that was cool. But what happened is, in the early two thousands, Microsoft started to get serious about computer security. And they started to import hackers to Seattle from everywhere. I was in Seattle at the time, again graduating out of hacking and computer stuff into other things. But all my friends were hackers. And what was great is we had this critical mass of hackers from all over the world, including Germany and all these places, that Microsoft imported. So that was a center of gravity for a while. I don’t —
+
+Yeah, that’s what we were doing. Actually, it was funny because it was at the same era Dodgeball came out, which is like this pre-iPhone location, SMS app.
+
+Not the movie, this is an app. Before Foursquare. It’s like the predecessor to Foursquare. And so you’d send a text to this one number and then it would go to all your friends. And so you’d send this text and like, “I’m at the bar.” And immediately a hundred friends would get the text. And they’re like, “I’ll go to the bar.” So the drinking rate amongst hackers just went off the charts. But we were hanging out together all the time, and that was actually a really cool community vibe for hackers. And we had some hackers that were good at getting people together. So that was a good era. I think it’s hard to say where the center of gravity is. Hackers have conventions that they go to now.
+
+DEF CON got a little out of control. I think it’s a little too big. And then we did ShmooCon for 20 years. This is the last year though, so that one’s over. But you could still go to Germany for CCC. That would probably be the best thing to do. In the US —
+
+— ToorCon if you — oh, yeah, don’t take any computers to these things. But go naked and you’ll be fine.
+
+There you go.
+
+Oh my God. Geopolitics.
+
+Here’s how I would try to think about it. Technology in general, especially computers, especially computer security, these things are a war of escalation. You cannot win that war. You can lose very easily by not playing. And so for better or worse, I think it’s important to think about these things this way. You can see it, if you’re going to say geopolitically on technology in general, China and the US are definitely trying to play. And you can see a lot of places that I won’t name, like Europe, that you absolutely could say are not playing. And so you’ll see how that plays out. You can see how it plays out with lots of technologies.
+
+Well, these days —
+
+These days, those are the biggest ones. And the reason they’re so big is they’re generally applicable. So computers can be applied to everything. If you haven’t got one in your pocket by now, you will. I mean, they go everywhere. So computers are very important. Technology that’s generally applicable. You just can’t ignore it. You could hang out in Copenhagen and draft off China and the US if that’s what you want to do. But I think it’s dangerous not to play the game. You want to get to the point where you can at least wield these technologies to whatever extent you think is important. So that’s as much as I think people really need to know.
+Now, there’s a whole stack. The software relies on the chips, which rely increasingly on energy. All these hyperscalers have woken up this year to the fact that a chip from Nvidia needs a shit ton of energy and we’ve been burning gas to get it, so maybe we should find something better. So now there’s a lot of intention on improving energy. I’m so excited about that because —
+
+I think hyperscalers are going to save us. It’s a crazy thing to say.
+
+It’s a crazy thing to say. But you can thank Meta and Microsoft and Google. And the reason is that we don’t make enough energy on this planet. Now you could say we make enough energy for Americans, because we’re not very price sensitive and we can just keep throwing money at it. But you will watch, even not counting AI, you will see that energy demand is off the charts. Try to remember when Shell or Chevron advertised to get you to buy more gas. It’s the biggest market in the world. They don’t have to advertise their product. I mean they advertise to get you to buy it from them instead of —
+
+Well, yeah. I mean, I would say the oil industry probably staffed Congress for most of our lives. Now, it’s hyperscalers. And so we are getting the legislation that we need. Last year, the most bipartisan bill I know of was called ADVANCE. That was to build nuclear reactors in the US. Now, Trump has signed multiple executive orders to build nuclear reactors and free it up. And it’s working. The overhaul of the NRC, which regulates nuclear, has been amazing. They’re supportive and helpful in my lifetime. They were usually an anti-nuclear activist group. It’s been crazy how — because we started, we invented one of the most advanced nuclear reactors at the Intellectual Ventures lab where I was before. And for the last 18 years, you’ve seen me on stage telling people nuclear reactors are awesome and they’re coming and they weren’t coming.
+And that is because the NRC regulated them into oblivion. That has all changed now. And as of this year, this is crazy, as of this week — so we have now a nuclear reactor company I should describe, which has invented a reactor that fits in a borehole. They bury it a mile deep. So this reactor is unquestionably safe.
+
+It’s the size of a Toyota, not more complicated than a Toyota. And the thing can be made in a factory like a Toyota, but it’s buried under 10 billion tons of rock. It’s something that if anything went wrong, there’d be no radioactivity at the surface. It’s a mile from anyone’s backyard.
+
+Fill the hole with dirt.
+
+Yeah. Leave the uranium where we found it. It’s a really exciting way of making nuclear reactors.
+
+So there’s water in the borehole that goes down and cools it. What’s so fascinating is if you look at a Fukushima type problem, there’s these pumps that are supposed to be pumping water through the reactor core to cool it. And those pumps could fail. Well, that pressure, the water pressure in the borehole from gravity creates enough pressure to cool the reactor.
+
+Pretty reliable so far. So then that makes steam, that goes back up and you run a turbine in a generator like everyone else. So the reason I’m describing this is that that company was on a track to get the reactor approved in a couple of years, build a test core at a national lab over a couple years, then build a commercial reactor in 2029. The Department of Energy is pushing them to do all of that by July. They will deploy their first reactors in July. It’s insane. It’s awesome.
+
+And then we’ll make thousands in a gigafactory.
+
+That’s okay.
+
+I think they have about 130 reactor projects and they tend to get them done on time, on budget. There’s different technologies. They’re trying them all. It took them about three years to build a reactor. And those are big ones. They’re smoking it. It’s amazing.
+
+Yeah, so there are different kinds of reactor technologies, and I won’t weigh in on that because I think we need a thousand silver bullets and I kind of want them all to succeed. Obviously I invest in the ones I think are the best. But the future of reactors involves a bunch of advanced reactor technologies and they’re — so like the TerraPower reactor that we invented at the Intellectual Ventures lab, which we can’t build because it’s new technology, not because there’s any other reason.
+
+It’s a regulatory. But just because the US has never figured out how to approve any advanced reactor technology. Once they do, we could build something like that. That reactor is powered by nuclear waste. It literally recycles nuclear waste inside the reactor. So that’s where we want to go. That might take a while. So the deep fission reactor that I described, that goes in the borehole, no new technology, just a simple design. And you get the containment for the price of a hole. And we have a whole industry that’s real good at holes.
+
+Wow. Well, I’d say the number one thing is going to be energy. In energy, the number one thing is fission reactors. Love fusion. Hope we get it someday. Don’t hold your breath. We have other technologies that I think could happen sooner than fusion that we could talk about like space solar, but I would say aggressively deploy nuclear reactors, make that as easy as possible. Take on the — I mean the biggest problem remaining is the litigious nature of the US. So you start a nuclear reactor project, you get a thousand lawsuits. We’ve got to squelch that because we’re competing with China and China doesn’t have that problem. And so make a clean regulatory track that makes it possible to deploy these things at scale. So that’s the most important thing. If you get nuclear reactors, you solve a lot of other problems for free. And so I think that with limited attention span, that would be where my focus would be. Commercially, we can take care of the chips and everything after that.
+
+That’s your mantra.
+
+The great example to me was how recycling played out in the US. We’ve been recycling our whole lives. Right now it’s kind of a wash. You’d probably burn less gas making fresh plastic than if you try to recycle these plastic bottles and things. And we’re 50 years into that. And so it’s just putting the cart before the horse. Recycling is going to work great once you have a nuclear reactor to power your recycling plan.
+But we’re not there. We’re burning gas to do it. And you watch out your window when the truck comes, it’s going to pick up the trash and the recycling and throw them in the same truck. It’s not working and we’re not being honest about that. And it placates people. They feel like they did their part, separating stuff out. So I think it’s one of the things I’m trying to convey to people with technologies is you can’t keep putting the cart before the horse. We don’t have time to keep scaling the wrong thing. We got to pick something that’s going to work and then go build that. And you can just do basic arithmetic to get those answers a lot of the time.
+Solve energy first, then you can solve — if you want to go do carbon captured, pick co-to molecules —
+
+400 parts per million means 400 needles in a haystack with a million pieces of straw. That’s what we’re talking about. So good luck. I think you want to find a less entropic source of carbon, leave the coal on the ground if that’s what you want to do. It’s very highly concentrated there. So if you had energy that was cheap and basically free, then you could go pump all the air through a filter and go get those carbon molecules. But we’re really not being honest about the basic arithmetic for a lot of these things. And so I can be a little harsh on these ideas, but it’s not because I don’t want them to work, it’s just that I want them to be done in logical order.
+
+I mean, maybe they should stop. Some of them are working. Copenhagen in one neighborhood, they figured it out.
+
+So again, something like plastics are part of the reason we all exist. They are very, very useful for saving lives in a lot of ways. But yeah, you want to use the plastic where it belongs, not where it doesn’t belong. So yeah, keep it out of your testicles and keep it out of the ocean and keep it out of the places where you don’t want it. But there are places where it can be very, very helpful.
+
+Sure.
+
+Okay.
+
+Right.
+
+Yeah. Okay. So there’s a few things there. I usually get involved when I see a technology that I think is 10 times better than state-of-the-art. If you go to Hewlett Packard, there’s somebody there. There’s an engineer that’s super smart figuring out how to make inkjet printers like one percent better, which is awesome. But I want the guy who’s figuring out how to make whatever comes after inkjet. So two times better. There’s probably not enough margin there to ensure that you can go the distance, but 10 times better. That’s a real window. It is 10 times cheaper, 10 times faster, 10 times more efficient, 10 times on any metric could be a good window. So that’s kind where I see deep tech breakthroughs as becoming sort of contenders. And then we try to invest in them and help get them out of the lab or out of the garage and into a startup.
+That’s what I’m looking for in the world. Now that’s a much different thing than what we’re both very familiar with startups and venture capital and probably audiences too. The last couple decades of Silicon Valley, let’s say, have evolved a very impressive machinery for funding iPhone apps to have weed delivered to your dorm room by a drone. They’re not going to take on nuclear reactors. You can’t take a nuclear reactor and go knock it on doors in Silicon Valley and expect to get a response. Maybe this week it’s getting better. But the point is we’ve been funding these SaaS holes for decades instead of actual technologies.
+And that’s okay. That’s cool to make software and it’s a good, I think good practice run. If you’re an entrepreneur and you made an app. Cool practice. Now take on a new technology that’s a 10X multiplier in some hundred-year-old industry where nobody in Silicon Valley has touched it. To me, that’s where the action is. And I think I can prove that.
+
+It doesn’t need to. We have a small percentage of things we backed that are exclusively software, but by and large, they don’t need our help. They probably don’t need your help because those are easier things that other people are going to do anyway. I do things like say new algorithms in AI, but I wouldn’t do applied AI, things like that. So things that move the needle along, what’s possible. New chip architectures, I do. But anyway, the point is, let’s get back to hardware in a minute. When you’re investing, you’re looking at risk as you described. So all of Silicon Valley, you could say, is fixated on market risk. So we have milestones like MVP, product market fit, those kinds of things because that’s a way to reduce market risk.
+Technical risk. You never heard of it. If I can draw an iPhone app on a napkin —
+
+Okay, that’s different. Yeah, we’ll leave Boston out of this. But for software investment, there’s really not technical risk that much these days. If you can draw it on Canva, then we can make it. Okay, so what I’m doing is the opposite. I take a lot of technical risk. Can we build this nuclear reactor? Can we put solar panels in space? Can we do whatever? But the day that I get through that, the day we get through that, the day the first reactor goes in the ground and lights up, there’s no more technical risk. It works. You can see it. And there was never any market risk because I just have vast industrial markets, trillion dollar markets. And that’s very important to understand. So I actually get — our companies, on average, will graduate from Venture earlier.
+We’re not selling equity to make more nuclear reactors. There’s project financing and debt for that. So I think investors are missing what’s possible in deep tech. Basically no market risk once we get through the technical risk. And so the size of the markets, if you’re one of these SaaS investors and you see a TAM of 10 billion, let’s say for a Zoom or a Slack or something, that sounds good. If you add up all the software companies in the world, including Microsoft and Meta and everybody combined, their combined revenue is about $2 trillion a year. The global GDP is over a hundred trillion dollars a year. So Silicon Valley is doing two percent of what humans rely on. That other 98 percent is my TAM.
+
+I mean, you could nitpick over the details. It’s actually, if it’s unfair, it’s unfair in my advantage. It’s unfair to my advantage. So I’m trying to be generous here. And so just rough numbers, we can nitpick later. Fact-check me, guys, 98 percent. If you fact-check me, I’m going to win. Okay. 98 percent of what’s left is that’s energy, but it’s shipping. Shipping is a $2 trillion Industry as big as software. We could talk about that. Durable goods.
+
+Right. Durable goods, all your sinks and bicycles and light fixtures and chairs, that’s $4 trillion a year. Automotive is another four, five, six trillion. I mean we’re just talking about massive industries bigger than the entire tech industry and we’ve completely ignored them in Silicon Valley. That’s what deep tech is. That’s what we’re going after.
+
+So you’ve named two more kinds of risk.
+
+All right, well, so just to make it clear for the audience, we have a team that’s developing cargo ships that are autonomous. I don’t think it’s that hard. You duct tape a Tesla to the front and it can drive across an ocean. Probably anybody listening would believe that’s possible. There’s nothing to hit out there. One documented pedestrian ever.
+
+Yeah. And so other than that, it’s probably going to work. I don’t think it’s — not very questionable at this point. The other important advancement is it’s sailing, so it doesn’t need a crew, but it doesn’t need fuel. Those two trillion spent in the shipping industry every year are spent. Five out of six of those dollars is burned.
+
+If there’s no wind, we have electric backup to get out of the dead zone.
+
+But we’re actually really good at weather prediction because even cargo ships now need to avoid storms. And so the weather prediction has improved so much. We’re really good at that. But yeah, your worst-case scenario is you’ve got a ship full of bananas and they’re stuck in a dead zone. So we have electric backup to get out of the dead zone and then they sail themselves.
+
+Exactly. So they’re not everywhere because look at how we’ve all learned about disruption. You’ve seen what happened. Any taxi company in the world could have made an iPhone app. None of them did.
+
+Any shipping company in the world could make this ship. None of them will. So that’s what we have to do. That’s what the tech industry needs to do. That’s why deep tech matters. That’s why I want your fans who are listening, once they graduate from software, come help us build this ship. Help us take on — you don’t need to be a physicist. I’ve got physicists. What I need is entrepreneurs who want to build these industries. And when you look at what happened with Uber, that playbook is incredible. What happens the day my first ship sails? Do we sell this to Maersk? That would be like Uber selling to Yellow Cab. No, we build the next Maersk. That’s the opportunity.
+Would you have rather built Uber or Maersk? That’s where —
+
+Risk of assassination is high. I grant that. Maybe higher than even in taxis because there are a few big cabals globally that run the shipping industry. You might need to partner with one of them, but that’s a tomorrow problem. The truth is we can do this.
+
+Yeah, might need one myself after this airs. So the point is you could identify, I don’t know, risk of assassination as a fourth kind of risk. But look, we have to build these things. The regulatory risk in different industries in shipping you’re dealing with, look, teamsters and ports, I mean that’s where labor unions come from. Read about the Wobblies having shootouts with the sheriff’s office. I mean this is crazy stuff in the history of labor. So you’ve got to be careful about who you put out of a job. But I think it’s one of these exciting things.
+What you mentioned is the reason ships are so big is because you get a drag advantage, you get improved drag. When you double the size of a ship, your drag only goes up by 50 percent. So you’re incentivized to build the biggest ship you can.
+Well, those ships are clogging up ports. So if you look at what’s happening in shipping, your happy meal toys start out in China, it takes 50 days to get them to Los Angeles. Only 14 of those days are on the water. The rest of the time they’re just hanging out at port waiting to get loaded or unloaded. So that 14 days is a little slower when you’re sailing. 30 percent slower. But overall it’s faster. But we can make smaller ships and lots of them.
+
+I mean that would be great, but we will start out with tiny ships that move a few containers to islands. I mean there’s all these islands that you can’t even get a ship to. And we could just do that. Sail your happy meal toys to islands.
+
+Pablos is a totally fake name because all hackers have fake names.
+
+No, I mean I’m not trying to fly below the radar at this point. I got that username on a mainframe when I was like 12 and I don’t even remember how. I’ve been called Pablos for longer than anyone can remember.
+
+I’ve been wearing the same glasses for 20 years, which is kind of why they ended up on the cover of the book and people associate me with the glasses. These are the best glasses ever made, which is why I started wearing them and because in labs all the time, I kind of need safety glasses that wrap around.
+
+Yeah.
+
+And I’ve been wearing glasses since I was four, but I started wearing these. They’re made of titanium alloy.
+
+Oakley made them in their heyday. So back before Oakley got sold out, they had these designers who were little gods. They could do whatever they wanted. And they built this factory in Nevada to make titanium frames. But this is intensive to do. 425,000 watts to make one pair of frames. And they have all these volatile gases in the casting process. And so eventually the factory blew up and nobody will ever make glasses this way again. But I’ve been wearing the same ones for 20 years.
+
+You can’t break them. Oh, I have a few pairs that I cycle out because the nose bridge gets loose and I got a guy who will tighten them up, but two pairs would’ve lasted this long. Yeah, I have more just in case I live a couple extra lifetimes. I’ve been stockpiling them.
+
+Well, people cast me that way and I think it’s probably fair. But what I wrote in the book about that is that I think I’m not a pollyannish optimist. I don’t think everything’s going to be awesome. What I think is the future could be awesome that we have some volition in this, that we build that future ourselves with the toolkit we have. That toolkit is largely the technologies we have. And so I think it’s up to us to try. It’s up to us to decide where we want to go, what we want to aim for, what future we want to build and do that. I call it possible-ist. I think a future that’s awesome is absolutely possible. A shitty future is also possible, but the balance is up to us. And so that’s how I would describe that.
+
+Okay, so first of all, lots of hackers that are way smarter than me and way more potent, so nothing to worry about. I think that the heart of what you’re getting at is probably what you could say about me is I do have a kind of extreme risk tolerance. My whole career, I’ve only worked on things that I thought were cool or interesting. I’ll optimize for that over everything else. I’ve gone broke a bunch of times because I worked on things that were way too soon or way too cool or way too expensive. But I’m okay with that because I want to do the thing —
+I’m not going to do that anymore. But I’m okay with that because I’m good at doing things I’m interested in. I think people are optimized for that. I don’t find that I’m effective if I’m working on something that’s not interesting. I’ve always optimized for that. I took on things a decade before other people would see them as rational. That’s how I ended up in some of those unusual situations in my career. As far as billionaires go, I think — look, I don’t think I’m just a shiny object. They can hire whoever they want.
+
+Yeah, I mean some of these are very — just circumstances that I ended up being open to when most people wouldn’t. I’d say that’s the biggest thing and I think it’s replicable. Other people could do that. Think about your worst case scenario. Probably your startup fails, you end up on your mom’s couch, regroup. Try again. For most people, you and I know most people in the US, most people in tech, that’s what it looks like. It’s not so bad. So why are you over-optimizing on safety? Why are you going to work for a big tech company or Goldman Sachs or whatever? That’s optimizing for safety.
+
+Okay, so I was in Silicon Valley before that and I would say the main reason I left is that sock puppet attack. In 2001, everything in Silicon Valley got shut down because of the.com bubble. So it was a wasteland.
+
+It was this —
+
+Because the poster child for .com bubble was pets.com and they had this ad campaign, they spent like a billion dollars on ads, like Super Bowl ads with a sock puppet. And it was just the most ridiculous thing.
+
+The end was nigh, and it’s because everything was over-hyped. Too much money was put into too many dumb things. I have a bad attitude about this because we had real technologies, and we got shut down too. I don’t like what I see in Silicon Valley. It’s too much crap. Not enough actual technology. We overindexed on entrepreneurs and we threw the inventors under the bus. It’s time to course correct. I want the guy from WeWork and I want to give him a nuclear reactor. Let me arm you. If you are an entrepreneur that wants to build a company, great. Let me arm you with IP, with an invention, with a CTO, I can hook you up. Only the good ones. So that’s kind of where I think this goes.
+
+Okay, whatever.
+
+I’ll take the Uber founder. Any founder. Controversial or otherwise —
+
+Okay, fine. But good entrepreneurs. No tech. So let’s arm those guys with some actual technology. That’s what I think — but that’s not your question. The point is, in 2001, everything got shut down. Silicon Valley was a wasteland. You couldn’t start companies, couldn’t do hardly anything. So I ran out of excuses to pay rent and go broke in San Francisco. And so Seattle was like, for the price of rent in San Francisco, I could rent a whole neighborhood. And I was like, “Oh, let’s try that.” And —
+
+Because I’m from Alaska, Seattle’s like the default next, so I knew more people in Seattle than anywhere. And so I was just hanging out in Seattle during the summer funemployed and looking at real estate prices thinking, “Oh, this could be okay.” And then I got an email from Neal Stephenson who —
+
+So, look, Neal, if you’re any kind of nerd, Neal is a demigod.
+
+’98.
+
+Yeah. So I was working on cryptocurrency in ’98 when Cryptonomicon came out, so I’m a closet Neal Stephenson fan. And so I got an email from Neal and he’s like, “Hey.”
+
+Mutual friends. Jeremy Bornstein introduced us and he was the founder of the company I’d been working for, doing AI stuff that got shut down in dot-com bubble sock puppet attack. So anyway, so Jeremy introduced me to Neal, Neal said, “Hey, we’re building a lab to do some cool stuff. Come check it out.” So I went down to this lab. So Neal and an astrophysicist named Keith Rosema had gotten this old envelope factory and turned it into a machine shop that they bought a machine shop on surplus, and actually the crusty old machinist kind of came with it.
+So they were trying to build what was called Blue Operations. And I went down there and they’re like, “Hey, we’re trying to go to space.” I’m like, “Cool, whatever. Space is good, I’ve got nothing else going. Let’s do it.” And they needed help with computer stuff, of course. And so I started helping on that, and we were trying to figure out alternative ways of going to space besides rockets. And eventually we hired a couple other machinists and some other super nerds and tried all these experiments. And that was the origin of Blue Origin.
+
+So rockets are like 90 percent fuel. So when you light up a rocket, you’re just burning fuel to get out of Earth’s gravity.
+
+Yeah, right, totally. So you can’t make rockets sail, but we thought maybe you could. So what if you could just take the payload, the craft, the part you want, people or the stuff or the satellites, and then beam power to it from the ground, which sounds kind of crazy, but every day gets easier and easier. We have the technologies that could do that now, so I think eventually we will do these things. But the problem was Jeff Bezos was the one who started Blue Origin. He’s the one funding it. And in those days, Jeff was worth like $7 billion and our job was to figure out what we could do with one. So —
+
+He’s done all right and now it’s putting a billion or more every year in Blue Origin. But the point is we could get further faster by standing on the shoulders of NASA and Russia than starting in a $50 billion hole, inventing some new propulsion scheme. So we have a bunch of ideas that were really cool, but in the end — so this, again, started in 2001. I’m going to go to Blue Origin next week for the 25th anniversary, and I get to meet some of the staff. I don’t have anything to do with it anymore, but hopefully get to meet some of the folks who are taking that and running with it. But the last thing I worked on was we built this terrifying craft with four Rolls Royce jet engines that we retooled to operate vertically and made like a quadcopter out of them.
+
+It’s totally not safe. This is before you could buy a quadcopter at Walmart, so we had to write all the code to do self-balancing and stuff on these microcontrollers and get it working and do thrust vectoring and all this. Anyway, we drug this thing out into the desert in central Washington, we fire the thing up, and it goes up and flies around like a UFO and then it comes back down and does a vertical landing. And so we proved that it could be done, and that was the day we decided go do it with a rocket, and Blue Origin got started on a track to go build a rocket and that’s when I left. You don’t need me to build a rocket, so yeah.
+
+Sure.
+
+Honestly, I think there’s probably somebody better at everything than me.
+
+Yeah. At this point, I’d say I’m kind of the canonical T-shaped person. I went real deep in computers and so I can appreciate and communicate with people who are experts in other things because I’m kind of a generalist. So I don’t write much code, I mean I’m fucking vibe coding for fun, but no one cares about any code I’m writing. I’m not that guy. But because my depth of knowledge is deep, I can appreciate another expert’s depth of knowledge and I think that that helps me to work with folks. A lot of people get pigeonholed into just the thing. We see that with scientists or engineers a lot. They’re specialized too much. And if you look at millennials, they’re kind of typically very flat. They just — “I could do anything,” but they can’t do it too well.
+
+M-dash. Yeah, M-dash for millennial. I like that. So I think that my suspension of disbelief, my willingness. Also, I think one of the other things that works to my advantage is most of my colleagues and friends are legitimate scientists or engineers, and they’re formally trained and they know what they’re doing. Those folks get stuck with kind of some professional liability. If you’re a scientist, you can’t say crazy shit because that could be professionally damaging for sure.
+I’m a hacker so I can ask all the dumbest questions in the world because they think I’m a little bit smart, a little bit dangerous, but if I don’t actually know about shipping or rockets, I mean I had to learn physics on the job. I’m working with actual astrophysicists who know about rockets, and I have to understand what does delta-v mean, and I’m Googling that shit on the side. So I had to learn those things on the job, and I’m more fluent now, but I’m not formally trained in those things, but it’s okay for me to ask a dumb question about rockets. And so I think that helped me a lot.
+
+Yeah. And you get away with it too.
+
+So that’s really cool. And you’re doing such a good job of that because you’ve been able to bring in people, whereas someone else, and you can see this when you see experts interview people, it’s not interesting. It doesn’t go anywhere because they can’t ask those dumb questions. Ask me some dumb questions. We’ll prove it right now.
+
+Oh, man.
+
+I thought I got this from him, but he says he got it from me. So this is a philosophy that drives me. So there was a film called the Zero Effect. It was like Ben Stiller made it 20 years ago.
+
+Okay. The main character is the world’s greatest private detective. And at one point in the film, he’s articulating his philosophy of being the world’s greatest private detective, and he’s a private detective who never leaves his home, so he stays home and he cracks every case.
+
+Yeah, right. Well, here’s how to do it guys. If you lose your keys and you go looking for them, of all of the things in the entire world, you’re only looking for one of them and your odds of finding it are very low. But if you go looking for something in general and you don’t set such a specific target, you’re bound to find something. And so it’s a way of thinking about like, “Oh yeah, if I’m open, if I’m open to what’s possible…”
+So for example, why I say that’s a philosophy that matters to me. I’m running the most wild venture fund ever. We invest in things that sound crazy and I have to be open. Most of them, even I don’t like them at the beginning. Even I’m like, “That sounds crazy,” but I have to force myself to stay open, let the founders try and explain why it’s not actually crazy. And by the time we invest, I’m convinced and I understand enough that it’s like, “Okay, it sounds crazy, but it isn’t.” You know by now I’m in the business of things that sound like complete bullshit but aren’t. I have to be right enough times that they’re not, but I got to be open. So I think the Zero Effect is how I think about staying open to finding anything.
+So people come at me with perpetual motion devices every day now, and it would be crazy to invest in one of these perpetual motion devices, but it might be genius if you invest in all of them, so I do. Well, or at least a lot of them. So if one of them works, I’ll have it. So that’s kind of the game. And I think more people would get something out of that approach to life than the opposite, which is much more common, which is people are trying so hard to be so sure and be right all the time, and they really aren’t any way. They’re spectators in the world, they’re not building something anyway. So I think be open to things and be supportive.
+One of the best things about Silicon Valley in the ’90s was the way everybody was like that. You could just walk down the street, find a homeless dude, start telling them about self-sailing cargo ships or nuclear reactors. He’d be like, “Oh, cool, man, my college roommate is an astrophysicist. He might be able to help you with that.” Everybody was in on it, and I think they get a bit of that now with AI. People are supportive, but it’s hard to find a critical mass of that dynamic anywhere else, so I try to be that for the deep tech folks.
+
+Oh, yeah. Oh, totally. Good movie. It’s a good movie. It’s awesome. Go watch it. Yeah, I mean, I don’t even watch movies, but trust me, this one’s good. And WarGames, those are the two movies in the world to watch. Everything else, you can ignore.
+
+Only defensible hacker movie ever. I keep trying, Hollywood calls me to put hackers in a movie. I keep trying to help them put legit hacking in the movies and I explain everything, I show them exactly how to make it go so that real hackers will get on board. And then by the time the movie comes out, my influence is completely lost. It’s just fake access, control, override again.
+
+“Enhance photo.”
+
+I know enhance — it’s such bullshit. Although enhance photo is working pretty well now.
+
+There you go.
+
+It’s not a fairy tale. It was figured out by a hacker named Major Malfunction in England.
+
+And so those keyless remote or the remote key buttons that you have for your car, they’re kind of like RFIDs. They have a battery in them, so they can emit a signal, and then the car is listening for that signal. And when you build almost anything, you build it to do the thing, but you almost always build a little back door. Watch board games. So Major Malfunction, not through hacking, but by calling tech support for his REDACTED, because his wife was locked out in a sketchy situation, was told, “Oh, do this, manipulate the key.” So he’s able to manipulate the key to open any REDACTED and he explained this to me. And I don’t know if he was drunk or what, but he probably shouldn’t have. And so —
+
+— go by the dealership and you can open any REDACTED. So at the time, I wasn’t going to say the name of the brand, but you did. So yeah, it was —
+
+— one brand of cars can open any car from that manufacturer. I think they probably have fixed this by now, but you would have to, or at least in modern cars, I sure hope so. I’m not going to say how to do it, but yeah, so look, that’s a vulnerability that has poor foresight because in those days, this is an old attack, so I don’t mind talking about too much, but you don’t have a system update. Those cars are not online. Now a Tesla and modern cars almost all have an internet connection and they can run system update, which is a very important way of reducing attack surface for vulnerabilities. So now that cars have system update, we could fix something like that remotely, but in those days you couldn’t. And so it was a pretty wild attack for a while. Yeah.
+
+Maybe, yeah. I’m not going to tell you how to do it.
+
+Oh, yeah. Oh, good.
+
+Great.
+
+Oh, yeah, good.
+
+Neal’s delightful. We got to obviously do Blue Origin together. He helped us start the Intellectual Ventures Lab. He and I started a sword fighting school one time.
+
+Yeah, right. No, you got all the club bells and for a while was training with a Sherlock Holmes-esque cane, I forgot what’s that called? Bartitsu. Oh, man. Yeah, Neal, it’s great. I mean I really love Neal. He’s delightful, but he would spend about half his day writing in the morning and then the afternoon working on some crazy project, and I got to work on a lot of those with him.
+
+Well, that one, I think it’s a very important one because like you said, you sort of flippantly mentioned billionaires, and people get off about these folks as soon as they’re rich just because they’re rich or successful. But often what I see is it’s blinding them, it’s blinding people to learning what is it that made those people successful? What is it that’s good? What is it that’s replicable? What are the lessons? And that’s why I think we kind of need you to pay attention to them because for better or worse, more people will probably listen to you than these billionaires. And so you can —
+
+— get those lessons, yeah. So for example, what I learned working for Jeff that really made a big difference to me personally was that if you think about Blue Origin, what is really going on there? It’s not a way for Jeff to get rich. That’s covered. So why make Blue Origin? Well, Blue Origin’s vision is to build a future for humans off of this planet and turn Earth into a wildlife refuge that maybe you would visit once in a lifetime because this is an awesome, amazing, and beautiful place and we don’t want to fuck it up too badly. So that sounds crazy, and none of us are going to be around for that, but it might take thousands of years to craft that future for humanity.
+In the best case scenario, Earth just melts into the sun and that’s if nothing else wipes us out in the meantime. So if you believe in the sanctity of human life, you believe humans are something special, and I do, then in the long run you want to build kind of a plan B if not planet B. So that’s what Blue Origin is about. Now, that’s going to take generations, maybe millennia to do, but even so it would start with one small step. Blue Origin is that one small step. Can we get it started? And it’s actually a really amazing thing.
+And so I learned to start by thinking on longer-term horizons, and that’s not super — like a thousand-year project to build space colonies is obviously not very relevant to me. I run a 10-year venture fund like everybody else who’s an investor. So what does that mean for me? Well, it gives me a way to think about new technologies. If I look at this nuclear reactor that goes in a borehole as an example or this cargo ship, and I say, “All right, 100 years from now, are we going to be burning nasty bunker oil to move those happy meal toys around or would we make these self-sailing cargo ships?” It’s like such an easy thing to answer. Anybody could do it. You don’t need to be smart, you don’t need to know anything about tech to answer that question.
+
+You extend the horizon. In 100 years, anything could happen. In 100 years, the regulatory environment could change, Maersk could be out of business, all the cabals could be out of business, whatever, all the things, any objection you have probably could be solved in 100 years. So then ask yourself, “Does it have to take 100 years or could we do it in 10?” And if you can start to craft a vision for how to do it in 10, then you align with a lot of the machinery in the world that works. Venture funds are all 10-year funds. I can’t invest in things that take 20, but I can invest in things that take 10. So all the money is in 10-year funds. So people’s careers, they could sign up for a 10-year project, but a 20-year project might be too much. So that’s the kind of thing that helps me craft a vision for what I could invest in.
+Okay, ships, yeah, we could do that in 10 years. The nuclear reactor, totally we can do it in 10 years. We’re going to do it by July. So all these crazy-sounding things that we do, I looked at them as things that definitely will get done in 100, but we’re going to try and do it in 10. And I learned that from Jeff. And you look at what even Amazon is doing, they’re taking on a whole bunch of projects that they could prove a success in less than 10 years. They’re like a giant venture fund internally, basically. Silicon Valley is thousands of million dollar experiments. We just try all these things that could be done in 10 years or less. And in 10 years you could do a lot. I think people don’t realize Google, Apple, Microsoft, all companies that were successful in less than 10 years. But not just that, the Apollo program was less than 10 years. The Space Shuttle program —
+
+The Hoover Dam, the Panama Canal.
+
+Right. So what are we sitting on our thumbs for, making more iPhone apps?
+
+There you go. So the answer to that question is the answer to every question about the future, about what’s happening in the world around us. We need to solve all the things in that window. Let’s build in less than 10 years everything.
+
+All right. Well, two things there. One, I do know Jeff, I don’t know Elon, so I know as much as you, I’ve seen publicly what he has done. I don’t know if it’s just because of Blue Origin, but I’m a little more on the space colony side of things than on the Mars thing. You only get one Mars anyway and so it doesn’t seem like that good of a destination.
+
+Yeah, which I have done for my entire childhood, so Mars doesn’t exactly appeal to me. I’ve had enough of that. I want to be in a city with people. But I think it goes back to the thing that matters to me is what I said before. People are blinded. They’re pissed off about Elon for one thing or another, and it blinds them to learning. That guy is showing us, “Here’s how you make modern industries.”
+
+It’s phenomenal. And look, if you don’t like Elon, fine, go show us how to do it better.
+
+Yeah, that’s true.
+
+Well, I appreciate you demonstrating that by hanging out with me today. I mean, I think there was this thing I learned a little, I got a glimpse of this from this thing that a bunch of music artists did called the ONE Campaign, like U2 was doing it, and the idea behind the ONE Campaign was because they wanted to solve malaria, they wanted to solve HIV, they wanted to go after some big global scale problems. And the reason it’s called ONE is that they wanted to get all these constituencies from around the world to focus on this problem, and they only had to agree about this one thing. We only have to agree about this one thing, which is that we need to solve HIV.
+Yeah, we don’t agree about all this other stuff. We don’t even like the same music. We need the Republicans and the Democrats and the autocrats all together for this one thing. And that had a big impression on me because I think it is important. We don’t all agree about everything. I’m a cypherpunk. We don’t agree about a lot of things, okay? That’s okay. And most of my friends, I want them for what they’re good for and what we can work on together. So yeah, I’m with you on that. And that’s why I can work for people who, I mean, I probably don’t agree with everything people I work with are about, but yeah, we need like 1,000 Elons. Maybe they don’t all need X accounts, but we need 1,000 Elons and we need them to go after all these things and that’s how we’re going to build the future.
+
+Oh, man.
+
+Oh yeah. Well, Mars is —
+
+So that’s just a small event. So Jeff Bezos has that event annually. It’s for machine learning, automation, robotics, and space. And so Jeff and Amazon organize it. It’s a really delightful event because we bring in the world’s experts in those four things, and we’ve been doing that for like a decade. And so it’s a way to make a peer group out of people who often are siloed because they’re researchers in a lab somewhere. They wouldn’t necessarily party together otherwise. And so it’s a very important thing. I’m oddly probably the one person who’s worked in all four of those things. Everybody else is usually a Nobel Prize winner in something, but it’s otherwise like a normal conference. We come hang out together for a few days. Thankfully, Amazon or Jeff is paying for it, which is great.
+And we get to cross-pollinate these folks who really often are peerless in a sense, because they’re world-class experts in their thing. You’re surrounded by people who are smarter than you. We’ll have five or 10 Nobel Prize winners and we don’t even put them on stage, so it’s a rarefied group. And I am convinced that these things are so important because people need a community. And we have like a WhatsApp group where we sort of stay in touch with each other the rest of the year, and people are very supportive and helpful. And it’s just wherever you are, I mean, look, you don’t need Mars, but you do need a community. And so one cool thing about Silicon Valley, if you’re into, I guess right now, AI-type stuff, you could definitely find a community there. The deep tech founders are having a harder time because there’s no geographic center of gravity. So we’re trying to, at least for our founders, help them get that going. But, man —
+
+— community matters.
+
+This place is so cool. So we are at the Newlab in the Brooklyn Navy yard, and this is like nothing else even I know about. It’s actually kind of like my lab or the Intellectual Ventures Lab. It’s about the same size, maybe a little bigger. There’s a machine shop here, there’s labs of all different kinds, and it’s an incubator for deep tech startups. They have like 100 of them.
+
+It’s a beautiful space. It’s I think kind of a public-private partnership with the city to build this thing. And they’ve been at this for like a decade. I’ve been friends with the founders for that whole time and just so impressed with what they’ve done. I actually don’t have anything to do with it. I’m pimping Newlab because if you have a deep tech startup, these folks can help. And I think it would be great to attract more deep tech founders to these things because they built this one, and they built one in Detroit that’s even bigger, and it’s so cool and it’s got space. So if you’re trying to build something, go see Newlab. And I thought this would be a cool place to record the podcast because it’s cool. And in New York it’s hard to find a cool space that’s not tiny. Yeah.
+
+Now you know why Elan Lee and I are friends.
+
+Yeah, it’s a bit —
+
+Well, my dating life has been very colorful because of every girl who’s dating me ends up meeting me at some strange warehouse in the industrial district with wires hanging out of metal. And yeah, it’s —
+
+Oh, I did? Shit.
+
+Well, look, I mean, Kevin’s a delightful human, you could say. He’s dead now, so we don’t want to say anything bad about him, but hackers kind of rallied around him ’cause he was one of the first hackers to get thrown in jail.
+
+But most hackers, I don’t know, if you’re elite, Kevin is kind of a joke because he was a good social engineer.
+
+Yeah, that’s his thing.
+
+And it’s worth learning. I mean, that’s a totally great thing. It’s different than hacking.
+
+Oh, just because — no, I had gone through building 77 and I’m like, “Hey, going to new lab,” and he just waved me through.
+
+So I’m like, I think this —
+
+— will be an easy challenge for you.
+
+Yeah. Anyway.
+
+Wow.
+
+You and me both.
+
+Oh, yeah.
+
+So look, I could learn a lot about China from you. I’ve been there some, but probably not as much. I don’t speak the language. My way of learning was to start sleeping with a Chinese woman. So I’ve been doing that for five years.
+
+It’s helped a ton. I really opened up my eyes to China. So yeah, my fiance is Chinese, but been in America long enough that she’ll put up with me. And I think the insight from that book, I haven’t read Breakneck yet, it’s a relatively new book. I am also just kind of a spectator on what’s happening in China.
+
+Yeah. So what I can tell you, I think there’s a couple of major factors and the insight about the preponderance of lawyers I think is huge and really important. So I’m excited about reading that book. The reason we invented LLMs is to put lawyers out of business so we can fix this country, and I think that’s going to work. So if you are a parent right now, don’t send your kid to school to become a lawyer ’cause we’re going to replace all the lawyers with AI. I think where this goes, I’m optimistic. I know I’m taking it aside here, but I’m only half joking about that. Right now —
+
+For lawsuits. Good.
+
+More laws.
+
+So that’s a great example of what’s happening. Obviously a lot less lawyers were needed to get that job done. When Congress passes a bill, no congressman has ever read it. Collectively, all the congressmen have not read it. And so what the future we’re getting to here is one where if you’re running a business, we build a computational model of your business now, not an LLM, but still an AI, where you can run simulations of your business and you can figure out how to optimize your business. That’s all happening right now. If you’re in business and not doing this, be terrified ’cause by next year your competitors will be doing this. So I take heart because what I think is it means a hundred years from now, governments will do that too.
+
+That’s right. It’s unbelievable. And if you go —
+
+That’s right.
+
+These are tools to help humans make better decisions. Now, an LLM is the wrong tool for lots of kinds of decisions, but AI overall can be applied to help make better decisions and that is where we’re going. And so when governments figure this out, and it’s great to see that some of these countries are leading the charge. When you see a country like the UAE and you see what good leadership can do, it’s kind of embarrassing. Democracy needs a little maintenance work, and I’m hoping that this class of tools is going to help us level up and fulfill our potential. So that is where that goes. What I think about it is, China has done a great job of a lot of things, and it would be great to have a Netflix series where every episode shows something amazing from China that sucks in the US. I just think that’s the kind of story people need to get in their head just to see that contrast and realize we’re not playing in the major leagues in a lot of things.
+So we need to step up. And I think there’s a lot that’s impressive about China. I obviously am an Alaskan, which is a super charged American. So look, I think that there’s a lot of dumb shit going on in China that I can’t stand, I don’t want to live there. But I think you got to give them credit for the things that they’re good at. Now, the thing that’s missing here is a respect for that engineering mindset, a respect for, like you described, putting the dominoes in order, a respect for building thoughtfully, respect for basic arithmetic, a respect for building the future that we want.
+We need to work on that. China’s problem, no respect for me, for the hacker mindset, for the renegade, for the creative person, for the crazy ones. They don’t make room for that. And it’s hurting their ability to do new things. Now, they’re kicking by just waiting for us to figure shit out and then implementing it faster and better than us. So we’ve spent most of our life worried about China copying us. We need to figure out how are we going to copy China. And I think that’s a wake-up call where we’re at right now.
+
+Yeah, me too.
+
+Yeah. And it’s great for humanity.
+
+I mean, it really is. I mean, they should get a Nobel Prize for bringing their country out of extreme poverty. We should probably get one for, I don’t know, making global trade possible with our Navy or something. But there’s also a lot of accolades that I think we’re not giving to China that we should.
+
+All of it. Basically all of it.
+
+Yeah.
+
+Well, I do think the nature of ballistic warfare is changing. I think the case Anduril would make is fairly compelling. I think we probably need a lot more Anduril. I’m not the guy who should weigh in on the geopolitics of Taiwan, but I think it’s not hard to look at that and say, “All right, why can’t we do that?” Now, one of the criticisms often made of American schools is that the whole structure was invented to make factory workers after the war. Well, now that we need some factory workers, where are they? We don’t have them. What we’ve got are OnlyFans, creators. So could some of them maybe help us out in a factory? We need to build a lot of things. And I think if you look around, we’re just miscalibrated. You and I barely have to work. You don’t know — anybody you know hasn’t worked a day in their lives, we’re not digging coal out of a mine. We’re sitting in front of a laptop wondering how long is the line at Starbucks?
+It’s just not even close. So I think we need to recalibrate on our expectation of what it means to work. Look, I think we’re optimized for work. We’re evolved to work. You wonder about why are people depressed? I mean, not everyone, I don’t want mean to disparage anybody who is dealing with something like that, but you’re evolved to be useful to the world around you, to the people around you. And if you can’t see how your work is useful, yeah, you’re going to get depressed. I mean, I think that happens a lot. I’m not saying it’s the only reason, but when you have a whole society that doesn’t really do anything where you can see how anyone gives a shit about what you do, that’s not going to be very healthy. So I think we just need to recalibrate in our society and recognize like, okay, everybody needs to do something that matters, do something where they can see how it matters. I’m good at connecting dots, so I can do things where I see how it matters in a thousand years and I’m good.
+But most people might be better off if they’re like a nurse where you can see, “Yeah, I helped that person today.” Are nurses depressed? They might be depressed about having to do a lot of paperwork, but they’re probably not depressed about their work —
+
+Again, I don’t mean to belittle anyone who’s depressed. I’m just saying as an example, we could be a much happier, healthier society if we’re doing things where we can see how it helps our world, helps our society. So building stuff is a good example of that ’cause you can build a thing and you can see I built that thing and somebody’s using it and that’s awesome. Are Tesla factory workers depressed. I don’t know. Or maybe swap out depressed for disgruntled or apathetic or something. You can solve some of these things. So I want to see us build, and I think Anduril is an example of we’re going to build these things that help us. I want to build those ships. We can build ships in the US.
+
+Yeah. And we can build —
+
+And so are other people there. We can build chip fabs. You don’t necessarily need tiny fingers. It’s not a lot of bullshit stories we’ve been told. We can build chip fabs, we can learn to work. Pablos Holman Anyway, I’m ranting, but you get the idea. Let’s build some cool shit. And I don’t know why you wouldn’t want to do that. And we could build ships, we can build chips, we can build all these other things.
+
+Honeypot means something else to hackers. So I’ll go with lightning rod.
+
+You just look for the crazy hair and the DeLorean and that’s how you find them. Yeah, I’d say I attract some of them because I’ve worked on some of the kinds of projects they want to do, and hopefully they believe that I’ll at least hang in there long enough to understand what they’re trying to do and maybe believe in it and maybe invest in it. So that’s where I’m at. There are times when I find out about a technology or an invention that we might’ve been really helpful with, but it’s too late. That is frustrating. So if you do invent —
+
+Meaning, yeah, we’re basically helpful at the beginning. We’re helpful in the early stages when you’ve got to get out of that garage or get out of that lab and become more, maybe, venture compatible so that you could go, we’re trying to help people co-opt the machinery of venture capital and aim it at deep tech. And so if you’re kind of on that track, we could maybe be helpful. Not for everyone, but that’s what I’m looking for. And so yeah, I would love to see these, especially the breakthroughs, really early.
+
+I do still, like —
+
+Yeah, but I still need help. I need to deputize my friends. There’s probably VCs hanging out at Starbucks by MIT, but those professors call me when they have something that their post-docs want to spin out, and I’m like, “Yes, that’s the help I need because I can’t hang out at every lab.” I go and I visit and I try to be helpful. So some of its labs. About a third of it, I’d say, about another third is rogue engineers who are working at some company that’s got their head up their ass and not doing the coolest thing. So I like that. And then my favorite third is the crazy hackers who are in a basement. You just can’t find them. They’re not going to TED or whatever. Yeah.
+
+Yeah, Rodney’s not going to TED. That’s right. He spoke at a couple of TED events, I think.
+
+Oh, yeah, no, right. Yeah.
+
+Oh, my God.
+
+Well, it is important to me, actually. So I remember the Tango thing that you did that I read about, and you and I have a radically different relationship to dance. So I can’t do things that are choreographed. I can’t memorize things. I can’t focus on a structured plan for learning something like you do. I’m all reverse engineering. So when I show up to salsa, what I’m doing is, yeah, there’s a teacher and they’re showing me a thing I’m supposed to learn. I have to try everything and throw out the stuff that doesn’t work.
+
+That’s literally how I learned to dance. So I’m a really good salsa dancer now ’cause I started 20 years ago, but very unorthodox salsa dancer, which to be fair to my partners, I should say that ’cause I don’t dance like everyone else, and I can’t learn to dance like someone else because I can only — I have to try this stuff and then converge on what works, and that’s a really great thing. So I danced differently than ever else. But salsa for me was very important partly ’cause too much of my life was hanging out with hackers who fit a demographic that’s a little too homogenous in its way.
+Maybe not intellectually, but certainly by all other metrics. And so I had trained in aikido for a decade, which is a Japanese martial art, very structured, very disciplined, very traditional. And I love, I’m obsessed with the physical communication. I love that part of it. And what’s cool about aikido is you’d always train with a partner. And that’s not true for a lot of martial arts. I’d done a lot of punching and kicking in the air with karate and stuff before that, and it just didn’t land for me. With aikido, you always have a partner, and so they’re attacking you and without words, you’re trying to communicate that you want them to shove their head in the ground or something like that. And I love that. I love that feeling of physical communication.
+And I’m not great at aikido, and I was trying to learn that through reverse engineering as well, which also has its unorthodox problems. But eventually, short version of the story is I figured out that it was an upgrade to train instead of with sweaty, old Japanese guys, sweaty young Latin girls. So I’m still basically doing the same thing as aikido, but in salsa. And I can do it any night, anywhere in the world. There’s salsa dancers. You just got to know where to find them. You don’t need to speak the language. And so I got a lot out of dancing salsa ’cause I got a community of people in all walks of life. I’m not a rock star in salsa. I get out ranked by the Mexican dishwasher every night. It’s good for my ego ’cause I’m at the bottom always. And I think that’s good for me. And you learn something. My way of moving through the world is so heavily affected by aikido and salsa. Yeah. So anyway, I’ve been doing that for a long time.
+
+Yeah, it’s more niche.
+
+Yeah.
+
+The salsa’s everywhere. And the reason I defected from Tango, I tried to do Tango first for a month, but it takes advantage of none of my natural talents. You can’t do reverse engineering in Tango. It’s too structured and disciplined and minute, and salsa, you can just wiggle your way through it, so —
+
+Yeah. Well, again, you’re going back to the Tim Ferriss learning style. I’m not trying to codify the menu. I’m discovery mode. So what’s cool —
+
+So in salsa, the first year and a half, you’re in class, you’re being shown a move. You’re learning the move, you’re learning the basics, you’re learning the timing, learning the steps. You have to do that. There’s just no way getting out. It’s excruciating for me because I kind of suck at that. But the day I got through that, and what that meant for me was the day I could get out of anything I could get myself into ’cause in salsa, you’re turning a girl into a pretzel and then untying her at 180 miles an hour. Once I realized, okay, I know how to get out of every possible thing that I can get into —
+
+— then I became dangerous because then I could just play. And in salsa, you get a different partner for every song. So you go out at night, you dance with a different girl every night, and it’s a different track, it’s a different girl, it’s a different, you know, and you’re just making it up and you’re leading. So I could just play and play and try things and see what works. So I have this vocabulary of bizarre salsa moves that I can do with a partner who’s never learned those moves ’cause I’m leading her through it and I know what I’m — I can feel it all. That’s what happened to me. And that’s pretty heterodox, but that’s what I meant. Yeah.
+
+Wow.
+
+All right.
+
+Yeah, okay, cool. Right.
+
+Yeah.
+
+Yeah.
+
+Yeah.
+
+Yeah.
+
+Sometimes.
+
+I still do.
+
+Yeah.
+
+It’s such a good story.
+
+For me, it was exact same thing ’cause I went to this Argentine steakhouse, and there was these pros direct from Argentina that —
+
+— danced between the tables and up on the bar, and I saw he’s leaving her. But the communication was so subtle, I realized that’s what aikidoka are trying to do, and they’re better at it.
+
+And so I went to try and learn from them, and then —
+
+The good dancers don’t show up until after midnight. Yeah. I never go out until midnight.
+
+There you go. There you go.
+
+Yeah.
+
+I’ll do that to salsa dancers. Salsa is super fast, but —
+
+So, very fast music, the steps are fast and there’s a lot of spinning and shit. And so, I’ll close a partner’s eyes because I can lead her —
+
+And, she doesn’t need her eyes because I’m leading everything. I’m tracking every moving object in the room. I’m putting her feet where they go. And so, you can sometimes, especially for some dancers, especially if they’re uptight, because a lot of salsa dancers will train for the stage, so they’ll train choreography and all this crap. And, I’m trying to get them out of that mindset. So, I’ll get their eyes closed and you won’t know. She can spin with her eyes closed.
+
+For sure.
+
+Yep. Totally.
+
+Totally.
+
+What was your violation?
+
+Of course.
+
+Totally.
+
+That’s why I say it’s important to do. It’s humbling. Even now, I mean, I’ve been dancing for 20 years, but if I show up, there’ll be incompatible dancers. And, my problem is, so I’m trained in what’s called essentially L.A. style, West Coast salsa. Salsa actually comes from New York City —
+
+So, I live in the epicenter of salsa but they dance what’s called Mambo and they can see me coming from miles away. I’m like an invasive species. They’re like, “Oh my God. What is this trash?” So, I’m having a hard time. I have to now reorient. And, it’s just a minor change in how you do the timing and it’s actually super cool but man, I have to somehow whitewash myself of this filth from the West Coast salsa scene.
+
+Exactly.
+
+Yes. The musicality.
+
+Exactly.
+
+And, same in salsa and its derivatives.
+
+Yeah.
+
+I do it less. I want to. COVID kind of damaged the salsa scene. It’s mostly back, but I don’t have a salsa community anymore. And, the problem with that is it takes me a while to sort of brainwash my partners into doing the thing I want to do. And, you got to find a certain special kind of partner that can hang in there for that. What I do because I travel so much and I dance salsa everywhere I go, it’s kind of like the first conversation when you meet somebody. It’s like, “What do you do? Where do you work? Where’d you grow up?”
+And, it’s just that I have the dance version of that conversation over and over again. It’s not very rewarding. I need a pretty rarefied partner now, and if you learn to dance, you should get good as slowly as possible. And, I did do that and I was able to have fun for a long time but now it’s really hard for me to have fun unless I have a pretty rarified partner that will put up with my flavor of bullshit. So, yeah. It’s an evolution.
+
+Keep going. Yeah —
+
+Oh, wow.
+
+Okay. Yeah.
+
+I guess the thing I maybe alluded to but didn’t articulate very well is that you could see how I kind of, in my career, I got the software out of my system young because I got early start and then maybe by 2001 or something, I was able to sort of say, “Okay. Did all this stuff with computers, but maybe I could go beyond that and bring other technologies to life.”
+And, when I look at Silicon Valley, I see a lot of people who might want to do that. They got to do the software stuff. They may be 10 or 20 years into their career now and so maybe we can win some of them over and help us come bring these other technologies to life. Like I described, I think the opportunities are bigger, the impact is bigger.
+And, why would you want to do that? Well, I think there’s a meaning in it. There’s an opportunity here to see technology as a force for good, to make the world better. We build this toolkit that we’re going to use to build the future, and you get to add something to that toolkit. So, yeah. I just think if you put that framework to use, you could kind of get a sense of where technology can go and get a lot more excited about it. It’s really sad for me to see people that are pissed off about technology in general or even pissed off about their phones or whatever. I’m like, “Yeah. Okay. Well, what are you using it for? Are you just doomscrolling, because we could do a lot better than that.” And so, yeah. So, I think, if I had a chance to try and share something, it would be that there’s a lot left to do.
+
+Oh, yeah. You’re trained in military helicopters. Great. We can rewind.
+
+Careful what I ask for?
+
+Yeah. I don’t know. I mean, look, I try to read every email already. I can’t reply to all of them so I don’t know the right answer. With or without me, I think these are important things to do. We can take on some fraction of things and help out a little bit. I think that what I’m trying to do is convince not just those founders but also those investors like, “Hey. You could steer what you’re doing to bigger opportunities. Look at deep tech. You don’t have to be a physicist to do it. You could find some important things and some really, really lucrative things to invest in deep tech and you won’t be competing with all the other usual suspects.”
+
+Wow. Cool.
+
+Yeah. I heard of, I know we can cut this out, but you’re an investor in Holobiome.
+
+Yeah. That’s one that we did. Super cool.
+
+It is. That’s right.
+
+Yeah. What people don’t realize is that, well, just to make it clear to the audience, when you eat food, you’re not feeding yourself. You’re feeding a thousand different microbes in your gut, and then what they spit out feeds you. So, there’s this layer of indirection that we have no measurement for. Mine’s different than yours, everybody’s different. We’re tuned for different things and we don’t even have a way of understanding that. And so, that’s microbiome. We’re going to learn about it. Every one of those microbes is probably a few PhDs that need to get done, but Holobiome is crafting the machinery to do that, the mechanism to do that. And, it’s exciting because they’re figuring out cool stuff already.
+
+For a certain thing.
+
+That makes sense.
+
+Right. So, the trick there, I am sure by now what most investors would do is get a portfolio, try to get a big enough portfolio to offset those failures with hits and that’s a shots on goal game. That’s why we do so many. That’s why we focus on being the first check. We’re doing pre-seed stuff, actual tech, but we will do hundreds of these things and we’re going to hope to get a couple hits.
+
+In one fund, we’ll do about 60. So, we’ll do another fund and we’ll do another 60 in the future. But, yeah. We’ll do multiple funds, but most VCs would kind of graduate from pre-seed to seed to series A. We don’t do that. We just stay —
+
+Lots and lots of pre-seed.
+
+Oh, boy. Don’t get me started. Okay. I’m started. Yeah. Okay. Fusion. Look —
+
+It’s not zero. So, here’s the thing. So, as you know, fusion is like rattle these molecules and get them to break apart and get a bunch of energy out. That’s fission. Fusion is push these molecules together and get them to become one. Plasma fusion is the biggest branch of fusion research in history. And so what that means is you’re going to heat up these molecules so much that they kind of expand and open up to the possibility of getting stuck together.
+
+It is temperatures that rival the sun because that is what the sun is doing. It’s doing fusion. But, what you need that we don’t have on earth that the sun has is you need a lot of pressure as well. Now, the pressure you could get if you could make a vessel that would hold the plasma, but the plasma’s so hot, it’d melt anything on Earth.
+So, the way we do it now is — the best idea so far has been what’s called a magnetic confinement. So you create a giant super magnet and use the magnetic field to push the plasma together, and it’s far enough away that it won’t melt. That’s using force to do it. So that’s a super cool idea but it has been very difficult to make it work. And, scientifically we didn’t even really know if it would work and that’s why people make fun of fusion all the time and say that it’s 20 years away and always will be. That changed.
+So, the cool thing is, a few years ago, the team from MIT called Commonwealth Fusion Systems now, published a series of, I think, seven papers that explain exactly how they can make magnetic confinement fusion work. And, the real breakthrough was a new superconductor. It’s a superconductor that allows them to make the world’s most powerful magnet, which they have done and it’s awesome, crazy cool magnet. But, now they got that working, we’re out of the science risk window into the technical risk window, which means can they engineer a fusion reactor?
+So, I’d say Commonwealth is probably the most well-funded, most advanced plasma fusion reactor company. They’re building what’s called a toga mac, which is like the giant doughnut shaped thing you see pictures of, and I wish them a lot of luck, but they have extreme engineering problems. It is really hard to build that thing. And, once they get it built, then they’re going to need tritium. And there’s about enough tritium on earth left to make it go one time. And, the only way to make more tritium is, you guessed it, in a fusion reactor where they’ve got to get 99 percent efficiency on getting the tritium out. And, we don’t know if that’s going to be possible. So, there’s just a zillion of these really hard engineering problems. So, anyway, that’s the long version —
+
+You can source it from the moon. So there are people who want to go to the moon and grab tritium and bring it back. The stuff in gun sites, there’s very little of it left.
+
+It has tritium paint and in your old Swiss watches and things, and that’s why they glow. You need tritium. But, anyway, the point of all this is to say, in the best-case scenario, fusion is very difficult. I really hope we get it. The upside of that is, once it really does work, you’ll get more energy out than you put in. So, think of a gas tank, you’ll have to fill once and it runs the rest of your life.
+
+Q greater than one is the metric.
+
+No one has ever actually achieved that if you count the entire energy for the system. There are projects and once in a while you see fusion headlines where it’s like, “Fusion works from Livermore,” or whatever. And, what they’ve done is, on system level one, which basically means the energy going into the fusion from the 192 giant lasers is less than the energy coming out of the fusion, but they’re not counting the energy going into the lasers.
+
+And, the problem with all this, the reason I’m explaining is so people can understand, a lot of these fusion projects are very expensive to do research on. They’ve figured out that it’s hard to get that money from academic research financing. They’re trying to co-opt venture capital to do it. So, I think a lot of these teams are overstating what they can do, how fast they can do it, because they’re trying to attract that capital and I think they’re being a little disingenuous about it. I’m not going to name names. And, the problem with that is it poisons the well for the people who do have something that could work. So you’ve got to be very careful about whether you think it’s going to map to that 10-year venture time horizon.
+I have seen a lot of the fusion companies. I haven’t evaluated all of them. I’ve not invested in any of the plasma fusion companies. I will tell you because I am a crazy venture capitalist who invests in wild ideas. I did invest in one and it’s called nanoconfinement fusion.
+So these guys have figured out a very simple way to cause fusion by putting deuterium together with carbon nanotubes that cause a fusion. And, if it works, it’ll be fucking amazing. There’s work to do to prove it. Got it working in the lab, but they’re working on advancing that now. NASA has done the same kind of fusion using metal lattices. So, this is a very fringe area in fusion. Probably any physicist will tell you that Pablos is full of shit, which is fine but that’s the kind of wild ideas that we think are worth pursuing if we can. And so, there’s an important inflection point there where we were able to see this works in the lab, can we commercialize it is an open question.
+
+No, I can’t do that —
+
+That’s right.
+
+Yeah. So I’m along for that ride. I’m going to get it wrong sometimes but, if that works, the upside is fucking utopia. So we’re going to do a few of those and we have a few.
+
+Yeah. I think the heart of what you’re getting at, one thing worth articulating here is, I attract those technical founders, those inventors. A lot of the time I can’t invest. And, the reason is I love the technology, but there’s no entrepreneur, there’s no commercial animal, there’s nobody who can sell some shit. And, a lot of times the homework I have to give them is go find a frat buddy or a cousin or a roommate or somebody who can sell something because you need that to build a business. And, I can only take a few bets where I don’t see that hoping that it’s going to come later
+
+That’s right. I do. And, I know —
+
+Every other VC will tell you, “We back the best founders.” That’s their mantra and I get it. And, increasingly, I’m sympathetic. I have backed founders because I loved the tech but they spent their career on the tech. They’re only making a business because it’s the next logical step.
+
+Totally. I think we have a fucked up mythology in Silicon Valley. We imagine this amazing, smart person who invented something and then became a patent lawyer and patented it, wrote the code to launch the first version, and then hired the genius team, and then chose an HR policy and took the company public. That is not actually what’s going on. It’s always teams. And we might have the quarterback out in front that is the focal point that the whole world looks at and says, “Oh, that’s the founder,” and that’s the one that you see on YouTube. But, that is a person who is doing an important job of being the human face for a company, but there’s a team behind them.
+And so, as a founder, I think you’ve got to find the people who are good at the things you suck at. My founders often suck at marketing. They suck at business development. They suck at the kinds of things that — and that’s okay. You can suck at that. I don’t need you to be good at that. I don’t believe in personal growth like every other podcast host probably does. I believe in do the thing you’re good at, hire friends or people who are good at the things you suck at.
+So what I don’t know how to do is scale up on co-founder dating for deep tech. I want that solved desperately. There are more entrepreneurs than there are inventors. I’ve got the thing that’s precious here, but I want to figure out how do I get them to party with entrepreneurs and team up? And, I don’t know how to scale that, but I really want to.
+
+So, I have, deepfuture.tech is our website. There’s a podcast there, which is mostly just long conversations with nerds. That’s how I learn. So, I pick the brains of nerds and I record some of them. And then, I’m on all the stuff. I’m Pablos on X, but nobody listens to me there. LinkedIn, more people listen. But, yeah. So, you could do those things. Oh, I have probably the best email list in the world because the only things I send out are super inspiring and amazing technology. So, join that or whatever.
+
+Deepfuture.tech. Yeah. That’s there, there’s a WhatsApp group with propaganda, you can join that too.
+
+Oh, no. Don’t say that.
+
+The statistics, those are meant to be drop-kicks.
+
+Oh, man. No. This is awesome. I’m glad we finally got to do it.
+
+After all these years. And I came unarmed, so I wouldn’t intimidate your sensibility about getting hacked.
+
+That’s true. Sounds plural, but there’s only one.
+
+Well, thank you. This is a real treat and I appreciate — I mean, you’ve done something really special with your whole career, and I’m really thankful that we got to hang out.
+
+Good. Yeah.

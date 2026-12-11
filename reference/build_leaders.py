@@ -110,13 +110,19 @@ def load_manifest():
     return {r["doc_id"]: r for r in csv.DictReader(open(MANIFEST, encoding="utf-8"))}
 
 
+ALIASES = {"David Heinemeier Hansson": ["dhh"]}
+# The shared label parser (extract.LABEL_SJ2) only accepts ASCII letters, so accented labels ("Guy Laliberté:")
+# are missed. For this reference build only, use the same pattern with Unicode letters (roster untouched).
+LABEL_UNI = re.compile(r"^([A-Z][^\W\d_]*(?:[ .\-’']+[^\W\d_]+){0,5}\.?)\s*(?:\([\d:.\s–\-]+\))?\s*:\s*")
+
+
 def guest_turns_of(show, res, speaker):
     turns = res["turns"]
     if show == "Decoder":
         return [t for t in turns if t["speaker"] == "Guest"]
-    keys = {fold(x) for x in speaker.replace("-", " ").split() if len(x) > 2}
+    keys = {fold(x) for x in speaker.replace("-", " ").split() if len(x) > 2} | set(ALIASES.get(speaker, []))
     sur = fold(speaker.split()[-1])
-    out = [t for t in turns if sur in fold(t["speaker"])]
+    out = [t for t in turns if sur in fold(t["speaker"]) or any(a == fold(t["speaker"]) for a in ALIASES.get(speaker, []))]
     if not out:  # e.g. label is first name only
         out = [t for t in turns if any(k in fold(t["speaker"]) for k in keys)]
     return out
@@ -127,6 +133,8 @@ def build(show):
     TXT.mkdir(parents=True, exist_ok=True)
     cands = [r for r in csv.DictReader(open(CAND, encoding="utf-8"))
              if r["show"] == show and r["sampled"] in ("all", "yes")]
+    if show == "Ferriss":
+        extract.LABEL_SJ2 = LABEL_UNI
     man = load_manifest()
     rng = random.Random(42)
     vlog, bounds = [], []
