@@ -6,6 +6,10 @@
 .tv h2{font-family:var(--font-anthropic-serif);font-weight:400;font-size:clamp(24px,3vw,32px);line-height:1.1;margin:0 0 var(--cds-gap-xs)}
 .tv h3{font-size:var(--cds-font-size-heading);margin:0 0 var(--cds-gap-xs);font-weight:var(--cds-font-weight-medium)}
 .tv p,.tv li{max-width:68ch}
+.tv article ul{list-style:disc;padding-inline-start:1.4em;margin:var(--cds-gap-md) 0}
+.tv article ul ul{list-style:circle;margin:6px 0 0}
+.tv article li{line-height:1.55;margin:0 0 10px}
+.tv article ul ul li{margin:0 0 4px}
 .tv .lede{font-size:var(--cds-font-size-heading);color:var(--color-fg-muted);margin:0 0 var(--cds-gap-lg)}
 .tv .muted{color:var(--color-fg-muted)}
 .tv .small{font-size:var(--cds-font-size-caption)}
@@ -85,9 +89,14 @@
     <p class="stat">1b. Absolutes: <b class="num" data-draw="v" data-source="findings" data-where="measure=totalisers" data-field="tech">—</b> vs <b class="num" data-draw="v" data-source="findings" data-where="measure=totalisers" data-field="nontech">—</b>, <b class="num" data-draw="v" data-source="findings" data-where="measure=totalisers" data-field="ratio">—</b></p>
     <p class="sig">Hedges: p = <span data-draw="v" data-source="findings" data-where="measure=hedges" data-field="p">—</span>, d = <span data-draw="v" data-source="findings" data-where="measure=hedges" data-field="d">—</span>, holds under both corrections. Absolutes: p = <span data-draw="v" data-source="findings" data-where="measure=totalisers" data-field="p">—</span>, d = <span data-draw="v" data-source="findings" data-where="measure=totalisers" data-field="d">—</span>, holds under the usual correction only.</p>
     <ul>
-      <li>The largest and most consistent difference. Tech leaders qualify their claims: <i>maybe, perhaps, probably, sort of, kind of, I guess</i>.</li>
+      <li><b>The largest and most consistent difference.</b> Tech leaders qualify their claims: <i>maybe, perhaps, probably, sort of, kind of, I guess</i>.</li>
       <li>They also make fewer sweeping claims from experience: fewer <i>always, never, everything, nothing</i>.</li>
-      <li>Overall certainty doesn't differ (<span class="num" data-draw="v" data-source="findings" data-where="measure=certainty" data-field="ratio">—</span>, p = <span data-draw="v" data-source="findings" data-where="measure=certainty" data-field="p">—</span>) because two parts cancel: fewer absolutes, and slightly more emphatic adverbs like <i>obviously, fundamentally</i> (<span class="num" data-draw="v" data-source="findings" data-where="measure=emphatic" data-field="ratio">—</span>, p = <span data-draw="v" data-source="findings" data-where="measure=emphatic" data-field="p">—</span>, not significant).</li>
+      <li>Overall certainty doesn't differ (<span class="num" data-draw="v" data-source="findings" data-where="measure=certainty" data-field="ratio">—</span>, p = <span data-draw="v" data-source="findings" data-where="measure=certainty" data-field="p">—</span>), because two parts cancel:
+        <ul>
+          <li>fewer absolutes;</li>
+          <li>slightly more emphatic adverbs like <i>obviously, fundamentally</i> (<span class="num" data-draw="v" data-source="findings" data-where="measure=emphatic" data-field="ratio">—</span>, p = <span data-draw="v" data-source="findings" data-where="measure=emphatic" data-field="p">—</span>, not significant).</li>
+        </ul>
+      </li>
       <li>Business leaders state things flatly and speak in maxims.</li>
     </ul>
     <blockquote class="t">"You always had a sort of subset of the properties that you put into the system, but maybe if we combine them with these foundation models, perhaps we can overcome that limitation."<cite>Demis Hassabis (Tech: Google DeepMind) · Lex Fridman Podcast #475, 2025</cite></blockquote>
