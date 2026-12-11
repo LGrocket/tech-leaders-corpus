@@ -173,7 +173,6 @@
     <h3>Every speaker</h3>
     <div class="controls">
       <label for="tv-measure">Measure</label><select id="tv-measure" class="dash-select" data-draw="measure" data-source="findings" aria-label="Measure"></select>
-      <label for="tv-show">Show</label><select id="tv-show" class="dash-select" aria-label="Show"><option value="">All four podcasts</option><option>Ferriss</option><option>Decoder</option><option>CWT</option><option>Lex</option></select>
     </div>
     <div class="chart" data-draw="dots" data-source="speakers findings byshow" style="min-height:380px"></div>
     <div class="legend"><span><i class="t"></i>Tech</span><span><i class="n"></i>Non-tech</span><span>Ringed and named: the study's six roster speakers</span><span>Horizontal line: group average</span></div>
@@ -303,11 +302,13 @@ function tip(box) {
 }
 const shown = () => rows('speakers').filter((r) => r.show !== 'ECW' && (!TV.show || r.show === TV.show));
 
+const MENU1 = ['hedges', 'certainty'];
+const menu = () => { const F = fnd(); return ORDER.filter((m) => F[m] && F[m].finding === TV.f && (TV.f !== 1 || MENU1.includes(m))); };
 TV.pick = (o) => {
   Object.assign(TV, o);
   if (o.f) {
-    const F = fnd(); const ms = ORDER.filter((m) => F[m] && F[m].finding === TV.f);
-    if (!o.m) TV.m = ms[0] || TV.m;
+    const ms = menu();
+    if (!o.m || !ms.includes(TV.m)) TV.m = ms[0] || TV.m;
     for (const a of document.querySelectorAll('.tv [data-fa]')) a.hidden = a.dataset.fa !== String(TV.f);
     for (const b of document.querySelectorAll('.tv [data-f]')) b.setAttribute('aria-pressed', String(b.dataset.f === String(TV.f)));
     for (const s of document.querySelectorAll('.tv #scatter1')) s.hidden = TV.f !== 1;
@@ -319,7 +320,6 @@ TV.pick = (o) => {
 
 for (const b of document.querySelectorAll('.tv [data-f]')) b.addEventListener('click', () => TV.pick({f: +b.dataset.f}));
 for (const b of document.querySelectorAll('.tv [data-k]')) b.addEventListener('click', () => { TV.pick({spk: b.dataset.k}); for (const s of document.querySelectorAll('.tv #speaker')) s.scrollIntoView({behavior: 'smooth', block: 'start'}); });
-for (const s of document.querySelectorAll('.tv #tv-show')) s.addEventListener('change', () => TV.pick({show: s.value}));
 for (const s of document.querySelectorAll('.tv #tv-measure')) s.addEventListener('change', () => TV.pick({m: s.value}));
 for (const s of document.querySelectorAll('.tv #tv-search')) s.addEventListener('change', () => {
   const v = s.value.trim().toLowerCase(); if (!v) return;
@@ -371,8 +371,7 @@ dash.draw('hc', (e) => {
 });
 
 dash.draw('measure', (sel) => {
-  const F = fnd();
-  const ms = ORDER.filter((m) => F[m] && F[m].finding === TV.f);
+  const F = fnd(), ms = menu();
   sel.replaceChildren(...ms.map((m) => new Option(F[m].label, m)));
   sel.value = TV.m;
 });
