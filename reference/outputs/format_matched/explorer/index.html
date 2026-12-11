@@ -1,0 +1,521 @@
+<meta name="dash-one-writer">
+<meta name="dash-form" content="freeform">
+<style>
+.tv{--tech:#257de0;--non:#ec4647;font-family:var(--font-anthropic-sans);color:var(--color-fg)}
+.tv h1{font-family:var(--font-anthropic-serif);font-weight:400;font-size:clamp(30px,4.6vw,46px);line-height:1.06;margin:0 0 var(--cds-gap-sm);max-width:22ch}
+.tv h2{font-family:var(--font-anthropic-serif);font-weight:400;font-size:clamp(24px,3vw,32px);line-height:1.1;margin:0 0 var(--cds-gap-xs)}
+.tv h3{font-size:var(--cds-font-size-heading);margin:0 0 var(--cds-gap-xs);font-weight:var(--cds-font-weight-medium)}
+.tv p,.tv li{max-width:68ch}
+.tv .lede{font-size:var(--cds-font-size-heading);color:var(--color-fg-muted);margin:0 0 var(--cds-gap-lg)}
+.tv .muted{color:var(--color-fg-muted)}
+.tv .small{font-size:var(--cds-font-size-caption)}
+.tv .num{font-variant-numeric:tabular-nums}
+.tv section{margin:0 0 calc(var(--cds-gap-xl)*1.6)}
+.tv .card{background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:var(--cds-radius);padding:var(--cds-pad-lg)}
+.tv .chart{position:relative;min-height:120px}
+.tv .chart svg{display:block;width:100%;overflow:visible}
+.tv .chart text{fill:var(--cds-text-secondary);font-size:12px;font-family:var(--font-anthropic-sans)}
+.tv .tick line,.tv .domain{stroke:var(--cds-chart-grid)}
+.tv .tip{position:absolute;pointer-events:none;background:var(--cds-surface-popover);border:1px solid var(--cds-border);box-shadow:var(--cds-shadow-popover);border-radius:8px;padding:8px 10px;font-size:13px;line-height:1.35;max-width:260px;z-index:5}
+.tv .tip b{display:block;color:var(--color-fg)}
+.tv .tip span{display:block;color:var(--cds-text-secondary)}
+.tv .legend{display:flex;flex-wrap:wrap;gap:var(--cds-gap-md);margin-top:var(--cds-gap-sm);font-size:var(--cds-font-size-caption);color:var(--color-fg-muted)}
+.tv .legend i{display:inline-block;width:11px;height:11px;border-radius:50%;border:1.6px solid var(--color-fg);vertical-align:-1px;margin-right:6px}
+.tv .legend i.full{background:var(--color-fg)}
+.tv .legend i.half{background:linear-gradient(90deg,var(--color-fg) 50%,transparent 50%)}
+.tv .legend i.t{background:var(--tech);border-color:var(--tech)}
+.tv .legend i.n{background:var(--non);border-color:var(--non)}
+.tv .tabs{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 var(--cds-gap-md)}
+.tv .tabs button,.tv .chip{font:inherit;font-size:14px;min-height:40px;padding:6px 14px;border-radius:999px;border:1px solid var(--color-border-line);background:var(--color-bg);color:var(--color-fg);cursor:pointer}
+.tv .tabs button[aria-pressed=true]{background:var(--color-fg);color:var(--color-bg);border-color:var(--color-fg)}
+.tv .chip{min-height:34px;font-size:13px;padding:4px 12px}
+.tv button:focus-visible,.tv input:focus-visible,.tv select:focus-visible{outline:2px solid var(--tech);outline-offset:2px}
+.tv .stat{font-size:var(--cds-font-size-heading);margin:var(--cds-gap-xs) 0}
+.tv .stat b{font-weight:var(--cds-font-weight-medium)}
+.tv .sig{font-size:14px;color:var(--color-fg-muted);margin:0 0 var(--cds-gap-sm)}
+.tv blockquote{margin:var(--cds-gap-sm) 0;padding:var(--cds-pad-sm) var(--cds-pad-md);border-inline-start:3px solid var(--color-border-line)}
+.tv blockquote.t{border-color:var(--tech)}
+.tv blockquote.n{border-color:var(--non)}
+.tv blockquote cite{display:block;font-style:normal;font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);margin-top:4px}
+.tv .imp{font-size:14px;color:var(--color-fg-muted)}
+.tv .imp::before{content:"Close-reading impression, not measured: ";font-weight:var(--cds-font-weight-medium)}
+.tv .grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:var(--cds-gap-lg);align-items:start}
+.tv .controls{display:flex;flex-wrap:wrap;gap:var(--cds-gap-sm);align-items:center;margin-bottom:var(--cds-gap-sm)}
+.tv .controls label{font-size:13px;color:var(--color-fg-muted)}
+.tv input[type=search]{font:inherit;font-size:16px;min-height:40px;padding:6px 10px;border-radius:8px;border:1px solid var(--color-border-line);background:var(--color-bg);color:var(--color-fg);width:min(100%,240px)}
+.tv .strip{display:grid;grid-template-columns:minmax(0,9.5em) minmax(0,1fr) 4.5em;gap:8px;align-items:center;padding:4px 0;border-top:1px solid var(--color-border-line)}
+.tv .strip .lab{font-size:13px}
+.tv .strip .val{font-size:13px;text-align:end;font-variant-numeric:tabular-nums}
+.tv table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
+.tv th,.tv td{padding:6px 8px;text-align:start;font-size:13px;border-bottom:1px solid var(--color-border-line)}
+.tv td.cell{text-align:center;border:2px solid var(--color-panel);border-radius:6px}
+.tv .scroll{overflow-x:auto}
+.tv details summary{cursor:pointer;font-weight:var(--cds-font-weight-medium)}
+.tv dl{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr);gap:6px 14px;font-size:14px}
+.tv dt{font-weight:var(--cds-font-weight-medium)}
+.tv dd{margin:0;color:var(--color-fg-muted)}
+</style>
+
+<div class="tv">
+<header id="top">
+  <h1>Tech leaders hedge, abstract and look ahead; business leaders tell stories about people</h1>
+  <p class="lede">Tech and non-tech business leaders, interviewed by the same host on the same show (Tim Ferriss, Decoder, Conversations with Tyler, Lex Fridman): <b class="num" data-draw="hc" data-source="headcount" data-where="group=tech" data-field="speakers">—</b> tech and <b class="num" data-draw="hc" data-source="headcount" data-where="group=nontech" data-field="speakers">—</b> non-tech speakers. Seven differences in how they talk.</p>
+</header>
+
+<section id="overview" data-embeddable>
+  <h2>Seven findings at a glance</h2>
+  <p class="muted">Each dot is how often tech leaders use a kind of language compared with non-tech leaders (×1 = the same). The line is the 95% interval. Click a row to explore it.</p>
+  <div class="card"><div class="chart" data-draw="forest" data-source="findings" style="min-height:420px"></div>
+  <div class="legend"><span><i class="full"></i>Holds under both corrections</span><span><i class="half"></i>Holds under the usual correction, not the strictest</span><span><i></i>Not significant (or the null reference)</span><span>Smaller grey rows: context measures</span></div></div>
+</section>
+
+<section id="finding">
+  <h2>Explore a finding</h2>
+  <div class="tabs" role="group" aria-label="Finding">
+    <button data-f="1" aria-pressed="true">1 Qualify</button><button data-f="2" aria-pressed="false">2 Machines</button><button data-f="3" aria-pressed="false">3 Humanity</button><button data-f="4" aria-pressed="false">4 Women</button><button data-f="5" aria-pressed="false">5 Body</button><button data-f="6" aria-pressed="false">6 Emotion</button><button data-f="7" aria-pressed="false">7 Past</button>
+  </div>
+  <div class="grid2">
+  <div>
+  <article data-fa="1">
+    <h3>1. Tech leaders qualify rather than generalise</h3>
+    <p class="stat">Hedges: <b class="num" data-draw="v" data-source="findings" data-where="measure=hedges" data-field="tech">—</b> vs <b class="num" data-draw="v" data-source="findings" data-where="measure=hedges" data-field="nontech">—</b> per 10k words, <b class="num" data-draw="v" data-source="findings" data-where="measure=hedges" data-field="ratio">—</b></p>
+    <p class="stat">1b. Absolutes: <b class="num" data-draw="v" data-source="findings" data-where="measure=totalisers" data-field="tech">—</b> vs <b class="num" data-draw="v" data-source="findings" data-where="measure=totalisers" data-field="nontech">—</b>, <b class="num" data-draw="v" data-source="findings" data-where="measure=totalisers" data-field="ratio">—</b></p>
+    <p class="sig">Hedges: p = <span data-draw="v" data-source="findings" data-where="measure=hedges" data-field="p">—</span>, d = <span data-draw="v" data-source="findings" data-where="measure=hedges" data-field="d">—</span>, holds under both corrections. Absolutes: p = <span data-draw="v" data-source="findings" data-where="measure=totalisers" data-field="p">—</span>, d = <span data-draw="v" data-source="findings" data-where="measure=totalisers" data-field="d">—</span>, holds under the usual correction only.</p>
+    <ul>
+      <li>The largest and most consistent difference. Tech leaders qualify their claims: <i>maybe, perhaps, probably, sort of, kind of, I guess</i>.</li>
+      <li>They also make fewer sweeping claims from experience: fewer <i>always, never, everything, nothing</i>.</li>
+      <li>Overall certainty doesn't differ (<span class="num" data-draw="v" data-source="findings" data-where="measure=certainty" data-field="ratio">—</span>, p = <span data-draw="v" data-source="findings" data-where="measure=certainty" data-field="p">—</span>) because two parts cancel: fewer absolutes, and slightly more emphatic adverbs like <i>obviously, fundamentally</i> (<span class="num" data-draw="v" data-source="findings" data-where="measure=emphatic" data-field="ratio">—</span>, p = <span data-draw="v" data-source="findings" data-where="measure=emphatic" data-field="p">—</span>, not significant).</li>
+      <li>Business leaders state things flatly and speak in maxims.</li>
+    </ul>
+    <blockquote class="t">"You always had a sort of subset of the properties that you put into the system, but maybe if we combine them with these foundation models, perhaps we can overcome that limitation."<cite>Tech · Demis Hassabis, Google DeepMind · Lex Fridman Podcast #475, 2025</cite></blockquote>
+    <blockquote class="n">"Ford is the most American company in terms of the quantity of vehicles we make in the US."<cite>Non-tech · Jim Farley, Ford · Decoder, 2025</cite></blockquote>
+    <blockquote class="t">"Well, I've always sort of avoided it because it's always seemed like a deeply slippery thing."<cite>Tech · Stephen Wolfram, Wolfram Research · The Tim Ferriss Show, 2022</cite></blockquote>
+    <blockquote class="n">"It always takes four times as long as you think it will, and it always costs more money."<cite>Non-tech · James Dyson, Dyson · The Tim Ferriss Show, 2021</cite></blockquote>
+  </article>
+
+  <article data-fa="2" hidden>
+    <h3>2. Tech leaders make machines the agents</h3>
+    <p class="stat">Machine as subject of a work verb: <b class="num" data-draw="v" data-source="findings" data-where="measure=machine_work" data-field="tech">—</b> vs <b class="num" data-draw="v" data-source="findings" data-where="measure=machine_work" data-field="nontech">—</b> per 10k words, <b class="num" data-draw="v" data-source="findings" data-where="measure=machine_work" data-field="ratio">—</b></p>
+    <p class="sig">p = <span data-draw="v" data-source="findings" data-where="measure=machine_work" data-field="p">—</span>, d = <span data-draw="v" data-source="findings" data-where="measure=machine_work" data-field="d">—</span>, holds under both corrections.</p>
+    <ul>
+      <li>The largest relative effect, though on small counts. In tech speech "AI", "the model" or "the system" is the grammatical subject that <i>writes, builds, solves, replaces</i>.</li>
+      <li>Business leaders mention AI too, but in their sentences people act and machines are instruments. In tech speech, agency moves from people to systems.</li>
+    </ul>
+    <blockquote class="t">"They don't have to create Python code, but it's important that AI creates Python code because humans can reason, change, and accept it."<cite>Tech · Daniel Dines, UiPath · Decoder, 2025</cite></blockquote>
+    <blockquote class="n">"The operators will pre-program a sequence usually fed from a numerical simulation of expecting how the fusion system will perform."<cite>Non-tech · David Kirtley, Helion Energy · Lex Fridman Podcast, 2025</cite></blockquote>
+  </article>
+
+  <article data-fa="3" hidden>
+    <h3>3. Tech leaders talk about "humanity" at the species level</h3>
+    <p class="stat">Human / humanity / mankind: <b class="num" data-draw="v" data-source="findings" data-where="measure=human" data-field="tech">—</b> vs <b class="num" data-draw="v" data-source="findings" data-where="measure=human" data-field="nontech">—</b> per 10k words, <b class="num" data-draw="v" data-source="findings" data-where="measure=human" data-field="ratio">—</b></p>
+    <p class="sig">p = <span data-draw="v" data-source="findings" data-where="measure=human" data-field="p">—</span>, d = <span data-draw="v" data-source="findings" data-where="measure=human" data-field="d">—</span>, holds under both corrections.</p>
+    <ul>
+      <li>Tech leaders speak of the human, humanity, human potential, often set against machines, so this goes with finding 2.</li>
+      <li>Business leaders name particular groups instead: employees, customers, guests, family.</li>
+    </ul>
+    <blockquote class="t">"…humanity has never had a competitive intelligence, similar to itself, but not human."<cite>Tech · Eric Schmidt, ex-Google · The Tim Ferriss Show, 2021</cite></blockquote>
+    <blockquote class="n">"You should have really happy employees, which I think then leads to a greater chance you're going to have really happy customers."<cite>Non-tech · Danny Meyer, Union Square Hospitality · The Tim Ferriss Show, 2023</cite></blockquote>
+  </article>
+
+  <article data-fa="4" hidden>
+    <h3>4. Tech leaders refer to women about half as often</h3>
+    <p class="stat">Female referents: <b class="num" data-draw="v" data-source="findings" data-where="measure=female" data-field="tech">—</b> vs <b class="num" data-draw="v" data-source="findings" data-where="measure=female" data-field="nontech">—</b> per 10k words, <b class="num" data-draw="v" data-source="findings" data-where="measure=female" data-field="ratio">—</b></p>
+    <p class="sig">p = <span data-draw="v" data-source="findings" data-where="measure=female" data-field="p">—</span>, d = <span data-draw="v" data-source="findings" data-where="measure=female" data-field="d">—</span>, holds under both corrections.</p>
+    <ul>
+      <li>The largest absolute gap. In business leaders' talk, mothers, wives, daughters, employees and customers come up all the time, as people in their stories.</li>
+      <li>Tech leaders' talk contains far fewer women of any kind.</li>
+    </ul>
+    <p class="imp">when women do appear in tech talk, they seem to be colleagues as often as family.</p>
+    <blockquote class="t">"She's a founder and she asked me to be on her board."<cite>Tech · Claire Hughes Johnson, ex-Stripe · The Tim Ferriss Show, 2024</cite></blockquote>
+    <blockquote class="n">"She took the place of a mom and dad both, she was just great."<cite>Non-tech · John Paul DeJoria, Paul Mitchell / Patrón · The Tim Ferriss Show, 2020</cite></blockquote>
+  </article>
+
+  <article data-fa="5" hidden>
+    <h3>5. Tech leaders mention the body less (suggestive)</h3>
+    <p class="stat">Limbs and torso: <b class="num" data-draw="v" data-source="findings" data-where="measure=limbs_torso" data-field="tech">—</b> vs <b class="num" data-draw="v" data-source="findings" data-where="measure=limbs_torso" data-field="nontech">—</b> per 10k words, <b class="num" data-draw="v" data-source="findings" data-where="measure=limbs_torso" data-field="ratio">—</b></p>
+    <p class="stat">Inner body: <b class="num" data-draw="v" data-source="findings" data-where="measure=inner_body" data-field="tech">—</b> vs <b class="num" data-draw="v" data-source="findings" data-where="measure=inner_body" data-field="nontech">—</b>, <b class="num" data-draw="v" data-source="findings" data-where="measure=inner_body" data-field="ratio">—</b>, same direction, not significant (p = <span data-draw="v" data-source="findings" data-where="measure=inner_body" data-field="p">—</span>)</p>
+    <p class="sig">Limbs and torso: p = <span data-draw="v" data-source="findings" data-where="measure=limbs_torso" data-field="p">—</span>, d = <span data-draw="v" data-source="findings" data-where="measure=limbs_torso" data-field="d">—</span>: not significant on the podcasts.</p>
+    <ul>
+      <li>Modest, and pointing the same way on every show, but chance can't be ruled out here.</li>
+      <li>Business leaders tell stories in which bodies act: they kick, fall, get injured, get treated.</li>
+    </ul>
+    <p class="imp">when tech leaders use body words, they are often dead metaphors ("neck and neck", "good bones").</p>
+    <blockquote class="t">"So Coke and Pepsi were roughly neck and neck in terms of market share for decades."<cite>Tech · Elad Gil, investor · The Tim Ferriss Show, 2026</cite></blockquote>
+    <blockquote class="n">"And when I kicked my leg up, I had practiced that move, I could kick my leg and hop right out."<cite>Non-tech · Barbara Corcoran, Corcoran Group · The Tim Ferriss Show, 2024</cite></blockquote>
+  </article>
+
+  <article data-fa="6" hidden>
+    <h3>6. Tech leaders name fewer emotions</h3>
+    <p class="stat">Emotion words: <b class="num" data-draw="v" data-source="findings" data-where="measure=emotion" data-field="tech">—</b> vs <b class="num" data-draw="v" data-source="findings" data-where="measure=emotion" data-field="nontech">—</b> per 10k words, <b class="num" data-draw="v" data-source="findings" data-where="measure=emotion" data-field="ratio">—</b></p>
+    <p class="sig">p = <span data-draw="v" data-source="findings" data-where="measure=emotion" data-field="p">—</span>, d = <span data-draw="v" data-source="findings" data-where="measure=emotion" data-field="d">—</span>, holds under the usual correction, not the strictest.</p>
+    <ul>
+      <li>Business leaders name more feelings, and more of them are between people: fear, anger, pride.</li>
+    </ul>
+    <p class="imp">tech leaders' emotion words lean toward liking things ("I love the product").</p>
+    <blockquote class="t">"And I love it, I'm using it daily now, but I also love the Mac still."<cite>Tech · Jason Fried, 37signals · The Tim Ferriss Show, 2026</cite></blockquote>
+    <blockquote class="n">"The waiters were scared of me and the cooks were scared of me."<cite>Non-tech · Eric Ripert, Le Bernardin · The Tim Ferriss Show, 2018</cite></blockquote>
+  </article>
+
+  <article data-fa="7" hidden>
+    <h3>7. Tech leaders look back less</h3>
+    <p class="stat">Past share of tensed verbs: <b class="num" data-draw="v" data-source="findings" data-where="measure=past_share" data-field="tech">—</b>% vs <b class="num" data-draw="v" data-source="findings" data-where="measure=past_share" data-field="nontech">—</b>%, <b class="num" data-draw="v" data-source="findings" data-where="measure=past_share" data-field="ratio">—</b></p>
+    <p class="stat">Future-tense forms: <b class="num" data-draw="v" data-source="findings" data-where="measure=future" data-field="tech">—</b> vs <b class="num" data-draw="v" data-source="findings" data-where="measure=future" data-field="nontech">—</b> per 10k words, <b class="num" data-draw="v" data-source="findings" data-where="measure=future" data-field="ratio">—</b>, same direction, not significant (p = <span data-draw="v" data-source="findings" data-where="measure=future" data-field="p">—</span>)</p>
+    <p class="sig">Past share: p = <span data-draw="v" data-source="findings" data-where="measure=past_share" data-field="p">—</span>, d = <span data-draw="v" data-source="findings" data-where="measure=past_share" data-field="d">—</span>, holds under both corrections.</p>
+    <ul>
+      <li>Business leaders talk in narrative: origins, childhood, how the company was built.</li>
+      <li>Tech leaders spend less of their speech in the past tense and lean toward prediction: <i>will</i>, <i>going to</i>, <i>in ten years</i>.</li>
+    </ul>
+    <blockquote class="t">"…pretty much every national security issue will be tainted or controlled by AI in the future."<cite>Tech · Eric Schmidt · The Tim Ferriss Show, 2021</cite></blockquote>
+    <blockquote class="n">"And so it was very interesting because I grew up in a household that was already well to do and we had everything."<cite>Non-tech · Ricardo Semler, Semco · The Tim Ferriss Show, 2018</cite></blockquote>
+  </article>
+  </div>
+
+  <div class="card" id="speakers-chart" data-embeddable>
+    <h3>Every speaker</h3>
+    <div class="controls">
+      <label for="tv-measure">Measure</label><select id="tv-measure" class="dash-select" data-draw="measure" data-source="findings" aria-label="Measure"></select>
+      <label for="tv-show">Show</label><select id="tv-show" class="dash-select" aria-label="Show"><option value="">All four podcasts</option><option>Ferriss</option><option>Decoder</option><option>CWT</option><option>Lex</option></select>
+    </div>
+    <div class="chart" data-draw="dots" data-source="speakers findings byshow" style="min-height:380px"></div>
+    <div class="legend"><span><i class="t"></i>Tech</span><span><i class="n"></i>Non-tech</span><span>Ringed and named: the study's six roster speakers</span><span>Horizontal line: group average</span></div>
+    <p class="small muted">Each dot is one speaker on one show. The groups overlap a lot: the averages differ, not every speaker. Click a dot to open that speaker.</p>
+  </div>
+  </div>
+
+  <div class="card" id="scatter1" data-embeddable style="margin-top:var(--cds-gap-lg)">
+    <h3>Finding 1 in two dimensions: hedges against absolutes</h3>
+    <p class="small muted">Top left: hedges little, generalises a lot (the business register). Bottom right: hedges a lot, rarely generalises (the tech register).</p>
+    <div class="chart" data-draw="scatter" data-source="speakers" style="min-height:380px"></div>
+  </div>
+</section>
+
+<section id="speaker">
+  <h2>One speaker across all seven findings</h2>
+  <div class="controls">
+    <label for="tv-search">Find a speaker</label><input id="tv-search" type="search" list="tv-names" placeholder="Type a name" autocomplete="off"><datalist id="tv-names" data-draw="names" data-source="speakers"></datalist>
+  </div>
+  <div class="controls" role="group" aria-label="Roster speakers">
+    <button class="chip" data-k="altman|Lex">Sam Altman</button><button class="chip" data-k="amodei|Lex">Dario Amodei</button><button class="chip" data-k="thiel|CWT">Peter Thiel</button><button class="chip" data-k="andreessen|Ferriss">Marc Andreessen</button><button class="chip" data-k="moskovitz|Ferriss">Dustin Moskovitz</button><button class="chip" data-k="nadella|Decoder">Satya Nadella</button>
+  </div>
+  <div class="card">
+    <p id="tv-prof-empty" class="muted">Click a dot above, type a name or pick a roster speaker to see where one person sits on every finding, among all speakers on the same show.</p>
+    <div data-draw="profile" data-source="speakers"></div>
+  </div>
+</section>
+
+<section id="byshow">
+  <h2>Show by show: no single show drives the results</h2>
+  <p class="muted">Each cell is the tech/non-tech ratio on one show. Blue: more in tech speech. Red: less. The pooled column is what the findings report. The stage column is a second format (Economic Club of Washington, one interviewer), shown only as a check.</p>
+  <div class="card scroll" style="position:relative"><div class="chart" data-draw="heat" data-source="byshow findings" style="min-height:200px"></div></div>
+</section>
+
+<section id="method">
+  <details>
+    <summary>How this was measured</summary>
+    <dl>
+      <dt>Who</dt><dd>Tech = founders, CEOs, executives and investors in software, internet, computing, semiconductors, AI, crypto or fintech. Non-tech = other business leaders.</dd>
+      <dt>Rates</dt><dd>Words from each list per 10,000 words of the speaker's own speech (host turns removed). Past share is a percentage of tensed verbs. Group rates are averages of speakers, weighted by show.</dd>
+      <dt>Ratio</dt><dd>Tech rate divided by non-tech rate. ×1 means no difference.</dd>
+      <dt>Significance</dt><dd>The unit is the speaker. Within each show, tech and non-tech labels were shuffled across speakers 10,000 times; p is the share of shuffles that give a difference as large as the real one.</dd>
+      <dt>Corrections</dt><dd>24 measures were tested, so about one p below .05 is expected by chance. The strict correction (Holm) guards against even one false positive. The usual correction (Benjamini–Hochberg, false-discovery rate) keeps the share of false positives among the findings below 5%. "Holds under the usual correction, not the strictest" means the second is passed and the first is not. Emphatic adverbs were split off afterwards and are reported uncorrected.</dd>
+      <dt>Effect size</dt><dd>d = difference in standard deviations of speakers within a show: 0.2 small, 0.5 medium, 0.8 large.</dd>
+      <dt>Caveats</dt><dd>Descriptive and exploratory. Topic is not controlled. Word lists are drafts. The quotes are illustrations, not evidence.</dd>
+    </dl>
+    <h3>Speakers per show</h3>
+    <div class="scroll"><table data-source="groups" data-row-key="show">
+      <thead><tr><th data-field="show">Show</th><th data-field="tech_speakers">Tech speakers</th><th data-field="nontech_speakers">Non-tech speakers</th><th data-field="tech_tokens">Tech words</th><th data-field="nontech_tokens">Non-tech words</th></tr></thead>
+      <tbody data-draw="groups"></tbody>
+    </table></div>
+  </details>
+</section>
+</div>
+
+<script>
+{
+const TV = window.TV = {f: 1, m: 'hedges', show: '', spk: null, seen: false};
+const SHOWS = ['Ferriss', 'Decoder', 'CWT', 'Lex'];
+const SHOWNAME = {Ferriss: 'Tim Ferriss', Decoder: 'Decoder', CWT: 'Conversations with Tyler', Lex: 'Lex Fridman', ECW: 'Economic Club stage'};
+const C = {t: (dash.colors && dash.colors[0]) || '#257de0', n: (dash.colors && dash.colors[1]) || '#ec4647'};
+for (const r of document.querySelectorAll('.tv')) { r.style.setProperty('--tech', C.t); r.style.setProperty('--non', C.n); }
+const ORDER = ['hedges', 'totalisers', 'emphatic', 'certainty', 'machine_work', 'human', 'female', 'limbs_torso', 'inner_body', 'emotion', 'past_share', 'future'];
+const MAIN = ['hedges', 'totalisers', 'machine_work', 'human', 'female', 'limbs_torso', 'emotion', 'past_share'];
+const ok = (id) => dash.data(id).status === 'ok';
+const rows = (id) => ok(id) ? dash.data(id).data : [];
+const fnd = () => { const o = {}; for (const r of rows('findings')) o[r.measure] = r; return o; };
+const fmtP = (p) => p < 0.001 ? p.toFixed(4) : p.toFixed(3);
+const fmtV = (f, v) => v == null ? '—' : f === 'ratio' ? '×' + (+v).toFixed(2) : f === 'p' ? fmtP(+v) : f === 'd' ? (v > 0 ? '+' : '') + (+v).toFixed(2) : (+v).toFixed(2);
+const rate = (v) => v == null ? '—' : (+v).toFixed(Math.abs(v) < 100 ? 2 : 1);
+const el = (tag, cls, txt) => { const e = document.createElement(tag); if (cls) e.className = cls; if (txt != null) e.textContent = txt; return e; };
+function tip(box) {
+  let t = box.querySelector(':scope > .tip');
+  if (!t) { t = el('div', 'tip'); t.hidden = true; box.appendChild(t); }
+  return {
+    show(ev, title, lines) {
+      t.replaceChildren(el('b', null, title), ...lines.map((l) => el('span', null, l)));
+      t.hidden = false;
+      const b = box.getBoundingClientRect(), x = ev.clientX - b.left, y = ev.clientY - b.top;
+      const w = t.offsetWidth, h = t.offsetHeight;
+      t.style.left = Math.max(0, Math.min(b.width - w, x + 14)) + 'px';
+      t.style.top = Math.max(0, y - h - 10) + 'px';
+    },
+    hide() { t.hidden = true; }
+  };
+}
+const shown = () => rows('speakers').filter((r) => r.show !== 'ECW' && (!TV.show || r.show === TV.show));
+
+TV.pick = (o) => {
+  Object.assign(TV, o);
+  if (o.f) {
+    const F = fnd(); const ms = ORDER.filter((m) => F[m] && F[m].finding === TV.f);
+    if (!o.m) TV.m = ms[0] || TV.m;
+    for (const a of document.querySelectorAll('.tv [data-fa]')) a.hidden = a.dataset.fa !== String(TV.f);
+    for (const b of document.querySelectorAll('.tv [data-f]')) b.setAttribute('aria-pressed', String(b.dataset.f === String(TV.f)));
+    for (const s of document.querySelectorAll('.tv #scatter1')) s.hidden = TV.f !== 1;
+    dash.setLink('finding-' + TV.f);
+  }
+  for (const p of document.querySelectorAll('.tv #tv-prof-empty')) p.hidden = !!TV.spk;
+  for (const n of ['measure', 'dots', 'scatter', 'profile', 'forest']) dash.draw(n);
+};
+
+for (const b of document.querySelectorAll('.tv [data-f]')) b.addEventListener('click', () => TV.pick({f: +b.dataset.f}));
+for (const b of document.querySelectorAll('.tv [data-k]')) b.addEventListener('click', () => { TV.pick({spk: b.dataset.k}); for (const s of document.querySelectorAll('.tv #speaker')) s.scrollIntoView({behavior: 'smooth', block: 'start'}); });
+for (const s of document.querySelectorAll('.tv #tv-show')) s.addEventListener('change', () => TV.pick({show: s.value}));
+for (const s of document.querySelectorAll('.tv #tv-measure')) s.addEventListener('change', () => TV.pick({m: s.value}));
+for (const s of document.querySelectorAll('.tv #tv-search')) s.addEventListener('change', () => {
+  const v = s.value.trim().toLowerCase(); if (!v) return;
+  const hit = rows('speakers').find((r) => (r.name + ' (' + (SHOWNAME[r.show] || r.show) + ')').toLowerCase() === v) || rows('speakers').find((r) => r.name.toLowerCase().includes(v) && r.show !== 'ECW');
+  if (hit) TV.pick({spk: hit.key});
+});
+
+dash.calc('headcount', {title: 'Distinct podcast speakers by group', description: 'Speakers on the four podcasts, each counted once even if on several shows.',
+  inputs: ['speakers'], fn: (speakers) => ['tech', 'nontech'].map((g) => ({group: g, speakers: new Set(speakers.filter((r) => r.group === g && r.show !== 'ECW').map((r) => r.speaker)).size}))});
+dash.calc('groups', {title: 'Speakers and words per show', description: 'Count of speakers and sum of their words, by show and group.',
+  inputs: ['speakers'], fn: (speakers) => [...SHOWS, 'ECW'].map((s) => {
+    const t = speakers.filter((r) => r.show === s && r.group === 'tech'), n = speakers.filter((r) => r.show === s && r.group === 'nontech');
+    return {show: s, tech_speakers: t.length, nontech_speakers: n.length, tech_tokens: d3.sum(t, (r) => r.tokens), nontech_tokens: d3.sum(n, (r) => r.tokens)};
+  })});
+
+
+dash.draw('v', (e) => {
+  const d = dash.data(e.dataset.source);
+  if (d.status !== 'ok') { e.textContent = '—'; return; }
+  const [k, val] = e.dataset.where.split('=');
+  const r = d.data.find((x) => String(x[k]) === val);
+  e.textContent = r ? fmtV(e.dataset.field, r[e.dataset.field]) : '—';
+  e.classList.remove('dash-skeleton');
+});
+
+dash.draw('hc', (e) => {
+  const d = dash.data('headcount');
+  const r = d.status === 'ok' ? d.data.find((x) => x.group === e.dataset.where.split('=')[1]) : null;
+  e.textContent = r ? String(r.speakers) : '—';
+});
+
+dash.draw('measure', (sel) => {
+  const F = fnd();
+  const ms = ORDER.filter((m) => F[m] && F[m].finding === TV.f);
+  sel.replaceChildren(...ms.map((m) => new Option(F[m].label, m)));
+  sel.value = TV.m;
+});
+
+dash.draw('names', (dl) => {
+  dl.replaceChildren(...rows('speakers').filter((r) => r.show !== 'ECW').map((r) => new Option(r.name + ' (' + (SHOWNAME[r.show] || r.show) + ')')));
+});
+
+dash.draw('forest', (box) => {
+  if (!ok('findings')) { box.textContent = dash.data('findings').status === 'error' ? 'The findings data failed to load.' : '—'; return; }
+  const F = fnd(), W = box.clientWidth, narrow = W < 560;
+  const list = ORDER.filter((m) => F[m]);
+  const rh = 36, top = 34, H = top + list.length * rh + 26;
+  const left = narrow ? Math.min(150, W * 0.42) : 250, right = narrow ? 8 : 110;
+  const x = d3.scaleLog().domain([0.15, 5]).range([left, W - right]);
+  box.replaceChildren();
+  const svg = d3.select(box).append('svg').attr('height', H).attr('role', 'img').attr('aria-label', 'Ratio of tech to non-tech rates for each measure, with 95% intervals');
+  svg.append('line').attr('x1', x(1)).attr('x2', x(1)).attr('y1', top - 8).attr('y2', H - 22).style('stroke', 'var(--cds-chart-reference)').style('stroke-width', 1.5);
+  for (const t of [0.25, 0.5, 2, 4]) svg.append('line').attr('x1', x(t)).attr('x2', x(t)).attr('y1', top - 8).attr('y2', H - 22).style('stroke', 'var(--cds-chart-grid)');
+  svg.selectAll('text.tk').data([0.25, 0.5, 1, 2, 4]).join('text').attr('x', (d) => x(d)).attr('y', H - 6).attr('text-anchor', 'middle').text((d) => '×' + d);
+  svg.append('text').attr('x', x(1) - 6).attr('y', 14).attr('text-anchor', 'end').text(narrow ? '← less in tech' : '← less in tech speech');
+  svg.append('text').attr('x', x(1) + 6).attr('y', 14).text(narrow ? 'more →' : 'more in tech speech →');
+  const T = tip(box);
+  list.forEach((m, i) => {
+    const r = F[m], y = top + i * rh + rh / 2, ctx = r.part === 'context';
+    const g = svg.append('g').style('cursor', 'pointer').attr('tabindex', 0).attr('role', 'button').attr('aria-label', r.label);
+    g.append('rect').attr('x', 0).attr('y', y - rh / 2).attr('width', W).attr('height', rh).style('fill', TV.f === r.finding ? 'var(--color-bg)' : 'transparent');
+    const lab = (r.part === '1b' ? '1b ' : ctx ? '   ' : r.finding + '  ') + r.label;
+    g.append('text').attr('x', ctx ? 18 : 0).attr('y', y + 4).text(lab).style('fill', ctx ? 'var(--color-fg-muted)' : 'var(--color-fg)').style('font-size', ctx ? '12px' : '13.5px')
+      .each(function () { let s = lab; while (this.getComputedTextLength() > left - 26 && s.length > 4) { s = s.slice(0, -2); this.textContent = s + '…'; } });
+    const lo = Math.max(0.15, r.ratio_lo), hi = Math.min(5, r.ratio_hi), ink = ctx ? 'var(--color-fg-muted)' : 'var(--color-fg)';
+    g.append('line').attr('x1', x(lo)).attr('x2', x(hi)).attr('y1', y).attr('y2', y).style('stroke', ink).style('stroke-width', ctx ? 1.5 : 2.2).style('stroke-linecap', 'round');
+    if (r.ratio_lo < 0.15) g.append('path').attr('d', `M${x(0.15) + 6},${y - 4}L${x(0.15)},${y}L${x(0.15) + 6},${y + 4}`).style('fill', 'none').style('stroke', ink);
+    const cx = x(r.ratio), rad = ctx ? 4.5 : 6.5;
+    if (r.tier === 'fdr') {
+      g.append('circle').attr('cx', cx).attr('cy', y).attr('r', rad).style('fill', 'var(--color-panel)').style('stroke', ink).style('stroke-width', 1.8);
+      g.append('path').attr('d', `M${cx},${y - rad}A${rad},${rad} 0 0 0 ${cx},${y + rad}Z`).style('fill', ink);
+    } else g.append('circle').attr('cx', cx).attr('cy', y).attr('r', rad).style('fill', r.tier === 'both' ? ink : 'var(--color-panel)').style('stroke', ink).style('stroke-width', 1.8);
+    if (!narrow) g.append('text').attr('x', W - right + 12).attr('y', y + 4).text('×' + r.ratio.toFixed(2) + '  p ' + (r.p < 0.001 ? '<.001' : r.p.toFixed(3)).replace('0.', '.'));
+    const verdict = {both: 'Holds under both corrections', fdr: 'Holds under the usual correction, not the strictest', ns: 'Not significant', uncorrected: 'p < .05, uncorrected', null: 'No difference (reference)'}[r.tier];
+    const lines = [`Tech ${rate(r.tech)} vs non-tech ${rate(r.nontech)} ${r.unit}`, `Ratio ×${r.ratio.toFixed(2)} (95% interval ×${Math.max(0, r.ratio_lo).toFixed(2)}–×${r.ratio_hi.toFixed(2)})`, `d = ${r.d.toFixed(2)}, p = ${fmtP(r.p)}` + (r.p_holm != null ? `, Holm ${r.p_holm.toFixed(3)}, q ${r.q_bh.toFixed(3)}` : ''), verdict, 'e.g. ' + r.examples];
+    g.on('pointermove', (ev) => T.show(ev, r.label, lines)).on('pointerleave', () => T.hide())
+      .on('click keydown', (ev) => { if (ev.type === 'keydown' && ev.key !== 'Enter') return; TV.pick({f: r.finding, m: r.measure}); for (const s of document.querySelectorAll('.tv #finding')) s.scrollIntoView({behavior: 'smooth', block: 'start'}); });
+  });
+});
+
+function swarm(pts, y, cx, r, maxw) {
+  const placed = [];
+  for (const p of pts.sort((a, b) => y(a.v) - y(b.v))) {
+    const py = y(p.v); let best = 0;
+    for (let k = 0; k < 60; k++) {
+      const off = (k % 2 ? 1 : -1) * Math.ceil(k / 2) * r * 1.05;
+      if (Math.abs(off) > maxw) { best = (((p.v * 7919) % 1) - 0.5) * 2 * maxw; break; }
+      if (!placed.some((q) => (q.x - (cx + off)) ** 2 + (q.y - py) ** 2 < (2 * r) ** 2)) { best = off; break; }
+    }
+    p.x = cx + best; p.y = py; placed.push(p);
+  }
+  return pts;
+}
+
+function labels(svg, pts, R, fmt) {
+  const boxes = [];
+  const g = svg.append('g');
+  for (const d of pts.sort((a, b) => (b.key === TV.spk) - (a.key === TV.spk))) {
+    const t = g.append('text').attr('x', d.x + R + 4).attr('y', d.y + 4).style('fill', 'var(--color-fg)').style('font-weight', 600).style('paint-order', 'stroke').style('stroke', 'var(--color-panel)').style('stroke-width', 3).text(fmt(d));
+    let bb = t.node().getBBox();
+    const Wd = svg.node().clientWidth || 9999;
+    const hit = (b) => b.x < 0 || b.x + b.width > Wd || boxes.some((o) => b.x < o.x + o.width && o.x < b.x + b.width && b.y < o.y + o.height && o.y < b.y + b.height);
+    if (hit(bb)) { t.attr('x', d.x - R - 4).attr('text-anchor', 'end'); bb = t.node().getBBox(); }
+    if (hit(bb)) { t.remove(); continue; }
+    boxes.push(bb);
+  }
+}
+
+dash.draw('dots', (box) => {
+  if (!ok('speakers') || !ok('findings')) { box.textContent = [dash.data('speakers').status, dash.data('findings').status].includes('error') ? 'The speaker data failed to load.' : '—'; return; }
+  const F = fnd(), r0 = F[TV.m], W = box.clientWidth, H = 380, m = {t: 18, r: 10, b: 30, l: 44};
+  const data = shown().filter((r) => r[TV.m] != null).map((r) => ({...r, v: r[TV.m]}));
+  const y = d3.scaleLinear().domain([0, d3.quantile(data.map((d) => d.v).sort(d3.ascending), 0.99) * 1.08 || 1]).range([H - m.b, m.t]).nice();
+  for (const d of data) d.v2 = Math.min(d.v, y.domain()[1]);
+  box.replaceChildren();
+  const svg = d3.select(box).append('svg').attr('height', H).attr('role', 'img').attr('aria-label', `${r0.label}: every speaker's rate, tech and non-tech`);
+  svg.append('g').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(5).tickSize(-(W - m.l - m.r))).call((g) => g.select('.domain').remove()).call((g) => g.selectAll('line').style('stroke', 'var(--cds-chart-grid)'));
+  svg.append('text').attr('x', 0).attr('y', 10).text(r0.unit);
+  const band = (W - m.l - m.r) / 2, R = W < 500 ? 3.4 : 4.4;
+  const groups = [['tech', 'Tech', C.t], ['nontech', 'Non-tech', C.n]];
+  const bs = TV.show ? rows('byshow').find((b) => b.key === TV.m + '|' + TV.show) : null;
+  const T = tip(box);
+  groups.forEach(([g, lab, col], i) => {
+    const cx = m.l + band * i + band / 2, pts = swarm(data.filter((d) => d.group === g).map((d) => ({...d, v: d.v2})), y, cx, R, band * 0.42);
+    svg.append('text').attr('x', cx).attr('y', H - 8).attr('text-anchor', 'middle').style('fill', 'var(--color-fg)').text(lab);
+    const avg = bs ? bs[g] : r0[g];
+    svg.append('line').attr('x1', cx - band * 0.44).attr('x2', cx + band * 0.44).attr('y1', y(avg)).attr('y2', y(avg)).style('stroke', 'var(--color-fg)').style('stroke-width', 2);
+    svg.append('text').attr('x', cx + band * 0.44).attr('y', y(avg) - 4).attr('text-anchor', 'end').style('fill', 'var(--color-fg)').text('avg ' + rate(avg));
+    const sel = svg.append('g').selectAll('circle').data(pts).join('circle').attr('cx', (d) => d.x).attr('cy', (d) => d.y)
+      .attr('r', (d) => d.key === TV.spk ? R + 2.5 : R).style('fill', col).style('fill-opacity', (d) => d.roster || d.key === TV.spk ? 1 : 0.62)
+      .style('stroke', (d) => d.key === TV.spk ? 'var(--color-fg)' : d.roster ? 'var(--color-fg)' : 'var(--color-panel)').style('stroke-width', (d) => d.roster || d.key === TV.spk ? 2 : 1).style('cursor', 'pointer');
+    sel.on('pointermove', (ev, d) => T.show(ev, d.name, [`${lab} · ${d.industry}`, `${SHOWNAME[d.show]} · ${d.tokens.toLocaleString()} words`, `${r0.label}: ${rate(d.v)} ${r0.unit === '% of tensed verbs' ? '%' : 'per 10k'}`]))
+      .on('pointerleave', () => T.hide()).on('click', (ev, d) => TV.pick({spk: d.key}));
+    labels(svg, pts.filter((d) => d.roster || d.key === TV.spk), R, (d) => d.name.split(' ').slice(-1)[0] + (TV.show ? '' : ' (' + d.show + ')'));
+  });
+});
+
+dash.draw('scatter', (box) => {
+  if (!ok('speakers')) { box.textContent = '—'; return; }
+  const W = box.clientWidth, H = 380, m = {t: 14, r: 14, b: 40, l: 46};
+  const data = shown().filter((r) => r.hedges != null && r.totalisers != null);
+  const cap = (k) => d3.quantile(data.map((d) => d[k]).sort(d3.ascending), 0.99) * 1.05;
+  const x = d3.scaleLinear().domain([0, cap('hedges')]).range([m.l, W - m.r]).nice(), y = d3.scaleLinear().domain([0, cap('totalisers')]).range([H - m.b, m.t]).nice();
+  box.replaceChildren();
+  const svg = d3.select(box).append('svg').attr('height', H).attr('role', 'img').attr('aria-label', 'Hedges against absolutes, one dot per speaker');
+  svg.append('g').attr('transform', `translate(0,${H - m.b})`).call(d3.axisBottom(x).ticks(W < 500 ? 4 : 7)).call((g) => g.select('.domain').style('stroke', 'var(--cds-chart-axis)'));
+  svg.append('g').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(5)).call((g) => g.select('.domain').style('stroke', 'var(--cds-chart-axis)'));
+  svg.append('text').attr('x', W - m.r).attr('y', H - 6).attr('text-anchor', 'end').text('Hedges per 10k words →');
+  svg.append('text').attr('x', m.l + 4).attr('y', m.t + 4).text('↑ Absolutes per 10k words');
+  const T = tip(box), R = W < 500 ? 3.4 : 4.2;
+  const pts = data.map((d) => ({...d, cx: x(Math.min(d.hedges, x.domain()[1])), cy: y(Math.min(d.totalisers, y.domain()[1]))}));
+  svg.append('g').selectAll('circle').data(pts.sort((a, b) => (a.roster || a.key === TV.spk) - (b.roster || b.key === TV.spk))).join('circle')
+    .attr('cx', (d) => d.cx).attr('cy', (d) => d.cy).attr('r', (d) => d.key === TV.spk ? R + 2.5 : R)
+    .style('fill', (d) => d.group === 'tech' ? C.t : C.n).style('fill-opacity', (d) => d.roster ? 1 : 0.6)
+    .style('stroke', (d) => d.roster || d.key === TV.spk ? 'var(--color-fg)' : 'var(--color-panel)').style('stroke-width', (d) => d.roster || d.key === TV.spk ? 2 : 1).style('cursor', 'pointer')
+    .on('pointermove', (ev, d) => T.show(ev, d.name, [`${d.group === 'tech' ? 'Tech' : 'Non-tech'} · ${SHOWNAME[d.show]}`, `Hedges ${rate(d.hedges)} · absolutes ${rate(d.totalisers)} per 10k`]))
+    .on('pointerleave', () => T.hide()).on('click', (ev, d) => TV.pick({spk: d.key}));
+  labels(svg, pts.filter((d) => d.roster || d.key === TV.spk).map((d) => ({...d, x: d.cx, y: d.cy})), R, (d) => d.name.split(' ').slice(-1)[0]);
+});
+
+dash.draw('profile', (box) => {
+  box.replaceChildren();
+  if (!TV.spk || !ok('speakers') || !ok('findings')) return;
+  const all = rows('speakers'), me = all.find((r) => r.key === TV.spk);
+  if (!me) return;
+  const F = fnd(), peers = all.filter((r) => r.show === me.show);
+  const h = el('h3', null, me.name); box.appendChild(h);
+  const meta = el('p', 'muted small');
+  const mk = (field, txt) => { const s = el('span', 'num', txt); s.dataset.source = 'speakers'; s.dataset.where = 'key=' + me.key; s.dataset.field = field; return s; };
+  meta.append((me.group === 'tech' ? 'Tech' : 'Non-tech') + ' · ', mk('industry', me.industry), ' · ' + (SHOWNAME[me.show] || me.show) + ' · ', mk('tokens', me.tokens.toLocaleString()), ' words in ', mk('docs', String(me.docs)), me.docs === 1 ? ' episode' : ' episodes');
+  box.appendChild(meta);
+  const other = all.filter((r) => r.speaker === me.speaker && r.key !== me.key);
+  if (other.length) {
+    const p = el('p', 'small'); p.append('Also on: ');
+    for (const o of other) { const b = el('button', 'chip', SHOWNAME[o.show] || o.show); b.addEventListener('click', () => TV.pick({spk: o.key})); p.append(b, ' '); }
+    box.appendChild(p);
+  }
+  box.appendChild(el('p', 'small muted', `Each row: all speakers on ${SHOWNAME[me.show] || me.show} (blue ticks tech, red ticks non-tech) and ${me.name} as the large dot. Right: their rate.`));
+  for (const m of MAIN) {
+    const r = F[m]; if (!r) continue;
+    const row = el('div', 'strip');
+    row.append(el('div', 'lab', (r.part === '1b' ? '1b ' : r.finding + ' ') + r.label));
+    const cbox = el('div'); row.append(cbox);
+    const val = mk(m, me[m] == null ? '—' : rate(me[m])); val.className = 'val'; row.append(val);
+    box.appendChild(row);
+    const w = cbox.clientWidth || 200, hh = 30, vals = peers.filter((p) => p[m] != null);
+    const x = d3.scaleLinear().domain([0, d3.quantile(vals.map((p) => p[m]).sort(d3.ascending), 0.98) * 1.05 || 1]).range([5, w - 5]).clamp(true);
+    const svg = d3.select(cbox).append('svg').attr('height', hh).attr('width', '100%').attr('role', 'img').attr('aria-label', `${r.label}: ${me.name} among ${vals.length} speakers`);
+    svg.selectAll('line').data(vals).join('line').attr('x1', (p) => x(p[m])).attr('x2', (p) => x(p[m])).attr('y1', (p) => p.group === 'tech' ? 3 : 16).attr('y2', (p) => p.group === 'tech' ? 14 : 27)
+      .style('stroke', (p) => p.group === 'tech' ? C.t : C.n).style('stroke-opacity', 0.55).style('stroke-width', 1.4);
+    if (me[m] != null) svg.append('circle').attr('cx', x(me[m])).attr('cy', 15).attr('r', 6.5).style('fill', me.group === 'tech' ? C.t : C.n).style('stroke', 'var(--color-fg)').style('stroke-width', 2);
+  }
+});
+
+dash.draw('heat', (box) => {
+  box.replaceChildren();
+  if (!ok('byshow') || !ok('findings')) { box.textContent = '—'; return; }
+  const F = fnd(), B = {}; for (const b of rows('byshow')) B[b.key] = b;
+  const T = tip(box), tbl = el('table'), hd = el('tr');
+  for (const h of ['Measure', 'Ferriss', 'Decoder', 'Tyler', 'Lex', 'Pooled', 'Stage']) hd.append(el('th', null, h));
+  const thead = el('thead'); thead.append(hd); const tb = el('tbody'); tbl.append(thead, tb); box.append(tbl);
+  for (const m of ORDER.filter((k) => F[k])) {
+    const r = F[m], tr = el('tr');
+    tr.append(el('td', r.part === 'context' ? 'muted' : null, (r.part === '1b' ? '1b ' : r.part === 'context' ? '· ' : r.finding + ' ') + r.label));
+    for (const s of [...SHOWS, 'Pooled', 'ECW']) {
+      const b = B[m + '|' + s], td = el('td', 'cell');
+      if (b && b.ratio) {
+        const k = Math.min(1, Math.abs(Math.log(b.ratio)) / Math.log(2.5)), pct = Math.round(k * 78);
+        td.style.background = `color-mix(in oklab, ${b.ratio >= 1 ? '#257de0' : '#ec4647'} ${pct}%, var(--color-panel))`;
+        td.style.color = pct > 62 ? '#fff' : 'var(--color-fg)';
+        if (s === 'Pooled') td.style.fontWeight = '600';
+        const sp = el('span', null, '×' + b.ratio.toFixed(2)); sp.dataset.source = 'byshow'; sp.dataset.where = 'key=' + b.key; sp.dataset.field = 'ratio'; td.append(sp);
+        td.addEventListener('pointermove', (ev) => T.show(ev, `${r.label} · ${s === 'ECW' ? 'Economic Club stage' : s}`, [`Tech ${rate(b.tech)} vs non-tech ${rate(b.nontech)}`, `Difference ${b.diff.toFixed(2)} (95% interval ${b.diff_lo.toFixed(2)} to ${b.diff_hi.toFixed(2)})`].concat(b.n_tech ? [`${b.n_tech} tech, ${b.n_nontech} non-tech speakers`] : [])));
+        td.addEventListener('pointerleave', () => T.hide());
+      } else td.textContent = '—';
+      tr.append(td);
+    }
+    tb.append(tr);
+  }
+});
+
+dash.draw('groups', (tb) => {
+  tb.replaceChildren();
+  const d = dash.data('groups'); if (d.status !== 'ok') return;
+  for (const r of d.data) {
+    const tr = el('tr'); tr.dataset.key = r.show;
+    for (const v of [r.show === 'ECW' ? 'ECW' : r.show, r.tech_speakers, r.nontech_speakers, r.tech_tokens.toLocaleString(), r.nontech_tokens.toLocaleString()]) tr.append(el('td', null, String(v)));
+    tb.append(tr);
+  }
+});
+dash.onData(() => {
+  if (!TV.seen && ok('findings')) {
+    TV.seen = true;
+    const h = (location.hash || '').match(/^#finding-([1-7])$/);
+    TV.pick({f: h ? +h[1] : 1});
+  }
+});
+}
+</script>
