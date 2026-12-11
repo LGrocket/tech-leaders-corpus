@@ -31,15 +31,15 @@
 .tv .legend i.n{background:var(--non);border-color:var(--non)}
 .tv .tabs{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 var(--cds-gap-md)}
 .tv .tabs button,.tv .chip{font:inherit;font-size:14px;min-height:40px;padding:6px 14px;border-radius:999px;border:1px solid var(--color-border-line);background:var(--color-bg);color:var(--color-fg);cursor:pointer}
-.tv .tabs button[aria-pressed=true]{background:var(--color-fg);color:var(--color-bg);border-color:var(--color-fg)}
+.tv .tabs button[aria-pressed=true]{background:var(--tech);color:#fff;border-color:var(--tech)}
 .tv .chip{min-height:34px;font-size:13px;padding:4px 12px}
 .tv button:focus-visible,.tv input:focus-visible,.tv select:focus-visible{outline:2px solid var(--tech);outline-offset:2px}
 .tv .stat{font-size:var(--cds-font-size-heading);margin:var(--cds-gap-xs) 0}
 .tv .stat b{font-weight:var(--cds-font-weight-medium)}
 .tv .sig{font-size:14px;color:var(--color-fg-muted);margin:0 0 var(--cds-gap-sm)}
 .tv blockquote{margin:var(--cds-gap-sm) 0;padding:var(--cds-pad-sm) var(--cds-pad-md);border-inline-start:3px solid var(--color-border-line)}
-.tv blockquote.t{border-color:var(--tech)}
-.tv blockquote.n{border-color:var(--non)}
+.tv blockquote.t{border-color:var(--tech);background:color-mix(in oklab,var(--tech) 6%,transparent)}
+.tv blockquote.n{border-color:var(--non);background:color-mix(in oklab,var(--non) 5%,transparent)}
 .tv blockquote cite{display:block;font-style:normal;font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);margin-top:4px}
 .tv .imp{font-size:14px;color:var(--color-fg-muted)}
 .tv .imp::before{content:"Close-reading impression, not measured: ";font-weight:var(--cds-font-weight-medium)}
@@ -68,6 +68,9 @@
 .tv .sortbtn .arr{display:inline-block;width:1em;color:var(--color-fg-muted)}
 .tv tr[data-click]:hover td{background:var(--color-bg)}
 .tv .appendix h3{margin-top:var(--cds-gap-lg)}
+.tv section > h2{padding-top:12px;border-top:6px solid var(--tech)}
+.tv header#top{border-top:14px solid var(--tech);padding-top:14px;margin-bottom:var(--cds-gap-xl)}
+.tv article h3 .fn{color:var(--tech);font-weight:700}
 .tv .readas{font-size:13px;color:var(--color-fg-muted);margin:0 0 var(--cds-gap-xs)}
 .tv .appendix p,.tv .appendix li{max-width:none}
 </style>
