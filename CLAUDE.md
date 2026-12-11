@@ -184,3 +184,4 @@ sacred_apocalyptic: [god, gods, divine, salvation, apocalypse, antichrist, armag
 | 2026-12-09 | Reference corpora (not part of the roster; for comparison only) built in `reference/`: same-show guests (Lex, CWT, Dwarkesh; 63 episodes) and MediaSum NPR/CNN interviewee turns 2014–2020. |
 | 2026-12-10 | Investor reference corpus (10 same-show investors) and ECW era check added. |
 | 2026-12-10 | CEO reference corpora added in `reference/` (comparison only): Economic Club of Washington tech vs non-tech CEOs (one interviewer) and tech/AI-CEO episodes from Lex/CWT/Dwarkesh. |
+| 2026-12-11 | Tech vs non-tech leaders compared within one format (show-stratified podcasts; ECW stage as replication). Non-tech = business leaders only; borderline cases (Cuban, Ivanka Trump, Kirtley, Scholl, Kimbal Musk, Dworman) count as non-tech. Reference corpora only; the roster is unchanged. |
