@@ -7,12 +7,11 @@
 lemma:
   visual: [see, look, watch, view, observe, glance, stare, gaze, glimpse, notice, visible, vision, sight]          # 1 / 11
   touch: [touch, grab, grasp, grip, squeeze, hug, kiss, caress, stroke, rub, pat, cuddle, embrace, hold]           # 1
-  specular: [mirror, reflection, image, visible, visibility, appearance, perception, perceive, brand, reputation,
-             attention, audience, spotlight, celebrity, fame, famous, admire, admiration, applause, glamour]       # 1
+  specular: [mirror, image, visible, appearance, perception, perceive, brand, reputation,
+             attention, audience, spotlight, celebrity, fame, famous, admire, admiration, glamour]                 # 1 (v2: reflection, visibility, applause dropped after precision check)
   perceptual: [see, look, watch, view, observe, visible, sight, hear, listen, sound, noise, loud, quiet, feel,
                touch, taste, smell, texture, color, colour, bright]                                               # 11 (LIWC-style)
-  dependence: [rely, depend, dependent, dependence, mentor, grateful, gratitude, thankful, owe, indebted, lucky,
-               luck, fortunate, fortune]                                                                           # 6
+  dependence: [rely, mentor, grateful, gratitude, thankful, owe, indebted, lucky, luck, fortunate, fortunately]   # 6 (v2: depend*, fortune dropped: 'depends on', Fortune magazine)
   envy_contempt: [envy, envious, jealous, jealousy, resent, resentment, contempt, contemptuous, mock, ridicule,
                   scorn, disdain, rival, rivalry, imitate, imitation, mimetic]                                     # 7
   shame: [shame, ashamed, humiliate, humiliation, humiliating, embarrass, embarrassed, embarrassing, embarrassment,
@@ -22,10 +21,8 @@ lemma:
   sports: [sport, football, basketball, baseball, soccer, tennis, golf, hockey, athlete, olympic, olympics, coach,
            league, quarterback, championship, stadium, ski, marathon, nba, nfl]                                    # 12
   swear: [fuck, fucking, shit, bullshit, damn, goddamn, crap, ass, asshole, bitch, piss]                           # 12
-  extreme_pos: [genius, visionary, legend, legendary, brilliant, hero, superstar, extraordinary, phenomenal,
-                spectacular, magnificent, unbelievable]                                                           # 4
-  extreme_neg: [idiot, stupid, moron, fool, mediocre, incompetent, clown, loser, dumb, pathetic, evil, liar,
-                terrible, horrible, awful, disgusting]                                                            # 4
+  extreme_pos: [genius, visionary, legend, legendary, brilliant, hero, superstar]                                  # 4 (v2: person-type words only)
+  extreme_neg: [idiot, stupid, moron, fool, mediocre, incompetent, clown, loser, dumb, pathetic, evil, liar]       # 4 (v2: thing-type words dropped)
   mild_eval: [good, nice, smart, talented, capable, decent, solid, fine, okay, bad, poor, weak, wrong]              # 4 (denominator)
   impersonal_pron: [it, this, that, these, those, something, anything, everything, nothing, someone, anyone,
                     everyone, somebody, anybody, everybody, nobody]                                                # 14 (LIWC ipron-like)
@@ -41,39 +38,40 @@ regex:
     - "\\b(people|they|everyone|everybody|critics|the press|the media|journalists|twitter|folks) (think|thinks|thought|say|says|said|see|saw|view|views|perceive|perceived|call|called|accuse|accused) (that )?(i|i'm|me|we|we're|us)\\b"
     - "\\b(see|saw|seen|view|viewed|perceive|perceived|portray|portrayed|describe|described|paint|painted|cast) (me|us) as\\b"
     - "\\b(i|we) (am|was|were|are|'m|'re|have been|'ve been|got|get|get|been) (often |always |constantly |widely )?(perceived|seen|viewed|criticized|criticised|attacked|misunderstood|misrepresented|portrayed|accused|demonized|caricatured|vilified|blamed|mocked)\\b"
-    - "\\b(my|our) (reputation|image|public image|critics|haters)\\b"
+    - "\\b(my|our) (reputation|public image|critics|haters)\\b"
     - "\\b(criticism|attacks|press coverage|coverage) of (me|us)\\b"
   twinship:       # 3: doubles, sameness
     - "\\bpeople like (me|us|myself)\\b"
     - "\\blike-minded\\b"
     - "\\bkindred spirits?\\b"
-    - "\\bwe both\\b|\\bboth of us\\b|\\bthe two of us\\b"
     - "\\b(same|similar) (as|to) (me|myself|us)\\b"
     - "\\b(just|a lot|very much|a bit|kind of) like me\\b"
     - "\\b(remind|reminds|reminded) me of (myself|me)\\b"
     - "\\b(a |another |younger |older )?version of (me|myself)\\b"
     - "\\balter ego\\b"
     - "\\bwe('re| are| were) (very |quite |really )?(alike|similar)\\b"
+  dyad:           # 3 (v2: split off from twinship; mostly technical or interviewer dyads)
+    - "\\bwe both\\b|\\bboth of us\\b|\\bthe two of us\\b"
   world_change:   # 5: world-historical agency (agent decided by parse)
     - "\\b(change|changes|changed|changing|transform|transforms|transformed|transforming|save|saves|saved|saving|shape|shapes|shaped|shaping|reshape|reshaped|reshaping|reinvent|reinvented|reinventing|revolutionize|revolutionized|revolutionizing) (the )?(world|humanity|civilization|history|everything|society|the course of history)\\b"
   uniqueness:     # 5
-    - "\\bonly (we|i|us)\\b|\\bnobody else\\b|\\bno one else\\b|\\bno other (company|person|one)\\b"
+    - "(?<!not )(?<!if )\\bonly (we|i|us)\\b|\\bnobody else\\b|\\bno one else\\b|\\bno other (company|person|one)\\b"
     - "\\b(we|i) (were|was|are|am|'re|'m) the (first|only)\\b"
     - "\\bthe (first|only) (company|person|people|ones?|team) (to|that|who)\\b"
-  vindication:    # 5 / 9
-    - "\\b(i|we) (was|were) (right|correct)\\b"
-    - "\\b(i|we) (predicted|called it|saw it coming|knew it|told you so)\\b"
-    - "\\beveryone (said|thought|told me|told us)\\b|\\bpeople (said|told me|told us) (i|we|it) (was|were|would|could|couldn't)\\b"
+  vindication:    # 5 / 9 (v2: 'knew it', bare 'everyone said/thought' dropped after precision check)
+    - "\\b(i|we) (was|were) (right|correct)(?= about| that| to|[.,!?;])"
+    - "\\b(i|we) (predicted|called it|saw it coming|told you so)\\b"
+    - "\\b(people|everyone|everybody) (said|told me|told us|thought) (i|we|it) (was|were) (crazy|wrong|nuts|insane|stupid)\\b|\\b(people|everyone|everybody) (said|told me|told us) (i|we|it) (could never|couldn't|wouldn't|would never|would fail)\\b"
   admission:      # 9
     - "\\b(i|we) (was|were) wrong\\b"
     - "\\bmy mistake\\b|\\b(i|we) made (a |many |lots of |a lot of |some |huge |big )?mistakes?\\b"
     - "\\bi regret\\b|\\b(i|we) screwed up\\b|\\b(i|we) got (it|that|this) wrong\\b|\\bmy fault\\b"
   boasting:       # 17
-    - "\\b(i|we) (built|created|founded|started|invented|launched|grew|scaled|pioneered|won|beat|discovered|transformed)\\b"
+    - "\\b(i|we) (built|created|founded|invented|launched|pioneered|won|beat|discovered|transformed)\\b"
     - "\\b(we|i) (were|was|are|am|'re|'m) (the )?(first|best|only|biggest|largest|fastest|leading|number one)\\b"
     - "\\b(our|my) (company|team|product|fund|model|firm) (is|was|'s) (the )?(best|first|only|biggest|largest|leading|number one)\\b"
   correction_open:   # 10: answer opens by correcting the interviewer
-    - "^(no[,.]|no,? no|well,? no|actually[,]? no|i disagree|that's not (right|true|quite)|i don't think that's (right|true)|i('d| would) push back|i think that's wrong|not really|i don't agree)"
+    - "^(well,? |so,? |yeah,? |look,? )?(i disagree|that's not (right|true|quite|how)|that isn't (right|true)|i don't think that's (right|true|fair|correct)|i('d| would| will) push back|i think that's wrong|i don't agree|actually,? no|i don't buy|i'd challenge|i reject|i'd reframe|i would reframe|i don't accept)"
   you_discourse:     # 12
     - "\\byou know\\b|\\byou see\\b|\\byou mean\\b"
   you_addressed:     # 12: sentence-level cues that "you" means the interviewer

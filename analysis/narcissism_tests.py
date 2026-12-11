@@ -75,6 +75,7 @@ M = {
     "specular": ("specular words (image, reputation, attention…)", "1", "specular", "n", 1e4),
     "mirroring": ("self as object of others' perception", "2", "mirroring", "n", 1e4),
     "twinship": ("twinship / sameness constructions", "3", "twinship", "n", 1e4),
+    "dyad": ("dyad phrases (we both, the two of us)", "3", "dyad", "n", 1e4),
     "extreme_pos": ("extreme praise (genius, legendary…)", "4", "extreme_pos", "n", 1e4),
     "extreme_neg": ("extreme blame (idiot, evil…)", "4", "extreme_neg", "n", 1e4),
     "extremity_share": ("extreme share of all evaluations", "4", "extreme", "eval_all", 100),
@@ -130,7 +131,7 @@ def text_counts(text):
     t = text.replace("’", "'").replace("‘", "'")
     tl = t.lower()
     c = Counter()
-    for k in ("mirroring", "twinship", "world_change", "uniqueness", "vindication", "admission", "boasting",
+    for k in ("mirroring", "twinship", "dyad", "world_change", "uniqueness", "vindication", "admission", "boasting",
               "informal", "discourse_visual"):
         c[k] = len(RX[k].findall(tl))
     c["death_longevity"] = len(DEATH_RE.findall(tl))
@@ -251,6 +252,8 @@ def exchange_counts():
     per = defaultdict(Counter)
     samples = defaultdict(list)
     for e in ex:
+        if "?" not in " ".join(e["q"].split()[-40:]):   # v2: only real questions (drops backchannel "Yeah.")
+            continue
         qw = [w for w in T.words(" ".join(e["q"].split()[-40:])) if len(w) >= 4 and w not in STOP_WORDS]
         qstem = {w[:5] for w in qw}
         a = " ".join(e["a"].split()).replace("’", "'")
@@ -465,7 +468,7 @@ def main():
     write("twinship_names.csv", [dict(speaker=s, name=n, count=k) for s, cn in by_spk.items() for n, k in cn.most_common()])
 
     # ------------------------------------------------------------------ KWIC packet + precision sample
-    PACK = ["mirroring", "twinship", "world_change", "uniqueness", "vindication", "admission", "boasting",
+    PACK = ["mirroring", "twinship", "dyad", "world_change", "uniqueness", "vindication", "admission", "boasting",
             "correction_open"]
     LEMRX = {"extreme_pos": LEM["extreme_pos"], "extreme_neg": LEM["extreme_neg"], "dependence": LEM["dependence"],
              "envy_contempt": LEM["envy_contempt"], "shame": LEM["shame"], "specular": LEM["specular"]}
@@ -481,8 +484,11 @@ def main():
             rx = re.compile(r"\b(" + "|".join(sorted(S, key=len, reverse=True)) + r")\w*\b", re.I)
             for m in rx.finditer(tn):
                 pk.append(dict(marker=k, speaker=unit, doc_id=doc_id, kwic=kwic(tn, m)))
-        for m in re.finditer(r"\byou\b", tn, re.I):
-            pk.append(dict(marker="you_any", speaker=unit, doc_id=doc_id, kwic=kwic(tn, m, 25)))
+        for snt in SENT_SPLIT.split(tn):
+            sl = snt.lower()
+            if YOU.search(sl) and not RX["you_discourse"].fullmatch(sl.strip(" ,.")):
+                cls = "you_addressed" if (RX["you_addressed"].search(sl) or sl.rstrip().endswith("?")) else "you_generic"
+                pk.append(dict(marker=cls, speaker=unit, doc_id=doc_id, kwic=snt[:400]))
         for m in re.finditer(r"\b(see|saw|seen|look|looked|looking|watch|watched)\b", tn, re.I):
             pk.append(dict(marker="visual_any", speaker=unit, doc_id=doc_id, kwic=kwic(tn, m, 20)))
     for kind, lst in ex_samples.items():
