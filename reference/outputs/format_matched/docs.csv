@@ -181,9 +181,117 @@ ceo_tech_ecw,ecw_paul-s-otellini,ECW,tech,Otellini (Intel),,2432
 ceo_tech_ecw,ecw_ginni-rometty,ECW,tech,Rometty (IBM),,6279
 ceo_tech_ecw,ecw_eric-e-schmidt,ECW,tech,Schmidt (Google),,8243
 ceo_tech_ecw,ecw_garry-tan,ECW,tech,Tan (Y Combinator),,6413
+leaders_ref,lead_ferriss_the-tim-ferriss-show-transcripts-arianna-huffington,Ferriss,nontech,Arianna Huffington,,7674
+leaders_ref,lead_ferriss_aryeh-bourkoff-transcript,Ferriss,nontech,Aryeh Bourkoff,,13381
+leaders_ref,lead_ferriss_barbara-corcoran-transcript,Ferriss,nontech,Barbara Corcoran,,12468
+leaders_ref,lead_ferriss_bill-rasmussen-fearless-transcript,Ferriss,nontech,Bill Rasmussen,,6660
+leaders_ref,lead_ferriss_the-tim-ferriss-show-transcripts-bill-rasmussen,Ferriss,nontech,Bill Rasmussen,,8574
+leaders_ref,lead_ferriss_blake-mycoskie-2-transcript,Ferriss,nontech,Blake Mycoskie,,9195
+leaders_ref,lead_ferriss_blake-mycoskie-3-transcript,Ferriss,nontech,Blake Mycoskie,,9125
+leaders_ref,lead_ferriss_the-tim-ferriss-show-transcripts-blake-mycoskie,Ferriss,nontech,Blake Mycoskie,,9650
+leaders_ref,lead_ferriss_bob-iger-transcript,Ferriss,nontech,Bob Iger,,8891
+leaders_ref,lead_ferriss_the-tim-ferriss-show-transcripts-bozoma-saint-john,Ferriss,nontech,Bozoma Saint John,,11114
+leaders_ref,lead_ferriss_the-tim-ferriss-show-transcripts-brian-grazer,Ferriss,nontech,Brian Grazer,,11507
+leaders_ref,lead_ferriss_chatri-sityodtong-ceo-of-one-championship-transcript,Ferriss,nontech,Chatri Sityodtong,,21286
+leaders_ref,lead_ferriss_the-tim-ferriss-show-transcripts-chip-conley,Ferriss,nontech,Chip Conley,,15547
+leaders_ref,lead_ferriss_chip-wilson-transcript,Ferriss,nontech,Chip Wilson,,13135
+leaders_ref,lead_ferriss_the-tim-ferriss-show-transcripts-cindy-eckert,Ferriss,nontech,Cindy Eckert,,13780
+leaders_ref,lead_ferriss_danny-meyer-transcript,Ferriss,nontech,Danny Meyer,,15525
+leaders_ref,lead_ferriss_david-maisel-marvel-transcript,Ferriss,nontech,David Maisel,,19576
+leaders_ref,lead_ferriss_david-rubenstein-transcript,Ferriss,nontech,David Rubenstein,,16193
+leaders_ref,lead_ferriss_ed-thorp-transcript,Ferriss,nontech,Ed Thorp,,12135
+leaders_ref,lead_ferriss_the-tim-ferriss-show-transcripts-eric-ripert,Ferriss,nontech,Eric Ripert,,9314
+leaders_ref,lead_ferriss_the-tim-ferriss-show-transcripts-frank-blake,Ferriss,nontech,Frank Blake,,11247
+leaders_ref,lead_ferriss_gary-keller-transcript,Ferriss,nontech,Gary Keller,,14401
+leaders_ref,lead_ferriss_guy-laliberte-cirque-du-soleil-transcript,Ferriss,nontech,Guy Laliberté,,19146
+leaders_ref,lead_ferriss_howard-marks-2-transcript,Ferriss,nontech,Howard Marks,,6589
+leaders_ref,lead_ferriss_the-tim-ferriss-show-transcripts-howard-marks,Ferriss,nontech,Howard Marks,,11781
+leaders_ref,lead_ferriss_jacqueline-novogratz-transcript,Ferriss,nontech,Jacqueline Novogratz,,11618
+leaders_ref,lead_ferriss_james-dyson-transcript,Ferriss,nontech,James Dyson,,11499
+leaders_ref,lead_ferriss_the-tim-ferriss-show-transcripts-john-crowley,Ferriss,nontech,John Crowley,,16232
+leaders_ref,lead_ferriss_john-paul-dejoria-transcript,Ferriss,nontech,John Paul DeJoria,,15221
+leaders_ref,lead_ferriss_the-tim-ferriss-show-transcripts-joshua-skenes,Ferriss,nontech,Joshua Skenes,,10195
+leaders_ref,lead_ferriss_the-tim-ferriss-show-transcripts-julie-rice-371,Ferriss,nontech,Julie Rice,,13936
+leaders_ref,lead_ferriss_the-tim-ferriss-show-transcripts-liz-lambert,Ferriss,nontech,Liz Lambert,,13119
+leaders_ref,lead_ferriss_martine-rothblatt-transcript,Ferriss,nontech,Martine Rothblatt,,12241
+leaders_ref,lead_ferriss_nick-kokonas-2-transcript,Ferriss,nontech,Nick Kokonas,,12805
+leaders_ref,lead_ferriss_the-tim-ferriss-show-transcripts-nick-kokonas,Ferriss,nontech,Nick Kokonas,,22604
+leaders_ref,lead_ferriss_the-tim-ferriss-show-transcripts-peter-mallouk,Ferriss,nontech,Peter Mallouk,,14917
+leaders_ref,lead_ferriss_the-tim-ferriss-show-transcripts-ray-dalio,Ferriss,nontech,Ray Dalio,,12260
+leaders_ref,lead_ferriss_the-tim-ferriss-show-transcripts-ricardo-semler,Ferriss,nontech,Ricardo Semler,,17017
+leaders_ref,lead_ferriss_rich-paul-transcript,Ferriss,nontech,Rich Paul,,7879
+leaders_ref,lead_ferriss_the-tim-ferriss-show-transcripts-sir-richard-branson,Ferriss,nontech,Richard Branson,,8437
+leaders_ref,lead_ferriss_richard-koch-2-transcript,Ferriss,nontech,Richard Koch,,19122
+leaders_ref,lead_ferriss_richard-koch-transcript,Ferriss,nontech,Richard Koch,,20469
+leaders_ref,lead_ferriss_sam-zell-transcript,Ferriss,nontech,Sam Zell,,14869
+leaders_ref,lead_ferriss_the-tim-ferriss-show-transcripts-shep-gordon,Ferriss,nontech,Shep Gordon,,11445
+leaders_ref,lead_ferriss_andrew-chen-transcript,Ferriss,tech,Andrew Chen,,16249
+leaders_ref,lead_ferriss_the-tim-ferriss-show-transcripts-astro-teller-how-to-think-10x-bigger,Ferriss,tech,Astro Teller,,1652
+leaders_ref,lead_ferriss_balaji-srinivasan-network-state-transcript,Ferriss,tech,Balaji Srinivasan,,30422
+leaders_ref,lead_ferriss_balaji-srinivasan-transcript,Ferriss,tech,Balaji Srinivasan,,34756
+leaders_ref,lead_ferriss_ben-horowitz-transcript,Ferriss,tech,Ben Horowitz,,7847
+leaders_ref,lead_ferriss_bill-gurley-running-down-a-dream-transcript,Ferriss,tech,Bill Gurley,,14761
+leaders_ref,lead_ferriss_bill-gurley-transcript,Ferriss,tech,Bill Gurley,,17305
+leaders_ref,lead_ferriss_bo-shao-transcript,Ferriss,tech,Bo Shao,,12059
+leaders_ref,lead_ferriss_brad-feld-transcript,Ferriss,tech,Brad Feld,,21758
+leaders_ref,lead_ferriss_brian-armstrong-transcript,Ferriss,tech,Brian Armstrong,,15916
+leaders_ref,lead_ferriss_the-tim-ferriss-show-transcripts-caterina-fake-360,Ferriss,tech,Caterina Fake,,9790
+leaders_ref,lead_ferriss_chris-sacca-2-transcript,Ferriss,tech,Chris Sacca,,28555
+leaders_ref,lead_ferriss_claire-hughes-johnson-transcript,Ferriss,tech,Claire Hughes Johnson,,21466
+leaders_ref,lead_ferriss_cyan-banister-transcript,Ferriss,tech,Cyan Banister,,26923
+leaders_ref,lead_ferriss_daniel-ek-transcript,Ferriss,tech,Daniel Ek,,10935
+leaders_ref,lead_ferriss_david-baszucki-roblox-transcript,Ferriss,tech,David Baszucki,,10757
+leaders_ref,lead_ferriss_the-tim-ferriss-show-transcripts-david-dhh-heinemeier-hansson,Ferriss,tech,David Heinemeier Hansson,,29230
+leaders_ref,lead_ferriss_the-tim-ferriss-show-transcripts-david-heinemeier-hansson-on-digital-security-co,Ferriss,tech,David Heinemeier Hansson,,10367
+leaders_ref,lead_ferriss_the-tim-ferriss-show-transcripts-drew-houston,Ferriss,tech,Drew Houston,,13894
+leaders_ref,lead_ferriss_elad-gil-transcript,Ferriss,tech,Elad Gil,,14842
+leaders_ref,lead_ferriss_eric-schmidt-ai-transcript,Ferriss,tech,Eric Schmidt,,10354
+leaders_ref,lead_ferriss_the-tim-ferriss-show-transcripts-eric-schmidt-367,Ferriss,tech,Eric Schmidt,,11251
+leaders_ref,lead_ferriss_ev-williams-transcript,Ferriss,tech,Ev Williams,,6457
+leaders_ref,lead_ferriss_harley-finkelstein-transcript,Ferriss,tech,Harley Finkelstein,,17898
+leaders_ref,lead_ferriss_jason-calacanis-transcript,Ferriss,tech,Jason Calacanis,,21252
+leaders_ref,lead_ferriss_jason-fried-2-transcript,Ferriss,tech,Jason Fried,,15403
+leaders_ref,lead_ferriss_the-tim-ferriss-show-transcripts-jason-fried,Ferriss,tech,Jason Fried,,19290
+leaders_ref,lead_ferriss_jimmy-wales-transcript,Ferriss,tech,Jimmy Wales,,15822
+leaders_ref,lead_ferriss_tim-ferriss-show-transcript-joe-gebbia,Ferriss,tech,Joe Gebbia,,23498
+leaders_ref,lead_ferriss_john-doerr-transcript,Ferriss,tech,John Doerr,,6240
+leaders_ref,lead_ferriss_katie-haun-transcript,Ferriss,tech,Katie Haun,,16594
+leaders_ref,lead_ferriss_kevin-ryan-transcript,Ferriss,tech,Kevin Ryan,,9762
+leaders_ref,lead_ferriss_the-tim-ferriss-show-transcripts-kevin-systrom-369,Ferriss,tech,Kevin Systrom,,10984
+leaders_ref,lead_ferriss_luis-von-ahn-transcript,Ferriss,tech,Luis von Ahn,,16731
+leaders_ref,lead_ferriss_marc-randolph-transcript,Ferriss,tech,Marc Randolph,,13998
+leaders_ref,lead_ferriss_mark-zuckerberg-transcript,Ferriss,tech,Mark Zuckerberg,,14141
+leaders_ref,lead_ferriss_matt-mullenweg-2-transcript,Ferriss,tech,Matt Mullenweg,,17170
+leaders_ref,lead_ferriss_matt-mullenweg-antarctica-transcript,Ferriss,tech,Matt Mullenweg,,6637
+leaders_ref,lead_ferriss_the-tim-ferriss-show-transcripts-matt-mullenweg-on-characteristics-and-practices,Ferriss,tech,Matt Mullenweg,,11134
+leaders_ref,lead_ferriss_max-levchin-2-transcript,Ferriss,tech,Max Levchin,,16813
+leaders_ref,lead_ferriss_michael-dell-transcript,Ferriss,tech,Michael Dell,,4809
+leaders_ref,lead_ferriss_the-tim-ferriss-show-transcripts-mike-maples,Ferriss,tech,Mike Maples,,11265
+leaders_ref,lead_ferriss_mike-novogratz-transcript,Ferriss,tech,Mike Novogratz,,11857
+leaders_ref,lead_ferriss_naval-transcript,Ferriss,tech,Naval Ravikant,,19270
+leaders_ref,lead_ferriss_pablos-holman-transcript,Ferriss,tech,Pablos Holman,,18741
+leaders_ref,lead_ferriss_rana-el-kaliouby-transcript,Ferriss,tech,Rana el Kaliouby,,8733
+leaders_ref,lead_ferriss_reed-hastings-transcript,Ferriss,tech,Reed Hastings,,6211
+leaders_ref,lead_ferriss_the-tim-ferriss-show-transcripts-reid-hoffman-ten-commandments,Ferriss,tech,Reid Hoffman,,5109
+leaders_ref,lead_ferriss_rich-barton-transcript,Ferriss,tech,Rich Barton,,19116
+leaders_ref,lead_ferriss_roelof-botha-transcript,Ferriss,tech,Roelof Botha,,16497
+leaders_ref,lead_ferriss_sam-corcos-transcript,Ferriss,tech,Sam Corcos,,22836
+leaders_ref,lead_ferriss_sami-inkinen-transcript,Ferriss,tech,Sami Inkinen,,15775
+leaders_ref,lead_ferriss_the-tim-ferriss-show-transcripts-scott-belsky,Ferriss,tech,Scott Belsky,,14814
+leaders_ref,lead_ferriss_stephen-wolfram-transcript,Ferriss,tech,Stephen Wolfram,,14296
+leaders_ref,lead_ferriss_the-tim-ferriss-show-transcripts-steve-jurvetson,Ferriss,tech,Steve Jurvetson,,28252
+leaders_ref,lead_ferriss_the-tim-ferriss-show-transcripts-tim-oreilly,Ferriss,tech,Tim O'Reilly,,18401
+leaders_ref,lead_ferriss_the-tim-ferriss-show-transcripts-tobi-lutke,Ferriss,tech,Tobi Lütke,,12659
+leaders_ref,lead_ferriss_tony-fadell-build-transcript,Ferriss,tech,Tony Fadell,,13597
+leaders_ref,lead_ferriss_tony-fadell-transcript,Ferriss,tech,Tony Fadell,,15105
+leaders_ref,lead_ferriss_the-tim-ferriss-show-transcripts-whitney-wolfe-herd,Ferriss,tech,Whitney Wolfe Herd,,7290
 tech_leaders,andreessen_ferriss163,Ferriss,tech,andreessen,andreessen,12337
 tech_leaders,moskovitz_ferriss686,Ferriss,tech,moskovitz,moskovitz,13645
 guests_investor,lex_bill-ackman,Lex,nontech,Bill Ackman,,31833
+leaders_ref,lead_lex_david-kirtley-transcript,Lex,nontech,David Kirtley,,22874
+leaders_ref,lead_lex_ivanka-trump-transcript,Lex,nontech,Ivanka Trump,,19838
+leaders_ref,lead_lex_kimbal-musk-transcript,Lex,nontech,Kimbal Musk,,14146
+leaders_ref,lead_lex_mark-cuban-transcript,Lex,nontech,Mark Cuban,,18300
 guests_techceo,lex_aravind-srinivas,Lex,tech,Aravind Srinivas,,21898
 guests_techceo,lex_demis-hassabis-2,Lex,tech,Demis Hassabis,,15993
 guests_techceo,lex_jeff-bezos,Lex,tech,Jeff Bezos,,16424

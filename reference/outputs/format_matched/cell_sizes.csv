@@ -1,10 +1,11 @@
 show,cls,speakers,docs,tokens
-Ferriss,tech,2,2,25982
+Ferriss,tech,54,62,941528
+Ferriss,nontech,38,44,573779
 Decoder,tech,37,41,302883
 Decoder,nontech,24,25,180197
 CWT,tech,19,23,177083
 CWT,nontech,12,12,99743
 Lex,tech,8,9,140783
-Lex,nontech,1,1,31833
+Lex,nontech,5,5,106991
 ECW,tech,14,15,95042
 ECW,nontech,60,66,391968
