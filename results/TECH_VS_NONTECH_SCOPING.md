@@ -36,7 +36,7 @@ Candidate list (non-tech side, with URLs): `analysis/annotation/tech_vs_nontech_
 | Show | Non-tech business leaders | Tech leaders available | Transcript / turns | Guest words per episode | Roster on show |
 |---|---|---|---|---|---|
 | **The Tim Ferriss Show** | 38 speakers / 44 episodes (Iger, Blake, Meyer, Dalio, Marks, Zell, Branson, Wilson, Laliberté, Corcoran…) | about 45 (Houston, Hastings, Systrom, Chesky, Gurley, Doerr, Levchin, Lütke, Zuckerberg…) | Full transcripts on tim.blog with name labels ("Tim Ferriss:" / guest); roster parser exists | about 10–14k | Andreessen, Moskovitz |
-| **Decoder (The Verge)** | 26 speakers / 28 episodes (Farley ×2, Barra, Källenius, Busch, Iger-era media heads, Hasbro, SharkNinja…) | 60+ CEOs (Pichai, Zuckerberg, Chesky, Lisa Su, Garman…) | Free full transcripts; host turns in bold, so turns can be recovered (roster `boldqa` parser) | about 6–8k | Nadella ×2 |
+| **Decoder (The Verge)** | 26 speakers / 28 episodes (Farley ×2, Barra, Källenius, Busch, media heads (NBCU, Dow Jones), Hasbro, SharkNinja…) | 60+ CEOs (Pichai, Zuckerberg, Chesky, Lisa Su, Garman…) | Free full transcripts; host turns in bold, so turns can be recovered (roster `boldqa` parser) | about 6–8k | Nadella ×2 |
 | Conversations with Tyler | 12 (above) | about 22 | Labelled; parser exists | about 6.5k | Altman, Thiel, Andreessen |
 | Lex Fridman | 5 (above) | about 25 | Labelled; parser exists | 12–25k | Altman, Amodei, Andreessen |
 | Freakonomics Radio / People I (Mostly) Admire | not scoped | n/a | **Blocked**: HTTP 429 twice; stopped, not worked around | n/a | Nadella ×2 |
