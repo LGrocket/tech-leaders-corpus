@@ -60,6 +60,8 @@
 .tv .tbl-scroll thead th{position:sticky;top:0;background:var(--color-panel)}
 .tv td.pct{text-align:center;font-weight:500}
 .tv tr[data-click]{cursor:pointer}
+.tv .sortbtn{font:inherit;font-weight:600;background:none;border:0;padding:4px 0;color:var(--color-fg);cursor:pointer;min-height:32px}
+.tv .sortbtn .arr{display:inline-block;width:1em;color:var(--color-fg-muted)}
 .tv tr[data-click]:hover td{background:var(--color-bg)}
 .tv .appendix h3{margin-top:var(--cds-gap-lg)}
 </style>
@@ -197,29 +199,24 @@
 <section id="speaker">
   <h2>One speaker across all seven findings</h2>
   <div class="controls">
-    <label for="tv-search">Find a speaker</label><input id="tv-search" type="search" list="tv-names" placeholder="Type a name" autocomplete="off"><datalist id="tv-names" data-draw="names" data-source="speakers"></datalist>
+    <label for="tv-search">Choose a speaker</label><select id="tv-search" class="dash-select" data-draw="names" data-source="pooled" aria-label="Choose a speaker"></select>
   </div>
   <div class="controls" role="group" aria-label="Roster speakers">
     <button class="chip" data-k="altman">Sam Altman (Tech: OpenAI)</button><button class="chip" data-k="amodei">Dario Amodei (Tech: Anthropic)</button><button class="chip" data-k="thiel">Peter Thiel (Tech: Founders Fund)</button><button class="chip" data-k="andreessen">Marc Andreessen (Tech: a16z)</button><button class="chip" data-k="moskovitz">Dustin Moskovitz (Tech: Asana)</button><button class="chip" data-k="nadella">Satya Nadella (Tech: Microsoft)</button>
   </div>
   <div class="card">
-    <p id="tv-prof-empty" class="muted">Click a dot above, type a name or pick a roster speaker to see where one person sits on every finding, among all podcast speakers. A speaker heard on several shows is combined into one profile.</p>
+    <p id="tv-prof-empty" class="muted">Click a dot above, choose a speaker from the menu or pick a roster speaker to see where one person sits on every finding, among all podcast speakers. A speaker heard on several shows is combined into one profile.</p>
     <div data-draw="profile" data-source="speakers"></div>
   </div>
 </section>
 
 <section id="roster">
   <h2>Where the roster falls</h2>
-  <p class="muted">Percentile among all speakers on the same show (tech and non-tech): the share of the other speakers on that show with a lower rate. 100 = highest on the show, 0 = lowest. Click a row to open that speaker.</p>
+  <p class="muted">Percentile among all 185 podcast speakers (tech and non-tech): the share of the other speakers with a lower rate. Each person is one row, combined across the shows they appear on. 100 = highest, 0 = lowest. Click a column heading to sort; click a row to open that speaker.</p>
   <div class="card scroll"><table data-source="roster_pct" data-row-key="key">
-    <thead><tr><th data-field="label">Speaker (show)</th><th data-field="hedges">Hedges</th><th data-field="limbs_torso">Limbs</th><th data-field="emotion">Emotion</th><th data-field="human">Human</th><th data-field="machine_work">Machine work</th><th data-field="female">Female</th></tr></thead>
+    <thead><tr><th data-field="label" aria-sort="none"><button class="sortbtn" data-sort="label">Speaker<span class="arr" aria-hidden="true"></span></button></th><th data-field="hedges" aria-sort="none"><button class="sortbtn" data-sort="hedges">Hedges<span class="arr" aria-hidden="true"></span></button></th><th data-field="limbs_torso" aria-sort="none"><button class="sortbtn" data-sort="limbs_torso">Limbs<span class="arr" aria-hidden="true"></span></button></th><th data-field="emotion" aria-sort="none"><button class="sortbtn" data-sort="emotion">Emotion<span class="arr" aria-hidden="true"></span></button></th><th data-field="human" aria-sort="none"><button class="sortbtn" data-sort="human">Human<span class="arr" aria-hidden="true"></span></button></th><th data-field="machine_work" aria-sort="none"><button class="sortbtn" data-sort="machine_work">Machine work<span class="arr" aria-hidden="true"></span></button></th><th data-field="female" aria-sort="none"><button class="sortbtn" data-sort="female">Female<span class="arr" aria-hidden="true"></span></button></th></tr></thead>
     <tbody data-draw="roster"></tbody>
   </table></div>
-  <h3 style="margin-top:var(--cds-gap-lg)">How the roster compares with other tech leaders</h3>
-  <ul>
-    <li>Typical of tech: Amodei and Thiel are at the tech extreme on body and emotion.</li>
-    <li>Atypical: Altman is unusually emotional for a tech leader. Andreessen talks about the body a lot. Nadella hedges little and refers to women often: the most non-tech-like voice on the roster.</li>
-  </ul>
 </section>
 
 <section id="appendix" class="appendix">
@@ -268,7 +265,7 @@
 
 <script>
 {
-const TV = window.TV = {f: 1, m: 'hedges', show: '', spk: null, seen: false};
+const TV = window.TV = {rsort: {f: null, dir: -1}, f: 1, m: 'hedges', show: '', spk: null, seen: false};
 const SHOWS = ['Ferriss', 'Decoder', 'CWT', 'Lex'];
 const SHOWNAME = {Ferriss: 'Tim Ferriss', Decoder: 'Decoder', CWT: 'Conversations with Tyler', Lex: 'Lex Fridman', ECW: 'Economic Club stage'};
 const C = {t: (dash.colors && dash.colors[0]) || '#257de0', n: (dash.colors && dash.colors[1]) || '#ec4647'};
@@ -315,18 +312,16 @@ TV.pick = (o) => {
     dash.setLink('finding-' + TV.f);
   }
   for (const p of document.querySelectorAll('.tv #tv-prof-empty')) p.hidden = !!TV.spk;
-  for (const n of ['measure', 'dots', 'scatter', 'profile', 'forest']) dash.draw(n);
+  for (const n of ['measure', 'names', 'dots', 'scatter', 'profile', 'forest']) dash.draw(n);
 };
 
+for (const b of document.querySelectorAll('.tv #roster [data-sort]')) b.addEventListener('click', () => {
+  const f = b.dataset.sort; TV.rsort = TV.rsort.f === f ? {f, dir: -TV.rsort.dir} : {f, dir: f === 'label' ? 1 : -1}; dash.draw('roster');
+});
 for (const b of document.querySelectorAll('.tv [data-f]')) b.addEventListener('click', () => TV.pick({f: +b.dataset.f}));
 for (const b of document.querySelectorAll('.tv [data-k]')) b.addEventListener('click', () => { TV.pick({spk: b.dataset.k}); for (const s of document.querySelectorAll('.tv #speaker')) s.scrollIntoView({behavior: 'smooth', block: 'start'}); });
 for (const s of document.querySelectorAll('.tv #tv-measure')) s.addEventListener('change', () => TV.pick({m: s.value}));
-for (const s of document.querySelectorAll('.tv #tv-search')) s.addEventListener('change', () => {
-  const v = s.value.trim().toLowerCase(); if (!v) return;
-  const P = rows('pooled');
-  const hit = P.find((r) => who(r).toLowerCase() === v) || P.find((r) => r.name.toLowerCase().includes(v));
-  if (hit) TV.pick({spk: hit.speaker});
-});
+for (const s of document.querySelectorAll('.tv #tv-search')) s.addEventListener('change', () => { if (s.value) TV.pick({spk: s.value}); });
 
 dash.calc('headcount', {title: 'Distinct podcast speakers by group', description: 'Speakers on the four podcasts, each counted once even if on several shows.',
   inputs: ['speakers'], fn: (speakers) => ['tech', 'nontech'].map((g) => ({group: g, speakers: new Set(speakers.filter((r) => r.group === g && r.show !== 'ECW').map((r) => r.speaker)).size}))});
@@ -337,22 +332,26 @@ dash.calc('groups', {title: 'Speakers, episodes and words per show', description
     return {show: s, show_name: FMT[s], tech_speakers: t.length, tech_docs: d3.sum(t, (r) => r.docs), tech_tokens: d3.sum(t, (r) => r.tokens), nontech_speakers: n.length, nontech_docs: d3.sum(n, (r) => r.docs), nontech_tokens: d3.sum(n, (r) => r.tokens)};
   })});
 dash.calc('pooled', {title: 'One row per podcast speaker', description: 'Each speaker combined across the four podcasts: episodes and words summed, rates averaged weighted by words (past share is approximate).',
-  inputs: ['speakers'], fn: (speakers) => {
+  inputs: ['speakers'], fn: (speakers) => poolFn(speakers)});
+function poolFn(speakers) {
     const by = d3.group(speakers.filter((r) => r.show !== 'ECW'), (r) => r.speaker);
     return [...by].map(([sp, rs]) => {
       const tok = d3.sum(rs, (r) => r.tokens), o = {speaker: sp, name: rs[0].name, group: rs[0].group, industry: rs[0].industry, roster: rs[0].roster, shows: rs.map((r) => SHOWNAME[r.show] || r.show).join(', '), docs: d3.sum(rs, (r) => r.docs), tokens: tok};
       for (const m of RATE_KEYS) { const v = rs.filter((r) => r[m] != null); o[m] = v.length ? +(d3.sum(v, (r) => r[m] * r.tokens) / d3.sum(v, (r) => r.tokens)).toFixed(3) : null; }
       return o;
     }).sort((a, b) => d3.ascending(a.group === 'tech' ? 0 : 1, b.group === 'tech' ? 0 : 1) || d3.ascending(a.name, b.name));
-  }});
-const ROSTER_ORDER = ['thiel|CWT', 'altman|Lex', 'altman|CWT', 'amodei|Lex', 'andreessen|Ferriss', 'andreessen|CWT', 'moskovitz|Ferriss', 'nadella|Decoder'];
+}
+const ROSTER_ORDER = ['thiel', 'altman', 'amodei', 'andreessen', 'moskovitz', 'nadella'];
 const ROSTER_M = ['hedges', 'limbs_torso', 'emotion', 'human', 'machine_work', 'female'];
-dash.calc('roster_pct', {title: 'Roster percentiles on their own show', description: 'For each roster speaker and show, the percentage of the other speakers on that show (both groups) with a lower rate.',
-  inputs: ['speakers'], fn: (speakers) => ROSTER_ORDER.map((k) => speakers.find((r) => r.key === k)).filter(Boolean).map((me) => {
-    const o = {key: me.key, speaker: me.speaker, label: `${who(me)} · ${SHOWNAME[me.show] || me.show}`};
-    for (const m of ROSTER_M) { const oth = speakers.filter((r) => r.show === me.show && r.key !== me.key && r[m] != null); o[m] = me[m] == null || !oth.length ? null : Math.round(100 * oth.filter((r) => r[m] < me[m]).length / oth.length); }
-    return o;
-  })});
+dash.calc('roster_pct', {title: 'Roster percentiles among all podcast speakers', description: 'For each roster speaker (combined across shows), the percentage of the other podcast speakers (both groups, also combined across shows) with a lower rate.',
+  inputs: ['speakers'], fn: (speakers) => {
+    const P = poolFn(speakers);
+    return ROSTER_ORDER.map((k) => P.find((r) => r.speaker === k)).filter(Boolean).map((me) => {
+      const o = {key: me.speaker, speaker: me.speaker, label: who(me)};
+      for (const m of ROSTER_M) { const oth = P.filter((r) => r.speaker !== me.speaker && r[m] != null); o[m] = me[m] == null || !oth.length ? null : Math.round(100 * oth.filter((r) => r[m] < me[m]).length / oth.length); }
+      return o;
+    });
+  }});
 
 
 dash.draw('v', (e) => {
@@ -376,8 +375,11 @@ dash.draw('measure', (sel) => {
   sel.value = TV.m;
 });
 
-dash.draw('names', (dl) => {
-  dl.replaceChildren(...rows('pooled').map((r) => new Option(who(r))));
+dash.draw('names', (sel) => {
+  const P = rows('pooled'), ph = new Option('Choose a speaker…', ''); ph.disabled = true;
+  const grp = (g, lab) => { const og = document.createElement('optgroup'); og.label = lab; og.append(...P.filter((r) => r.group === g).map((r) => new Option(who(r), r.speaker))); return og; };
+  sel.replaceChildren(ph, grp('tech', 'Tech'), grp('nontech', 'Non-tech'));
+  sel.value = TV.spk || '';
 });
 
 dash.draw('forest', (box) => {
@@ -544,8 +546,13 @@ dash.draw('groups', (tb) => {
 });
 dash.draw('roster', (tb) => {
   const d = dash.data('roster_pct'); if (d.status !== 'ok') { tb.replaceChildren(); return; }
-  fillTable(tb, d.data, 'key', (r) => [r.label, ...ROSTER_M.map((m) => {
-    const td = el('td', 'pct', r[m] == null ? '—' : String(r[m]));
+  const {f, dir} = TV.rsort, data = f ? d.data.slice().sort((a, b) => dir * (f === 'label' ? d3.ascending(a.label, b.label) : d3.ascending(a[f] ?? -1, b[f] ?? -1))) : d.data;
+  for (const th of document.querySelectorAll('.tv #roster th[data-field]')) {
+    const on = th.dataset.field === f; th.setAttribute('aria-sort', on ? (dir > 0 ? 'ascending' : 'descending') : 'none');
+    th.querySelector('.arr').textContent = on ? (dir > 0 ? ' ▲' : ' ▼') : '';
+  }
+  fillTable(tb, data, 'key', (r) => [r.label, ...ROSTER_M.map((m) => {
+    const td = el('td', 'pct', r[m] == null ? '—' : r[m] + '%');
     if (r[m] != null) { const k = Math.abs(r[m] - 50) / 50; td.style.background = `color-mix(in oklab, ${r[m] >= 50 ? C.t : C.n} ${Math.round(k * 55)}%, var(--color-panel))`; }
     return td;
   })], (r) => goSpk(r.speaker));
