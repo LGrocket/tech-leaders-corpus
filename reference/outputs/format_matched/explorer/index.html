@@ -374,8 +374,7 @@ function swarm(pts, y, cx, r, maxw) {
   return pts;
 }
 
-function labels(svg, pts, R, fmt) {
-  const boxes = [];
+function labels(svg, pts, R, fmt, boxes = []) {
   const g = svg.append('g');
   for (const d of pts.sort((a, b) => (b.key === TV.spk) - (a.key === TV.spk))) {
     const t = g.append('text').attr('x', d.x + R + 4).attr('y', d.y + 4).style('fill', 'var(--color-fg)').style('font-weight', 600).style('paint-order', 'stroke').style('stroke', 'var(--color-panel)').style('stroke-width', 3).text(fmt(d));
@@ -401,19 +400,20 @@ dash.draw('dots', (box) => {
   const band = (W - m.l - m.r) / 2, R = W < 500 ? 3.4 : 4.4;
   const groups = [['tech', 'Tech', C.t], ['nontech', 'Non-tech', C.n]];
   const bs = TV.show ? rows('byshow').find((b) => b.key === TV.m + '|' + TV.show) : null;
-  const T = tip(box);
+  const T = tip(box), occupied = [];
   groups.forEach(([g, lab, col], i) => {
     const cx = m.l + band * i + band / 2, pts = swarm(data.filter((d) => d.group === g).map((d) => ({...d, v: d.v2})), y, cx, R, band * 0.42);
-    svg.append('text').attr('x', cx).attr('y', H - 8).attr('text-anchor', 'middle').style('fill', 'var(--color-fg)').text(lab);
+    occupied.push(svg.append('text').attr('x', cx).attr('y', H - 8).attr('text-anchor', 'middle').style('fill', 'var(--color-fg)').text(lab).node().getBBox());
     const avg = bs ? bs[g] : r0[g];
     svg.append('line').attr('x1', cx - band * 0.44).attr('x2', cx + band * 0.44).attr('y1', y(avg)).attr('y2', y(avg)).style('stroke', 'var(--color-fg)').style('stroke-width', 2);
-    svg.append('text').attr('x', cx + band * 0.44).attr('y', y(avg) - 4).attr('text-anchor', 'end').style('fill', 'var(--color-fg)').text('avg ' + rate(avg));
+    const at = svg.append('text').attr('x', cx + band * 0.44).attr('y', y(avg) - 5).attr('text-anchor', 'end').style('fill', 'var(--color-fg)').style('paint-order', 'stroke').style('stroke', 'var(--color-panel)').style('stroke-width', 3).text('avg ' + rate(avg));
+    occupied.push(at.node().getBBox());
     const sel = svg.append('g').selectAll('circle').data(pts).join('circle').attr('cx', (d) => d.x).attr('cy', (d) => d.y)
       .attr('r', (d) => d.key === TV.spk ? R + 2.5 : R).style('fill', col).style('fill-opacity', (d) => d.roster || d.key === TV.spk ? 1 : 0.62)
       .style('stroke', (d) => d.key === TV.spk ? 'var(--color-fg)' : d.roster ? 'var(--color-fg)' : 'var(--color-panel)').style('stroke-width', (d) => d.roster || d.key === TV.spk ? 2 : 1).style('cursor', 'pointer');
     sel.on('pointermove', (ev, d) => T.show(ev, d.name, [`${lab} · ${d.industry}`, `${SHOWNAME[d.show]} · ${d.tokens.toLocaleString()} words`, `${r0.label}: ${rate(d.v)} ${r0.unit === '% of tensed verbs' ? '%' : 'per 10k'}`]))
       .on('pointerleave', () => T.hide()).on('click', (ev, d) => TV.pick({spk: d.key}));
-    labels(svg, pts.filter((d) => d.roster || d.key === TV.spk), R, (d) => d.name.split(' ').slice(-1)[0] + (TV.show ? '' : ' (' + d.show + ')'));
+    labels(svg, pts.filter((d) => d.roster || d.key === TV.spk), R, (d) => d.name.split(' ').slice(-1)[0] + (TV.show ? '' : ' (' + d.show + ')'), occupied);
   });
 });
 
