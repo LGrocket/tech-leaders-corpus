@@ -59,13 +59,43 @@ This uses reference corpora only. The roster is unchanged. Design: `TECH_VS_NONT
 - **ECW only:** inner body, "we" (non-tech CEOs say "we" more on stage) and anxiety.
 
 ## Reading (DRAFT)
-1. **The tech register hedges more and is not more certain.** Hedging is the most robust difference: it holds in every show and in both formats. Certainty does not differ.
-   - This changes the earlier point that "certainty plus hedging is the leaders' signature." The certainty half belongs to individuals (Thiel, Altman), not to tech.
-   - The hedging half looks like a feature of tech culture: the epistemic idiom of engineering and forecasting.
-2. **Less body, less emotion, less family and fewer women; more "human" and more machines.** Tech leaders talk about humanity in the abstract and give machines agency. Non-tech leaders talk about bodies, feelings, family and women, and about money and the past.
-   - These are the earlier roster findings ("missing body", "machines work, people want"). Here they show up as a **tech vs business** difference inside a matched format, not as a gay vs comparison difference.
-3. **"I" and "people" depend on format.** They differ on podcasts, where Ferriss's life-story format draws out non-tech autobiography, but not on stage. Don't build on them.
-4. **Money is lower for tech, which is counterintuitive.** It is driven by CWT and Lex, where the non-tech guests are investors and financiers (Dalio, Asness, Ackman, Cuban). At ECW, where both groups are CEOs, the gap disappears. This is a composition effect.
+**How to read the numbers.** Every comparison is tech vs non-tech leaders interviewed by the same host on the same show. Format is held fixed and plays no part in the findings. A finding is kept only if it points the same way on the podcasts and on the ECW stage.
+- Each finding gives the tech and non-tech rates per 10k words, pooled over the podcasts.
+- **×** is the tech/non-tech ratio. [ ] is the 95% interval on the difference.
+- ECW is the second-format check.
+
+1. **Tech leaders hedge more, and are not more certain.**
+   - Hedges: 59.5 vs 41.6, **×1.43** [+11.2, +24.7]; ECW ×1.41.
+   - Certainty: 41.0 vs 42.4, ×0.97, null; ECW ×0.92, null.
+   - This is the largest and most consistent difference: all four shows and the stage agree. Tech speech qualifies its claims but does not assert more.
+2. **Tech leaders give machines agency.**
+   - Clauses with a machine as the subject of a work verb: 1.9 vs 0.5, **×3.5** [+0.7, +2.0]; ECW ×2.5.
+   - In relative terms this is the biggest effect, though the counts are small.
+3. **Tech leaders speak of "humanity" in the abstract.**
+   - *human/humanity*: 6.8 vs 3.2, **×2.1** [+2.1, +5.1]; ECW ×1.5.
+4. **Tech leaders refer to women about half as often.**
+   - Female referents (woman, wife, mother, daughter…): 12.6 vs 26.0, **×0.49** [−21.1, −6.1]; ECW ×0.72.
+5. **Less body.**
+   - Limbs and torso: 14.6 vs 16.9, **×0.86** [−4.4, −0.0]; ECW ×0.59 [interval excludes 0].
+   - Inner body: ×0.62 on podcasts, interval includes 0; ×0.34 at ECW.
+   - The effect is modest on podcasts and large on stage.
+6. **Less emotion.**
+   - Emotion words: 14.3 vs 18.1, **×0.79** [−6.8, −0.6]; ECW ×0.63 [interval excludes 0].
+7. **Less past, slightly more future.**
+   - Past share of tensed verbs: 23.4% vs 30.7%, **×0.76** [−10.0, −4.6 points]; ECW ×0.89.
+   - Future: ×1.10 on podcasts, interval includes 0; ×1.21 at ECW.
+8. **Fewer totalisers** (all, every, never, always…).
+   - 23.8 vs 27.6, **×0.86** [−6.7, −0.8]; ECW ×0.86.
+
+**Taken together.** Compared with business leaders in the same seat, tech leaders:
+- hedge more without being more certain;
+- give agency to machines;
+- speak of "humanity" rather than of women, bodies and feelings;
+- face forward in time.
+
+**Excluded as inconsistent across the two formats:** "I", "people" and family. Their sign flips between podcast and stage, so they cannot be called tech effects.
+
+**Excluded as a composition effect:** money (×0.72 on podcasts, ×0.98 at ECW). The gap comes from the non-tech guests on CWT and Lex who are investors (Dalio, Asness, Ackman, Cuban), not from tech itself.
 
 ## Where the roster falls (percentile among all speakers on the same show)
 
