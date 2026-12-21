@@ -22,10 +22,9 @@ import spacy
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "reference"))
-sys.path.insert(0, str(ROOT / "analysis"))
 import leaders_vs_reference as L  # noqa: E402
-import narcissism_tests as N  # noqa: E402
-from agency_packet import HUMAN, MACHINE, MANAGE, WORK  # noqa: E402
+import fm_lexicon as N  # noqa: E402
+from fm_lexicon import HUMAN, MACHINE, MANAGE, WORK  # noqa: E402
 from ceo_classes import ECW  # noqa: E402
 
 OUT = ROOT / "reference" / "outputs" / "format_matched"

@@ -25,7 +25,6 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from common import MANIFEST, ROOT, shard_path, count_tokens, raw_path, read_rows, sha256, text_path  # noqa: E402
 
 ENUMS = {
-    "group": {"gay", "comparison"},
     "stratum": {"core"},  # interviews only (CLAUDE.md §5)
     "genre": {"podcast", "interview"},
     "speaker_turns_only": {"true", "false"},

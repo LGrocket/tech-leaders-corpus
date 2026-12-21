@@ -13,7 +13,8 @@ Per document, with spaCy (tagger/lemmatizer; no parser) we count:
 Each measure is reported per corpus with a 95% bootstrap CI over documents, and for the leaders also per speaker:
 the count of the 10 leaders whose own rate lies below / above the reference corpus's CI is the consistency check
 (guards against one-speaker artifacts).
-Outputs: reference/outputs/lvr_measures.csv, lvr_keyness_<ref>.csv, lvr_empath.csv; results/LEADERS_VS_REFERENCE.md
+Outputs (when run as a script): reference/outputs/lvr_*.csv. The final analysis uses only its loader, word lists
+and counts (load_corpora, SETS, count_docs, measure); its earlier report and outputs are in archive/.
 """
 import csv
 import json

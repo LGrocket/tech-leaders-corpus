@@ -6,7 +6,7 @@ Every comparison is between tech and non-tech business leaders interviewed by th
 
 **Category: tech vs non-tech. × the ratio of the two.** Each number is a rate per 10k words. "Same direction, not significant" means a secondary measure points the same way as the main one, but chance can't be ruled out. "Holds under the usual correction, not the strictest" means it passes the false-discovery-rate correction (Benjamini–Hochberg) but not the family-wise one (Holm).
 
-Interactive version: https://claude.ai/artifact/NpYYHERehcNnPXVwETrigu (private).
+Interactive version: https://lgrocket.github.io/tech-leaders-corpus/docs/
 
 ### **1\. Tech leaders qualify rather than generalise**
 

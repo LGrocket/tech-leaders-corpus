@@ -34,7 +34,7 @@ from verify import verbatim_check  # noqa: E402
 
 RAW = ROOT / "reference" / "raw" / "leaders"
 TXT = ROOT / "reference" / "text" / "leaders"
-CAND = ROOT / "analysis" / "annotation" / "tech_vs_nontech_candidates_DRAFT.csv"
+CAND = ROOT / "reference" / "tech_vs_nontech_candidates_DRAFT.csv"
 POOL_RAW = ROOT / "reference" / "tech_pool_raw.json"
 MANIFEST = ROOT / "reference" / "leaders_manifest.csv"
 VLOG = ROOT / "reference" / "checks" / "verbatim_leaders.tsv"

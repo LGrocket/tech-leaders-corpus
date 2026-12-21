@@ -1,14 +1,13 @@
-requests
-trafilatura
-beautifulsoup4
-lxml
-pandas
-spacy
-scikit-learn
-gensim
-matplotlib
-pyyaml
-openpyxl
-vaderSentiment
-empath
-scipy
+# Versions used for the published results (2026-12). The spaCy model is installed separately:
+#   python -m spacy download en_core_web_sm
+# System tool: pdftotext (poppler-utils), for the Economic Club of Washington PDFs.
+requests==2.34.2
+trafilatura==2.4.0
+beautifulsoup4==4.15.0
+lxml==6.2.1
+PyYAML==6.0.4
+spacy==3.8.18
+numpy==2.5.5
+pandas==3.1.2
+openpyxl==3.1.5
+empath==0.89

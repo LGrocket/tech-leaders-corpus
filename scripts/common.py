@@ -13,23 +13,23 @@ MANIFEST_DIR = DATA / "manifest"
 MANIFEST = DATA / "manifest.csv"
 
 COLUMNS = [
-    "doc_id", "speaker", "group", "pair_id", "stratum", "genre", "title", "venue",
+    "doc_id", "speaker", "stratum", "genre", "title", "venue",
     "date", "url", "retrieved_at", "raw_sha256", "extraction_method",
     "speaker_turns_only", "transcript_quality", "ghostwriting_risk", "token_count", "notes",
 ]
 
 SPEAKERS = {
-    # slug: (full name, group, pair_id)
-    "altman": ("Sam Altman", "gay", "P1"),
-    "amodei": ("Dario Amodei", "comparison", "P1"),
-    "thiel": ("Peter Thiel", "gay", "P2"),
-    "andreessen": ("Marc Andreessen", "comparison", "P2"),
-    "cook": ("Tim Cook", "gay", "P3"),
-    "nadella": ("Satya Nadella", "comparison", "P3"),
-    "rabois": ("Keith Rabois", "gay", "P4"),
-    "sacks": ("David Sacks", "comparison", "P4"),
-    "hughes": ("Chris Hughes", "gay", "P5"),
-    "moskovitz": ("Dustin Moskovitz", "comparison", "P5"),
+    # slug: full name
+    "altman": "Sam Altman",
+    "amodei": "Dario Amodei",
+    "andreessen": "Marc Andreessen",
+    "cook": "Tim Cook",
+    "hughes": "Chris Hughes",
+    "moskovitz": "Dustin Moskovitz",
+    "nadella": "Satya Nadella",
+    "rabois": "Keith Rabois",
+    "sacks": "David Sacks",
+    "thiel": "Peter Thiel",
 }
 
 

@@ -105,9 +105,8 @@ def fetch(slug: str, doc_id: str, url: str, refetch: bool = False, **fields) -> 
     body = r.content
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_bytes(gzip.compress(body, mtime=0))
-    name, group, pair = SPEAKERS[slug]
     row = {
-        "doc_id": doc_id, "speaker": slug, "group": group, "pair_id": pair, "url": url,
+        "doc_id": doc_id, "speaker": slug, "url": url,
         "retrieved_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "raw_sha256": sha256(body),
     }
