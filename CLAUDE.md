@@ -10,7 +10,7 @@ Work in stages. **Stop and report after the pilot (Stage 2) before starting anyt
 
 ## 0. Ground rules (always apply)
 
-1. **This repo is private and must stay private.** The texts are copyrighted and are kept only for non-consumptive text analysis. Never make the repo public, never publish corpus text anywhere, and never paste long passages into issues or PRs.
+1. **This repo was private; Lucas made it public on 2026-12-21 (see §5), overriding this rule. Do not re-privatize it.** The rest of this rule still applies: The texts are copyrighted and are kept only for non-consumptive text analysis. Never make the repo public, never publish corpus text anywhere, and never paste long passages into issues or PRs.
 2. **Corpus text must be verbatim.** Download the original page with `curl`/`requests`, keep the raw HTML, and extract the text in code (trafilatura, BeautifulSoup). Never use the output of a summarising web tool (WebFetch or similar) as corpus text; use those tools only to *find* sources. Every document must trace back to a stored raw file and its sha256.
 3. **Only the target speaker's own words.** In interviews and podcasts, keep only the target speaker's turns and drop interviewer and other guests' turns. If a transcript has no speaker labels, flag it `speaker_turns_only=false` and leave it out of the analysis set until it's resolved.
 4. **Do not add, remove, or swap speakers.** The roster below is fixed. Every speaker in the gay group is publicly out. Never infer anyone's sexuality.
@@ -185,3 +185,5 @@ sacred_apocalyptic: [god, gods, divine, salvation, apocalypse, antichrist, armag
 | 2026-12-10 | Investor reference corpus (10 same-show investors) and ECW era check added. |
 | 2026-12-10 | CEO reference corpora added in `reference/` (comparison only): Economic Club of Washington tech vs non-tech CEOs (one interviewer) and tech/AI-CEO episodes from Lex/CWT/Dwarkesh. |
 | 2026-12-11 | Tech vs non-tech leaders compared within one format (show-stratified podcasts; ECW stage as replication). Non-tech = business leaders only; borderline cases (Cuban, Ivanka Trump, Kirtley, Scholl, Kimbal Musk, Dworman) count as non-tech. Reference corpora only; the roster is unchanged. |
+| 2026-12-21 | Repo made public by Lucas (overrides ground rule 0.1). |
+| 2026-12-21 | Tech vs non-tech explorer published on GitHub Pages from `docs/` (built by `scripts/build_pages.py`), including its 12 one-sentence example quotes. |
