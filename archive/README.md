@@ -7,4 +7,4 @@ This folder holds the earlier, unfinished phases of the project. The final proje
 - `results/`: the pilot report, per-speaker collection reports (`stage3/`) and the exploratory reports (contrasts, Theweleit tests, packets, notes).
 - `reference/`: side analyses on the comparison corpora (CEO compare, era check, hand words, touch words, reference keyness) and their outputs.
 
-These scripts were written for the earlier repo layout: `analysis/` at the top level and `group`/`pair_id` columns in the manifest. They will not run as they stand. To run or inspect them in their original setting, check out git tag `roster-design-2026-12-21`.
+These scripts were written for the earlier repo layout: `analysis/` at the top level and `group`/`pair_id` columns in the manifest. They will not run as they stand. To run or inspect them in their original setting, check out commit `6d218ce` (the last commit before the archive).

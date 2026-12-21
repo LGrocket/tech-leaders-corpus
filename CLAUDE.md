@@ -7,7 +7,7 @@ This repo is the digital-humanities component of Lucas Gutterman's MA paper (Phi
 - Excel export: `results/TECH_VS_NONTECH_data.xlsx`
 - Public explorer: https://lgrocket.github.io/tech-leaders-corpus/docs/
 
-Earlier exploratory work was superseded and moved to `archive/`, with its own README. That covers the original matched-pair design and its reports, packets and lexicons. The pre-archive state is git tag `roster-design-2026-12-21`. Don't extend the archived work unless Lucas asks.
+Earlier exploratory work was superseded and moved to `archive/`, with its own README. That covers the original matched-pair design and its reports, packets and lexicons. The pre-archive state is commit `6d218ce`. Don't extend the archived work unless Lucas asks.
 
 ---
 
