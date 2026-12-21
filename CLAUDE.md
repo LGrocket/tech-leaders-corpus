@@ -7,7 +7,7 @@ This repo is the digital-humanities component of Lucas Gutterman's MA paper (Phi
 - Excel export: `results/TECH_VS_NONTECH_data.xlsx`
 - Public explorer: https://lgrocket.github.io/tech-leaders-corpus/docs/
 
-Earlier exploratory work was superseded and moved to `archive/`, with its own README. That covers the original matched-pair design and its reports, packets and lexicons. The pre-archive state is commit `6d218ce`. Don't extend the archived work unless Lucas asks.
+Earlier exploratory work (the original matched-pair design, its reports, packets and lexicons, and the original instructions) was removed from the working tree on 2026-12-21. It is kept in git history: check out commit `ed1525e` to see it. Don't revive it unless Lucas asks.
 
 ---
 
@@ -66,7 +66,6 @@ reference/       comparison corpora and the final analysis
 results/         TECH_VS_NONTECH.md (report), TECH_VS_NONTECH_data.xlsx, TECH_VS_NONTECH_SCOPING.md (design),
                  coverage.md/.xlsx (roster corpus), checks/ (verbatim and diarization logs)
 docs/            GitHub Pages site (built by scripts/build_pages.py; do not edit by hand)
-archive/         superseded exploratory work (see archive/README.md)
 ```
 
 Manifest columns: `doc_id, speaker, stratum (core), genre (podcast|interview), title, venue, date (YYYY-MM-DD), url, retrieved_at, raw_sha256, extraction_method, speaker_turns_only, transcript_quality (published|auto|n/a), ghostwriting_risk, token_count, notes`.
@@ -75,7 +74,7 @@ Dates: use the recording or event date when the source states it, otherwise the 
 
 ## 3. Decisions log (Lucas)
 
-These decisions govern the data and the final analysis. The full original log is in `archive/CLAUDE_original.md`.
+These decisions govern the data and the final analysis. The full original log is in `archive/CLAUDE_original.md` at commit `ed1525e`.
 
 | date | decision |
 |---|---|
@@ -86,4 +85,4 @@ These decisions govern the data and the final analysis. The full original log is
 | 2026-12-11 | Tech vs non-tech leaders compared within one format (show-stratified podcasts; ECW stage as replication). Non-tech = business leaders only; borderline cases count as non-tech. |
 | 2026-12-21 | Repo made public. |
 | 2026-12-21 | Explorer published on GitHub Pages from `docs/`, with its 12 one-sentence example quotes. |
-| 2026-12-21 | Project reduced to the final tech vs non-tech comparison; the earlier matched-pair design and its exploratory work moved to `archive/`; `group` and `pair_id` dropped from the manifest. |
+| 2026-12-21 | Project reduced to the final tech vs non-tech comparison; the earlier matched-pair design and its exploratory work removed from the tree (kept in git history, commit `ed1525e`); `group` and `pair_id` dropped from the manifest. |

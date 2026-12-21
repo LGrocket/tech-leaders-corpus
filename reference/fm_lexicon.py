@@ -1,7 +1,7 @@
 """Word lists and parse helpers used by the format-matched tech vs non-tech comparison (format_matched.py).
 
-Copied unchanged from the earlier exploratory scripts (now in archive/analysis/: narcissism_tests.py,
-agency_packet.py and lexicons/narcissism_DRAFT.yaml) so the final analysis does not depend on archived code.
+Copied unchanged from the earlier exploratory scripts (analysis/narcissism_tests.py, analysis/agency_packet.py and
+analysis/lexicons/narcissism_DRAFT.yaml, removed from the tree; see git history, commit ed1525e).
 """
 import re
 

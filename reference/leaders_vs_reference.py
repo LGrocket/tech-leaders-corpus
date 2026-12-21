@@ -14,7 +14,7 @@ Each measure is reported per corpus with a 95% bootstrap CI over documents, and 
 the count of the 10 leaders whose own rate lies below / above the reference corpus's CI is the consistency check
 (guards against one-speaker artifacts).
 Outputs (when run as a script): reference/outputs/lvr_*.csv. The final analysis uses only its loader, word lists
-and counts (load_corpora, SETS, count_docs, measure); its earlier report and outputs are in archive/.
+and counts (load_corpora, SETS, count_docs, measure); its earlier report and outputs are in git history (commit ed1525e).
 """
 import csv
 import json

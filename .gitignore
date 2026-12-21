@@ -2,5 +2,4 @@
 __pycache__/
 .fetch_state.json
 .fetch_state.lock
-archive/analysis/cache/
 reference/cache/

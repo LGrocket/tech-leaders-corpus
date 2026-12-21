@@ -38,5 +38,3 @@ python reference/export_explorer.py       # explorer data (aggregates only)
 python reference/export_xlsx.py           # results/TECH_VS_NONTECH_data.xlsx
 python scripts/build_pages.py             # docs/ (the public explorer)
 ```
-
-`archive/` holds earlier exploratory work that the final comparison superseded; see `archive/README.md`.

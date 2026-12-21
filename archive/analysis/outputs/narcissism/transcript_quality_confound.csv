@@ -1,9 +1,0 @@
-quality,measure,rate,lo,hi,docs,hits
-published,word_length,413.975,410.727,417.152,71,2019764.0
-published,ttr_1000,34.833,34.415,35.275,71,156.749
-published,informal,31.338,24.291,41.19,71,1537.0
-published,swear,0.551,0.295,0.819,71,27.0
-auto,word_length,406.88,402.677,410.837,33,844263.0
-auto,ttr_1000,33.845,33.417,34.337,33,64.643
-auto,informal,38.043,31.264,45.204,33,793.0
-auto,swear,0.336,0.0,0.839,33,7.0
